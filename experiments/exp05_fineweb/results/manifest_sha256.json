@@ -1,0 +1,94 @@
+{
+ "base_model.pt": {
+  "sha256": "bf4fde433b08ec3cd4bdbf4e99a3582143539957dccf86bda4d0606aae9e017f",
+  "bytes": 4000501
+ },
+ "centroids.pt": {
+  "sha256": "1d47f1076ce052aac2f93be663e336a031797cb4a88bce93425f340a5997a3e8",
+  "bytes": 42871
+ },
+ "codes.npy": {
+  "sha256": "5e52b1b81c5ddb652120440b08aa18d1dfd12b3ff441df45037c01bae2420dfb",
+  "bytes": 100000128
+ },
+ "experts.pt": {
+  "sha256": "344613f3dcad737675b9fd8acc0d0e2f475d88d3f2a60bdf277972558de01049",
+  "bytes": 676057
+ },
+ "fit_logs.json": {
+  "sha256": "2a77d32dc908bf369f5a34b5360e2b0ed5b9338cf6ad4b1688c9675d16fbe886",
+  "bytes": 24790
+ },
+ "freeze_meta.json": {
+  "sha256": "1af4b7dc409eb00844d9d1f485d781e91f53493145e25ecdc554418bb26d9874",
+  "bytes": 30205
+ },
+ "plots_exp5.png": {
+  "sha256": "70386442853ade86f9ef88089fdb09aa068986d11999f7b795667fe97647e207",
+  "bytes": 359076
+ },
+ "plots_rag_compare.png": {
+  "sha256": "47872256b4a14fc6d4305b2def900e5bd479ca70bc93b16af3433609209d727e",
+  "bytes": 293759
+ },
+ "rag_compare_results.json": {
+  "sha256": "882810a4254caaf6f431400291f7c54e4be7f20f8c1148c3f7c807f7f18d60c4",
+  "bytes": 29709
+ },
+ "rag_index_meta.json": {
+  "sha256": "7577cb6c1b749f97b26ffdcc4d42e793f7b0bae1649c4fde4d1d72c7200e8783",
+  "bytes": 398
+ },
+ "results.json": {
+  "sha256": "fae1502fd18538c006f8cc8d2e198fd73490deaf9d226caf5e0f98beb59c1599",
+  "bytes": 80430
+ },
+ "router_models.pkl": {
+  "sha256": "549b6c49dee3da50e659eb32bb17e429f4b0fb737e60523ed115c2813b582164",
+  "bytes": 991091
+ },
+ "train_log.json": {
+  "sha256": "2197bc67e1ca6f707d07882688e8c3480f49e4d16b909fc4ba128ef75f5c78c0",
+  "bytes": 9033
+ },
+ "data/splits.json": {
+  "sha256": "8c21946e6ece010ac25a6c706fefa3403fb02fd6cc9122959b5c99d7058fa2e5",
+  "bytes": 1131
+ },
+ "data/tokenizer.json": {
+  "sha256": "63da998a7fca7a60525f4c5fe5fba94ac3ff5c646a423add169c2927609234be",
+  "bytes": 261623
+ },
+ "eval/eval_calib_gen.npz": {
+  "sha256": "f4dfb40daaf6731bd6c5f8f4492b060ddba464f2730fbbab5dcac4ae12fc2626",
+  "bytes": 111157228
+ },
+ "eval/eval_calib_mem.npz": {
+  "sha256": "52a2b2a44529518966b0d6abde9df7246cacb71f93ace9b9c0d9b06cf9ccd0ae",
+  "bytes": 111157228
+ },
+ "eval/eval_freeze_fit.npz": {
+  "sha256": "22146703ef49d629db8156aae946a0df48f319e41e0a9c2a6b13bfdc82ccb950",
+  "bytes": 55582700
+ },
+ "eval/eval_test_gen.npz": {
+  "sha256": "dfe685003973dc9f6132228515f41f2e4badcb9d280b2e5ab959aac804a3529e",
+  "bytes": 222306284
+ },
+ "eval/eval_test_mem.npz": {
+  "sha256": "dd647a490de1ce40aadbe1835d92689c871858cf6fd825ce54d8896efb223937",
+  "bytes": 222306284
+ },
+ "eval/eval_train.npz": {
+  "sha256": "47543d3a9e56f393fdbcbafa1eef221dbe087aba5c0cd1372327b13d32e1826a",
+  "bytes": 55582700
+ },
+ "rag_eval/rag_eval_test_gen.npz": {
+  "sha256": "0cd8fec9174df743bb67e3b6b0f10b833f76f57d1b9521edb5a09f555dc201ba",
+  "bytes": 146003
+ },
+ "rag_eval/rag_eval_test_mem.npz": {
+  "sha256": "8c2868b7a4cc726cd32d9c250ded50d525f9827abc89eb6998711c46f7c74868",
+  "bytes": 136465
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "profile": "full",
+ "vocab_size": 4096,
+ "eos_id": 1,
+ "pad_id": 0,
+ "total_tokens": 130000000,
+ "splits": {
+  "train": {
+   "start": 0,
+   "end": 20000000,
+   "tokens": 20000000
+  },
+  "freeze_fit": {
+   "start": 20000000,
+   "end": 110000000,
+   "tokens": 90000000
+  },
+  "calib_mem": {
+   "start": 110000000,
+   "end": 113000000,
+   "tokens": 3000000
+  },
+  "test_mem": {
+   "start": 113000000,
+   "end": 120000000,
+   "tokens": 7000000
+  },
+  "calib_gen": {
+   "start": 120000000,
+   "end": 123000000,
+   "tokens": 3000000
+  },
+  "test_gen": {
+   "start": 123000000,
+   "end": 130000000,
+   "tokens": 7000000
+  }
+ },
+ "freeze_corpus": {
+  "start": 20000000,
+  "end": 120000000,
+  "tokens": 100000000
+ },
+ "tokenizer_docs": 5000,
+ "tokenizer_docs_chars": 15132101,
+ "docs_tokenized": 139802,
+ "chars_tokenized": 431635470,
+ "chars_per_token": 3.32,
+ "stream_elapsed_s": 227.4,
+ "elapsed_s": 249.2,
+ "preview": "11 months. I can\u2019t believe I\u2019ve been in Italy for so long. I seriously can\u2019t believe it and I don\u2019t know how I allowed myself to spend so many days of pure apathy and boredom in a row. Sounds"
+}
