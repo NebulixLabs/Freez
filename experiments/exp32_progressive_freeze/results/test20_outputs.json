@@ -1,0 +1,124 @@
+{
+ "ckpt": "/content/exp32/ckpts/pf11m_300m_final.pt",
+ "step": 18750,
+ "tokens": 300000000,
+ "total_params": 11017156,
+ "active_params": 11017156,
+ "active_slices": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "device": "cuda",
+ "torch": "2.14.1+cu130",
+ "gpu": "Tesla T4",
+ "max_new_tokens": 64,
+ "elapsed_s": 2.3,
+ "results": [
+  {
+   "domain": "mathematics",
+   "prompt": "What is the square root of 144?",
+   "output": "12."
+  },
+  {
+   "domain": "mathematics",
+   "prompt": "Solve for x: 3x + 7 = 28.",
+   "output": "Subtract 7 from both sides: 3x = 21. Divide by 3: x = 7. Answer: 7"
+  },
+  {
+   "domain": "mathematics",
+   "prompt": "What is 15% of 240?",
+   "output": "15% means 15/100. 15/100 * 240 = 36. Answer: 36"
+  },
+  {
+   "domain": "physics",
+   "prompt": "What is the SI unit of force?",
+   "output": "newton."
+  },
+  {
+   "domain": "physics",
+   "prompt": "State Newton's second law of motion.",
+   "output": "Answer: F = ma"
+  },
+  {
+   "domain": "physics",
+   "prompt": "A 5 kg object accelerates at 4 m/s^2. What is the net force in newtons?",
+   "output": "Answer: the same law"
+  },
+  {
+   "domain": "chemistry",
+   "prompt": "What is the chemical formula of water?",
+   "output": "H2O."
+  },
+  {
+   "domain": "biology",
+   "prompt": "What is the basic structural and functional unit of life?",
+   "output": "Cell."
+  },
+  {
+   "domain": "astronomy",
+   "prompt": "How many planets are in the Solar System?",
+   "output": "8"
+  },
+  {
+   "domain": "psychology",
+   "prompt": "Who founded the first experimental psychology laboratory in 1879?",
+   "output": "Answer: Wilhelm Wundt"
+  },
+  {
+   "domain": "psychology",
+   "prompt": "What is classical conditioning?",
+   "output": "Answer: particles in similarity"
+  },
+  {
+   "domain": "psychology",
+   "prompt": "What is the average IQ score?",
+   "output": "The answer is\n\nThe answer is 10 V."
+  },
+  {
+   "domain": "history",
+   "prompt": "In what year did World War II end?",
+   "output": "Answer: World War II"
+  },
+  {
+   "domain": "history",
+   "prompt": "Who was the first President of the United States?",
+   "output": "The answer is President Abraham Lincoln assassinated?\n\nAnswer: 1865"
+  },
+  {
+   "domain": "history",
+   "prompt": "In what year did the Berlin Wall fall?",
+   "output": "1989."
+  },
+  {
+   "domain": "geography",
+   "prompt": "What is the capital of Japan?",
+   "output": "Tokyo."
+  },
+  {
+   "domain": "geography",
+   "prompt": "What is the longest river in Africa?",
+   "output": "Nile."
+  },
+  {
+   "domain": "geography",
+   "prompt": "Which is the largest ocean on Earth?",
+   "output": "The answer is Arctic Ocean."
+  },
+  {
+   "domain": "general",
+   "prompt": "A shop has 35 apples. It gets 18 more and then sells 22. How many apples are left?",
+   "output": "Start with 35 apples. 35 + 18 = 53. 53 - 22 = 27. Answer: 27"
+  },
+  {
+   "domain": "code",
+   "prompt": "Write a Python function add(a, b) that returns the sum of a and b.",
+   "output": "def add:\n    return a + b"
+  }
+ ]
+}

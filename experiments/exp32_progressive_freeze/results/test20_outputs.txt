@@ -1,0 +1,65 @@
+[mathematics] What is the square root of 144?
+-> 12.
+
+[mathematics] Solve for x: 3x + 7 = 28.
+-> Subtract 7 from both sides: 3x = 21. Divide by 3: x = 7. Answer: 7
+
+[mathematics] What is 15% of 240?
+-> 15% means 15/100. 15/100 * 240 = 36. Answer: 36
+
+[physics] What is the SI unit of force?
+-> newton.
+
+[physics] State Newton's second law of motion.
+-> Answer: F = ma
+
+[physics] A 5 kg object accelerates at 4 m/s^2. What is the net force in newtons?
+-> Answer: the same law
+
+[chemistry] What is the chemical formula of water?
+-> H2O.
+
+[biology] What is the basic structural and functional unit of life?
+-> Cell.
+
+[astronomy] How many planets are in the Solar System?
+-> 8
+
+[psychology] Who founded the first experimental psychology laboratory in 1879?
+-> Answer: Wilhelm Wundt
+
+[psychology] What is classical conditioning?
+-> Answer: particles in similarity
+
+[psychology] What is the average IQ score?
+-> The answer is
+
+The answer is 10 V.
+
+[history] In what year did World War II end?
+-> Answer: World War II
+
+[history] Who was the first President of the United States?
+-> The answer is President Abraham Lincoln assassinated?
+
+Answer: 1865
+
+[history] In what year did the Berlin Wall fall?
+-> 1989.
+
+[geography] What is the capital of Japan?
+-> Tokyo.
+
+[geography] What is the longest river in Africa?
+-> Nile.
+
+[geography] Which is the largest ocean on Earth?
+-> The answer is Arctic Ocean.
+
+[general] A shop has 35 apples. It gets 18 more and then sells 22. How many apples are left?
+-> Start with 35 apples. 35 + 18 = 53. 53 - 22 = 27. Answer: 27
+
+[code] Write a Python function add(a, b) that returns the sum of a and b.
+-> def add:
+    return a + b
+

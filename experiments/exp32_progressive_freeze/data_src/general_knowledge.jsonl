@@ -1,0 +1,560 @@
+{"domain":"technology","question":"What does CPU stand for?","answer":"Central Processing Unit"}
+{"domain":"technology","question":"What does RAM stand for?","answer":"Random Access Memory"}
+{"domain":"technology","question":"What is the base-2 number system called?","answer":"Binary"}
+{"domain":"technology","question":"How many bits are in a byte?","answer":"8"}
+{"domain":"technology","question":"What does URL stand for?","answer":"Uniform Resource Locator"}
+{"domain":"technology","question":"Which protocol encrypts web traffic between a browser and a server?","answer":"HTTPS"}
+{"domain":"technology","question":"What does DNS stand for?","answer":"Domain Name System"}
+{"domain":"technology","question":"Which device forwards packets between different networks?","answer":"Router"}
+{"domain":"technology","question":"What does HTML stand for?","answer":"HyperText Markup Language"}
+{"domain":"technology","question":"Which language is primarily used to style web pages?","answer":"CSS"}
+{"domain":"technology","question":"Which programming language runs natively in web browsers?","answer":"JavaScript"}
+{"domain":"technology","question":"What does SQL stand for?","answer":"Structured Query Language"}
+{"domain":"technology","question":"Which data structure follows last-in, first-out order?","answer":"Stack"}
+{"domain":"technology","question":"Which data structure follows first-in, first-out order?","answer":"Queue"}
+{"domain":"technology","question":"What is a step-by-step procedure for solving a problem called?","answer":"Algorithm"}
+{"domain":"technology","question":"What is an error in a computer program called?","answer":"Bug"}
+{"domain":"technology","question":"What does API stand for?","answer":"Application Programming Interface"}
+{"domain":"technology","question":"Which software translates source code into machine code before running it?","answer":"Compiler"}
+{"domain":"technology","question":"Which software executes source code one statement at a time?","answer":"Interpreter"}
+{"domain":"technology","question":"What is a named storage location whose value can change during execution?","answer":"Variable"}
+{"domain":"technology","question":"What programming construct repeats a block of code?","answer":"Loop"}
+{"domain":"technology","question":"What is a function that calls itself called?","answer":"Recursive function"}
+{"domain":"technology","question":"What does OOP stand for?","answer":"Object-Oriented Programming"}
+{"domain":"technology","question":"In object-oriented programming, what is a blueprint for creating objects?","answer":"Class"}
+{"domain":"technology","question":"What is an instance of a class called?","answer":"Object"}
+{"domain":"technology","question":"Which database model organizes data into tables of rows and columns?","answer":"Relational database"}
+{"domain":"technology","question":"What uniquely identifies each row in a relational table?","answer":"Primary key"}
+{"domain":"technology","question":"Which SQL command retrieves data from a table?","answer":"SELECT"}
+{"domain":"technology","question":"Which SQL command adds new rows to a table?","answer":"INSERT"}
+{"domain":"technology","question":"In ACID, what does the A stand for?","answer":"Atomicity"}
+{"domain":"technology","question":"Which type of malware encrypts files and demands payment?","answer":"Ransomware"}
+{"domain":"technology","question":"What is a network of compromised devices controlled remotely called?","answer":"Botnet"}
+{"domain":"technology","question":"What is a fraudulent attempt to obtain sensitive information by impersonating a trusted entity called?","answer":"Phishing"}
+{"domain":"technology","question":"What does VPN stand for?","answer":"Virtual Private Network"}
+{"domain":"technology","question":"Which security device filters incoming and outgoing network traffic?","answer":"Firewall"}
+{"domain":"technology","question":"What does two-factor authentication require?","answer":"Two independent forms of verification"}
+{"domain":"technology","question":"What is encrypted data called?","answer":"Ciphertext"}
+{"domain":"technology","question":"What is the process of converting plaintext into ciphertext called?","answer":"Encryption"}
+{"domain":"technology","question":"What does AES stand for?","answer":"Advanced Encryption Standard"}
+{"domain":"technology","question":"What is the smallest unit of digital information?","answer":"Bit"}
+{"domain":"technology","question":"Which number system uses the digits 0-9 and letters A-F?","answer":"Hexadecimal"}
+{"domain":"technology","question":"What is 2 to the power of 10?","answer":"1024"}
+{"domain":"technology","question":"What does OS stand for?","answer":"Operating System"}
+{"domain":"technology","question":"What is the core part of an operating system that manages hardware called?","answer":"Kernel"}
+{"domain":"technology","question":"What does CLI stand for?","answer":"Command Line Interface"}
+{"domain":"technology","question":"What is the small, fast memory inside or near the CPU called?","answer":"Cache"}
+{"domain":"technology","question":"What character encoding standard covers most of the world's writing systems?","answer":"Unicode"}
+{"domain":"technology","question":"What does XML stand for?","answer":"Extensible Markup Language"}
+{"domain":"technology","question":"Which lightweight data format uses key-value pairs and is common in web APIs?","answer":"JSON"}
+{"domain":"technology","question":"What does JSON stand for?","answer":"JavaScript Object Notation"}
+{"domain":"technology","question":"Which distributed version control system is widely used for source code?","answer":"Git"}
+{"domain":"technology","question":"Which Git command records staged changes in the repository history?","answer":"git commit"}
+{"domain":"technology","question":"What is a platform that packages applications and their dependencies into isolated units?","answer":"Docker"}
+{"domain":"technology","question":"What does LAN stand for?","answer":"Local Area Network"}
+{"domain":"technology","question":"What does WAN stand for?","answer":"Wide Area Network"}
+{"domain":"technology","question":"Which wireless technology uses radio waves to connect devices to a local network?","answer":"Wi-Fi"}
+{"domain":"technology","question":"What does TCP stand for?","answer":"Transmission Control Protocol"}
+{"domain":"technology","question":"What does UDP stand for?","answer":"User Datagram Protocol"}
+{"domain":"technology","question":"What is the common abbreviation for a distributed denial-of-service attack?","answer":"DDoS"}
+{"domain":"technology","question":"What does ISP stand for?","answer":"Internet Service Provider"}
+{"domain":"technology","question":"What is a self-replicating program that spreads across computer networks called?","answer":"Worm"}
+{"domain":"technology","question":"What is unsolicited bulk email called?","answer":"Spam"}
+{"domain":"technology","question":"What is the global system of interconnected computer networks called?","answer":"Internet"}
+{"domain":"technology","question":"Who invented the World Wide Web?","answer":"Tim Berners-Lee"}
+{"domain":"technology","question":"In which year was the World Wide Web invented?","answer":"1989"}
+{"domain":"technology","question":"What is a small text file stored by a website in a browser to remember information called?","answer":"Cookie"}
+{"domain":"technology","question":"What is the software that renders and displays web pages called?","answer":"Web browser"}
+{"domain":"technology","question":"What does GPU stand for?","answer":"Graphics Processing Unit"}
+{"domain":"technology","question":"What does IDE stand for?","answer":"Integrated Development Environment"}
+{"domain":"technology","question":"Which operating system kernel was created by Linus Torvalds?","answer":"Linux"}
+{"domain":"economics","question":"What is the study of how societies allocate scarce resources?","answer":"Economics"}
+{"domain":"economics","question":"What is the fundamental economic problem of limited resources versus unlimited wants?","answer":"Scarcity"}
+{"domain":"economics","question":"What is the cost of the next best alternative forgone when making a choice?","answer":"Opportunity cost"}
+{"domain":"economics","question":"Which branch of economics studies individual markets and consumers?","answer":"Microeconomics"}
+{"domain":"economics","question":"Which branch of economics studies economy-wide phenomena?","answer":"Macroeconomics"}
+{"domain":"economics","question":"What is the total market value of final goods and services produced within a country in a year called?","answer":"GDP"}
+{"domain":"economics","question":"What does GDP stand for?","answer":"Gross Domestic Product"}
+{"domain":"economics","question":"What is GDP adjusted for inflation called?","answer":"Real GDP"}
+{"domain":"economics","question":"What is a sustained rise in the general price level called?","answer":"Inflation"}
+{"domain":"economics","question":"What is a sustained fall in the general price level called?","answer":"Deflation"}
+{"domain":"economics","question":"What is the central bank of the United States called?","answer":"Federal Reserve"}
+{"domain":"economics","question":"What is the percentage of the labor force that is jobless and seeking work called?","answer":"Unemployment rate"}
+{"domain":"economics","question":"What type of unemployment results from a mismatch between workers' skills and available jobs?","answer":"Structural unemployment"}
+{"domain":"economics","question":"What type of unemployment occurs during a recession?","answer":"Cyclical unemployment"}
+{"domain":"economics","question":"What is the phase of the business cycle between a peak and a trough called?","answer":"Contraction"}
+{"domain":"economics","question":"What is a period of significant decline in economic activity called?","answer":"Recession"}
+{"domain":"economics","question":"What is the relationship where a higher price leads to a lower quantity demanded called?","answer":"Law of demand"}
+{"domain":"economics","question":"What is the relationship where a higher price leads to a higher quantity supplied called?","answer":"Law of supply"}
+{"domain":"economics","question":"What is the price at which quantity demanded equals quantity supplied called?","answer":"Equilibrium price"}
+{"domain":"economics","question":"What is a minimum price set above equilibrium by government called?","answer":"Price floor"}
+{"domain":"economics","question":"What is a maximum price set below equilibrium by government called?","answer":"Price ceiling"}
+{"domain":"economics","question":"What is a tax imposed on imported goods called?","answer":"Tariff"}
+{"domain":"economics","question":"What is a limit on the quantity of a good that can be imported called?","answer":"Quota"}
+{"domain":"economics","question":"What is a market with only one seller called?","answer":"Monopoly"}
+{"domain":"economics","question":"What is a market with only one buyer called?","answer":"Monopsony"}
+{"domain":"economics","question":"What is a market dominated by a small number of sellers called?","answer":"Oligopoly"}
+{"domain":"economics","question":"What is a market with many buyers and sellers trading identical products called?","answer":"Perfect competition"}
+{"domain":"economics","question":"What is a good whose demand rises as income rises called?","answer":"Normal good"}
+{"domain":"economics","question":"What is a good whose demand falls as income rises called?","answer":"Inferior good"}
+{"domain":"economics","question":"What is the responsiveness of quantity demanded to a change in price called?","answer":"Price elasticity of demand"}
+{"domain":"economics","question":"What is the total satisfaction gained from consuming a good called?","answer":"Utility"}
+{"domain":"economics","question":"What is the additional satisfaction from consuming one more unit called?","answer":"Marginal utility"}
+{"domain":"economics","question":"What is the additional output produced by hiring one more worker called?","answer":"Marginal product of labor"}
+{"domain":"economics","question":"What is total revenue minus explicit costs called?","answer":"Accounting profit"}
+{"domain":"economics","question":"What is total revenue minus explicit and implicit costs called?","answer":"Economic profit"}
+{"domain":"economics","question":"What are costs that do not vary with output called?","answer":"Fixed costs"}
+{"domain":"economics","question":"What are costs that vary with the level of output called?","answer":"Variable costs"}
+{"domain":"economics","question":"What law states that adding more of a variable input eventually yields smaller output increases?","answer":"Law of diminishing returns"}
+{"domain":"economics","question":"What is the additional cost of producing one more unit called?","answer":"Marginal cost"}
+{"domain":"economics","question":"What is the money used to start and operate a business called?","answer":"Capital"}
+{"domain":"economics","question":"What is the account that records a country's transactions with the rest of the world called?","answer":"Balance of payments"}
+{"domain":"economics","question":"What is the value of a country's exports minus its imports called?","answer":"Trade balance"}
+{"domain":"economics","question":"What is the price of one currency in terms of another called?","answer":"Exchange rate"}
+{"domain":"economics","question":"What is the policy of reducing trade barriers called?","answer":"Trade liberalization"}
+{"domain":"economics","question":"What is a tax on the value added to goods and services at each stage of production called?","answer":"Value-added tax"}
+{"domain":"economics","question":"What is a tax whose rate rises as income rises called?","answer":"Progressive tax"}
+{"domain":"economics","question":"What is a tax whose rate falls as income rises called?","answer":"Regressive tax"}
+{"domain":"economics","question":"What is the total amount of money the government has borrowed over time called?","answer":"National debt"}
+{"domain":"economics","question":"What is it called when government spending exceeds revenue in a year?","answer":"Budget deficit"}
+{"domain":"economics","question":"What is a central bank's purchase or sale of government bonds to influence the money supply called?","answer":"Open market operations"}
+{"domain":"economics","question":"What is the interest rate a central bank charges commercial banks on loans called?","answer":"Discount rate"}
+{"domain":"economics","question":"What is the percentage of deposits that banks must hold as reserves called?","answer":"Reserve requirement"}
+{"domain":"economics","question":"What type of money has value because the government declares it legal tender?","answer":"Fiat money"}
+{"domain":"economics","question":"Which function of money allows people to compare the values of goods?","answer":"Unit of account"}
+{"domain":"economics","question":"Which function of money allows purchasing power to be saved for the future?","answer":"Store of value"}
+{"domain":"economics","question":"Which function of money is served when it is used to buy goods and services?","answer":"Medium of exchange"}
+{"domain":"economics","question":"What is the interest rate adjusted for inflation called?","answer":"Real interest rate"}
+{"domain":"economics","question":"What is the total return on an investment expressed as a percentage of its cost called?","answer":"Rate of return"}
+{"domain":"economics","question":"What is a financial security representing ownership in a company called?","answer":"Stock"}
+{"domain":"economics","question":"What is a debt security in which the issuer borrows money from investors called?","answer":"Bond"}
+{"domain":"economics","question":"What is the process of spreading investments to reduce risk called?","answer":"Diversification"}
+{"domain":"economics","question":"What is the risk that cannot be eliminated by diversification called?","answer":"Systematic risk"}
+{"domain":"economics","question":"What is the risk specific to a company that can be diversified away called?","answer":"Unsystematic risk"}
+{"domain":"economics","question":"What is a fund that pools money from many investors to buy a diversified portfolio called?","answer":"Mutual fund"}
+{"domain":"economics","question":"What does ETF stand for?","answer":"Exchange-Traded Fund"}
+{"domain":"economics","question":"What is a company's stock price divided by its earnings per share called?","answer":"Price-earnings ratio"}
+{"domain":"economics","question":"What is the total market value of all of a company's shares called?","answer":"Market capitalization"}
+{"domain":"economics","question":"What is the interest rate stated on a loan without adjusting for compounding called?","answer":"Nominal interest rate"}
+{"domain":"economics","question":"What is the interest rate that reflects compounding over one year called?","answer":"Effective annual rate"}
+{"domain":"economics","question":"What is the regular payment made to an insurer for coverage called?","answer":"Premium"}
+{"domain":"civics","question":"What is a system of government in which power rests with the people called?","answer":"Democracy"}
+{"domain":"civics","question":"What is a system in which citizens vote directly on laws called?","answer":"Direct democracy"}
+{"domain":"civics","question":"What is a system in which citizens elect representatives to govern called?","answer":"Representative democracy"}
+{"domain":"civics","question":"What is the supreme law of the United States?","answer":"The US Constitution"}
+{"domain":"civics","question":"How many amendments are in the US Bill of Rights?","answer":"10"}
+{"domain":"civics","question":"Which freedoms are protected by the First Amendment to the US Constitution?","answer":"Religion, speech, press, assembly, and petition"}
+{"domain":"civics","question":"What is the division of power between national and state governments in the United States called?","answer":"Federalism"}
+{"domain":"civics","question":"What is the principle that each branch of government has separate powers called?","answer":"Separation of powers"}
+{"domain":"civics","question":"What is the system in which each branch of government can limit the others called?","answer":"Checks and balances"}
+{"domain":"civics","question":"Which branch of the US federal government makes laws?","answer":"Congress"}
+{"domain":"civics","question":"Which two chambers make up the US Congress?","answer":"Senate and House of Representatives"}
+{"domain":"civics","question":"How many members serve in the US Senate?","answer":"100"}
+{"domain":"civics","question":"How many voting members are in the US House of Representatives?","answer":"435"}
+{"domain":"civics","question":"How long is a US senator's term?","answer":"6 years"}
+{"domain":"civics","question":"How long is a US president's term?","answer":"4 years"}
+{"domain":"civics","question":"What is the minimum age to be US president?","answer":"35"}
+{"domain":"civics","question":"What is the highest court in the United States called?","answer":"Supreme Court"}
+{"domain":"civics","question":"How many justices serve on the US Supreme Court?","answer":"9"}
+{"domain":"civics","question":"Which body has the power to declare war under the US Constitution?","answer":"Congress"}
+{"domain":"civics","question":"What is the process by which a president can reject a bill called?","answer":"Veto"}
+{"domain":"civics","question":"What vote is needed in Congress to override a presidential veto?","answer":"Two-thirds majority"}
+{"domain":"civics","question":"What is a proposed law called before it is passed?","answer":"Bill"}
+{"domain":"civics","question":"What is a formal accusation of misconduct against a public official called?","answer":"Impeachment"}
+{"domain":"civics","question":"What is the role of the US Electoral College?","answer":"Elects president and vice president"}
+{"domain":"civics","question":"What are the first ten amendments to the US Constitution collectively called?","answer":"Bill of Rights"}
+{"domain":"civics","question":"What is the principle that everyone, including government officials, must obey the law called?","answer":"Rule of law"}
+{"domain":"civics","question":"What is the type of law that deals with crimes and their punishment called?","answer":"Criminal law"}
+{"domain":"civics","question":"What is the type of law that resolves disputes between private parties called?","answer":"Civil law"}
+{"domain":"civics","question":"What is the burden of proof in a criminal trial called?","answer":"Beyond a reasonable doubt"}
+{"domain":"civics","question":"What is the burden of proof in most civil trials called?","answer":"Preponderance of the evidence"}
+{"domain":"civics","question":"What is the right of a defendant to be represented by a lawyer called?","answer":"Right to counsel"}
+{"domain":"civics","question":"What is the protection against being tried twice for the same crime called?","answer":"Double jeopardy"}
+{"domain":"civics","question":"Which amendment to the US Constitution protects the right to remain silent?","answer":"Fifth Amendment"}
+{"domain":"civics","question":"What are laws that punish acts that were legal when committed called?","answer":"Ex post facto laws"}
+{"domain":"civics","question":"What is a writ requiring a person to be brought before a court to justify detention called?","answer":"Habeas corpus"}
+{"domain":"civics","question":"Which branch of government interprets laws and settles legal disputes?","answer":"Judiciary"}
+{"domain":"civics","question":"What is the document that sets out a country's fundamental rules called?","answer":"Constitution"}
+{"domain":"civics","question":"What is the head of government in a parliamentary system usually called?","answer":"Prime minister"}
+{"domain":"civics","question":"Who is the ceremonial head of state of the United Kingdom?","answer":"The monarch"}
+{"domain":"civics","question":"What is the upper house of the UK Parliament called?","answer":"House of Lords"}
+{"domain":"civics","question":"What is the lower house of the UK Parliament called?","answer":"House of Commons"}
+{"domain":"civics","question":"Which international organization was founded in 1945 to maintain peace and security?","answer":"United Nations"}
+{"domain":"civics","question":"How many permanent members does the UN Security Council have?","answer":"5"}
+{"domain":"civics","question":"Which five countries hold permanent seats on the UN Security Council?","answer":"China, France, Russia, United Kingdom, United States"}
+{"domain":"civics","question":"What is the main judicial organ of the United Nations called?","answer":"International Court of Justice"}
+{"domain":"civics","question":"In which city is the International Court of Justice located?","answer":"The Hague"}
+{"domain":"civics","question":"What does NATO stand for?","answer":"North Atlantic Treaty Organization"}
+{"domain":"civics","question":"What is the supreme authority of a state over its territory called?","answer":"Sovereignty"}
+{"domain":"civics","question":"What is a formal agreement between two or more states called?","answer":"Treaty"}
+{"domain":"civics","question":"What does the Vienna Convention on Diplomatic Relations primarily govern?","answer":"Diplomatic relations and immunities"}
+{"domain":"civics","question":"What does WHO stand for?","answer":"World Health Organization"}
+{"domain":"civics","question":"What does UNICEF stand for?","answer":"United Nations Children's Fund"}
+{"domain":"civics","question":"What does UNESCO stand for?","answer":"United Nations Educational, Scientific and Cultural Organization"}
+{"domain":"civics","question":"What does ILO stand for?","answer":"International Labour Organization"}
+{"domain":"civics","question":"In which city is the United Nations headquarters located?","answer":"New York City"}
+{"domain":"civics","question":"What is the process by which a foreign national becomes a citizen called?","answer":"Naturalization"}
+{"domain":"civics","question":"What is the legal status of being a member of a state with rights and duties called?","answer":"Citizenship"}
+{"domain":"civics","question":"What is the right to vote called?","answer":"Suffrage"}
+{"domain":"civics","question":"What is a group of people with common interests seeking political power called?","answer":"Political party"}
+{"domain":"civics","question":"What is the process of redrawing electoral district boundaries called?","answer":"Redistricting"}
+{"domain":"civics","question":"What is a tax on the value of property called?","answer":"Property tax"}
+{"domain":"civics","question":"What is the government's annual plan for spending and revenue called?","answer":"Budget"}
+{"domain":"civics","question":"Which branch of government carries out laws?","answer":"Executive"}
+{"domain":"civics","question":"What is the official representative of one country in another country called?","answer":"Ambassador"}
+{"domain":"civics","question":"What is a formal meeting of heads of state or government called?","answer":"Summit"}
+{"domain":"civics","question":"What is an official count of a population called?","answer":"Census"}
+{"domain":"civics","question":"What is a direct vote by the electorate on a single political question called?","answer":"Referendum"}
+{"domain":"civics","question":"What is a political system in which one ruler holds absolute power called?","answer":"Autocracy"}
+{"domain":"civics","question":"What is a state with a king or queen as head of state called?","answer":"Monarchy"}
+{"domain":"civics","question":"What is the principle that government power comes from the people called?","answer":"Popular sovereignty"}
+{"domain":"literature","question":"Who wrote the play Romeo and Juliet?","answer":"William Shakespeare"}
+{"domain":"literature","question":"Who wrote Pride and Prejudice?","answer":"Jane Austen"}
+{"domain":"literature","question":"Who wrote Moby-Dick?","answer":"Herman Melville"}
+{"domain":"literature","question":"Who wrote the novel 1984?","answer":"George Orwell"}
+{"domain":"literature","question":"Who wrote The Great Gatsby?","answer":"F. Scott Fitzgerald"}
+{"domain":"literature","question":"Who wrote To Kill a Mockingbird?","answer":"Harper Lee"}
+{"domain":"literature","question":"Who wrote The Catcher in the Rye?","answer":"J. D. Salinger"}
+{"domain":"literature","question":"Who wrote The Old Man and the Sea?","answer":"Ernest Hemingway"}
+{"domain":"literature","question":"Who wrote One Hundred Years of Solitude?","answer":"Gabriel García Márquez"}
+{"domain":"literature","question":"Who wrote Don Quixote?","answer":"Miguel de Cervantes"}
+{"domain":"literature","question":"Who wrote War and Peace?","answer":"Leo Tolstoy"}
+{"domain":"literature","question":"Who wrote Crime and Punishment?","answer":"Fyodor Dostoevsky"}
+{"domain":"literature","question":"Who wrote The Odyssey?","answer":"Homer"}
+{"domain":"literature","question":"Who wrote The Divine Comedy?","answer":"Dante Alighieri"}
+{"domain":"literature","question":"Who wrote The Aeneid?","answer":"Virgil"}
+{"domain":"literature","question":"Who wrote The Canterbury Tales?","answer":"Geoffrey Chaucer"}
+{"domain":"literature","question":"Who wrote Frankenstein?","answer":"Mary Shelley"}
+{"domain":"literature","question":"Who wrote Dracula?","answer":"Bram Stoker"}
+{"domain":"literature","question":"Who wrote Jane Eyre?","answer":"Charlotte Brontë"}
+{"domain":"literature","question":"Who wrote Wuthering Heights?","answer":"Emily Brontë"}
+{"domain":"literature","question":"Who wrote Great Expectations?","answer":"Charles Dickens"}
+{"domain":"literature","question":"Who wrote Things Fall Apart?","answer":"Chinua Achebe"}
+{"domain":"literature","question":"Who wrote Beloved?","answer":"Toni Morrison"}
+{"domain":"literature","question":"Who wrote The Adventures of Huckleberry Finn?","answer":"Mark Twain"}
+{"domain":"literature","question":"Who wrote The Lord of the Rings?","answer":"J. R. R. Tolkien"}
+{"domain":"literature","question":"Who wrote Harry Potter and the Philosopher's Stone?","answer":"J. K. Rowling"}
+{"domain":"literature","question":"Who wrote The Little Prince?","answer":"Antoine de Saint-Exupéry"}
+{"domain":"literature","question":"Who wrote The Stranger?","answer":"Albert Camus"}
+{"domain":"literature","question":"Who wrote The Picture of Dorian Gray?","answer":"Oscar Wilde"}
+{"domain":"literature","question":"Who wrote Les Misérables?","answer":"Victor Hugo"}
+{"domain":"literature","question":"Who wrote Madame Bovary?","answer":"Gustave Flaubert"}
+{"domain":"literature","question":"Who wrote Brave New World?","answer":"Aldous Huxley"}
+{"domain":"literature","question":"Who wrote Fahrenheit 451?","answer":"Ray Bradbury"}
+{"domain":"literature","question":"Who wrote The Handmaid's Tale?","answer":"Margaret Atwood"}
+{"domain":"literature","question":"Who wrote The Kite Runner?","answer":"Khaled Hosseini"}
+{"domain":"literature","question":"Who wrote The Alchemist?","answer":"Paulo Coelho"}
+{"domain":"literature","question":"Who wrote Paradise Lost?","answer":"John Milton"}
+{"domain":"literature","question":"Who wrote the narrative poem The Raven?","answer":"Edgar Allan Poe"}
+{"domain":"literature","question":"Who wrote I Know Why the Caged Bird Sings?","answer":"Maya Angelou"}
+{"domain":"literature","question":"Who wrote The Prince?","answer":"Niccolò Machiavelli"}
+{"domain":"literature","question":"Who wrote The Color Purple?","answer":"Alice Walker"}
+{"domain":"literature","question":"Who wrote The Grapes of Wrath?","answer":"John Steinbeck"}
+{"domain":"literature","question":"Who wrote The Time Machine?","answer":"H. G. Wells"}
+{"domain":"literature","question":"Who wrote The Count of Monte Cristo?","answer":"Alexandre Dumas"}
+{"domain":"literature","question":"Who wrote the play Death of a Salesman?","answer":"Arthur Miller"}
+{"domain":"literature","question":"What is a figure of speech that compares two things using 'like' or 'as' called?","answer":"Simile"}
+{"domain":"literature","question":"What is a direct comparison between two unlike things without using 'like' or 'as' called?","answer":"Metaphor"}
+{"domain":"literature","question":"What is the attribution of human qualities to nonhuman things called?","answer":"Personification"}
+{"domain":"literature","question":"What is the repetition of initial consonant sounds in nearby words called?","answer":"Alliteration"}
+{"domain":"literature","question":"What is a word that imitates a natural sound called?","answer":"Onomatopoeia"}
+{"domain":"literature","question":"What is an exaggeration used for emphasis called?","answer":"Hyperbole"}
+{"domain":"literature","question":"What is a play on words that exploits multiple meanings called?","answer":"Pun"}
+{"domain":"literature","question":"What is a reference to a well-known person, event, or work called?","answer":"Allusion"}
+{"domain":"literature","question":"What is a fourteen-line poem with a fixed rhyme scheme called?","answer":"Sonnet"}
+{"domain":"literature","question":"What is a Japanese poem of three lines with a 5-7-5 syllable pattern called?","answer":"Haiku"}
+{"domain":"literature","question":"What is a speech in which a character alone on stage reveals their thoughts called?","answer":"Soliloquy"}
+{"domain":"literature","question":"What is the main character of a literary work called?","answer":"Protagonist"}
+{"domain":"literature","question":"What is the character who opposes the protagonist called?","answer":"Antagonist"}
+{"domain":"literature","question":"What is the turning point of a story called?","answer":"Climax"}
+{"domain":"literature","question":"What is the writer's attitude toward the subject called?","answer":"Tone"}
+{"domain":"literature","question":"What is the use of hints about future events in a story called?","answer":"Foreshadowing"}
+{"domain":"literature","question":"What is a scene that interrupts the present action to show an earlier event called?","answer":"Flashback"}
+{"domain":"literature","question":"What is the central message or insight of a literary work called?","answer":"Theme"}
+{"domain":"literature","question":"What is a narrator who knows all the characters' thoughts and feelings called?","answer":"Omniscient narrator"}
+{"domain":"literature","question":"What is the pattern of stressed and unstressed syllables in poetry called?","answer":"Meter"}
+{"domain":"literature","question":"What is a recurring image or idea in a literary work called?","answer":"Motif"}
+{"domain":"literature","question":"What is a short story, often with animals, that teaches a moral called?","answer":"Fable"}
+{"domain":"literature","question":"What is the sequence of events in a story called?","answer":"Plot"}
+{"domain":"literature","question":"What is the time and place in which a story takes place called?","answer":"Setting"}
+{"domain":"literature","question":"What is a struggle between opposing forces in a story called?","answer":"Conflict"}
+{"domain":"art_music","question":"Who painted the Mona Lisa?","answer":"Leonardo da Vinci"}
+{"domain":"art_music","question":"Who painted The Starry Night?","answer":"Vincent van Gogh"}
+{"domain":"art_music","question":"Who painted The Persistence of Memory?","answer":"Salvador Dalí"}
+{"domain":"art_music","question":"Who painted Guernica?","answer":"Pablo Picasso"}
+{"domain":"art_music","question":"Who painted The Scream?","answer":"Edvard Munch"}
+{"domain":"art_music","question":"Who painted the ceiling of the Sistine Chapel?","answer":"Michelangelo"}
+{"domain":"art_music","question":"Who sculpted the marble statue of David in Florence?","answer":"Michelangelo"}
+{"domain":"art_music","question":"Who painted Girl with a Pearl Earring?","answer":"Johannes Vermeer"}
+{"domain":"art_music","question":"Who painted The Birth of Venus?","answer":"Sandro Botticelli"}
+{"domain":"art_music","question":"Who painted the Water Lilies series?","answer":"Claude Monet"}
+{"domain":"art_music","question":"Who painted the 1907-08 oil painting The Kiss?","answer":"Gustav Klimt"}
+{"domain":"art_music","question":"Who painted American Gothic?","answer":"Grant Wood"}
+{"domain":"art_music","question":"Who painted Nighthawks?","answer":"Edward Hopper"}
+{"domain":"art_music","question":"Who created the Campbell's Soup Cans artworks?","answer":"Andy Warhol"}
+{"domain":"art_music","question":"Who painted Las Meninas?","answer":"Diego Velázquez"}
+{"domain":"art_music","question":"Who painted The Night Watch?","answer":"Rembrandt"}
+{"domain":"art_music","question":"Who painted The Garden of Earthly Delights?","answer":"Hieronymus Bosch"}
+{"domain":"art_music","question":"Which art movement did Claude Monet help found?","answer":"Impressionism"}
+{"domain":"art_music","question":"Which art movement used geometric forms and multiple viewpoints, led by Picasso?","answer":"Cubism"}
+{"domain":"art_music","question":"Which art movement emphasized dreams and the unconscious, led by Salvador Dalí?","answer":"Surrealism"}
+{"domain":"art_music","question":"Which art movement celebrated speed, technology, and the machine?","answer":"Futurism"}
+{"domain":"art_music","question":"Which art movement used bold colors and wild brushwork, led by Matisse?","answer":"Fauvism"}
+{"domain":"art_music","question":"Which art movement is associated with Andy Warhol and popular culture?","answer":"Pop Art"}
+{"domain":"art_music","question":"What technique creates the illusion of three-dimensional depth on a flat surface?","answer":"Perspective"}
+{"domain":"art_music","question":"What painting technique uses tiny dots of color to form an image?","answer":"Pointillism"}
+{"domain":"art_music","question":"What is the technique of painting on wet plaster called?","answer":"Fresco"}
+{"domain":"art_music","question":"Which late 19th-century movement features flowing, organic lines inspired by plants?","answer":"Art Nouveau"}
+{"domain":"art_music","question":"Which abstract movement used grids of rectangles and primary colors, associated with Piet Mondrian?","answer":"De Stijl"}
+{"domain":"art_music","question":"Which art movement rejected conventional aesthetics and prized spontaneity and the irrational?","answer":"Dada"}
+{"domain":"art_music","question":"What are the three primary colors in traditional painting?","answer":"Red, yellow, and blue"}
+{"domain":"art_music","question":"What are colors opposite each other on the color wheel called?","answer":"Complementary colors"}
+{"domain":"art_music","question":"Which museum in Paris houses the Mona Lisa?","answer":"The Louvre"}
+{"domain":"art_music","question":"Who sculpted The Thinker?","answer":"Auguste Rodin"}
+{"domain":"art_music","question":"Who painted The Two Fridas?","answer":"Frida Kahlo"}
+{"domain":"art_music","question":"How many lines does a musical staff have?","answer":"5"}
+{"domain":"art_music","question":"Which clef is used for higher-pitched instruments such as the violin?","answer":"Treble clef"}
+{"domain":"art_music","question":"Which clef is used for lower-pitched instruments such as the cello and bassoon?","answer":"Bass clef"}
+{"domain":"art_music","question":"What is the distance between two notes called?","answer":"Interval"}
+{"domain":"art_music","question":"What is a group of three or more notes played together called?","answer":"Chord"}
+{"domain":"art_music","question":"What are the three notes of a C major triad?","answer":"C, E, and G"}
+{"domain":"art_music","question":"What is the relative minor of C major?","answer":"A minor"}
+{"domain":"art_music","question":"What is the relative minor of G major?","answer":"E minor"}
+{"domain":"art_music","question":"How many sharps are in the key signature of D major?","answer":"Two"}
+{"domain":"art_music","question":"How many flats are in the key signature of F major?","answer":"One"}
+{"domain":"art_music","question":"What is the pattern of whole and half steps in a major scale?","answer":"Whole, whole, half, whole, whole, whole, half"}
+{"domain":"art_music","question":"What is the fifth note of a scale called?","answer":"Dominant"}
+{"domain":"art_music","question":"What is the first note of a scale called?","answer":"Tonic"}
+{"domain":"art_music","question":"What is a piece of music written for four musicians called?","answer":"Quartet"}
+{"domain":"art_music","question":"What is a large ensemble of string, woodwind, brass, and percussion instruments called?","answer":"Orchestra"}
+{"domain":"art_music","question":"Who composed the Ninth Symphony with the Ode to Joy?","answer":"Ludwig van Beethoven"}
+{"domain":"art_music","question":"Who composed The Four Seasons?","answer":"Antonio Vivaldi"}
+{"domain":"art_music","question":"Who composed the opera The Magic Flute?","answer":"Wolfgang Amadeus Mozart"}
+{"domain":"art_music","question":"Who composed Messiah, including the Hallelujah Chorus?","answer":"George Frideric Handel"}
+{"domain":"art_music","question":"Who composed the ballet Swan Lake?","answer":"Pyotr Ilyich Tchaikovsky"}
+{"domain":"art_music","question":"Who composed The Rite of Spring?","answer":"Igor Stravinsky"}
+{"domain":"art_music","question":"Who composed Clair de Lune?","answer":"Claude Debussy"}
+{"domain":"art_music","question":"Who composed Boléro?","answer":"Maurice Ravel"}
+{"domain":"art_music","question":"Who composed the Brandenburg Concertos?","answer":"Johann Sebastian Bach"}
+{"domain":"art_music","question":"Who composed the opera La traviata?","answer":"Giuseppe Verdi"}
+{"domain":"art_music","question":"Who composed the opera Carmen?","answer":"Georges Bizet"}
+{"domain":"art_music","question":"Who composed the Ring Cycle?","answer":"Richard Wagner"}
+{"domain":"art_music","question":"Who composed Rhapsody in Blue?","answer":"George Gershwin"}
+{"domain":"art_music","question":"What is the highest standard female singing voice called?","answer":"Soprano"}
+{"domain":"art_music","question":"What is the lowest standard male singing voice called?","answer":"Bass"}
+{"domain":"art_music","question":"What tempo marking means fast and lively?","answer":"Allegro"}
+{"domain":"art_music","question":"What is a gradual increase in loudness called?","answer":"Crescendo"}
+{"domain":"art_music","question":"What is a gradual decrease in loudness called?","answer":"Decrescendo"}
+{"domain":"art_music","question":"What does fortissimo mean?","answer":"Very loud"}
+{"domain":"art_music","question":"What does pianissimo mean?","answer":"Very soft"}
+{"domain":"art_music","question":"What is the speed of a piece of music called?","answer":"Tempo"}
+{"domain":"language","question":"What is the scientific study of language called?","answer":"Linguistics"}
+{"domain":"language","question":"What is the smallest unit of sound that can distinguish meaning in a language?","answer":"Phoneme"}
+{"domain":"language","question":"What is the smallest meaningful unit of language?","answer":"Morpheme"}
+{"domain":"language","question":"What is the system of rules for arranging words into sentences called?","answer":"Syntax"}
+{"domain":"language","question":"What is the study of meaning in language called?","answer":"Semantics"}
+{"domain":"language","question":"What is the study of how context contributes to meaning called?","answer":"Pragmatics"}
+{"domain":"language","question":"What is the study of speech sounds called?","answer":"Phonetics"}
+{"domain":"language","question":"What is the study of word origins called?","answer":"Etymology"}
+{"domain":"language","question":"What is a word that has the same or nearly the same meaning as another called?","answer":"Synonym"}
+{"domain":"language","question":"What is a word opposite in meaning to another called?","answer":"Antonym"}
+{"domain":"language","question":"What is a word pronounced the same as another but spelled differently and with a different meaning?","answer":"Homophone"}
+{"domain":"language","question":"What is a word spelled the same as another but with a different meaning or pronunciation?","answer":"Homograph"}
+{"domain":"language","question":"What is a word formed by blending two words, such as 'brunch,' called?","answer":"Portmanteau"}
+{"domain":"language","question":"What is a word formed from the initial letters of a phrase and pronounced as a word, like NASA?","answer":"Acronym"}
+{"domain":"language","question":"What is a word formed from initial letters pronounced individually, like FBI?","answer":"Initialism"}
+{"domain":"language","question":"What is the noun or pronoun that performs the action of a verb called?","answer":"Subject"}
+{"domain":"language","question":"What is the part of a sentence that contains the verb and says something about the subject?","answer":"Predicate"}
+{"domain":"language","question":"What is a word that describes a noun called?","answer":"Adjective"}
+{"domain":"language","question":"What is a word that modifies a verb, adjective, or other adverb called?","answer":"Adverb"}
+{"domain":"language","question":"What is a word used in place of a noun called?","answer":"Pronoun"}
+{"domain":"language","question":"What is a word that shows the relationship of a noun to other words, like 'in' or 'under'?","answer":"Preposition"}
+{"domain":"language","question":"What is a word that connects words, phrases, or clauses, like 'and' or 'but'?","answer":"Conjunction"}
+{"domain":"language","question":"What is a word or phrase expressing strong emotion, like 'Wow!'?","answer":"Interjection"}
+{"domain":"language","question":"What is the grammatical case for the subject of a sentence?","answer":"Nominative"}
+{"domain":"language","question":"What is the grammatical case for the object of a verb?","answer":"Accusative"}
+{"domain":"language","question":"What is the grammatical case that shows possession?","answer":"Genitive"}
+{"domain":"language","question":"Which language family includes English, Spanish, and Hindi?","answer":"Indo-European"}
+{"domain":"language","question":"Which language family includes Arabic, Hebrew, and Amharic?","answer":"Afro-Asiatic"}
+{"domain":"language","question":"Which language family includes Mandarin, Cantonese, and Tibetan?","answer":"Sino-Tibetan"}
+{"domain":"language","question":"Which language family includes Swahili, Zulu, and Yoruba?","answer":"Niger-Congo"}
+{"domain":"language","question":"Which language family includes Finnish, Estonian, and Hungarian?","answer":"Uralic"}
+{"domain":"language","question":"Which language isolate is spoken in Spain's Basque Country?","answer":"Basque"}
+{"domain":"language","question":"What is the most widely spoken native language in the world?","answer":"Mandarin Chinese"}
+{"domain":"language","question":"What is the most widely spoken language in the world by total speakers?","answer":"English"}
+{"domain":"language","question":"Which language has the most native speakers in India?","answer":"Hindi"}
+{"domain":"language","question":"What is the official language of Brazil?","answer":"Portuguese"}
+{"domain":"language","question":"What is the official language of Egypt?","answer":"Arabic"}
+{"domain":"language","question":"What is the official language of Iran?","answer":"Persian"}
+{"domain":"language","question":"What is the official language of Israel?","answer":"Hebrew"}
+{"domain":"language","question":"Which official language of Switzerland is spoken in the Ticino region?","answer":"Italian"}
+{"domain":"language","question":"How many official languages does the United Nations have?","answer":"Six"}
+{"domain":"language","question":"Which writing system uses characters called hanzi?","answer":"Chinese"}
+{"domain":"language","question":"Which writing system is used for Russian and Serbian?","answer":"Cyrillic"}
+{"domain":"language","question":"Which ancient writing system used wedge-shaped marks on clay tablets?","answer":"Cuneiform"}
+{"domain":"language","question":"Which ancient Egyptian writing system used pictorial symbols?","answer":"Hieroglyphs"}
+{"domain":"language","question":"What is a language with no remaining native speakers called?","answer":"Extinct language"}
+{"domain":"language","question":"What is a simplified language that develops between speakers of different languages for communication called?","answer":"Pidgin"}
+{"domain":"language","question":"What is a pidgin that has become the native language of a community called?","answer":"Creole"}
+{"domain":"language","question":"What is a regional variety of a language with its own vocabulary and pronunciation called?","answer":"Dialect"}
+{"domain":"language","question":"What is the ability to speak two languages called?","answer":"Bilingualism"}
+{"domain":"language","question":"What is the ability to speak more than two languages called?","answer":"Multilingualism"}
+{"domain":"language","question":"What is a person who speaks many languages called?","answer":"Polyglot"}
+{"domain":"language","question":"What is the vocabulary of a language called?","answer":"Lexicon"}
+{"domain":"language","question":"What is the study and practice of compiling dictionaries called?","answer":"Lexicography"}
+{"domain":"language","question":"What is the literal dictionary meaning of a word called?","answer":"Denotation"}
+{"domain":"language","question":"What is the emotional or cultural association of a word called?","answer":"Connotation"}
+{"domain":"language","question":"What type of sentence expresses a statement?","answer":"Declarative sentence"}
+{"domain":"language","question":"What type of sentence asks a question?","answer":"Interrogative sentence"}
+{"domain":"language","question":"What type of sentence gives a command?","answer":"Imperative sentence"}
+{"domain":"language","question":"What type of sentence expresses strong feeling?","answer":"Exclamatory sentence"}
+{"domain":"language","question":"What is a group of words with a subject and verb that can stand alone called?","answer":"Independent clause"}
+{"domain":"language","question":"What is a group of words with a subject and verb that cannot stand alone called?","answer":"Dependent clause"}
+{"domain":"language","question":"What is a group of words that lacks a subject and verb but functions as a unit called?","answer":"Phrase"}
+{"domain":"language","question":"In the sentence 'The dog chased the cat,' what voice is used?","answer":"Active voice"}
+{"domain":"language","question":"What is the verb form preceded by 'to' that can function as a noun, adjective, or adverb?","answer":"Infinitive"}
+{"domain":"language","question":"What is the -ing form of a verb used as a noun called?","answer":"Gerund"}
+{"domain":"language","question":"What is the primary visual language used by many deaf communities called?","answer":"Sign language"}
+{"domain":"language","question":"Which international auxiliary language was created by L. L. Zamenhof?","answer":"Esperanto"}
+{"domain":"language","question":"Which ancient Mesopotamian language is the earliest known written language?","answer":"Sumerian"}
+{"domain":"language","question":"What are words borrowed from one language into another called?","answer":"Loanwords"}
+{"domain":"health","question":"Which organ pumps blood around the human body?","answer":"Heart"}
+{"domain":"health","question":"What is the largest organ of the human body?","answer":"Skin"}
+{"domain":"health","question":"What is the longest bone in the human body?","answer":"Femur"}
+{"domain":"health","question":"How many bones are in the adult human body?","answer":"206"}
+{"domain":"health","question":"What is the basic functional unit of the kidney called?","answer":"Nephron"}
+{"domain":"health","question":"What is the smallest blood vessel called?","answer":"Capillary"}
+{"domain":"health","question":"What is the liquid part of blood called?","answer":"Plasma"}
+{"domain":"health","question":"Which blood cells carry oxygen?","answer":"Red blood cells"}
+{"domain":"health","question":"Which blood cells fight infection?","answer":"White blood cells"}
+{"domain":"health","question":"What is the normal resting heart rate range for adults in beats per minute?","answer":"60 to 100"}
+{"domain":"health","question":"What is the medical term for high blood pressure?","answer":"Hypertension"}
+{"domain":"health","question":"What is the medical term for low blood sugar?","answer":"Hypoglycemia"}
+{"domain":"health","question":"What is the medical term for a heart attack?","answer":"Myocardial infarction"}
+{"domain":"health","question":"What is a stroke caused by a blocked blood vessel called?","answer":"Ischemic stroke"}
+{"domain":"health","question":"What does CPR stand for?","answer":"Cardiopulmonary resuscitation"}
+{"domain":"health","question":"What is the recommended chest compression rate during CPR?","answer":"100 to 120 per minute"}
+{"domain":"health","question":"What is the recommended compression-to-breath ratio for adult CPR?","answer":"30 to 2"}
+{"domain":"health","question":"What does AED stand for?","answer":"Automated External Defibrillator"}
+{"domain":"health","question":"What maneuver uses abdominal thrusts to relieve choking?","answer":"Heimlich maneuver"}
+{"domain":"health","question":"What should you do first for a minor burn?","answer":"Cool it under running water"}
+{"domain":"health","question":"How long should you cool a minor burn under running water?","answer":"About 20 minutes"}
+{"domain":"health","question":"What should you apply to a bleeding wound to stop bleeding?","answer":"Direct pressure"}
+{"domain":"health","question":"What is the recovery position used for?","answer":"Keeping an unconscious breathing person's airway open"}
+{"domain":"health","question":"What should you do if an adult is unresponsive and not breathing normally?","answer":"Start CPR and call emergency services"}
+{"domain":"health","question":"What is the emergency phone number in the United States?","answer":"911"}
+{"domain":"health","question":"What is the emergency phone number in the European Union?","answer":"112"}
+{"domain":"health","question":"Which symptoms of anaphylaxis require immediate emergency care?","answer":"Difficulty breathing or throat swelling"}
+{"domain":"health","question":"Which medicine is used to treat anaphylaxis quickly?","answer":"Epinephrine"}
+{"domain":"health","question":"What is a substance that triggers an immune response called?","answer":"Antigen"}
+{"domain":"health","question":"What is a protein produced by the immune system that binds to antigens?","answer":"Antibody"}
+{"domain":"health","question":"What is a biological preparation that trains the immune system to fight a pathogen called?","answer":"Vaccine"}
+{"domain":"health","question":"Who developed the first successful polio vaccine?","answer":"Jonas Salk"}
+{"domain":"health","question":"Which disease was eradicated worldwide in 1980?","answer":"Smallpox"}
+{"domain":"health","question":"What is the study of nutrients and how the body uses them called?","answer":"Nutrition"}
+{"domain":"health","question":"What are the three main macronutrients?","answer":"Carbohydrates, proteins, and fats"}
+{"domain":"health","question":"Which macronutrient is the body's main quick energy source?","answer":"Carbohydrates"}
+{"domain":"health","question":"Which macronutrient is needed for growth and repair of tissues?","answer":"Protein"}
+{"domain":"health","question":"Which nutrient group is used for energy storage and insulation?","answer":"Fats"}
+{"domain":"health","question":"Which vitamin is produced when skin is exposed to sunlight?","answer":"Vitamin D"}
+{"domain":"health","question":"Which vitamin is essential for blood clotting?","answer":"Vitamin K"}
+{"domain":"health","question":"Which vitamin deficiency causes scurvy?","answer":"Vitamin C"}
+{"domain":"health","question":"Which mineral is essential for oxygen transport in hemoglobin?","answer":"Iron"}
+{"domain":"health","question":"Which mineral is important for bone strength and muscle function?","answer":"Calcium"}
+{"domain":"health","question":"Which mineral is important for thyroid hormone production?","answer":"Iodine"}
+{"domain":"health","question":"How many calories per gram are in carbohydrates?","answer":"4"}
+{"domain":"health","question":"How many calories per gram are in protein?","answer":"4"}
+{"domain":"health","question":"How many calories per gram are in fat?","answer":"9"}
+{"domain":"health","question":"What are units of energy in food commonly called?","answer":"Calories"}
+{"domain":"health","question":"What condition results from a lack of food energy over time?","answer":"Undernutrition"}
+{"domain":"health","question":"What is the medical term for being significantly overweight?","answer":"Obesity"}
+{"domain":"health","question":"What does BMI stand for?","answer":"Body Mass Index"}
+{"domain":"health","question":"What is the process of keeping the body's internal conditions stable called?","answer":"Homeostasis"}
+{"domain":"health","question":"What is the passage of food through the digestive tract called?","answer":"Digestion"}
+{"domain":"health","question":"Where does most nutrient absorption occur in the digestive system?","answer":"Small intestine"}
+{"domain":"health","question":"Which organ produces insulin?","answer":"Pancreas"}
+{"domain":"health","question":"Which hormone lowers blood glucose levels?","answer":"Insulin"}
+{"domain":"health","question":"Which hormone raises blood glucose levels?","answer":"Glucagon"}
+{"domain":"health","question":"Which disease is characterized by high blood glucose due to insufficient or ineffective insulin?","answer":"Diabetes mellitus"}
+{"domain":"health","question":"Which division of the nervous system controls the fight-or-flight response?","answer":"Sympathetic nervous system"}
+{"domain":"health","question":"Which division of the nervous system controls rest-and-digest activities?","answer":"Parasympathetic nervous system"}
+{"domain":"health","question":"What is the medical term for the windpipe?","answer":"Trachea"}
+{"domain":"health","question":"What are the tiny air sacs in the lungs called?","answer":"Alveoli"}
+{"domain":"health","question":"Which muscle separates the chest cavity from the abdomen and aids breathing?","answer":"Diaphragm"}
+{"domain":"health","question":"What is the medical term for a broken bone?","answer":"Fracture"}
+{"domain":"health","question":"What does RICE stand for in first aid?","answer":"Rest, Ice, Compression, Elevation"}
+{"domain":"health","question":"What should you do for a nosebleed?","answer":"Lean forward and pinch the soft part of the nose"}
+{"domain":"health","question":"What is a seizure?","answer":"Sudden abnormal electrical activity in the brain"}
+{"domain":"health","question":"What should you not do for a person having a seizure?","answer":"Do not restrain them or put anything in their mouth"}
+{"domain":"health","question":"What is the medical term for fainting?","answer":"Syncope"}
+{"domain":"health","question":"What is the medical term for difficulty breathing?","answer":"Dyspnea"}
+{"domain":"environment","question":"What is the layer of gases surrounding Earth called?","answer":"Atmosphere"}
+{"domain":"environment","question":"Which atmospheric layer contains most weather?","answer":"Troposphere"}
+{"domain":"environment","question":"Which atmospheric layer contains the ozone layer?","answer":"Stratosphere"}
+{"domain":"environment","question":"Which gas do plants absorb from the atmosphere for photosynthesis?","answer":"Carbon dioxide"}
+{"domain":"environment","question":"Which gas do plants release during photosynthesis?","answer":"Oxygen"}
+{"domain":"environment","question":"What is the most abundant gas in Earth's atmosphere?","answer":"Nitrogen"}
+{"domain":"environment","question":"Which greenhouse gas is the most abundant in Earth's atmosphere?","answer":"Water vapor"}
+{"domain":"environment","question":"What does CO2 stand for?","answer":"Carbon dioxide"}
+{"domain":"environment","question":"What does CH4 stand for?","answer":"Methane"}
+{"domain":"environment","question":"Which greenhouse gas has the chemical formula N2O?","answer":"Nitrous oxide"}
+{"domain":"environment","question":"What is the greenhouse effect?","answer":"Trapping heat by atmospheric gases"}
+{"domain":"environment","question":"What is the primary cause of recent global warming?","answer":"Greenhouse gas emissions from human activities"}
+{"domain":"environment","question":"What is the long-term average weather pattern of a region called?","answer":"Climate"}
+{"domain":"environment","question":"What is the state of the atmosphere at a particular place and time called?","answer":"Weather"}
+{"domain":"environment","question":"What is the term for the increase in Earth's average surface temperature?","answer":"Global warming"}
+{"domain":"environment","question":"What international treaty adopted in 2015 aims to limit global warming?","answer":"Paris Agreement"}
+{"domain":"environment","question":"What temperature goal does the Paris Agreement set for global warming?","answer":"Well below 2°C, pursuing 1.5°C"}
+{"domain":"environment","question":"What does IPCC stand for?","answer":"Intergovernmental Panel on Climate Change"}
+{"domain":"environment","question":"What is the most common source of renewable electricity worldwide?","answer":"Hydropower"}
+{"domain":"environment","question":"Which renewable energy technology converts sunlight directly into electricity?","answer":"Solar photovoltaic"}
+{"domain":"environment","question":"What is the cleanest-burning fossil fuel?","answer":"Natural gas"}
+{"domain":"environment","question":"What is the process of capturing and storing carbon dioxide underground called?","answer":"Carbon capture and storage"}
+{"domain":"environment","question":"Which fossil fuel emits the most carbon dioxide per unit of energy burned?","answer":"Coal"}
+{"domain":"environment","question":"What is the variety of life on Earth called?","answer":"Biodiversity"}
+{"domain":"environment","question":"Which biome covers about 70 percent of Earth's surface?","answer":"Ocean"}
+{"domain":"environment","question":"What is the world's largest rainforest?","answer":"Amazon"}
+{"domain":"environment","question":"What is the process by which fertile land becomes desert called?","answer":"Desertification"}
+{"domain":"environment","question":"What is the removal of trees from a forest called?","answer":"Deforestation"}
+{"domain":"environment","question":"What is the practice of growing crops without synthetic pesticides and fertilizers called?","answer":"Organic farming"}
+{"domain":"environment","question":"What are the three Rs of waste management?","answer":"Reduce, reuse, recycle"}
+{"domain":"environment","question":"What is the process of converting waste into reusable material called?","answer":"Recycling"}
+{"domain":"environment","question":"What is the nutrient-rich material made from decomposed organic matter called?","answer":"Compost"}
+{"domain":"environment","question":"What is the upper layer of Earth's crust that supports plant life called?","answer":"Soil"}
+{"domain":"environment","question":"What is an underground layer of rock or sediment that holds groundwater called?","answer":"Aquifer"}
+{"domain":"environment","question":"What is the water cycle process in which water turns into vapor called?","answer":"Evaporation"}
+{"domain":"environment","question":"What is the water cycle process in which water vapor turns into liquid called?","answer":"Condensation"}
+{"domain":"environment","question":"What is water falling from clouds as rain, snow, or hail called?","answer":"Precipitation"}
+{"domain":"environment","question":"What is the continuous movement of water on, above, and below Earth's surface called?","answer":"Water cycle"}
+{"domain":"environment","question":"What is the main cause of ocean acidification?","answer":"Absorption of carbon dioxide"}
+{"domain":"environment","question":"What is the gradual rise in the average level of the world's oceans called?","answer":"Sea level rise"}
+{"domain":"environment","question":"What is a network of interconnected food chains showing energy flow in an ecosystem called?","answer":"Food web"}
+{"domain":"environment","question":"What is an organism that makes its own food using sunlight called?","answer":"Producer"}
+{"domain":"environment","question":"What is an organism that eats other organisms called?","answer":"Consumer"}
+{"domain":"environment","question":"What is an organism that breaks down dead matter and recycles nutrients called?","answer":"Decomposer"}
+{"domain":"environment","question":"What is the role of bees in flowering plants called?","answer":"Pollination"}
+{"domain":"environment","question":"What is the natural home of a species called?","answer":"Habitat"}
+{"domain":"environment","question":"What is the role or job of a species in its ecosystem called?","answer":"Niche"}
+{"domain":"environment","question":"What is a species at risk of extinction called?","answer":"Endangered species"}
+{"domain":"environment","question":"What is the IUCN Red List?","answer":"Global inventory of species conservation status"}
+{"domain":"environment","question":"What is the process by which a species ceases to exist called?","answer":"Extinction"}
+{"domain":"environment","question":"What is the largest animal ever known to have lived?","answer":"Blue whale"}
+{"domain":"environment","question":"What is the layer of permanently frozen ground in polar regions called?","answer":"Permafrost"}
+{"domain":"environment","question":"What is the main component of natural gas?","answer":"Methane"}
+{"domain":"environment","question":"What is the primary source of energy for Earth's climate system?","answer":"The Sun"}
+{"domain":"environment","question":"What is the reflection of sunlight by surfaces such as ice and snow called?","answer":"Albedo"}
+{"domain":"environment","question":"What is the global ocean circulation driven by differences in temperature and salinity called?","answer":"Thermohaline circulation"}
+{"domain":"environment","question":"Which climate pattern involves unusual warming of the eastern Pacific Ocean?","answer":"El Niño"}
+{"domain":"environment","question":"What is a tropical cyclone in the North Atlantic called?","answer":"Hurricane"}
+{"domain":"environment","question":"Which instrument measures atmospheric pressure?","answer":"Barometer"}
+{"domain":"environment","question":"Which instrument measures temperature?","answer":"Thermometer"}
+{"domain":"environment","question":"What term describes the total greenhouse gas emissions caused by a person, organization, or product?","answer":"Carbon footprint"}
+{"domain":"environment","question":"What is development that meets present needs without compromising future generations called?","answer":"Sustainable development"}
+{"domain":"environment","question":"What is the layer of Earth between the crust and the core called?","answer":"Mantle"}
+{"domain":"environment","question":"What is the theory that Earth's outer shell is divided into moving plates called?","answer":"Plate tectonics"}
+{"domain":"environment","question":"What is the process by which rocks are broken down by wind, water, and ice called?","answer":"Weathering"}
+{"domain":"environment","question":"What is the movement of sediment by wind, water, or ice called?","answer":"Erosion"}
+{"domain":"environment","question":"What is the most abundant element in Earth's crust?","answer":"Oxygen"}
+{"domain":"environment","question":"What is the most abundant element in the universe?","answer":"Hydrogen"}
+{"domain":"environment","question":"What is the main cause of ozone layer depletion?","answer":"Chlorofluorocarbons"}
+{"domain":"environment","question":"What is the main goal of the Montreal Protocol?","answer":"Phasing out ozone-depleting substances"}

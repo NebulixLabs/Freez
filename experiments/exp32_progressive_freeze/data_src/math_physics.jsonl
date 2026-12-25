@@ -1,0 +1,642 @@
+{"domain":"mathematics","question":"What is 17 + 26?","answer":"43"}
+{"domain":"mathematics","question":"What is 84 - 37?","answer":"47"}
+{"domain":"mathematics","question":"What is 13 * 12?","answer":"156"}
+{"domain":"mathematics","question":"What is 144 / 12?","answer":"12"}
+{"domain":"mathematics","question":"What is 25 * 16?","answer":"400"}
+{"domain":"mathematics","question":"What is 7^3?","answer":"343"}
+{"domain":"mathematics","question":"What is 2^10?","answer":"1024"}
+{"domain":"mathematics","question":"What is 15^2?","answer":"225"}
+{"domain":"mathematics","question":"What is 18^2?","answer":"324"}
+{"domain":"mathematics","question":"What is 19^2?","answer":"361"}
+{"domain":"mathematics","question":"What is 27^2?","answer":"729"}
+{"domain":"mathematics","question":"What is sqrt(169)?","answer":"13"}
+{"domain":"mathematics","question":"What is sqrt(441)?","answer":"21"}
+{"domain":"mathematics","question":"What is 48 + 27 * 3?","answer":"129"}
+{"domain":"mathematics","question":"What is (48 + 27) * 3?","answer":"225"}
+{"domain":"mathematics","question":"What is 100 - 36 / 4?","answer":"91"}
+{"domain":"mathematics","question":"What is 7 + 8 * 9?","answer":"79"}
+{"domain":"mathematics","question":"What is (7 + 8) * 9?","answer":"135"}
+{"domain":"mathematics","question":"What is 2^3 * 2^4?","answer":"128"}
+{"domain":"mathematics","question":"What is 3^5 / 3^2?","answer":"27"}
+{"domain":"mathematics","question":"What is 2^5 + 3^3?","answer":"59"}
+{"domain":"mathematics","question":"What is 10^0?","answer":"1"}
+{"domain":"mathematics","question":"What is 5^0 + 7^0?","answer":"2"}
+{"domain":"mathematics","question":"What is (-3)^2?","answer":"9"}
+{"domain":"mathematics","question":"What is (-2)^3?","answer":"-8"}
+{"domain":"mathematics","question":"What is (-5) * (-4)?","answer":"20"}
+{"domain":"mathematics","question":"What is (-12) / 3?","answer":"-4"}
+{"domain":"mathematics","question":"What is |-17|?","answer":"17"}
+{"domain":"mathematics","question":"What is the additive identity element?","answer":"0"}
+{"domain":"mathematics","question":"What is the multiplicative identity element?","answer":"1"}
+{"domain":"mathematics","question":"What is the additive inverse of 9?","answer":"-9"}
+{"domain":"mathematics","question":"What is the reciprocal of 4/5?","answer":"5/4"}
+{"domain":"mathematics","question":"What is the absolute value of -23?","answer":"23"}
+{"domain":"mathematics","question":"Which property states that a + b = b + a?","answer":"commutative property of addition"}
+{"domain":"mathematics","question":"Which property states that (ab)c = a(bc)?","answer":"associative property of multiplication"}
+{"domain":"mathematics","question":"Which property states that a(b + c) = ab + ac?","answer":"distributive property"}
+{"domain":"mathematics","question":"What is the additive inverse of -6?","answer":"6"}
+{"domain":"mathematics","question":"What is the product of any integer and zero?","answer":"0"}
+{"domain":"mathematics","question":"Is 91 prime?","answer":"No"}
+{"domain":"mathematics","question":"Is 97 prime?","answer":"Yes"}
+{"domain":"mathematics","question":"What is the smallest prime number?","answer":"2"}
+{"domain":"mathematics","question":"How many even prime numbers exist?","answer":"1"}
+{"domain":"mathematics","question":"What is 1/2 + 1/3?","answer":"5/6"}
+{"domain":"mathematics","question":"What is 3/4 - 1/6?","answer":"7/12"}
+{"domain":"mathematics","question":"What is (2/5) * (5/8)?","answer":"1/4"}
+{"domain":"mathematics","question":"What is (3/7) / (9/14)?","answer":"2/3"}
+{"domain":"mathematics","question":"What is 5/8 as a decimal?","answer":"0.625"}
+{"domain":"mathematics","question":"What is 0.75 as a reduced fraction?","answer":"3/4"}
+{"domain":"mathematics","question":"What is 0.125 as a reduced fraction?","answer":"1/8"}
+{"domain":"mathematics","question":"What is 2/3 as a decimal rounded to three decimal places?","answer":"0.667"}
+{"domain":"mathematics","question":"What is 1/6 as a decimal rounded to four decimal places?","answer":"0.1667"}
+{"domain":"mathematics","question":"What is 20% of 150?","answer":"30"}
+{"domain":"mathematics","question":"What is 15% of 80?","answer":"12"}
+{"domain":"mathematics","question":"What is 35% as a fraction in lowest terms?","answer":"7/20"}
+{"domain":"mathematics","question":"What is 5/8 as a percentage?","answer":"62.5%"}
+{"domain":"mathematics","question":"What is 40 increased by 25%?","answer":"50"}
+{"domain":"mathematics","question":"What is 80 decreased by 25%?","answer":"60"}
+{"domain":"mathematics","question":"A price rises from 50 to 65. What is the percentage increase?","answer":"30%"}
+{"domain":"mathematics","question":"12 is what percent of 48?","answer":"25%"}
+{"domain":"mathematics","question":"18 is 30% of what number?","answer":"60"}
+{"domain":"mathematics","question":"What is 7/10 + 0.25?","answer":"0.95"}
+{"domain":"mathematics","question":"What is 3.6 / 0.4?","answer":"9"}
+{"domain":"mathematics","question":"What is 0.06 * 0.5?","answer":"0.03"}
+{"domain":"mathematics","question":"What is 1.25 * 4?","answer":"5"}
+{"domain":"mathematics","question":"What is 2.5 / 0.05?","answer":"50"}
+{"domain":"mathematics","question":"What fraction in lowest terms equals the repeating decimal 0.333...?","answer":"1/3"}
+{"domain":"mathematics","question":"What is 0.6 as a fraction in lowest terms?","answer":"3/5"}
+{"domain":"mathematics","question":"What is 7/8 as a decimal?","answer":"0.875"}
+{"domain":"mathematics","question":"What is 9/20 as a decimal?","answer":"0.45"}
+{"domain":"mathematics","question":"What is 3/5 as a percentage?","answer":"60%"}
+{"domain":"mathematics","question":"What is 45% as a decimal?","answer":"0.45"}
+{"domain":"mathematics","question":"What is 250% as a decimal?","answer":"2.5"}
+{"domain":"mathematics","question":"What is 2/9 + 1/3?","answer":"5/9"}
+{"domain":"mathematics","question":"What is 5/6 - 1/2?","answer":"1/3"}
+{"domain":"mathematics","question":"What is 3/4 of 64?","answer":"48"}
+{"domain":"mathematics","question":"What is 2/3 of 90?","answer":"60"}
+{"domain":"mathematics","question":"What is half of 7/8?","answer":"7/16"}
+{"domain":"mathematics","question":"A number is 3/5 of 45. What is the number?","answer":"27"}
+{"domain":"mathematics","question":"If 1/4 of a number is 12, what is the number?","answer":"48"}
+{"domain":"mathematics","question":"What is 10% of 10% of 500?","answer":"5"}
+{"domain":"mathematics","question":"What is the simple interest on $200 at 5% per year for 2 years?","answer":"$20"}
+{"domain":"mathematics","question":"A $80 item is discounted by 15%. What is the sale price?","answer":"$68"}
+{"domain":"mathematics","question":"Solve 2x + 5 = 17 for x.","answer":"6"}
+{"domain":"mathematics","question":"Solve 3x - 7 = 14 for x.","answer":"7"}
+{"domain":"mathematics","question":"Solve 5(x - 2) = 20 for x.","answer":"6"}
+{"domain":"mathematics","question":"Solve x/4 + 2 = 5 for x.","answer":"12"}
+{"domain":"mathematics","question":"Solve 2(x + 3) = 3x - 1 for x.","answer":"7"}
+{"domain":"mathematics","question":"Solve 7x - 4 = 3x + 20 for x.","answer":"6"}
+{"domain":"mathematics","question":"Solve x^2 = 49 for positive x.","answer":"7"}
+{"domain":"mathematics","question":"What is the larger root of x^2 - 5x + 6 = 0?","answer":"3"}
+{"domain":"mathematics","question":"What is the smaller root of x^2 - 5x + 6 = 0?","answer":"2"}
+{"domain":"mathematics","question":"Solve x^2 = 81 for x.","answer":"+/-9"}
+{"domain":"mathematics","question":"If f(x) = 3x + 2, what is f(5)?","answer":"17"}
+{"domain":"mathematics","question":"If f(x) = x^2 - 1, what is f(4)?","answer":"15"}
+{"domain":"mathematics","question":"If f(x) = 2x - 3, what is f(-2)?","answer":"-7"}
+{"domain":"mathematics","question":"If g(x) = 1/x, what is g(1/4)?","answer":"4"}
+{"domain":"mathematics","question":"What is the slope of the line y = 4x - 7?","answer":"4"}
+{"domain":"mathematics","question":"What is the y-intercept of the line y = 4x - 7?","answer":"-7"}
+{"domain":"mathematics","question":"What is the slope of the line through (1, 2) and (3, 8)?","answer":"3"}
+{"domain":"mathematics","question":"What is the equation of the line with slope 2 and y-intercept -1?","answer":"y = 2x - 1"}
+{"domain":"mathematics","question":"What is the slope-intercept form of a line?","answer":"y = mx + b"}
+{"domain":"mathematics","question":"What is the quadratic formula?","answer":"x = (-b +/- sqrt(b^2 - 4ac))/(2a)"}
+{"domain":"mathematics","question":"What is the discriminant of ax^2 + bx + c?","answer":"b^2 - 4ac"}
+{"domain":"mathematics","question":"Factor x^2 - 9.","answer":"(x - 3)(x + 3)"}
+{"domain":"mathematics","question":"Factor x^2 + 5x + 6.","answer":"(x + 2)(x + 3)"}
+{"domain":"mathematics","question":"Expand (x + 4)^2.","answer":"x^2 + 8x + 16"}
+{"domain":"mathematics","question":"Expand (x - 3)(x + 3).","answer":"x^2 - 9"}
+{"domain":"mathematics","question":"Expand (2x + 1)(x - 4).","answer":"2x^2 - 7x - 4"}
+{"domain":"mathematics","question":"Simplify 3x + 5x - 2x.","answer":"6x"}
+{"domain":"mathematics","question":"Simplify 2(3x - 4) + 7.","answer":"6x - 1"}
+{"domain":"mathematics","question":"Solve |x| = 6 for x.","answer":"+/-6"}
+{"domain":"mathematics","question":"Solve 2^y = 32 for y.","answer":"5"}
+{"domain":"mathematics","question":"What is log base 10 of 1000?","answer":"3"}
+{"domain":"mathematics","question":"What is log base 2 of 8?","answer":"3"}
+{"domain":"mathematics","question":"What is log base a of 1 for a > 0 and a != 1?","answer":"0"}
+{"domain":"mathematics","question":"What does i^2 equal?","answer":"-1"}
+{"domain":"mathematics","question":"What is sqrt(-9) in terms of i?","answer":"3i"}
+{"domain":"mathematics","question":"What is the product of the roots of x^2 - 7x + 10 = 0?","answer":"10"}
+{"domain":"mathematics","question":"What is the sum of the roots of x^2 - 7x + 10 = 0?","answer":"7"}
+{"domain":"mathematics","question":"Solve 1/x = 1/2 + 1/3 for x.","answer":"6/5"}
+{"domain":"mathematics","question":"If y varies directly as x and y = 12 when x = 3, what is y when x = 5?","answer":"20"}
+{"domain":"mathematics","question":"If y varies inversely as x and y = 6 when x = 2, what is y when x = 3?","answer":"4"}
+{"domain":"mathematics","question":"Solve 4^x = 64 for x.","answer":"3"}
+{"domain":"mathematics","question":"Solve 2x + 3y = 12 for y in terms of x.","answer":"y = (12 - 2x)/3"}
+{"domain":"mathematics","question":"What is the vertex form of a quadratic function?","answer":"y = a(x - h)^2 + k"}
+{"domain":"mathematics","question":"What is the vertex of y = (x - 2)^2 + 3?","answer":"(2, 3)"}
+{"domain":"mathematics","question":"What is the vertex of y = x^2 - 4x + 1?","answer":"(2, -3)"}
+{"domain":"mathematics","question":"What is the axis of symmetry of y = x^2 - 6x + 5?","answer":"x = 3"}
+{"domain":"mathematics","question":"Factor x^3 - x completely.","answer":"x(x - 1)(x + 1)"}
+{"domain":"mathematics","question":"Solve x^2 = x.","answer":"x = 0 or x = 1"}
+{"domain":"mathematics","question":"Simplify (x^2 * x^3) / x^4.","answer":"x"}
+{"domain":"mathematics","question":"Simplify (2x^3)^2.","answer":"4x^6"}
+{"domain":"mathematics","question":"What is the area of a triangle with base 8 and height 5?","answer":"20"}
+{"domain":"mathematics","question":"What is the area of a circle with radius 3, in terms of pi?","answer":"9*pi"}
+{"domain":"mathematics","question":"What is the circumference of a circle with diameter 10, in terms of pi?","answer":"10*pi"}
+{"domain":"mathematics","question":"What is the area of a 7 by 9 rectangle?","answer":"63"}
+{"domain":"mathematics","question":"What is the perimeter of a 7 by 9 rectangle?","answer":"32"}
+{"domain":"mathematics","question":"State the Pythagorean theorem.","answer":"a^2 + b^2 = c^2"}
+{"domain":"mathematics","question":"What is the hypotenuse of a right triangle with legs 3 and 4?","answer":"5"}
+{"domain":"mathematics","question":"What is the hypotenuse of a right triangle with legs 6 and 8?","answer":"10"}
+{"domain":"mathematics","question":"A right triangle has hypotenuse 13 and one leg 5. What is the other leg?","answer":"12"}
+{"domain":"mathematics","question":"What is the sum of the interior angles of a triangle?","answer":"180 degrees"}
+{"domain":"mathematics","question":"What is the sum of the interior angles of a quadrilateral?","answer":"360 degrees"}
+{"domain":"mathematics","question":"What is the sum of the interior angles of a hexagon?","answer":"720 degrees"}
+{"domain":"mathematics","question":"What is each interior angle of a regular hexagon?","answer":"120 degrees"}
+{"domain":"mathematics","question":"What is the volume of a cube with edge 4?","answer":"64 cubic units"}
+{"domain":"mathematics","question":"What is the surface area of a cube with edge 3?","answer":"54 square units"}
+{"domain":"mathematics","question":"What is the volume of a 2 by 3 by 5 rectangular prism?","answer":"30 cubic units"}
+{"domain":"mathematics","question":"What is the volume of a cylinder with radius 2 and height 5, in terms of pi?","answer":"20*pi"}
+{"domain":"mathematics","question":"What is the area of a trapezoid with parallel sides 4 and 6 and height 3?","answer":"15"}
+{"domain":"mathematics","question":"What is the slope of a horizontal line?","answer":"0"}
+{"domain":"mathematics","question":"What is the slope of a vertical line?","answer":"Undefined"}
+{"domain":"mathematics","question":"What is sin(30 degrees)?","answer":"1/2"}
+{"domain":"mathematics","question":"What is cos(60 degrees)?","answer":"1/2"}
+{"domain":"mathematics","question":"What is tan(45 degrees)?","answer":"1"}
+{"domain":"mathematics","question":"What is sin(90 degrees)?","answer":"1"}
+{"domain":"mathematics","question":"What is cos(0 degrees)?","answer":"1"}
+{"domain":"mathematics","question":"What is sin^2(theta) + cos^2(theta)?","answer":"1"}
+{"domain":"mathematics","question":"What is sin(2theta) in terms of sin(theta) and cos(theta)?","answer":"2 sin(theta) cos(theta)"}
+{"domain":"mathematics","question":"What is cos(2theta) in terms of cos(theta)?","answer":"2 cos^2(theta) - 1"}
+{"domain":"mathematics","question":"State the law of cosines.","answer":"c^2 = a^2 + b^2 - 2ab cos(C)"}
+{"domain":"mathematics","question":"State the law of sines.","answer":"a/sin(A) = b/sin(B) = c/sin(C)"}
+{"domain":"mathematics","question":"What is the 10th term of the arithmetic sequence 3, 7, 11, ...?","answer":"39"}
+{"domain":"mathematics","question":"What is the sum of the first 10 terms of the arithmetic sequence 3, 7, 11, ...?","answer":"210"}
+{"domain":"mathematics","question":"What is the common difference of the arithmetic sequence 5, 9, 13, ...?","answer":"4"}
+{"domain":"mathematics","question":"What is the 8th term of the geometric sequence 2, 6, 18, ...?","answer":"4374"}
+{"domain":"mathematics","question":"What is the common ratio of the geometric sequence 2, 6, 18, ...?","answer":"3"}
+{"domain":"mathematics","question":"What is the sum of the infinite geometric series with first term 8 and ratio 1/2?","answer":"16"}
+{"domain":"mathematics","question":"What is the sum of the first 5 positive integers?","answer":"15"}
+{"domain":"mathematics","question":"What is the formula for the sum of the first n positive integers?","answer":"n(n + 1)/2"}
+{"domain":"mathematics","question":"What is the 6th term of the sequence 1, 4, 9, 16, ...?","answer":"36"}
+{"domain":"mathematics","question":"What is the next term in 2, 3, 5, 8, 13, ...?","answer":"21"}
+{"domain":"mathematics","question":"What is the 7th term of the arithmetic sequence with first term 10 and common difference -2?","answer":"-2"}
+{"domain":"mathematics","question":"What is the sum of the first 6 terms of the geometric sequence 1, 2, 4, ...?","answer":"63"}
+{"domain":"mathematics","question":"What is the 5th term of the geometric sequence with first term 3 and ratio 2?","answer":"48"}
+{"domain":"mathematics","question":"What is the sum of the first 100 positive integers?","answer":"5050"}
+{"domain":"mathematics","question":"What is the sum of the first 10 odd positive integers?","answer":"100"}
+{"domain":"mathematics","question":"What is 1 + 2 + 4 + 8 + ... + 2^9?","answer":"1023"}
+{"domain":"mathematics","question":"What is the nth term of an arithmetic sequence with first term a and common difference d?","answer":"a + (n - 1)d"}
+{"domain":"mathematics","question":"What is the sum of an infinite geometric series with first term a and ratio r when |r| < 1?","answer":"a/(1 - r)"}
+{"domain":"mathematics","question":"How is the Fibonacci sequence defined?","answer":"F_n = F_(n-1) + F_(n-2), with F_1 = F_2 = 1"}
+{"domain":"mathematics","question":"What is the 20th term of the arithmetic sequence 100, 95, 90, ...?","answer":"5"}
+{"domain":"mathematics","question":"What is the limit as x approaches 2 of 3x + 1?","answer":"7"}
+{"domain":"mathematics","question":"What is the limit as x approaches 0 of sin(x)/x?","answer":"1"}
+{"domain":"mathematics","question":"What is the limit as x approaches 0 of (1 - cos x)/x?","answer":"0"}
+{"domain":"mathematics","question":"What is the limit as x approaches infinity of 1/x?","answer":"0"}
+{"domain":"mathematics","question":"What is the limit as x approaches 0 of (e^x - 1)/x?","answer":"1"}
+{"domain":"mathematics","question":"What is the derivative of x^n with respect to x?","answer":"n x^(n - 1)"}
+{"domain":"mathematics","question":"What is the derivative of sin x?","answer":"cos x"}
+{"domain":"mathematics","question":"What is the derivative of cos x?","answer":"-sin x"}
+{"domain":"mathematics","question":"What is the derivative of e^x?","answer":"e^x"}
+{"domain":"mathematics","question":"What is the derivative of ln x?","answer":"1/x"}
+{"domain":"mathematics","question":"What is the derivative of tan x?","answer":"sec^2 x"}
+{"domain":"mathematics","question":"What is the derivative of a constant?","answer":"0"}
+{"domain":"mathematics","question":"What is the derivative of x^3 at x = 2?","answer":"12"}
+{"domain":"mathematics","question":"What is the derivative of 5x^2?","answer":"10x"}
+{"domain":"mathematics","question":"What is the derivative of 4x^3 - 2x?","answer":"12x^2 - 2"}
+{"domain":"mathematics","question":"What is the derivative of x e^x?","answer":"e^x(1 + x)"}
+{"domain":"mathematics","question":"What is the derivative of sin(x^2)?","answer":"2x cos(x^2)"}
+{"domain":"mathematics","question":"What is the derivative of ln(x^2)?","answer":"2/x"}
+{"domain":"mathematics","question":"What is the derivative of sqrt(x)?","answer":"1/(2 sqrt(x))"}
+{"domain":"mathematics","question":"What is the derivative of 1/x?","answer":"-1/x^2"}
+{"domain":"mathematics","question":"What is the second derivative of x^4?","answer":"12x^2"}
+{"domain":"mathematics","question":"What is the derivative of (3x + 1)^2?","answer":"18x + 6"}
+{"domain":"mathematics","question":"What is the product rule for the derivative of f(x)g(x)?","answer":"f'g + fg'"}
+{"domain":"mathematics","question":"What is the quotient rule for the derivative of f(x)/g(x)?","answer":"(f'g - fg')/g^2"}
+{"domain":"mathematics","question":"What is the chain rule for the derivative of f(g(x))?","answer":"f'(g(x)) g'(x)"}
+{"domain":"mathematics","question":"What is the indefinite integral of x^2 dx?","answer":"x^3/3 + C"}
+{"domain":"mathematics","question":"What is the indefinite integral of 1/x dx?","answer":"ln|x| + C"}
+{"domain":"mathematics","question":"What is the indefinite integral of e^x dx?","answer":"e^x + C"}
+{"domain":"mathematics","question":"What is the indefinite integral of cos x dx?","answer":"sin x + C"}
+{"domain":"mathematics","question":"What is the indefinite integral of sin x dx?","answer":"-cos x + C"}
+{"domain":"mathematics","question":"What is the indefinite integral of sec^2 x dx?","answer":"tan x + C"}
+{"domain":"mathematics","question":"What is the indefinite integral of 2x dx?","answer":"x^2 + C"}
+{"domain":"mathematics","question":"What is the definite integral of x from 0 to 1?","answer":"1/2"}
+{"domain":"mathematics","question":"What is the definite integral of x^2 from 0 to 2?","answer":"8/3"}
+{"domain":"mathematics","question":"What is the definite integral of sin x from 0 to pi?","answer":"2"}
+{"domain":"mathematics","question":"What is the definite integral of e^x from 0 to 1?","answer":"e - 1"}
+{"domain":"mathematics","question":"What is the definite integral of 3x^2 from 0 to 1?","answer":"1"}
+{"domain":"mathematics","question":"What is the area under the line y = 4 from x = 0 to x = 3?","answer":"12"}
+{"domain":"mathematics","question":"What is d/dx of the integral from a to x of f(t) dt?","answer":"f(x)"}
+{"domain":"mathematics","question":"What is the limit definition of the derivative f'(x)?","answer":"lim_(h->0) (f(x + h) - f(x))/h"}
+{"domain":"mathematics","question":"Geometrically, what does the derivative of a function represent?","answer":"slope of the tangent line"}
+{"domain":"mathematics","question":"Geometrically, what does a definite integral represent?","answer":"signed area under a curve"}
+{"domain":"mathematics","question":"At what x does f(x) = x^2 have a local minimum?","answer":"0"}
+{"domain":"mathematics","question":"What is the derivative of |x| at x = 0?","answer":"It does not exist"}
+{"domain":"mathematics","question":"What is the derivative of x^x?","answer":"x^x(1 + ln x)"}
+{"domain":"mathematics","question":"What is the probability of heads on one toss of a fair coin?","answer":"1/2"}
+{"domain":"mathematics","question":"What is the probability of rolling a 6 on one fair die?","answer":"1/6"}
+{"domain":"mathematics","question":"What is the probability of rolling an even number on one fair die?","answer":"1/2"}
+{"domain":"mathematics","question":"What is the probability of rolling a number greater than 4 on one fair die?","answer":"1/3"}
+{"domain":"mathematics","question":"What is the probability of drawing an ace from a standard 52-card deck?","answer":"1/13"}
+{"domain":"mathematics","question":"What is the probability of drawing a heart from a standard 52-card deck?","answer":"1/4"}
+{"domain":"mathematics","question":"What is the probability of getting two heads in two tosses of a fair coin?","answer":"1/4"}
+{"domain":"mathematics","question":"What is the probability of rolling a sum of 7 with two fair dice?","answer":"1/6"}
+{"domain":"mathematics","question":"What is the probability of rolling a sum of 2 with two fair dice?","answer":"1/36"}
+{"domain":"mathematics","question":"What is the probability of rolling a sum of 12 with two fair dice?","answer":"1/36"}
+{"domain":"mathematics","question":"What is the probability of rolling a sum greater than 9 with two fair dice?","answer":"1/6"}
+{"domain":"mathematics","question":"What is the expected value of one roll of a fair six-sided die?","answer":"3.5"}
+{"domain":"mathematics","question":"What is the expected number of heads in 10 tosses of a fair coin?","answer":"5"}
+{"domain":"mathematics","question":"What is the mean of 2, 4, 6, and 8?","answer":"5"}
+{"domain":"mathematics","question":"What is the median of 3, 7, 9, 12, and 15?","answer":"9"}
+{"domain":"mathematics","question":"What is the mode of 2, 3, 3, 5, and 7?","answer":"3"}
+{"domain":"mathematics","question":"What is the range of 4, 9, 2, 11, and 6?","answer":"9"}
+{"domain":"mathematics","question":"How is variance defined?","answer":"average squared deviation from the mean"}
+{"domain":"mathematics","question":"How is standard deviation related to variance?","answer":"It is the square root of variance"}
+{"domain":"mathematics","question":"If events A and B are independent, what is P(A and B)?","answer":"P(A)P(B)"}
+{"domain":"mathematics","question":"If events A and B are mutually exclusive, what is P(A or B)?","answer":"P(A) + P(B)"}
+{"domain":"mathematics","question":"What is the sum of the probability of an event and its complement?","answer":"1"}
+{"domain":"mathematics","question":"What is the minimum possible probability of an event?","answer":"0"}
+{"domain":"mathematics","question":"What is the maximum possible probability of an event?","answer":"1"}
+{"domain":"mathematics","question":"In how many ways can 3 distinct books be arranged in a row?","answer":"6"}
+{"domain":"mathematics","question":"What is 5 factorial?","answer":"120"}
+{"domain":"mathematics","question":"What is 5 choose 2?","answer":"10"}
+{"domain":"mathematics","question":"What is n choose 0?","answer":"1"}
+{"domain":"mathematics","question":"How many permutations are there of n distinct objects?","answer":"n!"}
+{"domain":"mathematics","question":"What is the probability of getting at least one head in two tosses of a fair coin?","answer":"3/4"}
+{"domain":"mathematics","question":"What is the probability of getting no heads in three tosses of a fair coin?","answer":"1/8"}
+{"domain":"mathematics","question":"If P(A) = 0.4, P(B) = 0.5, and A and B are independent, what is P(A and B)?","answer":"0.2"}
+{"domain":"mathematics","question":"If P(A) = 0.3, what is P(not A)?","answer":"0.7"}
+{"domain":"mathematics","question":"What is the mean of 10, 20, 30, 40, and 50?","answer":"30"}
+{"domain":"mathematics","question":"What is the median of 2, 4, 4, 6, 8, and 10?","answer":"5"}
+{"domain":"mathematics","question":"What is the mean of 5, 10, 15, and 20?","answer":"12.5"}
+{"domain":"mathematics","question":"If every value in a data set is increased by 5, by how much does the mean increase?","answer":"5"}
+{"domain":"mathematics","question":"If every value in a data set is doubled, what happens to the standard deviation?","answer":"It doubles"}
+{"domain":"mathematics","question":"What is the sample space for one toss of a coin?","answer":"heads, tails"}
+{"domain":"mathematics","question":"How many outcomes are in the sample space for rolling two fair dice?","answer":"36"}
+{"domain":"mathematics","question":"An experiment has 12 equally likely outcomes and 3 are favorable. What is the probability of a favorable outcome?","answer":"1/4"}
+{"domain":"mathematics","question":"If the probability of an event is 1/5, what are the odds in favor of the event?","answer":"1:4"}
+{"domain":"mathematics","question":"What is the z-score formula?","answer":"z = (x - mean)/standard deviation"}
+{"domain":"mathematics","question":"In a normal distribution, how do the mean, median, and mode compare?","answer":"They are equal"}
+{"domain":"mathematics","question":"What is the formula for conditional probability P(A|B)?","answer":"P(A and B)/P(B)"}
+{"domain":"mathematics","question":"What is the prime factorization of 60?","answer":"2^2 * 3 * 5"}
+{"domain":"mathematics","question":"What is the prime factorization of 72?","answer":"2^3 * 3^2"}
+{"domain":"mathematics","question":"What is the greatest common divisor of 24 and 36?","answer":"12"}
+{"domain":"mathematics","question":"What is the greatest common divisor of 18 and 24?","answer":"6"}
+{"domain":"mathematics","question":"What is the least common multiple of 4 and 6?","answer":"12"}
+{"domain":"mathematics","question":"What is the least common multiple of 8 and 12?","answer":"24"}
+{"domain":"mathematics","question":"What is the greatest common divisor of 17 and 19?","answer":"1"}
+{"domain":"mathematics","question":"Is 51 prime?","answer":"No"}
+{"domain":"mathematics","question":"What is the smallest prime factor of 35?","answer":"5"}
+{"domain":"mathematics","question":"What is the largest prime factor of 42?","answer":"7"}
+{"domain":"mathematics","question":"How many positive divisors does 12 have?","answer":"6"}
+{"domain":"mathematics","question":"How many positive divisors does 36 have?","answer":"9"}
+{"domain":"mathematics","question":"What is the sum of the positive divisors of 12?","answer":"28"}
+{"domain":"mathematics","question":"What is the sum of the positive divisors of 6?","answer":"12"}
+{"domain":"mathematics","question":"What is the value of 2^5 - 1?","answer":"31"}
+{"domain":"mathematics","question":"What is the remainder when 17 is divided by 5?","answer":"2"}
+{"domain":"mathematics","question":"What is the remainder when 100 is divided by 7?","answer":"2"}
+{"domain":"mathematics","question":"What is 47 mod 9?","answer":"2"}
+{"domain":"mathematics","question":"What is the remainder when 2^10 is divided by 7?","answer":"2"}
+{"domain":"mathematics","question":"What is the units digit of 3^4?","answer":"1"}
+{"domain":"mathematics","question":"What is the units digit of 7^2?","answer":"9"}
+{"domain":"mathematics","question":"How is the greatest common divisor of two integers defined?","answer":"the greatest positive integer dividing both"}
+{"domain":"mathematics","question":"What does it mean for two integers to be relatively prime?","answer":"Their gcd is 1"}
+{"domain":"mathematics","question":"Every prime number greater than 2 is what kind of number?","answer":"odd"}
+{"domain":"mathematics","question":"Is 1 prime, composite, or neither?","answer":"Neither"}
+{"domain":"mathematics","question":"What are the twin primes between 3 and 6?","answer":"3 and 5"}
+{"domain":"mathematics","question":"What is the prime factorization of 100?","answer":"2^2 * 5^2"}
+{"domain":"mathematics","question":"What is the square root of 144?","answer":"12"}
+{"domain":"mathematics","question":"What is 7! / 5!?","answer":"42"}
+{"domain":"mathematics","question":"If a is congruent to 3 mod 5, what is a + 2 congruent to mod 5?","answer":"0"}
+{"domain":"mathematics","question":"What is the intersection of {1, 2, 3} and {2, 3, 4}?","answer":"{2, 3}"}
+{"domain":"mathematics","question":"What is the union of {1, 2} and {2, 3}?","answer":"{1, 2, 3}"}
+{"domain":"mathematics","question":"How many subsets does a set with 4 elements have?","answer":"16"}
+{"domain":"mathematics","question":"How many subsets does a set with n elements have?","answer":"2^n"}
+{"domain":"mathematics","question":"What is the logical negation of the statement that all A are B?","answer":"Some A are not B"}
+{"domain":"mathematics","question":"What is the contrapositive of if P then Q?","answer":"If not Q then not P"}
+{"domain":"mathematics","question":"What is the converse of if P then Q?","answer":"If Q then P"}
+{"domain":"mathematics","question":"If A implies B and B implies C, what implication follows?","answer":"A implies C"}
+{"domain":"mathematics","question":"How many rows are in a truth table for two propositions?","answer":"4"}
+{"domain":"mathematics","question":"What is the truth value of P and not P?","answer":"Always false"}
+{"domain":"mathematics","question":"What is the truth value of P or not P?","answer":"Always true"}
+{"domain":"mathematics","question":"What is the determinant of the 2 by 2 matrix [[a, b], [c, d]]?","answer":"ad - bc"}
+{"domain":"mathematics","question":"What is the determinant of [[2, 1], [3, 4]]?","answer":"5"}
+{"domain":"mathematics","question":"What is the inverse of an invertible 2 by 2 matrix [[a, b], [c, d]]?","answer":"(1/det)[[d, -b], [-c, a]]"}
+{"domain":"mathematics","question":"What is the transpose of [[1, 2], [3, 4]]?","answer":"[[1, 3], [2, 4]]"}
+{"domain":"mathematics","question":"What is the trace of [[2, 1], [3, 4]]?","answer":"6"}
+{"domain":"mathematics","question":"What is the dot product of (1, 2, 3) and (4, 5, 6)?","answer":"32"}
+{"domain":"mathematics","question":"What is the magnitude of the vector (3, 4)?","answer":"5"}
+{"domain":"mathematics","question":"What is the cross product of the unit vectors i and j?","answer":"k"}
+{"domain":"mathematics","question":"What is the modulus of the complex number 3 + 4i?","answer":"5"}
+{"domain":"physics","question":"What is the SI unit of force?","answer":"newton"}
+{"domain":"physics","question":"What is the SI unit of mass?","answer":"kilogram"}
+{"domain":"physics","question":"What is the SI unit of acceleration?","answer":"m/s^2"}
+{"domain":"physics","question":"What is the formula for average speed?","answer":"distance / time"}
+{"domain":"physics","question":"What is the formula for average velocity?","answer":"displacement / time"}
+{"domain":"physics","question":"What is the formula for average acceleration?","answer":"change in velocity / time"}
+{"domain":"physics","question":"A car travels 150 km in 3 hours. What is its average speed?","answer":"50 km/h"}
+{"domain":"physics","question":"A runner covers 100 m in 10 s. What is the average speed?","answer":"10 m/s"}
+{"domain":"physics","question":"An object speeds up from 5 m/s to 15 m/s in 2 s. What is its acceleration?","answer":"5 m/s^2"}
+{"domain":"physics","question":"A car slows from 20 m/s to rest in 4 s. What is its acceleration?","answer":"-5 m/s^2"}
+{"domain":"physics","question":"What is the acceleration of an object moving at constant velocity?","answer":"0"}
+{"domain":"physics","question":"What is the acceleration due to gravity near Earth's surface?","answer":"9.8 m/s^2 downward"}
+{"domain":"physics","question":"An object falls from rest for 2 s with g = 10 m/s^2. What is its speed?","answer":"20 m/s"}
+{"domain":"physics","question":"An object falls from rest for 3 s with g = 10 m/s^2. How far does it fall?","answer":"45 m"}
+{"domain":"physics","question":"An object falls from rest for 4 s with g = 10 m/s^2. What is its speed?","answer":"40 m/s"}
+{"domain":"physics","question":"A ball is dropped from 20 m with g = 10 m/s^2. How long does it take to hit the ground?","answer":"2 s"}
+{"domain":"physics","question":"A ball is dropped from 45 m with g = 10 m/s^2. How long does it take to hit the ground?","answer":"3 s"}
+{"domain":"physics","question":"A ball is thrown straight up at 20 m/s with g = 10 m/s^2. What is its maximum height?","answer":"20 m"}
+{"domain":"physics","question":"A ball is thrown straight up at 20 m/s with g = 10 m/s^2. How long is it in the air before returning to launch height?","answer":"4 s"}
+{"domain":"physics","question":"For a ball thrown straight up, what is its speed at the highest point?","answer":"0"}
+{"domain":"physics","question":"A ball is thrown straight up at 20 m/s with g = 10 m/s^2. With what speed does it return to launch height?","answer":"20 m/s"}
+{"domain":"physics","question":"Which kinematics equation gives final velocity from initial velocity, acceleration, and time?","answer":"v = u + at"}
+{"domain":"physics","question":"Which kinematics equation relates final velocity, initial velocity, acceleration, and displacement?","answer":"v^2 = u^2 + 2as"}
+{"domain":"physics","question":"Which kinematics equation gives displacement from initial velocity, acceleration, and time?","answer":"s = ut + (1/2)at^2"}
+{"domain":"physics","question":"A car moves at a constant 20 m/s for 5 s. How far does it travel?","answer":"100 m"}
+{"domain":"physics","question":"A car starts from rest and accelerates at 2 m/s^2 for 5 s. What is its final speed?","answer":"10 m/s"}
+{"domain":"physics","question":"Ignoring air resistance, what is the horizontal acceleration of a projectile?","answer":"0"}
+{"domain":"physics","question":"A projectile is launched at 30 degrees above horizontal with speed 20 m/s. What is its horizontal velocity component?","answer":"10 sqrt(3) m/s"}
+{"domain":"physics","question":"A projectile is launched at 30 degrees with speed 20 m/s and g = 10 m/s^2. How long does it take to reach maximum height?","answer":"1 s"}
+{"domain":"physics","question":"A projectile is launched at 30 degrees with speed 20 m/s and g = 10 m/s^2. What is its total flight time over level ground?","answer":"2 s"}
+{"domain":"physics","question":"What is the vertical velocity of a projectile at its maximum height?","answer":"0"}
+{"domain":"physics","question":"What is Newton's second law of motion in formula form?","answer":"F = ma"}
+{"domain":"physics","question":"How do the two forces in a Newton's third law pair compare?","answer":"equal in magnitude and opposite in direction"}
+{"domain":"physics","question":"What is the name of the net force directed toward the center of circular motion?","answer":"centripetal force"}
+{"domain":"physics","question":"What is the formula for centripetal acceleration in terms of speed and radius?","answer":"a = v^2/r"}
+{"domain":"physics","question":"A net force of 24 N acts on a 3 kg mass. What is the acceleration?","answer":"8 m/s^2"}
+{"domain":"physics","question":"What is the weight of a 5 kg mass with g = 10 m/s^2?","answer":"50 N"}
+{"domain":"physics","question":"An object weighs 98 N with g = 9.8 m/s^2. What is its mass?","answer":"10 kg"}
+{"domain":"physics","question":"What net force is needed to accelerate a 1200 kg car at 2 m/s^2?","answer":"2400 N"}
+{"domain":"physics","question":"Earth pulls an apple downward with 1 N. What is the gravitational force the apple exerts on Earth?","answer":"1 N upward"}
+{"domain":"physics","question":"What property determines an object's inertia?","answer":"mass"}
+{"domain":"physics","question":"What type of friction acts on an object already sliding across a surface?","answer":"kinetic friction"}
+{"domain":"physics","question":"What is the maximum static friction force in terms of the coefficient of static friction and normal force?","answer":"f = mu_s N"}
+{"domain":"physics","question":"What are the SI units of a coefficient of friction?","answer":"None"}
+{"domain":"physics","question":"For an object at rest on a level table, how does the normal force compare with its weight?","answer":"They are equal in magnitude"}
+{"domain":"physics","question":"What is the formula for kinetic energy?","answer":"KE = (1/2)mv^2"}
+{"domain":"physics","question":"What is the formula for gravitational potential energy near Earth's surface?","answer":"PE = mgh"}
+{"domain":"physics","question":"What is the formula for work done by a constant force along the displacement?","answer":"W = Fd"}
+{"domain":"physics","question":"What is the SI unit of energy?","answer":"joule"}
+{"domain":"physics","question":"What is the SI unit of power?","answer":"watt"}
+{"domain":"physics","question":"What is the formula for average power?","answer":"power = work / time"}
+{"domain":"physics","question":"What is the kinetic energy of a 2 kg object moving at 3 m/s?","answer":"9 J"}
+{"domain":"physics","question":"What is the kinetic energy of a 4 kg object moving at 5 m/s?","answer":"50 J"}
+{"domain":"physics","question":"If an object's speed doubles while its mass stays constant, what happens to its kinetic energy?","answer":"It quadruples"}
+{"domain":"physics","question":"What is the gravitational potential energy of a 2 kg object at height 10 m with g = 10 m/s^2?","answer":"200 J"}
+{"domain":"physics","question":"What is the gravitational potential energy of a 5 kg object at height 4 m with g = 10 m/s^2?","answer":"200 J"}
+{"domain":"physics","question":"How much work is done in lifting a 10 N box 2 m vertically at constant speed?","answer":"20 J"}
+{"domain":"physics","question":"A force of 5 N acts through 4 m in its own direction. How much work is done?","answer":"20 J"}
+{"domain":"physics","question":"How much work does a force do when it is perpendicular to the displacement?","answer":"0"}
+{"domain":"physics","question":"A machine does 60 J of work in 3 s. What is its power output?","answer":"20 W"}
+{"domain":"physics","question":"A machine does 1000 J of work in 5 s. What is its power output?","answer":"200 W"}
+{"domain":"physics","question":"At which point of a swinging pendulum is its kinetic energy greatest?","answer":"At the lowest point"}
+{"domain":"physics","question":"At which points of a swinging pendulum is its gravitational potential energy greatest?","answer":"At maximum displacement"}
+{"domain":"physics","question":"A 1 kg ball is dropped from 5 m with g = 10 m/s^2. What is its speed just before hitting the ground?","answer":"10 m/s"}
+{"domain":"physics","question":"A 1 kg ball is dropped from 5 m with g = 10 m/s^2. What is its kinetic energy just before hitting the ground?","answer":"50 J"}
+{"domain":"physics","question":"In a head-on elastic collision between two equal-mass carts, with one initially at rest, what happens to their velocities?","answer":"They exchange velocities"}
+{"domain":"physics","question":"What happens to two objects in a perfectly inelastic collision?","answer":"They stick together"}
+{"domain":"physics","question":"What is the formula for linear momentum?","answer":"p = mv"}
+{"domain":"physics","question":"What is impulse equal to?","answer":"change in momentum"}
+{"domain":"physics","question":"What is the SI unit of linear momentum?","answer":"kg m/s"}
+{"domain":"physics","question":"What is the momentum of a 3 kg object moving at 4 m/s?","answer":"12 kg m/s"}
+{"domain":"physics","question":"What is the momentum of a 0.5 kg ball moving at 10 m/s?","answer":"5 kg m/s"}
+{"domain":"physics","question":"A 2 kg cart at 3 m/s collides and sticks to a stationary 1 kg cart. What is their final speed?","answer":"2 m/s"}
+{"domain":"physics","question":"A 3 kg cart at 4 m/s collides and sticks to a stationary 1 kg cart. What is their final speed?","answer":"3 m/s"}
+{"domain":"physics","question":"In an isolated system, what happens to total momentum during a collision?","answer":"It is conserved"}
+{"domain":"physics","question":"What is the relationship between linear speed, radius, and angular speed in circular motion?","answer":"v = r omega"}
+{"domain":"physics","question":"What is angular acceleration in terms of change in angular velocity and time?","answer":"alpha = delta omega / delta t"}
+{"domain":"physics","question":"What is the formula for torque magnitude?","answer":"tau = r F sin(theta)"}
+{"domain":"physics","question":"A force of 10 N is applied perpendicular to a lever arm of 0.5 m. What is the torque magnitude?","answer":"5 N m"}
+{"domain":"physics","question":"What is the moment of inertia of a point mass m at distance r from the axis?","answer":"I = mr^2"}
+{"domain":"physics","question":"What is the formula for rotational kinetic energy?","answer":"KE = (1/2)I omega^2"}
+{"domain":"physics","question":"What is the formula for angular momentum?","answer":"L = I omega"}
+{"domain":"physics","question":"What is Newton's law of universal gravitation in formula form?","answer":"F = G m1 m2 / r^2"}
+{"domain":"physics","question":"How does the Moon's surface gravity compare with Earth's?","answer":"About one sixth as strong"}
+{"domain":"physics","question":"What is the escape speed from Earth's surface?","answer":"About 11.2 km/s"}
+{"domain":"physics","question":"What is the formula for density?","answer":"rho = m/V"}
+{"domain":"physics","question":"What is the SI unit of pressure?","answer":"pascal"}
+{"domain":"physics","question":"What is the formula for pressure exerted by a force on an area?","answer":"P = F/A"}
+{"domain":"physics","question":"A force of 20 N acts on an area of 0.5 m^2. What is the pressure?","answer":"40 Pa"}
+{"domain":"physics","question":"What is the gauge pressure at depth h in a fluid of density rho?","answer":"P = rho g h"}
+{"domain":"physics","question":"What is the approximate density of liquid water?","answer":"1000 kg/m^3"}
+{"domain":"physics","question":"What is the mass of 2 liters of water?","answer":"2 kg"}
+{"domain":"physics","question":"According to Archimedes' principle, the buoyant force equals what?","answer":"weight of the displaced fluid"}
+{"domain":"physics","question":"A floating object displaces a weight of fluid equal to what?","answer":"the object's weight"}
+{"domain":"physics","question":"According to Pascal's principle, how is pressure applied to an enclosed fluid transmitted?","answer":"equally in all directions"}
+{"domain":"physics","question":"What does Bernoulli's equation relate along a streamline?","answer":"pressure, fluid speed, and height"}
+{"domain":"physics","question":"What is the continuity equation for steady incompressible flow?","answer":"A1 v1 = A2 v2"}
+{"domain":"physics","question":"If a pipe narrows so its cross-sectional area is halved, what happens to the fluid speed?","answer":"It doubles"}
+{"domain":"physics","question":"What is the formula for volume flow rate?","answer":"Q = A v"}
+{"domain":"physics","question":"What is the SI unit of surface tension?","answer":"N/m"}
+{"domain":"physics","question":"What is the formula relating wave speed, frequency, and wavelength?","answer":"v = f lambda"}
+{"domain":"physics","question":"What is the SI unit of frequency?","answer":"hertz"}
+{"domain":"physics","question":"Period is the reciprocal of what wave quantity?","answer":"frequency"}
+{"domain":"physics","question":"A wave has frequency 50 Hz and wavelength 2 m. What is its speed?","answer":"100 m/s"}
+{"domain":"physics","question":"A wave has frequency 4 Hz. What is its period?","answer":"0.25 s"}
+{"domain":"physics","question":"A wave has period 0.02 s. What is its frequency?","answer":"50 Hz"}
+{"domain":"physics","question":"In which type of wave do particles move perpendicular to the direction of travel?","answer":"transverse wave"}
+{"domain":"physics","question":"In which type of wave do particles move parallel to the direction of travel?","answer":"longitudinal wave"}
+{"domain":"physics","question":"What type of wave is sound in air?","answer":"longitudinal wave"}
+{"domain":"physics","question":"What kind of wave is light?","answer":"electromagnetic wave"}
+{"domain":"physics","question":"What is the approximate speed of sound in air at room temperature?","answer":"343 m/s"}
+{"domain":"physics","question":"What is the speed of light in vacuum?","answer":"3.0 x 10^8 m/s"}
+{"domain":"physics","question":"What is the approximate frequency range of normal human hearing?","answer":"20 Hz to 20 kHz"}
+{"domain":"physics","question":"An echo is produced mainly by what wave behavior?","answer":"reflection"}
+{"domain":"physics","question":"What is the bending of waves around an obstacle called?","answer":"diffraction"}
+{"domain":"physics","question":"What is the change in observed frequency due to relative motion of source and observer called?","answer":"Doppler effect"}
+{"domain":"physics","question":"What are the points of zero amplitude in a standing wave called?","answer":"nodes"}
+{"domain":"physics","question":"What are the points of maximum amplitude in a standing wave called?","answer":"antinodes"}
+{"domain":"physics","question":"What is the fundamental frequency of a string of length L and wave speed v fixed at both ends?","answer":"f = v/(2L)"}
+{"domain":"physics","question":"In what unit is sound loudness level usually measured?","answer":"decibels"}
+{"domain":"physics","question":"How does the angle of reflection compare with the angle of incidence?","answer":"They are equal"}
+{"domain":"physics","question":"What is the bending of light as it passes from one medium into another called?","answer":"refraction"}
+{"domain":"physics","question":"What is the formula for the index of refraction in terms of light speed?","answer":"n = c/v"}
+{"domain":"physics","question":"What is the index of refraction of vacuum?","answer":"1"}
+{"domain":"physics","question":"What is the speed of light in a medium with refractive index 1.5?","answer":"2.0 x 10^8 m/s"}
+{"domain":"physics","question":"What is Snell's law?","answer":"n1 sin(theta1) = n2 sin(theta2)"}
+{"domain":"physics","question":"When light enters glass from air at an angle, which way does it bend relative to the normal?","answer":"Toward the normal"}
+{"domain":"physics","question":"When light leaves glass and enters air at an angle, which way does it bend relative to the normal?","answer":"Away from the normal"}
+{"domain":"physics","question":"Does total internal reflection occur going from a denser to a less dense medium or the reverse?","answer":"Denser to less dense"}
+{"domain":"physics","question":"Where do rays parallel to the axis converge after passing through a converging lens?","answer":"At the focal point"}
+{"domain":"physics","question":"What kind of image does a diverging lens form of a distant object?","answer":"Virtual, upright, and reduced"}
+{"domain":"physics","question":"What kind of image does a plane mirror form?","answer":"Virtual, upright, and same size"}
+{"domain":"physics","question":"What is the mirror equation?","answer":"1/f = 1/do + 1/di"}
+{"domain":"physics","question":"What is the magnification formula in terms of image and object heights?","answer":"m = h_i/h_o"}
+{"domain":"physics","question":"On which part of the eye is the image focused?","answer":"retina"}
+{"domain":"physics","question":"What is the SI unit of thermodynamic temperature?","answer":"kelvin"}
+{"domain":"physics","question":"What is absolute zero in degrees Celsius?","answer":"-273.15 C"}
+{"domain":"physics","question":"What is 0 degrees Celsius in kelvin?","answer":"273.15 K"}
+{"domain":"physics","question":"What is 25 degrees Celsius in kelvin?","answer":"298.15 K"}
+{"domain":"physics","question":"At what temperature do Celsius and Fahrenheit read the same?","answer":"-40 degrees"}
+{"domain":"physics","question":"Heat is the transfer of what kind of energy?","answer":"thermal energy"}
+{"domain":"physics","question":"What is the SI unit of heat?","answer":"joule"}
+{"domain":"physics","question":"What is the formula for heat needed to change temperature without a phase change?","answer":"Q = mc delta T"}
+{"domain":"physics","question":"How much heat raises 2 kg of water by 10 C if c = 4200 J/(kg C)?","answer":"84,000 J"}
+{"domain":"physics","question":"What is the formula for heat absorbed during a phase change?","answer":"Q = mL"}
+{"domain":"physics","question":"How much heat is needed to melt 2 kg of ice at 0 C if Lf = 3.34 x 10^5 J/kg?","answer":"6.68 x 10^5 J"}
+{"domain":"physics","question":"If W is work done by the system, what is the first law of thermodynamics?","answer":"delta U = Q - W"}
+{"domain":"physics","question":"What does the second law of thermodynamics say about entropy of an isolated system?","answer":"It never decreases"}
+{"domain":"physics","question":"What is heat transfer through direct molecular contact called?","answer":"conduction"}
+{"domain":"physics","question":"What is heat transfer by the bulk movement of a fluid called?","answer":"convection"}
+{"domain":"physics","question":"What is heat transfer by electromagnetic waves called?","answer":"radiation"}
+{"domain":"physics","question":"According to the zeroth law, objects in thermal equilibrium have the same what?","answer":"temperature"}
+{"domain":"physics","question":"What is the ideal gas law?","answer":"PV = nRT"}
+{"domain":"physics","question":"For a fixed amount of ideal gas at constant volume, what happens to pressure if absolute temperature doubles?","answer":"It doubles"}
+{"domain":"physics","question":"For a fixed amount of ideal gas at constant pressure, what happens to volume if absolute temperature triples?","answer":"It triples"}
+{"domain":"physics","question":"The average kinetic energy of ideal gas molecules is proportional to what?","answer":"absolute temperature"}
+{"domain":"physics","question":"How much heat is exchanged in an adiabatic process?","answer":"0"}
+{"domain":"physics","question":"What remains constant in an isothermal process?","answer":"temperature"}
+{"domain":"physics","question":"What is the thermal efficiency of a heat engine in terms of Qh and Qc?","answer":"e = 1 - Qc/Qh"}
+{"domain":"physics","question":"What is the Carnot efficiency in terms of absolute temperatures Tc and Th?","answer":"1 - Tc/Th"}
+{"domain":"physics","question":"What is the SI unit of electric charge?","answer":"coulomb"}
+{"domain":"physics","question":"What is the approximate magnitude of the elementary charge in coulombs?","answer":"1.6 x 10^-19 C"}
+{"domain":"physics","question":"Conventional current points in the direction of what kind of charge flow?","answer":"positive charge flow"}
+{"domain":"physics","question":"What is the formula for electric current in terms of charge and time?","answer":"I = Q/t"}
+{"domain":"physics","question":"A charge of 10 C passes a point in 2 s. What is the current?","answer":"5 A"}
+{"domain":"physics","question":"A current of 0.5 A flows for 4 s. How much charge passes?","answer":"2 C"}
+{"domain":"physics","question":"What is electric potential difference in terms of work and charge?","answer":"V = W/Q"}
+{"domain":"physics","question":"What is the SI unit of electric potential difference?","answer":"volt"}
+{"domain":"physics","question":"One volt is equal to one joule per what unit of charge?","answer":"coulomb"}
+{"domain":"physics","question":"What is Ohm's law?","answer":"V = IR"}
+{"domain":"physics","question":"A voltage of 12 V is across a 4 ohm resistor. What is the current?","answer":"3 A"}
+{"domain":"physics","question":"A voltage of 6 V is across a 3 ohm resistor. What is the current?","answer":"2 A"}
+{"domain":"physics","question":"A current of 0.5 A flows through a 20 ohm resistor. What is the voltage across it?","answer":"10 V"}
+{"domain":"physics","question":"A 9 V battery is connected across a 3 ohm resistor. What power is dissipated?","answer":"27 W"}
+{"domain":"physics","question":"What is the formula for electrical power in terms of voltage and current?","answer":"P = VI"}
+{"domain":"physics","question":"What is the formula for electrical energy in terms of power and time?","answer":"E = Pt"}
+{"domain":"physics","question":"A 60 W bulb operates for 10 s. How much energy does it use?","answer":"600 J"}
+{"domain":"physics","question":"A 100 W bulb operates for 2 hours. How much energy does it use in kilowatt-hours?","answer":"0.2 kWh"}
+{"domain":"physics","question":"How do you find the equivalent resistance of resistors in series?","answer":"Add their resistances"}
+{"domain":"physics","question":"What is the equivalent resistance of 3 ohms and 6 ohms in series?","answer":"9 ohms"}
+{"domain":"physics","question":"What is the equivalent resistance of 3 ohms and 6 ohms in parallel?","answer":"2 ohms"}
+{"domain":"physics","question":"What is the equivalent resistance of two 10 ohm resistors in parallel?","answer":"5 ohms"}
+{"domain":"physics","question":"What is the equivalent resistance of two 4 ohm resistors in series?","answer":"8 ohms"}
+{"domain":"physics","question":"What quantity is the same across each branch of a parallel circuit?","answer":"voltage"}
+{"domain":"physics","question":"What quantity is the same through each component in a series circuit?","answer":"current"}
+{"domain":"physics","question":"What is Kirchhoff's junction rule?","answer":"Total current entering a junction equals total current leaving"}
+{"domain":"physics","question":"What is Kirchhoff's loop rule?","answer":"The sum of potential changes around a closed loop is zero"}
+{"domain":"physics","question":"How easily does electric charge move through a conductor?","answer":"Very easily"}
+{"domain":"physics","question":"How easily does electric charge move through an insulator?","answer":"With difficulty"}
+{"domain":"physics","question":"What is the SI unit of electrical resistance?","answer":"ohm"}
+{"domain":"physics","question":"What is the SI unit of electrical power?","answer":"watt"}
+{"domain":"physics","question":"What is Coulomb's law for the force between two point charges?","answer":"F = k q1 q2 / r^2"}
+{"domain":"physics","question":"If the distance between two point charges doubles, what happens to the electric force?","answer":"It becomes one quarter as large"}
+{"domain":"physics","question":"If both point charges are doubled at fixed separation, what happens to the electric force?","answer":"It becomes four times as large"}
+{"domain":"physics","question":"How is electric field defined?","answer":"force per unit positive test charge"}
+{"domain":"physics","question":"What is the SI unit of electric field strength?","answer":"N/C"}
+{"domain":"physics","question":"What is the magnitude of the electric field of a point charge q at distance r?","answer":"E = k|q|/r^2"}
+{"domain":"physics","question":"What is the direction of the electric field around an isolated positive point charge?","answer":"Radially outward"}
+{"domain":"physics","question":"At what angle do electric field lines meet a conductor surface in electrostatic equilibrium?","answer":"90 degrees"}
+{"domain":"physics","question":"What is the formula for capacitance?","answer":"C = Q/V"}
+{"domain":"physics","question":"What is the SI unit of capacitance?","answer":"farad"}
+{"domain":"physics","question":"How do you find the equivalent capacitance of capacitors in parallel?","answer":"Add their capacitances"}
+{"domain":"physics","question":"What is the formula for energy stored in a capacitor?","answer":"U = (1/2)CV^2"}
+{"domain":"physics","question":"A 2 F capacitor is charged to 10 V. How much energy is stored?","answer":"100 J"}
+{"domain":"physics","question":"What is the equivalent capacitance of 3 F and 6 F capacitors in series?","answer":"2 F"}
+{"domain":"physics","question":"How many magnetic poles does every magnet have?","answer":"Two"}
+{"domain":"physics","question":"How do like magnetic poles interact?","answer":"They repel"}
+{"domain":"physics","question":"How do opposite magnetic poles interact?","answer":"They attract"}
+{"domain":"physics","question":"What is the SI unit of magnetic field strength?","answer":"tesla"}
+{"domain":"physics","question":"What is the magnetic force magnitude on a charge q moving at speed v at angle theta to a magnetic field B?","answer":"F = qvB sin(theta)"}
+{"domain":"physics","question":"What is the magnetic force magnitude on a straight wire of length L carrying current I at angle theta to field B?","answer":"F = BIL sin(theta)"}
+{"domain":"physics","question":"Which rule gives the direction of magnetic force on a moving positive charge?","answer":"right-hand rule"}
+{"domain":"physics","question":"What is the magnetic force on a charged particle moving parallel to the magnetic field?","answer":"0"}
+{"domain":"physics","question":"Outside a magnet, which way do magnetic field lines point?","answer":"From north pole to south pole"}
+{"domain":"physics","question":"Which magnetic pole is located near Earth's geographic North Pole?","answer":"magnetic south pole"}
+{"domain":"physics","question":"What is the source of all magnetic fields?","answer":"moving electric charges"}
+{"domain":"physics","question":"What did Oersted discover about an electric current?","answer":"It produces a magnetic field"}
+{"domain":"physics","question":"What does a current-carrying solenoid behave like?","answer":"A bar magnet"}
+{"domain":"physics","question":"What happens to an electromagnet's field when its current increases?","answer":"The field gets stronger"}
+{"domain":"physics","question":"Name three common ferromagnetic materials.","answer":"Iron, nickel, and cobalt"}
+{"domain":"physics","question":"What is the formula for magnetic flux through a flat area?","answer":"Phi = BA cos(theta)"}
+{"domain":"physics","question":"What is the SI unit of magnetic flux?","answer":"weber"}
+{"domain":"physics","question":"Faraday's law says induced emf is proportional to what?","answer":"rate of change of magnetic flux"}
+{"domain":"physics","question":"According to Lenz's law, an induced current opposes what?","answer":"the change in magnetic flux"}
+{"domain":"physics","question":"Which device converts mechanical energy into electrical energy using electromagnetic induction?","answer":"generator"}
+{"domain":"physics","question":"Which device converts electrical energy into mechanical energy using magnetic forces?","answer":"motor"}
+{"domain":"physics","question":"What principle does a transformer use?","answer":"electromagnetic induction"}
+{"domain":"physics","question":"What is the ideal transformer voltage ratio in terms of turns?","answer":"Vs/Vp = Ns/Np"}
+{"domain":"physics","question":"In a step-up transformer, which coil has more turns?","answer":"secondary coil"}
+{"domain":"physics","question":"Electromagnetic waves consist of oscillating electric and magnetic what?","answer":"fields"}
+{"domain":"physics","question":"What is the formula for the energy of a photon in terms of frequency?","answer":"E = hf"}
+{"domain":"physics","question":"What is the approximate value of Planck's constant?","answer":"6.63 x 10^-34 J s"}
+{"domain":"physics","question":"Which theory predicts time dilation for fast-moving observers?","answer":"special relativity"}
+{"domain":"physics","question":"In the photoelectric effect, light ejects electrons from what?","answer":"a metal surface"}
+{"domain":"physics","question":"What nature of light does the photoelectric effect demonstrate?","answer":"particle nature"}
+{"domain":"physics","question":"What is the work function of a metal?","answer":"minimum energy to remove an electron from its surface"}
+{"domain":"physics","question":"What is the de Broglie wavelength formula?","answer":"lambda = h/p"}
+{"domain":"physics","question":"Which physicist proposed matter waves?","answer":"Louis de Broglie"}
+{"domain":"physics","question":"Which physicist proposed the uncertainty principle?","answer":"Werner Heisenberg"}
+{"domain":"physics","question":"The uncertainty principle places a limit on simultaneously knowing position and what?","answer":"momentum"}
+{"domain":"physics","question":"What does the square of a quantum wavefunction represent?","answer":"probability density"}
+{"domain":"physics","question":"According to the Pauli exclusion principle, no two fermions can share the same what?","answer":"set of quantum numbers"}
+{"domain":"physics","question":"What are the two possible spin quantum numbers of an electron?","answer":"+1/2 and -1/2"}
+{"domain":"physics","question":"What is the maximum number of electrons in shell n?","answer":"2n^2"}
+{"domain":"physics","question":"What is the maximum number of electrons in the n = 2 shell?","answer":"8"}
+{"domain":"physics","question":"What is the energy of a photon with frequency 5.0 x 10^14 Hz using h = 6.63 x 10^-34 J s?","answer":"3.315 x 10^-19 J"}
+{"domain":"physics","question":"What is the energy of a photon with frequency 2.0 x 10^15 Hz using h = 6.63 x 10^-34 J s?","answer":"1.326 x 10^-18 J"}
+{"domain":"physics","question":"What is photon energy in terms of wavelength?","answer":"E = hc/lambda"}
+{"domain":"physics","question":"A metal has work function 2 eV. Light of photon energy 5 eV strikes it. What is the maximum kinetic energy of emitted electrons?","answer":"3 eV"}
+{"domain":"physics","question":"What particles are found in an atomic nucleus?","answer":"protons and neutrons"}
+{"domain":"physics","question":"What is the electric charge of a proton?","answer":"+1 e"}
+{"domain":"physics","question":"What is the electric charge of a neutron?","answer":"0"}
+{"domain":"physics","question":"The atomic number of an element equals the number of what?","answer":"protons"}
+{"domain":"physics","question":"Isotopes of an element differ in the number of what?","answer":"neutrons"}
+{"domain":"physics","question":"What does the mass number of a nucleus equal?","answer":"protons plus neutrons"}
+{"domain":"physics","question":"How many neutrons are in a carbon-12 nucleus?","answer":"6"}
+{"domain":"physics","question":"How many protons are in a uranium-235 nucleus?","answer":"92"}
+{"domain":"physics","question":"What is an alpha particle?","answer":"a helium-4 nucleus"}
+{"domain":"physics","question":"What is a beta-minus particle?","answer":"an electron"}
+{"domain":"physics","question":"What is a gamma ray?","answer":"a high-energy photon"}
+{"domain":"physics","question":"What is the half-life of a radioactive sample?","answer":"time for half the nuclei to decay"}
+{"domain":"physics","question":"What fraction of a radioactive sample remains after two half-lives?","answer":"1/4"}
+{"domain":"physics","question":"What fraction of a radioactive sample remains after three half-lives?","answer":"1/8"}
+{"domain":"physics","question":"Carbon-14 dating is used to estimate the age of what?","answer":"organic remains"}
+{"domain":"physics","question":"What happens to a heavy nucleus in nuclear fission?","answer":"It splits into lighter nuclei"}
+{"domain":"physics","question":"What happens to light nuclei in nuclear fusion?","answer":"They join into a heavier nucleus"}
+{"domain":"physics","question":"What process supplies most of the Sun's energy?","answer":"nuclear fusion"}
+{"domain":"physics","question":"In E = mc^2, what does E represent?","answer":"rest energy"}
+{"domain":"physics","question":"Which fundamental force holds protons and neutrons together in a nucleus?","answer":"strong nuclear force"}
+{"domain":"physics","question":"What is the antiparticle of the electron?","answer":"positron"}
+{"domain":"physics","question":"What is the SI base unit of length?","answer":"meter"}
+{"domain":"physics","question":"What is the SI base unit of time?","answer":"second"}
+{"domain":"physics","question":"What is the SI base unit of amount of substance?","answer":"mole"}
+{"domain":"physics","question":"What is the SI base unit of electric current?","answer":"ampere"}
+{"domain":"physics","question":"Which SI base unit measures luminous intensity?","answer":"candela"}
+{"domain":"physics","question":"Express the newton in SI base units.","answer":"kg m/s^2"}
+{"domain":"physics","question":"Express the joule in SI base units.","answer":"kg m^2/s^2"}
+{"domain":"physics","question":"Express the watt in SI base units.","answer":"kg m^2/s^3"}
+{"domain":"physics","question":"Express the pascal in SI base units.","answer":"kg/(m s^2)"}
+{"domain":"physics","question":"Express the coulomb in SI base units.","answer":"A s"}
+{"domain":"physics","question":"Express the volt in SI base units.","answer":"kg m^2/(A s^3)"}
+{"domain":"physics","question":"Express the ohm in SI base units.","answer":"kg m^2/(A^2 s^3)"}
+{"domain":"physics","question":"Express the hertz in SI base units.","answer":"s^-1"}
+{"domain":"physics","question":"What is the standard acceleration due to gravity?","answer":"9.80665 m/s^2"}
+{"domain":"physics","question":"What is the approximate value of the gravitational constant G, with units?","answer":"6.674 x 10^-11 N m^2/kg^2"}
+{"domain":"physics","question":"What is the approximate value of the Avogadro constant?","answer":"6.022 x 10^23 mol^-1"}
+{"domain":"physics","question":"What is the approximate value of the Boltzmann constant?","answer":"1.381 x 10^-23 J/K"}
+{"domain":"physics","question":"What is the approximate value of the universal gas constant R?","answer":"8.314 J/(mol K)"}
+{"domain":"physics","question":"What is the approximate rest mass of an electron?","answer":"9.109 x 10^-31 kg"}
+{"domain":"physics","question":"What is the approximate value of one astronomical unit?","answer":"1.496 x 10^11 m"}
+{"domain":"physics","question":"What is the approximate value of one light-year?","answer":"9.46 x 10^15 m"}
+{"domain":"physics","question":"What power of ten does the SI prefix kilo represent?","answer":"10^3"}
+{"domain":"physics","question":"What power of ten does the SI prefix giga represent?","answer":"10^9"}
+{"domain":"physics","question":"What power of ten does the SI prefix micro represent?","answer":"10^-6"}
+{"domain":"physics","question":"How many joules are in one kilowatt-hour?","answer":"3.6 x 10^6 J"}
+{"domain":"physics","question":"What is the SI unit of radioactive activity?","answer":"becquerel"}
+{"domain":"physics","question":"What is the SI unit of absorbed radiation dose?","answer":"gray"}
+{"domain":"physics","question":"What is the approximate orbital speed of Earth around the Sun?","answer":"About 30 km/s"}
+{"domain":"physics","question":"How long does Earth take to orbit the Sun?","answer":"365.25 days"}
+{"domain":"physics","question":"About how long does sunlight take to reach Earth?","answer":"8 minutes 20 seconds"}
+{"domain":"physics","question":"What is the nearest star to the Sun?","answer":"Proxima Centauri"}
+{"domain":"physics","question":"Which planet has the largest mass in the Solar System?","answer":"Jupiter"}
+{"domain":"physics","question":"Which planet orbits closest to the Sun?","answer":"Mercury"}
+{"domain":"physics","question":"What force keeps planets in orbit around the Sun?","answer":"gravity"}
+{"domain":"physics","question":"According to Kepler's first law, what shape are planetary orbits?","answer":"ellipses with the Sun at one focus"}
+{"domain":"physics","question":"What does Kepler's second law say about a planet's motion?","answer":"It sweeps equal areas in equal times"}
+{"domain":"physics","question":"What is Kepler's third law proportional relationship?","answer":"T^2 is proportional to r^3"}
+{"domain":"physics","question":"What is the approximate escape speed from the Moon?","answer":"2.4 km/s"}
+{"domain":"physics","question":"What is the orbital period of a geostationary satellite?","answer":"One sidereal day"}
+{"domain":"physics","question":"Astronauts in orbit feel weightless because they are in what kind of motion?","answer":"continuous free fall"}
+{"domain":"physics","question":"The cosmic microwave background is relic radiation from what?","answer":"the early universe"}
+{"domain":"physics","question":"According to Hubble's law, a galaxy's recession speed is proportional to what?","answer":"distance"}
+{"domain":"physics","question":"What does the cosmological redshift of distant galaxies indicate?","answer":"The universe is expanding"}
+{"domain":"physics","question":"A main-sequence star shines mainly by what process?","answer":"nuclear fusion of hydrogen"}
+{"domain":"physics","question":"What causes a core-collapse supernova?","answer":"the explosive death of a massive star"}
+{"domain":"physics","question":"What is the boundary around a black hole beyond which nothing can escape?","answer":"event horizon"}
+{"domain":"physics","question":"What is the escape speed formula for a body of mass M and radius R?","answer":"v = sqrt(2GM/R)"}
+{"domain":"physics","question":"What is Earth's approximate average density?","answer":"About 5500 kg/m^3"}
+{"domain":"physics","question":"What is the net force on an object falling at terminal velocity?","answer":"0"}
+{"domain":"physics","question":"Why can sound not travel through a vacuum?","answer":"It needs a medium to vibrate"}

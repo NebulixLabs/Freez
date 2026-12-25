@@ -1,0 +1,839 @@
+{"domain":"chemistry","question":"What is the chemical symbol for hydrogen?","answer":"H"}
+{"domain":"chemistry","question":"What is the atomic number of helium?","answer":"2"}
+{"domain":"chemistry","question":"Which element has the symbol Li?","answer":"Lithium"}
+{"domain":"chemistry","question":"What is the atomic number of carbon?","answer":"6"}
+{"domain":"chemistry","question":"What is the chemical symbol for nitrogen?","answer":"N"}
+{"domain":"chemistry","question":"What is the atomic number of oxygen?","answer":"8"}
+{"domain":"chemistry","question":"Which element has the symbol Na?","answer":"Sodium"}
+{"domain":"chemistry","question":"What is the atomic number of magnesium?","answer":"12"}
+{"domain":"chemistry","question":"What is the chemical symbol for aluminum?","answer":"Al"}
+{"domain":"chemistry","question":"What is the atomic number of silicon?","answer":"14"}
+{"domain":"chemistry","question":"Which element has the symbol P?","answer":"Phosphorus"}
+{"domain":"chemistry","question":"What is the atomic number of sulfur?","answer":"16"}
+{"domain":"chemistry","question":"What is the chemical symbol for chlorine?","answer":"Cl"}
+{"domain":"chemistry","question":"What is the atomic number of argon?","answer":"18"}
+{"domain":"chemistry","question":"Which element has the symbol K?","answer":"Potassium"}
+{"domain":"chemistry","question":"What is the atomic number of calcium?","answer":"20"}
+{"domain":"chemistry","question":"What is the chemical symbol for titanium?","answer":"Ti"}
+{"domain":"chemistry","question":"What is the atomic number of chromium?","answer":"24"}
+{"domain":"chemistry","question":"Which element has the symbol Mn?","answer":"Manganese"}
+{"domain":"chemistry","question":"What is the atomic number of iron?","answer":"26"}
+{"domain":"chemistry","question":"What is the chemical symbol for cobalt?","answer":"Co"}
+{"domain":"chemistry","question":"What is the atomic number of nickel?","answer":"28"}
+{"domain":"chemistry","question":"Which element has the symbol Cu?","answer":"Copper"}
+{"domain":"chemistry","question":"What is the atomic number of zinc?","answer":"30"}
+{"domain":"chemistry","question":"What is the chemical symbol for bromine?","answer":"Br"}
+{"domain":"chemistry","question":"What is the atomic number of krypton?","answer":"36"}
+{"domain":"chemistry","question":"Which element has the symbol Ag?","answer":"Silver"}
+{"domain":"chemistry","question":"What is the atomic number of tin?","answer":"50"}
+{"domain":"chemistry","question":"What is the chemical symbol for iodine?","answer":"I"}
+{"domain":"chemistry","question":"What is the atomic number of xenon?","answer":"54"}
+{"domain":"chemistry","question":"Which element has the symbol Ba?","answer":"Barium"}
+{"domain":"chemistry","question":"What is the atomic number of tungsten?","answer":"74"}
+{"domain":"chemistry","question":"What is the chemical symbol for gold?","answer":"Au"}
+{"domain":"chemistry","question":"What is the atomic number of mercury?","answer":"80"}
+{"domain":"chemistry","question":"Which element has the symbol Pb?","answer":"Lead"}
+{"domain":"chemistry","question":"What is the atomic number of uranium?","answer":"92"}
+{"domain":"chemistry","question":"Which element has the symbol He?","answer":"Helium"}
+{"domain":"chemistry","question":"Which element has atomic number 7?","answer":"Nitrogen"}
+{"domain":"chemistry","question":"Which element has atomic number 10?","answer":"Neon"}
+{"domain":"chemistry","question":"Which element has atomic number 13?","answer":"Aluminum"}
+{"domain":"chemistry","question":"Which element has atomic number 19?","answer":"Potassium"}
+{"domain":"chemistry","question":"What is the most abundant element in the universe?","answer":"Hydrogen"}
+{"domain":"chemistry","question":"What is the most abundant element in Earth's crust?","answer":"Oxygen"}
+{"domain":"chemistry","question":"What is the most abundant metal in Earth's crust?","answer":"Aluminum"}
+{"domain":"chemistry","question":"Which metal is liquid at room temperature?","answer":"Mercury"}
+{"domain":"chemistry","question":"Which group of elements is chemically inert?","answer":"Noble gases"}
+{"domain":"chemistry","question":"Which element has the symbol Sn?","answer":"Tin"}
+{"domain":"chemistry","question":"Which element has the symbol Fe?","answer":"Iron"}
+{"domain":"chemistry","question":"Which element has the symbol Si?","answer":"Silicon"}
+{"domain":"chemistry","question":"Which element has the symbol F?","answer":"Fluorine"}
+{"domain":"chemistry","question":"Which element has the symbol Kr?","answer":"Krypton"}
+{"domain":"chemistry","question":"What is the atomic number of fluorine?","answer":"9"}
+{"domain":"chemistry","question":"Which subatomic particle has no electric charge?","answer":"Neutron"}
+{"domain":"chemistry","question":"Which subatomic particle has a positive charge?","answer":"Proton"}
+{"domain":"chemistry","question":"Which subatomic particle has a negative charge?","answer":"Electron"}
+{"domain":"chemistry","question":"What is the chemical formula for water?","answer":"H2O"}
+{"domain":"chemistry","question":"What is the chemical formula for carbon dioxide?","answer":"CO2"}
+{"domain":"chemistry","question":"What is the chemical formula for methane?","answer":"CH4"}
+{"domain":"chemistry","question":"What is the chemical formula for ammonia?","answer":"NH3"}
+{"domain":"chemistry","question":"What is the chemical formula for table salt?","answer":"NaCl"}
+{"domain":"chemistry","question":"What is the chemical formula for glucose?","answer":"C6H12O6"}
+{"domain":"chemistry","question":"What is the chemical formula for sulfuric acid?","answer":"H2SO4"}
+{"domain":"chemistry","question":"What is the chemical formula for hydrochloric acid?","answer":"HCl"}
+{"domain":"chemistry","question":"What is the chemical formula for nitric acid?","answer":"HNO3"}
+{"domain":"chemistry","question":"What is the chemical formula for sodium hydroxide?","answer":"NaOH"}
+{"domain":"chemistry","question":"What is the chemical formula for calcium carbonate?","answer":"CaCO3"}
+{"domain":"chemistry","question":"What is the chemical formula for baking soda?","answer":"NaHCO3"}
+{"domain":"chemistry","question":"Which compound has the formula C2H5OH?","answer":"Ethanol"}
+{"domain":"chemistry","question":"What is the chemical formula for acetic acid?","answer":"CH3COOH"}
+{"domain":"chemistry","question":"What is the chemical formula for hydrogen peroxide?","answer":"H2O2"}
+{"domain":"chemistry","question":"What is the chemical formula for ozone?","answer":"O3"}
+{"domain":"chemistry","question":"What is the chemical formula for nitrogen gas?","answer":"N2"}
+{"domain":"chemistry","question":"What is the chemical formula for oxygen gas?","answer":"O2"}
+{"domain":"chemistry","question":"What is the chemical formula for hydrogen gas?","answer":"H2"}
+{"domain":"chemistry","question":"What is the chemical formula for chlorine gas?","answer":"Cl2"}
+{"domain":"chemistry","question":"What is the chemical formula for calcium oxide?","answer":"CaO"}
+{"domain":"chemistry","question":"What is the chemical formula for magnesium oxide?","answer":"MgO"}
+{"domain":"chemistry","question":"What is the chemical formula for iron(III) oxide?","answer":"Fe2O3"}
+{"domain":"chemistry","question":"What is the chemical formula for copper(II) sulfate?","answer":"CuSO4"}
+{"domain":"chemistry","question":"What is the chemical formula for potassium permanganate?","answer":"KMnO4"}
+{"domain":"chemistry","question":"What is the chemical formula for ammonium nitrate?","answer":"NH4NO3"}
+{"domain":"chemistry","question":"What is the chemical formula for phosphoric acid?","answer":"H3PO4"}
+{"domain":"chemistry","question":"What is the chemical formula for sodium carbonate?","answer":"Na2CO3"}
+{"domain":"chemistry","question":"What is the chemical formula for calcium hydroxide?","answer":"Ca(OH)2"}
+{"domain":"chemistry","question":"What is the chemical formula for nitrous oxide?","answer":"N2O"}
+{"domain":"chemistry","question":"What is the chemical formula for sulfur dioxide?","answer":"SO2"}
+{"domain":"chemistry","question":"What is the chemical formula for carbon monoxide?","answer":"CO"}
+{"domain":"chemistry","question":"What is the chemical formula for propane?","answer":"C3H8"}
+{"domain":"chemistry","question":"What is the chemical formula for butane?","answer":"C4H10"}
+{"domain":"chemistry","question":"What is the chemical formula for benzene?","answer":"C6H6"}
+{"domain":"chemistry","question":"What is the chemical formula for sucrose?","answer":"C12H22O11"}
+{"domain":"chemistry","question":"What is the chemical formula for caffeine?","answer":"C8H10N4O2"}
+{"domain":"chemistry","question":"What is the chemical formula for aspirin?","answer":"C9H8O4"}
+{"domain":"chemistry","question":"What is the chemical formula for urea?","answer":"CH4N2O"}
+{"domain":"chemistry","question":"Which gas makes up about 78 percent of Earth's atmosphere?","answer":"Nitrogen"}
+{"domain":"chemistry","question":"Which gas makes up about 21 percent of Earth's atmosphere?","answer":"Oxygen"}
+{"domain":"chemistry","question":"What is the common name for calcium oxide?","answer":"Quicklime"}
+{"domain":"chemistry","question":"Which hydrocarbon is the main component of natural gas?","answer":"Methane"}
+{"domain":"chemistry","question":"What is the chemical formula for sodium hypochlorite, the active ingredient in bleach?","answer":"NaClO"}
+{"domain":"chemistry","question":"What is the chemical name for rust?","answer":"Hydrated iron(III) oxide"}
+{"domain":"chemistry","question":"What is the formula of the sulfate ion?","answer":"SO4^2-"}
+{"domain":"chemistry","question":"What is the formula of the nitrate ion?","answer":"NO3^-"}
+{"domain":"chemistry","question":"What is the formula of the carbonate ion?","answer":"CO3^2-"}
+{"domain":"chemistry","question":"What is the formula of the ammonium ion?","answer":"NH4^+"}
+{"domain":"chemistry","question":"What is the formula of the hydroxide ion?","answer":"OH^-"}
+{"domain":"chemistry","question":"What is the formula of the phosphate ion?","answer":"PO4^3-"}
+{"domain":"chemistry","question":"What is the chemical formula for quartz?","answer":"SiO2"}
+{"domain":"chemistry","question":"What is the chemical formula for alumina?","answer":"Al2O3"}
+{"domain":"chemistry","question":"What is the chemical formula for perchloric acid?","answer":"HClO4"}
+{"domain":"chemistry","question":"What is the chemical formula for potassium chloride?","answer":"KCl"}
+{"domain":"chemistry","question":"What type of bond involves sharing electron pairs between atoms?","answer":"Covalent bond"}
+{"domain":"chemistry","question":"What type of bond involves the transfer of electrons from one atom to another?","answer":"Ionic bond"}
+{"domain":"chemistry","question":"What type of bond attracts one water molecule to another?","answer":"Hydrogen bond"}
+{"domain":"chemistry","question":"Which covalent bond forms from head-on overlap of atomic orbitals?","answer":"Sigma bond"}
+{"domain":"chemistry","question":"Which covalent bond forms from side-by-side overlap of p orbitals?","answer":"Pi bond"}
+{"domain":"chemistry","question":"How many covalent bonds does a carbon atom typically form?","answer":"4"}
+{"domain":"chemistry","question":"How many covalent bonds does an oxygen atom typically form?","answer":"2"}
+{"domain":"chemistry","question":"How many covalent bonds does a nitrogen atom typically form?","answer":"3"}
+{"domain":"chemistry","question":"How many covalent bonds does a hydrogen atom typically form?","answer":"1"}
+{"domain":"chemistry","question":"What is the molecular geometry of methane?","answer":"Tetrahedral"}
+{"domain":"chemistry","question":"What is the bond angle in a tetrahedral molecule?","answer":"109.5 degrees"}
+{"domain":"chemistry","question":"What is the molecular geometry of water?","answer":"Bent"}
+{"domain":"chemistry","question":"What is the bond angle in a water molecule?","answer":"104.5 degrees"}
+{"domain":"chemistry","question":"What is the molecular geometry of carbon dioxide?","answer":"Linear"}
+{"domain":"chemistry","question":"What is the molecular geometry of ammonia?","answer":"Trigonal pyramidal"}
+{"domain":"chemistry","question":"What is the molecular geometry of boron trifluoride?","answer":"Trigonal planar"}
+{"domain":"chemistry","question":"What is the strongest intermolecular force between hydrogen fluoride molecules?","answer":"Hydrogen bonding"}
+{"domain":"chemistry","question":"What kind of bond joins the atoms within a single water molecule?","answer":"Covalent bond"}
+{"domain":"chemistry","question":"What is a covalent bond with unequal electron sharing called?","answer":"Polar covalent bond"}
+{"domain":"chemistry","question":"What is a molecule with separate positive and negative ends called?","answer":"Polar molecule"}
+{"domain":"chemistry","question":"What is a covalent bond with equal electron sharing called?","answer":"Nonpolar covalent bond"}
+{"domain":"chemistry","question":"How many valence electrons does a chlorine atom have?","answer":"7"}
+{"domain":"chemistry","question":"How many valence electrons does a sodium atom have?","answer":"1"}
+{"domain":"chemistry","question":"How many valence electrons does a neon atom have?","answer":"8"}
+{"domain":"chemistry","question":"What rule states that atoms tend to have eight electrons in their outer shell?","answer":"Octet rule"}
+{"domain":"chemistry","question":"Which type of solid contains a sea of delocalized electrons?","answer":"Metallic solid"}
+{"domain":"chemistry","question":"What alloy is made of copper and zinc?","answer":"Brass"}
+{"domain":"chemistry","question":"What alloy is made mainly of iron and carbon?","answer":"Steel"}
+{"domain":"chemistry","question":"What alloy is made of copper and tin?","answer":"Bronze"}
+{"domain":"chemistry","question":"What is the loss of electrons by a substance called?","answer":"Oxidation"}
+{"domain":"chemistry","question":"What is the gain of electrons by a substance called?","answer":"Reduction"}
+{"domain":"chemistry","question":"What is a substance that speeds up a reaction without being consumed?","answer":"Catalyst"}
+{"domain":"chemistry","question":"What is the dissolved substance in a solution called?","answer":"Solute"}
+{"domain":"chemistry","question":"What is the substance that dissolves another substance in a solution?","answer":"Solvent"}
+{"domain":"chemistry","question":"In a chemical equation, what are the starting substances on the left of the arrow called?","answer":"Reactants"}
+{"domain":"chemistry","question":"In a chemical equation, what are the substances formed on the right of the arrow called?","answer":"Products"}
+{"domain":"chemistry","question":"What type of reaction has the general form A + B forming AB?","answer":"Synthesis reaction"}
+{"domain":"chemistry","question":"What type of reaction has the general form AB forming A + B?","answer":"Decomposition reaction"}
+{"domain":"chemistry","question":"What type of reaction has the general form A + BC forming AC + B?","answer":"Single replacement reaction"}
+{"domain":"chemistry","question":"What type of reaction has the general form AB + CD forming AD + CB?","answer":"Double replacement reaction"}
+{"domain":"chemistry","question":"What term describes a reaction that releases heat?","answer":"Exothermic"}
+{"domain":"chemistry","question":"What term describes a reaction that absorbs heat?","answer":"Endothermic"}
+{"domain":"chemistry","question":"Which law states that mass is neither created nor destroyed in a chemical reaction?","answer":"Conservation of mass"}
+{"domain":"chemistry","question":"What type of reaction occurs when an acid and a base form water and a salt?","answer":"Neutralization"}
+{"domain":"chemistry","question":"What is a rapid reaction with oxygen that releases heat and light called?","answer":"Combustion"}
+{"domain":"chemistry","question":"What is a reaction that can proceed in both forward and reverse directions called?","answer":"Reversible reaction"}
+{"domain":"chemistry","question":"In a chemical equation, what does the state symbol (s) indicate?","answer":"Solid"}
+{"domain":"chemistry","question":"In a chemical equation, what does the state symbol (aq) indicate?","answer":"Aqueous"}
+{"domain":"chemistry","question":"What is the balanced equation for hydrogen reacting with oxygen to form water?","answer":"2H2 + O2 -> 2H2O"}
+{"domain":"chemistry","question":"What is the balanced equation for the complete combustion of methane?","answer":"CH4 + 2O2 -> CO2 + 2H2O"}
+{"domain":"chemistry","question":"What is the balanced equation for photosynthesis?","answer":"6CO2 + 6H2O -> C6H12O6 + 6O2"}
+{"domain":"chemistry","question":"What is the balanced equation for the electrolysis of water?","answer":"2H2O -> 2H2 + O2"}
+{"domain":"chemistry","question":"What is the balanced equation for sodium reacting with chlorine to form sodium chloride?","answer":"2Na + Cl2 -> 2NaCl"}
+{"domain":"chemistry","question":"What is the minimum energy required for a chemical reaction to occur called?","answer":"Activation energy"}
+{"domain":"chemistry","question":"What is a solid that forms from two mixed solutions called?","answer":"Precipitate"}
+{"domain":"chemistry","question":"A solution with a pH less than 7 is classified as what?","answer":"Acid"}
+{"domain":"chemistry","question":"A solution with a pH greater than 7 is classified as what?","answer":"Base"}
+{"domain":"chemistry","question":"What is the pH of a neutral aqueous solution at 25 degrees Celsius?","answer":"7"}
+{"domain":"chemistry","question":"What color does blue litmus paper turn in an acidic solution?","answer":"Red"}
+{"domain":"chemistry","question":"What color does red litmus paper turn in a basic solution?","answer":"Blue"}
+{"domain":"chemistry","question":"Which ion is responsible for the acidic properties of an aqueous acid?","answer":"Hydrogen ion"}
+{"domain":"chemistry","question":"Which ion is characteristic of an Arrhenius base in water?","answer":"Hydroxide ion"}
+{"domain":"chemistry","question":"Which acid gives vinegar its sour taste?","answer":"Acetic acid"}
+{"domain":"chemistry","question":"Which acid is found in lemons and other citrus fruits?","answer":"Citric acid"}
+{"domain":"chemistry","question":"Which acid is found in human stomach juice?","answer":"Hydrochloric acid"}
+{"domain":"chemistry","question":"Which acid is used as the electrolyte in lead-acid car batteries?","answer":"Sulfuric acid"}
+{"domain":"chemistry","question":"Which weak acid forms when carbon dioxide dissolves in water?","answer":"Carbonic acid"}
+{"domain":"chemistry","question":"What is the chemical formula for carbonic acid?","answer":"H2CO3"}
+{"domain":"chemistry","question":"What is the chemical formula for citric acid?","answer":"C6H8O7"}
+{"domain":"chemistry","question":"What is a solution that resists changes in pH when small amounts of acid or base are added?","answer":"Buffer"}
+{"domain":"chemistry","question":"Which gas is released when an acid reacts with a carbonate?","answer":"Carbon dioxide"}
+{"domain":"chemistry","question":"What scale is used to express the acidity or basicity of a solution?","answer":"pH scale"}
+{"domain":"chemistry","question":"As you move down a group in the periodic table, does atomic radius increase or decrease?","answer":"Increase"}
+{"domain":"chemistry","question":"As you move from left to right across a period, does atomic radius increase or decrease?","answer":"Decrease"}
+{"domain":"chemistry","question":"Which has a larger radius, a sodium atom or a sodium ion?","answer":"Sodium atom"}
+{"domain":"chemistry","question":"Which has a larger radius, a chlorine atom or a chloride ion?","answer":"Chloride ion"}
+{"domain":"chemistry","question":"Which element has the highest electronegativity?","answer":"Fluorine"}
+{"domain":"chemistry","question":"Which element has the highest first ionization energy?","answer":"Helium"}
+{"domain":"chemistry","question":"Which group of elements is the most reactive group of nonmetals?","answer":"Halogens"}
+{"domain":"chemistry","question":"Which group of metals is the most reactive?","answer":"Alkali metals"}
+{"domain":"chemistry","question":"As you move down a group of metals, does metallic character increase or decrease?","answer":"Increase"}
+{"domain":"chemistry","question":"Which is more electronegative, chlorine or bromine?","answer":"Chlorine"}
+{"domain":"chemistry","question":"Which has a larger atomic radius, potassium or lithium?","answer":"Potassium"}
+{"domain":"chemistry","question":"Which has a higher first ionization energy, magnesium or calcium?","answer":"Magnesium"}
+{"domain":"chemistry","question":"How many periods are there in the standard periodic table?","answer":"7"}
+{"domain":"chemistry","question":"How many groups are there in the standard periodic table?","answer":"18"}
+{"domain":"chemistry","question":"What is a horizontal row of the periodic table called?","answer":"Period"}
+{"domain":"chemistry","question":"Which family of elements includes lithium, sodium, and potassium?","answer":"Alkali metals"}
+{"domain":"chemistry","question":"Which family of elements includes fluorine, chlorine, and bromine?","answer":"Halogens"}
+{"domain":"chemistry","question":"What is the number of particles in one mole, written to four significant figures?","answer":"6.022 x 10^23"}
+{"domain":"chemistry","question":"How many grams are in one mole of water, to the nearest gram?","answer":"18"}
+{"domain":"chemistry","question":"How many grams are in one mole of carbon dioxide, to the nearest gram?","answer":"44"}
+{"domain":"chemistry","question":"What is the molar mass of sodium chloride in grams per mole?","answer":"58.44"}
+{"domain":"chemistry","question":"What is the molar mass of oxygen gas, O2, to the nearest gram per mole?","answer":"32"}
+{"domain":"chemistry","question":"How many moles are in 36 grams of water?","answer":"2"}
+{"domain":"chemistry","question":"How many moles are in 44 grams of carbon dioxide?","answer":"1"}
+{"domain":"chemistry","question":"What is the mass in grams of exactly one mole of carbon-12?","answer":"12"}
+{"domain":"chemistry","question":"What is the molar volume of an ideal gas at STP, to one decimal place, in liters per mole?","answer":"22.4"}
+{"domain":"chemistry","question":"How many atoms are in one molecule of water?","answer":"3"}
+{"domain":"chemistry","question":"How many molecules are in 2 moles of water?","answer":"1.2044 x 10^24"}
+{"domain":"chemistry","question":"What is the percent by mass of hydrogen in water, to one decimal place?","answer":"11.2"}
+{"domain":"chemistry","question":"What is the percent by mass of oxygen in water, to one decimal place?","answer":"88.8"}
+{"domain":"chemistry","question":"How many moles of hydrogen atoms are in 1 mole of methane?","answer":"4"}
+{"domain":"chemistry","question":"What is the empirical formula of a compound that is 50 percent sulfur and 50 percent oxygen by mass?","answer":"SO2"}
+{"domain":"chemistry","question":"What is the empirical formula of hydrogen peroxide?","answer":"HO"}
+{"domain":"chemistry","question":"What gives the simplest whole-number ratio of atoms in a compound?","answer":"Empirical formula"}
+{"domain":"chemistry","question":"What is the ideal gas law equation?","answer":"PV = nRT"}
+{"domain":"chemistry","question":"Which gas law states that pressure and volume are inversely proportional at constant temperature?","answer":"Boyle's law"}
+{"domain":"chemistry","question":"Which gas law states that volume and absolute temperature are directly proportional at constant pressure?","answer":"Charles's law"}
+{"domain":"chemistry","question":"Which pressure unit is equal to one newton per square meter?","answer":"Pascal"}
+{"domain":"chemistry","question":"At what temperature does pure water boil at standard atmospheric pressure, in degrees Celsius?","answer":"100"}
+{"domain":"chemistry","question":"What is the process by which a liquid becomes a gas below its boiling point?","answer":"Evaporation"}
+{"domain":"chemistry","question":"What is the process by which a gas becomes a liquid?","answer":"Condensation"}
+{"domain":"chemistry","question":"What is the direct change of a solid into a gas called?","answer":"Sublimation"}
+{"domain":"chemistry","question":"What is a mixture with uniform composition throughout called?","answer":"Homogeneous mixture"}
+{"domain":"chemistry","question":"What is a mixture with nonuniform composition called?","answer":"Heterogeneous mixture"}
+{"domain":"chemistry","question":"What is the scattering of light by particles in a colloid called?","answer":"Tyndall effect"}
+{"domain":"chemistry","question":"What concentration unit equals moles of solute per liter of solution?","answer":"Molarity"}
+{"domain":"chemistry","question":"What is a solution that contains the maximum dissolved solute at a given temperature called?","answer":"Saturated solution"}
+{"domain":"chemistry","question":"Which functional group is an oxygen atom bonded to hydrogen in an alcohol?","answer":"Hydroxyl group"}
+{"domain":"chemistry","question":"Which functional group has the formula COOH?","answer":"Carboxyl group"}
+{"domain":"chemistry","question":"Which functional group has the formula NH2?","answer":"Amino group"}
+{"domain":"chemistry","question":"What is the simplest alkene?","answer":"Ethene"}
+{"domain":"chemistry","question":"What is the simplest alkyne?","answer":"Ethyne"}
+{"domain":"chemistry","question":"What is the general formula for noncyclic alkanes?","answer":"CnH2n+2"}
+{"domain":"chemistry","question":"What is the general formula for noncyclic alkenes with one double bond?","answer":"CnH2n"}
+{"domain":"chemistry","question":"What is the process of joining many small molecules into a large chain called?","answer":"Polymerization"}
+{"domain":"chemistry","question":"What is the polymer made from repeating ethylene units called?","answer":"Polyethylene"}
+{"domain":"chemistry","question":"What is the term for compounds with the same molecular formula but different structures?","answer":"Isomers"}
+{"domain":"chemistry","question":"Which type of isomer consists of a pair of mirror-image molecules?","answer":"Enantiomers"}
+{"domain":"chemistry","question":"What is the heat content of a system at constant pressure called?","answer":"Enthalpy"}
+{"domain":"chemistry","question":"What is the standard enthalpy of formation of an element in its standard state?","answer":"0"}
+{"domain":"chemistry","question":"What is a reaction that proceeds without a continuous input of outside energy called?","answer":"Spontaneous reaction"}
+{"domain":"chemistry","question":"What is the state in which forward and reverse reaction rates are equal?","answer":"Chemical equilibrium"}
+{"domain":"chemistry","question":"According to Le Chatelier's principle, how does a system at equilibrium respond to a stress?","answer":"It shifts to oppose the change"}
+{"domain":"chemistry","question":"What is the pH of a 0.01 molar solution of a strong monoprotic acid?","answer":"2"}
+{"domain":"chemistry","question":"In an electrochemical cell, what is the electrode where oxidation occurs called?","answer":"Anode"}
+{"domain":"chemistry","question":"In an electrochemical cell, what is the electrode where reduction occurs called?","answer":"Cathode"}
+{"domain":"chemistry","question":"What is a cell that uses a spontaneous redox reaction to produce electricity called?","answer":"Voltaic cell"}
+{"domain":"chemistry","question":"What is the use of electricity to drive a nonspontaneous chemical reaction called?","answer":"Electrolysis"}
+{"domain":"biology","question":"What is the basic structural and functional unit of life?","answer":"Cell"}
+{"domain":"biology","question":"Which organelle is known as the powerhouse of the cell?","answer":"Mitochondrion"}
+{"domain":"biology","question":"Which organelle contains the genetic material in a eukaryotic cell?","answer":"Nucleus"}
+{"domain":"biology","question":"Which organelle synthesizes proteins?","answer":"Ribosome"}
+{"domain":"biology","question":"Which organelle modifies, sorts, and packages proteins?","answer":"Golgi apparatus"}
+{"domain":"biology","question":"Which organelle is the main site of lipid synthesis and detoxification?","answer":"Smooth endoplasmic reticulum"}
+{"domain":"biology","question":"Which organelle has ribosomes attached and folds newly made proteins?","answer":"Rough endoplasmic reticulum"}
+{"domain":"biology","question":"Which organelle contains digestive enzymes and breaks down cellular waste?","answer":"Lysosome"}
+{"domain":"biology","question":"Which organelle carries out photosynthesis in plant cells?","answer":"Chloroplast"}
+{"domain":"biology","question":"What large fluid-filled organelle stores water and maintains turgor pressure in plant cells?","answer":"Central vacuole"}
+{"domain":"biology","question":"Which structure controls which substances enter and leave the cell?","answer":"Cell membrane"}
+{"domain":"biology","question":"What rigid layer outside the plasma membrane of a plant cell is made of cellulose?","answer":"Cell wall"}
+{"domain":"biology","question":"What is the jelly-like fluid that fills the cell and suspends organelles?","answer":"Cytoplasm"}
+{"domain":"biology","question":"Which network of protein fibers maintains cell shape and enables internal movement?","answer":"Cytoskeleton"}
+{"domain":"biology","question":"Which paired structures help organize spindle fibers during animal cell division?","answer":"Centrioles"}
+{"domain":"biology","question":"What type of cell division produces two genetically identical diploid cells?","answer":"Mitosis"}
+{"domain":"biology","question":"What type of cell division produces four haploid gametes?","answer":"Meiosis"}
+{"domain":"biology","question":"What is the division of the cytoplasm during cell division called?","answer":"Cytokinesis"}
+{"domain":"biology","question":"During which phase of mitosis do chromosomes align at the cell equator?","answer":"Metaphase"}
+{"domain":"biology","question":"During which phase of mitosis do sister chromatids separate and move to opposite poles?","answer":"Anaphase"}
+{"domain":"biology","question":"During which phase of mitosis does the nuclear envelope re-form around each set of chromosomes?","answer":"Telophase"}
+{"domain":"biology","question":"During which phase of the cell cycle is DNA replicated?","answer":"S phase"}
+{"domain":"biology","question":"What is the phase between mitotic divisions during which a cell grows and copies its DNA?","answer":"Interphase"}
+{"domain":"biology","question":"What is programmed cell death called?","answer":"Apoptosis"}
+{"domain":"biology","question":"What is the movement of water across a semipermeable membrane called?","answer":"Osmosis"}
+{"domain":"biology","question":"What is the net movement of particles from high to low concentration called?","answer":"Diffusion"}
+{"domain":"biology","question":"What is diffusion through a membrane protein down a concentration gradient called?","answer":"Facilitated diffusion"}
+{"domain":"biology","question":"What is the transport of substances against their concentration gradient using energy called?","answer":"Active transport"}
+{"domain":"biology","question":"In which type of solution does an animal cell take in water and swell?","answer":"Hypotonic solution"}
+{"domain":"biology","question":"In which type of solution does an animal cell lose water and shrink?","answer":"Hypertonic solution"}
+{"domain":"biology","question":"What term describes a solution with the same solute concentration as the cell interior?","answer":"Isotonic"}
+{"domain":"biology","question":"What is the process by which a cell engulfs large solid particles called?","answer":"Phagocytosis"}
+{"domain":"biology","question":"What is the process by which a cell releases substances using vesicles called?","answer":"Exocytosis"}
+{"domain":"biology","question":"What is the main lipid that forms the cell membrane bilayer?","answer":"Phospholipid"}
+{"domain":"biology","question":"Which part of a phospholipid is attracted to water?","answer":"Hydrophilic head"}
+{"domain":"biology","question":"Which part of a phospholipid faces the interior of the membrane?","answer":"Hydrophobic tails"}
+{"domain":"biology","question":"What molecule serves as the main energy currency of cells?","answer":"ATP"}
+{"domain":"biology","question":"Which pigment captures light energy during photosynthesis?","answer":"Chlorophyll"}
+{"domain":"biology","question":"Which molecule carries genetic information in most organisms?","answer":"DNA"}
+{"domain":"biology","question":"What are the four bases found in DNA?","answer":"Adenine, thymine, guanine, and cytosine"}
+{"domain":"biology","question":"Which base pairs with adenine in DNA?","answer":"Thymine"}
+{"domain":"biology","question":"Which base pairs with cytosine in DNA?","answer":"Guanine"}
+{"domain":"biology","question":"Which base replaces thymine in RNA?","answer":"Uracil"}
+{"domain":"biology","question":"What is the five-carbon sugar in DNA?","answer":"Deoxyribose"}
+{"domain":"biology","question":"What is the five-carbon sugar in RNA?","answer":"Ribose"}
+{"domain":"biology","question":"What is the process of making mRNA from a DNA template called?","answer":"Transcription"}
+{"domain":"biology","question":"What is the process of building a protein from an mRNA message called?","answer":"Translation"}
+{"domain":"biology","question":"On which organelle does translation occur?","answer":"Ribosomes"}
+{"domain":"biology","question":"What is a three-base sequence of mRNA that specifies an amino acid called?","answer":"Codon"}
+{"domain":"biology","question":"What is the common start codon in mRNA?","answer":"AUG"}
+{"domain":"biology","question":"Which amino acid does the start codon AUG code for?","answer":"Methionine"}
+{"domain":"biology","question":"What is the monomer that makes up proteins?","answer":"Amino acid"}
+{"domain":"biology","question":"What is the bond linking amino acids in a protein called?","answer":"Peptide bond"}
+{"domain":"biology","question":"What is the main storage polysaccharide of glucose in animals?","answer":"Glycogen"}
+{"domain":"biology","question":"What is the main storage polysaccharide of glucose in plants?","answer":"Starch"}
+{"domain":"biology","question":"What structural polysaccharide makes up the exoskeleton of insects and the cell walls of fungi?","answer":"Chitin"}
+{"domain":"biology","question":"What is the process by which plants convert light energy into chemical energy?","answer":"Photosynthesis"}
+{"domain":"biology","question":"What are the two main products of photosynthesis?","answer":"Glucose and oxygen"}
+{"domain":"biology","question":"What is the first stage of cellular respiration, in which glucose is split in the cytoplasm?","answer":"Glycolysis"}
+{"domain":"biology","question":"What is the net ATP gain of glycolysis per glucose molecule?","answer":"2"}
+{"domain":"biology","question":"Which stage of aerobic respiration produces the most ATP?","answer":"Electron transport chain"}
+{"domain":"biology","question":"What is the final electron acceptor in aerobic cellular respiration?","answer":"Oxygen"}
+{"domain":"biology","question":"What is the building block of nucleic acids?","answer":"Nucleotide"}
+{"domain":"biology","question":"What level of protein structure refers to the overall three-dimensional folding of one polypeptide?","answer":"Tertiary structure"}
+{"domain":"biology","question":"What is the scientific study of heredity called?","answer":"Genetics"}
+{"domain":"biology","question":"Who is known as the father of genetics?","answer":"Gregor Mendel"}
+{"domain":"biology","question":"What is a segment of DNA that codes for a trait or a protein called?","answer":"Gene"}
+{"domain":"biology","question":"What is the complete set of genetic material in an organism called?","answer":"Genome"}
+{"domain":"biology","question":"What is an alternative form of a gene called?","answer":"Allele"}
+{"domain":"biology","question":"What is the genetic makeup of an organism called?","answer":"Genotype"}
+{"domain":"biology","question":"What is the set of observable characteristics of an organism called?","answer":"Phenotype"}
+{"domain":"biology","question":"What term describes an organism with two identical alleles for a gene?","answer":"Homozygous"}
+{"domain":"biology","question":"What term describes an organism with two different alleles for a gene?","answer":"Heterozygous"}
+{"domain":"biology","question":"Which allele is expressed even when paired with a recessive allele?","answer":"Dominant allele"}
+{"domain":"biology","question":"What phenotypic ratio is expected from a monohybrid cross of two heterozygous parents?","answer":"3:1"}
+{"domain":"biology","question":"What genotypic ratio is expected from a monohybrid cross of two heterozygous parents?","answer":"1:2:1"}
+{"domain":"biology","question":"What is a cross that follows two different traits at the same time called?","answer":"Dihybrid cross"}
+{"domain":"biology","question":"Which Mendelian law states that the two alleles for a trait separate during gamete formation?","answer":"Law of segregation"}
+{"domain":"biology","question":"Which Mendelian law states that genes for different traits assort independently of one another?","answer":"Law of independent assortment"}
+{"domain":"biology","question":"What diagram is used to predict offspring genotypes from a genetic cross?","answer":"Punnett square"}
+{"domain":"biology","question":"What are the sex chromosomes of a typical human female?","answer":"XX"}
+{"domain":"biology","question":"What are the sex chromosomes of a typical human male?","answer":"XY"}
+{"domain":"biology","question":"How many chromosomes are in a typical human somatic cell?","answer":"46"}
+{"domain":"biology","question":"How many pairs of chromosomes are in a typical human somatic cell?","answer":"23"}
+{"domain":"biology","question":"What chart shows family relationships and the inheritance of a trait across generations?","answer":"Pedigree"}
+{"domain":"biology","question":"Which ABO blood type has both A and B antigens on its red blood cells?","answer":"Type AB"}
+{"domain":"biology","question":"Which ABO blood type has neither A nor B antigens on its red blood cells?","answer":"Type O"}
+{"domain":"biology","question":"What is a change in the nucleotide sequence of DNA called?","answer":"Mutation"}
+{"domain":"biology","question":"What is a mutation that changes a single nucleotide base pair called?","answer":"Point mutation"}
+{"domain":"biology","question":"Which X-linked recessive disorder impairs blood clotting?","answer":"Hemophilia"}
+{"domain":"biology","question":"Which genetic condition is caused by an extra copy of chromosome 21?","answer":"Down syndrome"}
+{"domain":"biology","question":"What is a display of the ordered chromosomes of an individual called?","answer":"Karyotype"}
+{"domain":"biology","question":"What is the exchange of genetic material between homologous chromosomes during meiosis called?","answer":"Crossing over"}
+{"domain":"biology","question":"What term describes an organism with more than two complete sets of chromosomes?","answer":"Polyploid"}
+{"domain":"biology","question":"What inheritance pattern produces an intermediate phenotype in heterozygotes?","answer":"Incomplete dominance"}
+{"domain":"biology","question":"What inheritance pattern expresses both alleles fully in a heterozygote?","answer":"Codominance"}
+{"domain":"biology","question":"Which scientist, along with Francis Crick, proposed the double-helix model of DNA?","answer":"James Watson"}
+{"domain":"biology","question":"What structure did Rosalind Franklin's X-ray diffraction images help reveal for DNA?","answer":"Double helix"}
+{"domain":"biology","question":"What structures carry genes and consist of DNA and protein?","answer":"Chromosomes"}
+{"domain":"biology","question":"What is a small circular DNA molecule found in bacteria called?","answer":"Plasmid"}
+{"domain":"biology","question":"What is an organism called that contains a gene transferred from another species?","answer":"Transgenic organism"}
+{"domain":"biology","question":"What technique separates DNA fragments by size using an electric field?","answer":"Gel electrophoresis"}
+{"domain":"biology","question":"Which enzyme synthesizes a new DNA strand during replication?","answer":"DNA polymerase"}
+{"domain":"biology","question":"What term describes DNA replication because each new molecule keeps one original strand?","answer":"Semiconservative"}
+{"domain":"biology","question":"What is a noncoding sequence within a gene that is removed during RNA processing?","answer":"Intron"}
+{"domain":"biology","question":"What is a coding sequence within a gene that remains in mature mRNA?","answer":"Exon"}
+{"domain":"biology","question":"What is the change in inherited traits of populations over generations called?","answer":"Evolution"}
+{"domain":"biology","question":"Who proposed the theory of evolution by natural selection?","answer":"Charles Darwin"}
+{"domain":"biology","question":"What is the process by which organisms with favorable traits survive and reproduce more successfully?","answer":"Natural selection"}
+{"domain":"biology","question":"What is an organism's ability to survive and reproduce in its environment called?","answer":"Fitness"}
+{"domain":"biology","question":"What is a random change in allele frequencies from one generation to the next called?","answer":"Genetic drift"}
+{"domain":"biology","question":"What is the loss of genetic diversity when a small group starts a new population called?","answer":"Founder effect"}
+{"domain":"biology","question":"What is a sharp reduction in population size that causes loss of genetic diversity called?","answer":"Bottleneck effect"}
+{"domain":"biology","question":"What is the movement of alleles between populations due to migration called?","answer":"Gene flow"}
+{"domain":"biology","question":"What is the formation of new and distinct species called?","answer":"Speciation"}
+{"domain":"biology","question":"What type of speciation occurs when populations are separated by a physical barrier?","answer":"Allopatric speciation"}
+{"domain":"biology","question":"What type of speciation occurs without geographic separation of populations?","answer":"Sympatric speciation"}
+{"domain":"biology","question":"What are body structures in different species that share a common evolutionary origin called?","answer":"Homologous structures"}
+{"domain":"biology","question":"What are structures that have lost most of their original function through evolution called?","answer":"Vestigial structures"}
+{"domain":"biology","question":"What is the total collection of alleles in a population called?","answer":"Gene pool"}
+{"domain":"biology","question":"What type of natural selection favors individuals with intermediate traits?","answer":"Stabilizing selection"}
+{"domain":"biology","question":"What type of natural selection favors individuals at one extreme of a trait distribution?","answer":"Directional selection"}
+{"domain":"biology","question":"What type of natural selection favors both extremes and disfavors intermediate phenotypes?","answer":"Disruptive selection"}
+{"domain":"biology","question":"What is the reciprocal evolutionary change between two interacting species called?","answer":"Coevolution"}
+{"domain":"biology","question":"What is the rapid diversification of one lineage into many species filling different niches called?","answer":"Adaptive radiation"}
+{"domain":"biology","question":"What is Earth's age in billions of years, to two decimal places?","answer":"4.54"}
+{"domain":"biology","question":"What acronym refers to the last universal common ancestor of all living things?","answer":"LUCA"}
+{"domain":"biology","question":"What is the theory that life arose from nonliving matter called?","answer":"Abiogenesis"}
+{"domain":"biology","question":"Which scientist used swan-neck flasks to disprove spontaneous generation?","answer":"Louis Pasteur"}
+{"domain":"biology","question":"What are the three domains of life?","answer":"Bacteria, Archaea, and Eukarya"}
+{"domain":"biology","question":"What branching diagram shows the evolutionary relationships among organisms?","answer":"Phylogenetic tree"}
+{"domain":"biology","question":"What are structures with similar function but different evolutionary origins called?","answer":"Analogous structures"}
+{"domain":"biology","question":"Which organ pumps blood through the human body?","answer":"Heart"}
+{"domain":"biology","question":"Which blood vessels carry blood away from the heart?","answer":"Arteries"}
+{"domain":"biology","question":"Which blood vessels carry blood toward the heart?","answer":"Veins"}
+{"domain":"biology","question":"What are the smallest blood vessels, where exchange with tissues occurs?","answer":"Capillaries"}
+{"domain":"biology","question":"Which blood cells carry oxygen from the lungs to tissues?","answer":"Red blood cells"}
+{"domain":"biology","question":"Which blood cells are mainly responsible for immune defense?","answer":"White blood cells"}
+{"domain":"biology","question":"Which cell fragments help blood to clot?","answer":"Platelets"}
+{"domain":"biology","question":"What is the liquid component of blood called?","answer":"Plasma"}
+{"domain":"biology","question":"Which large artery carries oxygenated blood from the left ventricle to the body?","answer":"Aorta"}
+{"domain":"biology","question":"Which heart chamber pumps oxygenated blood to the rest of the body?","answer":"Left ventricle"}
+{"domain":"biology","question":"How many chambers does the human heart have?","answer":"4"}
+{"domain":"biology","question":"Which organ is the main site of gas exchange in the human body?","answer":"Lungs"}
+{"domain":"biology","question":"What dome-shaped muscle below the lungs drives breathing?","answer":"Diaphragm"}
+{"domain":"biology","question":"What are the tiny air sacs in the lungs where gas exchange takes place?","answer":"Alveoli"}
+{"domain":"biology","question":"Which gas do humans take in from air for cellular respiration?","answer":"Oxygen"}
+{"domain":"biology","question":"Which waste gas do humans breathe out?","answer":"Carbon dioxide"}
+{"domain":"biology","question":"What is the windpipe that connects the throat to the bronchi called?","answer":"Trachea"}
+{"domain":"biology","question":"Which flap prevents food from entering the trachea during swallowing?","answer":"Epiglottis"}
+{"domain":"biology","question":"Where does most chemical digestion and nutrient absorption occur in the human body?","answer":"Small intestine"}
+{"domain":"biology","question":"Which organ produces bile?","answer":"Liver"}
+{"domain":"biology","question":"Which organ stores and concentrates bile?","answer":"Gallbladder"}
+{"domain":"biology","question":"Which organ produces both insulin and digestive enzymes?","answer":"Pancreas"}
+{"domain":"biology","question":"Which organ absorbs most of the water from undigested material?","answer":"Large intestine"}
+{"domain":"biology","question":"What is the muscular tube that carries food from the throat to the stomach?","answer":"Esophagus"}
+{"domain":"biology","question":"Which acid in gastric juice helps digest food and kill pathogens?","answer":"Hydrochloric acid"}
+{"domain":"biology","question":"What are the finger-like projections of the small intestine that increase surface area for absorption?","answer":"Villi"}
+{"domain":"biology","question":"Which muscular organ churns food with gastric juices?","answer":"Stomach"}
+{"domain":"biology","question":"What is the basic functional unit of the nervous system?","answer":"Neuron"}
+{"domain":"biology","question":"Which organ is the control center of the nervous system?","answer":"Brain"}
+{"domain":"biology","question":"Which largest part of the brain is involved in thought and voluntary movement?","answer":"Cerebrum"}
+{"domain":"biology","question":"Which part of the brain controls balance and coordination?","answer":"Cerebellum"}
+{"domain":"biology","question":"Which part of the brain regulates vital functions such as breathing and heart rate?","answer":"Brainstem"}
+{"domain":"biology","question":"What is the long extension of a neuron that carries impulses away from the cell body?","answer":"Axon"}
+{"domain":"biology","question":"What are the branching extensions of a neuron that receive incoming signals?","answer":"Dendrites"}
+{"domain":"biology","question":"What is the junction between two neurons called?","answer":"Synapse"}
+{"domain":"biology","question":"What is the fatty insulating covering around some axons called?","answer":"Myelin sheath"}
+{"domain":"biology","question":"Which neurotransmitter is linked to reward and movement, and is lost in Parkinson's disease?","answer":"Dopamine"}
+{"domain":"biology","question":"Which gland is often called the master endocrine gland?","answer":"Pituitary gland"}
+{"domain":"biology","question":"Which hormone lowers blood glucose by promoting its uptake into cells?","answer":"Insulin"}
+{"domain":"biology","question":"Which hormone raises blood glucose by promoting glycogen breakdown in the liver?","answer":"Glucagon"}
+{"domain":"biology","question":"Which gland produces the hormone thyroxine?","answer":"Thyroid gland"}
+{"domain":"biology","question":"Which hormone is the primary male sex hormone?","answer":"Testosterone"}
+{"domain":"biology","question":"Which hormone is the primary female sex hormone?","answer":"Estrogen"}
+{"domain":"biology","question":"Which hormone helps regulate the sleep-wake cycle?","answer":"Melatonin"}
+{"domain":"biology","question":"Which gland sits on top of each kidney and produces cortisol and adrenaline?","answer":"Adrenal gland"}
+{"domain":"biology","question":"Which hormone mediates the fight-or-flight response?","answer":"Epinephrine"}
+{"domain":"biology","question":"What tough connective tissue connects bone to bone at a joint?","answer":"Ligament"}
+{"domain":"biology","question":"What connective tissue connects muscle to bone?","answer":"Tendon"}
+{"domain":"biology","question":"What flexible connective tissue is found at the ends of bones and in the nose and ears?","answer":"Cartilage"}
+{"domain":"biology","question":"Which organ filters blood to produce urine?","answer":"Kidney"}
+{"domain":"biology","question":"Which tube carries urine from a kidney to the urinary bladder?","answer":"Ureter"}
+{"domain":"biology","question":"Which organ stores urine before it is released?","answer":"Urinary bladder"}
+{"domain":"biology","question":"Which tube carries urine out of the body?","answer":"Urethra"}
+{"domain":"biology","question":"What is the largest organ of the human body?","answer":"Skin"}
+{"domain":"biology","question":"Which organs produce sperm and testosterone?","answer":"Testes"}
+{"domain":"biology","question":"Which organs produce eggs and female sex hormones?","answer":"Ovaries"}
+{"domain":"biology","question":"In which structure does fertilization of the egg normally occur in humans?","answer":"Fallopian tube"}
+{"domain":"biology","question":"Which organ is the site of fetal development during pregnancy?","answer":"Uterus"}
+{"domain":"biology","question":"In which organ do T lymphocytes mature?","answer":"Thymus"}
+{"domain":"biology","question":"Which small organs filter lymph and help fight infection?","answer":"Lymph nodes"}
+{"domain":"biology","question":"Which lymphocytes produce antibodies?","answer":"B cells"}
+{"domain":"biology","question":"What is the maintenance of a stable internal environment in the body called?","answer":"Homeostasis"}
+{"domain":"biology","question":"Which protein in red blood cells binds oxygen?","answer":"Hemoglobin"}
+{"domain":"biology","question":"What is an automatic, involuntary response to a stimulus called?","answer":"Reflex"}
+{"domain":"biology","question":"What is the study of interactions between organisms and their environment called?","answer":"Ecology"}
+{"domain":"biology","question":"What is the role and position of a species in its ecosystem called?","answer":"Ecological niche"}
+{"domain":"biology","question":"What is the natural environment in which an organism lives called?","answer":"Habitat"}
+{"domain":"biology","question":"What is a group of individuals of the same species living in one area called?","answer":"Population"}
+{"domain":"biology","question":"What is the assemblage of different populations living together in an area called?","answer":"Community"}
+{"domain":"biology","question":"What is a community of organisms together with its nonliving environment called?","answer":"Ecosystem"}
+{"domain":"biology","question":"What is the global sum of all ecosystems called?","answer":"Biosphere"}
+{"domain":"biology","question":"What is an organism that makes its own food from inorganic substances called?","answer":"Producer"}
+{"domain":"biology","question":"What is an organism that gets energy by eating other organisms called?","answer":"Consumer"}
+{"domain":"biology","question":"What is an organism that breaks down dead organic matter and recycles nutrients called?","answer":"Decomposer"}
+{"domain":"biology","question":"What is the main energy source for most ecosystems on Earth?","answer":"Sunlight"}
+{"domain":"biology","question":"What is each feeding position in a food chain called?","answer":"Trophic level"}
+{"domain":"biology","question":"What is a network of interconnected food chains called?","answer":"Food web"}
+{"domain":"biology","question":"Under the ten percent rule, what percentage of energy passes from one trophic level to the next?","answer":"10"}
+{"domain":"biology","question":"What is the process by which bacteria convert atmospheric nitrogen into ammonia called?","answer":"Nitrogen fixation"}
+{"domain":"biology","question":"What is the falling of rain, snow, or hail to Earth's surface called?","answer":"Precipitation"}
+{"domain":"biology","question":"Which greenhouse gas is most responsible for human-driven climate warming?","answer":"Carbon dioxide"}
+{"domain":"biology","question":"What is the variety of life in a given area called?","answer":"Biodiversity"}
+{"domain":"biology","question":"What is a species with a disproportionately large effect on its ecosystem called?","answer":"Keystone species"}
+{"domain":"biology","question":"What term describes a species at serious risk of extinction in the wild?","answer":"Endangered species"}
+{"domain":"biology","question":"What type of interaction benefits both species involved?","answer":"Mutualism"}
+{"domain":"biology","question":"What type of interaction benefits one species and harms the other?","answer":"Parasitism"}
+{"domain":"biology","question":"What type of interaction benefits one species while the other is neither helped nor harmed?","answer":"Commensalism"}
+{"domain":"biology","question":"What is an animal that eats only plants called?","answer":"Herbivore"}
+{"domain":"biology","question":"What is an animal that eats only other animals called?","answer":"Carnivore"}
+{"domain":"biology","question":"What is an animal that eats both plants and animals called?","answer":"Omnivore"}
+{"domain":"biology","question":"What is the increasing concentration of toxins at higher trophic levels called?","answer":"Biomagnification"}
+{"domain":"biology","question":"What type of ecological succession begins on bare rock with no soil present?","answer":"Primary succession"}
+{"domain":"biology","question":"What type of ecological succession begins after a disturbance that leaves soil intact?","answer":"Secondary succession"}
+{"domain":"biology","question":"What term describes a nonnative species that spreads and causes ecological harm?","answer":"Invasive species"}
+{"domain":"biology","question":"What is the cold northern forest biome dominated by coniferous trees called?","answer":"Taiga"}
+{"domain":"biology","question":"What is the permanently frozen layer of soil in Arctic regions called?","answer":"Permafrost"}
+{"domain":"biology","question":"What is the total dry mass of living organisms in an area called?","answer":"Biomass"}
+{"domain":"biology","question":"What is the nutrient enrichment of water that causes algal blooms called?","answer":"Eutrophication"}
+{"domain":"biology","question":"What is the study of microscopic organisms called?","answer":"Microbiology"}
+{"domain":"biology","question":"Which single-celled organisms lack a membrane-bound nucleus and are prokaryotes?","answer":"Bacteria"}
+{"domain":"biology","question":"What is the polymer that makes up bacterial cell walls called?","answer":"Peptidoglycan"}
+{"domain":"biology","question":"What is a rod-shaped bacterium called?","answer":"Bacillus"}
+{"domain":"biology","question":"What is a spherical bacterium called?","answer":"Coccus"}
+{"domain":"biology","question":"What is a spiral-shaped bacterium called?","answer":"Spirillum"}
+{"domain":"biology","question":"What is the dormant, highly resistant structure formed by some bacteria called?","answer":"Endospore"}
+{"domain":"biology","question":"Which staining procedure divides bacteria into positive and negative groups based on cell wall structure?","answer":"Gram stain"}
+{"domain":"biology","question":"What is a virus that infects bacteria called?","answer":"Bacteriophage"}
+{"domain":"biology","question":"What is the protein coat surrounding a virus's genetic material called?","answer":"Capsid"}
+{"domain":"biology","question":"Which nucleic acid is the genetic material of HIV?","answer":"RNA"}
+{"domain":"biology","question":"Which enzyme do retroviruses use to make DNA from RNA?","answer":"Reverse transcriptase"}
+{"domain":"biology","question":"What is a nonliving particle that reproduces only inside host cells called?","answer":"Virus"}
+{"domain":"biology","question":"What is a single-celled fungus that reproduces by budding called?","answer":"Yeast"}
+{"domain":"biology","question":"Which antibiotic is produced by the mold Penicillium?","answer":"Penicillin"}
+{"domain":"biology","question":"Which scientist discovered penicillin?","answer":"Alexander Fleming"}
+{"domain":"biology","question":"What is any microorganism that causes disease called?","answer":"Pathogen"}
+{"domain":"biology","question":"What are medicines that kill or inhibit the growth of bacteria called?","answer":"Antibiotics"}
+{"domain":"biology","question":"What is a community of microbes embedded in a self-produced matrix on a surface called?","answer":"Biofilm"}
+{"domain":"biology","question":"Which genus of mosquito transmits malaria to humans?","answer":"Anopheles"}
+{"domain":"biology","question":"What is the loss of water vapor from plant leaves called?","answer":"Transpiration"}
+{"domain":"biology","question":"What are the tiny pores on leaf surfaces that allow gas exchange?","answer":"Stomata"}
+{"domain":"biology","question":"Which plant tissue transports water and minerals from roots to leaves?","answer":"Xylem"}
+{"domain":"biology","question":"Which plant tissue transports sugars from leaves to the rest of the plant?","answer":"Phloem"}
+{"domain":"biology","question":"What is the waxy protective coating on leaves that reduces water loss?","answer":"Cuticle"}
+{"domain":"biology","question":"Which plant organs absorb water and minerals from the soil?","answer":"Roots"}
+{"domain":"biology","question":"What is the reproductive structure of angiosperms called?","answer":"Flower"}
+{"domain":"biology","question":"What is the transfer of pollen from anther to stigma called?","answer":"Pollination"}
+{"domain":"biology","question":"Which male part of a flower produces pollen?","answer":"Stamen"}
+{"domain":"biology","question":"Which female part of a flower contains the ovule?","answer":"Pistil"}
+{"domain":"biology","question":"What is the process by which a seed begins to grow into a new plant?","answer":"Germination"}
+{"domain":"biology","question":"Which plant group produces seeds enclosed within fruits?","answer":"Angiosperms"}
+{"domain":"biology","question":"Which plant group produces seeds on cones?","answer":"Gymnosperms"}
+{"domain":"biology","question":"What are underground stems that allow plants such as grasses to spread vegetatively?","answer":"Rhizomes"}
+{"domain":"biology","question":"What is the growth of a plant shoot toward light called?","answer":"Phototropism"}
+{"domain":"biology","question":"What is the growth of roots downward in response to gravity called?","answer":"Gravitropism"}
+{"domain":"biology","question":"Which gaseous plant hormone promotes fruit ripening?","answer":"Ethylene"}
+{"domain":"biology","question":"Which plant hormone promotes cell elongation and apical dominance?","answer":"Auxin"}
+{"domain":"astronomy","question":"Which star lies at the center of our Solar System?","answer":"Sun"}
+{"domain":"astronomy","question":"What is the smallest planet in the Solar System?","answer":"Mercury"}
+{"domain":"astronomy","question":"Which planet has the hottest surface temperature in the Solar System?","answer":"Venus"}
+{"domain":"astronomy","question":"Which planet is known as the Red Planet?","answer":"Mars"}
+{"domain":"astronomy","question":"What is the largest planet in the Solar System?","answer":"Jupiter"}
+{"domain":"astronomy","question":"Which planet is famous for its bright and extensive ring system?","answer":"Saturn"}
+{"domain":"astronomy","question":"Which planet rotates on its side with an axial tilt of about 98 degrees?","answer":"Uranus"}
+{"domain":"astronomy","question":"Which planet is farthest from the Sun?","answer":"Neptune"}
+{"domain":"astronomy","question":"What is the order of the eight planets from the Sun outward?","answer":"Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune"}
+{"domain":"astronomy","question":"Which planet is third from the Sun?","answer":"Earth"}
+{"domain":"astronomy","question":"How many planets are in our Solar System?","answer":"8"}
+{"domain":"astronomy","question":"What is Earth's only natural satellite called?","answer":"Moon"}
+{"domain":"astronomy","question":"What is the largest moon of Saturn?","answer":"Titan"}
+{"domain":"astronomy","question":"What is the largest moon of Jupiter?","answer":"Ganymede"}
+{"domain":"astronomy","question":"Which moon of Jupiter is the most volcanically active body in the Solar System?","answer":"Io"}
+{"domain":"astronomy","question":"Which icy moon of Jupiter is thought to harbor a subsurface ocean?","answer":"Europa"}
+{"domain":"astronomy","question":"What is the largest moon of Neptune?","answer":"Triton"}
+{"domain":"astronomy","question":"What is the largest object in the main asteroid belt?","answer":"Ceres"}
+{"domain":"astronomy","question":"Between which two planets does the main asteroid belt lie?","answer":"Mars and Jupiter"}
+{"domain":"astronomy","question":"What is the region of icy bodies just beyond Neptune's orbit called?","answer":"Kuiper Belt"}
+{"domain":"astronomy","question":"What is the distant spherical shell of icy bodies at the outer edge of the Solar System called?","answer":"Oort Cloud"}
+{"domain":"astronomy","question":"What is a streak of light produced when a space rock burns up in Earth's atmosphere called?","answer":"Meteor"}
+{"domain":"astronomy","question":"What is a space rock that survives its fall and lands on Earth called?","answer":"Meteorite"}
+{"domain":"astronomy","question":"What is a small rocky or metallic body orbiting the Sun called?","answer":"Asteroid"}
+{"domain":"astronomy","question":"What is an icy body that develops a coma and tail near the Sun called?","answer":"Comet"}
+{"domain":"astronomy","question":"What is the age of the Solar System in billions of years, to one decimal place?","answer":"4.6"}
+{"domain":"astronomy","question":"What force keeps the planets in orbit around the Sun?","answer":"Gravity"}
+{"domain":"astronomy","question":"What is the shape of a planet's orbit around the Sun?","answer":"Ellipse"}
+{"domain":"astronomy","question":"Who formulated the three laws of planetary motion?","answer":"Johannes Kepler"}
+{"domain":"astronomy","question":"Who proposed the heliocentric model with Earth orbiting the Sun in 1543?","answer":"Nicolaus Copernicus"}
+{"domain":"astronomy","question":"Which scientist discovered the four largest moons of Jupiter in 1610?","answer":"Galileo Galilei"}
+{"domain":"astronomy","question":"What is the average distance from Earth to the Sun, in millions of kilometers, to one decimal place?","answer":"149.6"}
+{"domain":"astronomy","question":"What is the point in an orbit where a body is closest to the Sun called?","answer":"Perihelion"}
+{"domain":"astronomy","question":"What is the point in an orbit where a body is farthest from the Sun called?","answer":"Aphelion"}
+{"domain":"astronomy","question":"On which planet is the Great Red Spot located?","answer":"Jupiter"}
+{"domain":"astronomy","question":"On which planet is the volcano Olympus Mons located?","answer":"Mars"}
+{"domain":"astronomy","question":"What is the most abundant element in the Sun?","answer":"Hydrogen"}
+{"domain":"astronomy","question":"What process powers the Sun by combining light nuclei into heavier ones?","answer":"Nuclear fusion"}
+{"domain":"astronomy","question":"What is the visible surface layer of the Sun called?","answer":"Photosphere"}
+{"domain":"astronomy","question":"What is the outermost layer of the Sun's atmosphere called?","answer":"Corona"}
+{"domain":"astronomy","question":"What is a dark, cooler region on the Sun's photosphere called?","answer":"Sunspot"}
+{"domain":"astronomy","question":"What is the continuous stream of charged particles flowing outward from the Sun called?","answer":"Solar wind"}
+{"domain":"astronomy","question":"Which planet is the densest in the Solar System?","answer":"Earth"}
+{"domain":"astronomy","question":"Which planet has the fastest measured winds in the Solar System?","answer":"Neptune"}
+{"domain":"astronomy","question":"Which four planets are known as the gas giants?","answer":"Jupiter, Saturn, Uranus, and Neptune"}
+{"domain":"astronomy","question":"What is the name of the hypothesized Mars-sized body that struck early Earth and led to the Moon's formation?","answer":"Theia"}
+{"domain":"astronomy","question":"Which dwarf planet was reclassified from planet status in 2006?","answer":"Pluto"}
+{"domain":"astronomy","question":"What is a massive, luminous ball of plasma held together by gravity called?","answer":"Star"}
+{"domain":"astronomy","question":"What is the nearest star to Earth other than the Sun?","answer":"Proxima Centauri"}
+{"domain":"astronomy","question":"What is the closest star system to the Sun?","answer":"Alpha Centauri"}
+{"domain":"astronomy","question":"How many minutes does sunlight take to reach Earth, to one decimal place?","answer":"8.3"}
+{"domain":"astronomy","question":"What does apparent magnitude measure about a celestial object?","answer":"Brightness of stars"}
+{"domain":"astronomy","question":"What is the total energy output of a star per unit time called?","answer":"Luminosity"}
+{"domain":"astronomy","question":"What is the most numerous type of star in the Milky Way?","answer":"Red dwarf"}
+{"domain":"astronomy","question":"What process supplies the energy of a main-sequence star like the Sun?","answer":"Hydrogen fusion"}
+{"domain":"astronomy","question":"What diagram plots stars according to luminosity and surface temperature?","answer":"Hertzsprung-Russell diagram"}
+{"domain":"astronomy","question":"What is the explosive death of a massive star called?","answer":"Supernova"}
+{"domain":"astronomy","question":"What is the extremely dense remnant core left after a massive star's supernova?","answer":"Neutron star"}
+{"domain":"astronomy","question":"What is a rapidly spinning neutron star that emits regular beams of radiation called?","answer":"Pulsar"}
+{"domain":"astronomy","question":"What is a region of space with gravity so strong that not even light can escape?","answer":"Black hole"}
+{"domain":"astronomy","question":"What is the boundary around a black hole beyond which nothing can escape called?","answer":"Event horizon"}
+{"domain":"astronomy","question":"What is the hot, dense, Earth-sized core left behind by a Sun-like star called?","answer":"White dwarf"}
+{"domain":"astronomy","question":"What is the glowing shell of gas shed by a dying low-mass star called?","answer":"Planetary nebula"}
+{"domain":"astronomy","question":"What is a cloud of gas and dust in space, often a site of star formation, called?","answer":"Nebula"}
+{"domain":"astronomy","question":"What is the early stage of star formation before nuclear fusion begins called?","answer":"Protostar"}
+{"domain":"astronomy","question":"What is a substellar object too low in mass for sustained hydrogen fusion called?","answer":"Brown dwarf"}
+{"domain":"astronomy","question":"What is the second most abundant element in stars?","answer":"Helium"}
+{"domain":"astronomy","question":"What is a star that has exhausted its core hydrogen and expanded greatly called?","answer":"Red giant"}
+{"domain":"astronomy","question":"What is a pair of stars gravitationally bound and orbiting each other called?","answer":"Binary star"}
+{"domain":"astronomy","question":"What is the apparent shift in a nearby star's position caused by Earth's orbit called?","answer":"Stellar parallax"}
+{"domain":"astronomy","question":"What is the distance that light travels in one year called?","answer":"Light-year"}
+{"domain":"astronomy","question":"How many trillions of kilometers are in one light-year, to two decimal places?","answer":"9.46"}
+{"domain":"astronomy","question":"How many light-years are in one parsec, to two decimal places?","answer":"3.26"}
+{"domain":"astronomy","question":"Which bright star currently lies very close to the north celestial pole?","answer":"Polaris"}
+{"domain":"astronomy","question":"What is the brightest star in Earth's night sky?","answer":"Sirius"}
+{"domain":"astronomy","question":"In which constellation is the star Betelgeuse located?","answer":"Orion"}
+{"domain":"astronomy","question":"Which red supergiant marks the shoulder of Orion and may one day explode as a supernova?","answer":"Betelgeuse"}
+{"domain":"astronomy","question":"What is the supermassive black hole at the center of the Milky Way called?","answer":"Sagittarius A*"}
+{"domain":"astronomy","question":"What is the bending of light by the gravity of a massive object called?","answer":"Gravitational lensing"}
+{"domain":"astronomy","question":"What is the expanding remnant of the supernova observed in 1054, located in Taurus?","answer":"Crab Nebula"}
+{"domain":"astronomy","question":"What is a brief, extremely energetic flash of high-energy radiation from a distant galaxy called?","answer":"Gamma-ray burst"}
+{"domain":"astronomy","question":"Which spectral class contains the hottest stars?","answer":"O class"}
+{"domain":"astronomy","question":"What is the stellar spectral sequence from hottest to coolest?","answer":"O, B, A, F, G, K, M"}
+{"domain":"astronomy","question":"What is the spectral classification of the Sun?","answer":"G2V"}
+{"domain":"astronomy","question":"What is a gravitationally bound system of stars, gas, dust, and dark matter called?","answer":"Galaxy"}
+{"domain":"astronomy","question":"What is the name of the galaxy that contains the Sun?","answer":"Milky Way"}
+{"domain":"astronomy","question":"What type of galaxy is the Milky Way?","answer":"Barred spiral galaxy"}
+{"domain":"astronomy","question":"What is the nearest large spiral galaxy to the Milky Way?","answer":"Andromeda Galaxy"}
+{"domain":"astronomy","question":"What are the two irregular dwarf galaxies orbiting the Milky Way called?","answer":"Magellanic Clouds"}
+{"domain":"astronomy","question":"What is an extremely luminous active galactic nucleus powered by a supermassive black hole called?","answer":"Quasar"}
+{"domain":"astronomy","question":"What is the approximate diameter of the Milky Way in thousands of light-years, to the nearest ten?","answer":"100"}
+{"domain":"astronomy","question":"What is a gravitationally bound group of galaxies called?","answer":"Galaxy cluster"}
+{"domain":"astronomy","question":"What is the name of the supercluster that contains the Milky Way?","answer":"Laniakea Supercluster"}
+{"domain":"astronomy","question":"What type of galaxy has no distinct spiral or elliptical shape?","answer":"Irregular galaxy"}
+{"domain":"astronomy","question":"What type of galaxy is a flattened ball of old stars with little gas or dust?","answer":"Elliptical galaxy"}
+{"domain":"astronomy","question":"What invisible form of matter provides most of the mass in galaxies?","answer":"Dark matter"}
+{"domain":"astronomy","question":"Which astronomer proved that Andromeda lies outside the Milky Way by studying Cepheid variables?","answer":"Edwin Hubble"}
+{"domain":"astronomy","question":"What is the study of the origin, structure, and evolution of the universe called?","answer":"Cosmology"}
+{"domain":"astronomy","question":"What is the widely accepted theory that the universe began from an extremely hot, dense state?","answer":"Big Bang theory"}
+{"domain":"astronomy","question":"What is the age of the universe in billions of years, to one decimal place?","answer":"13.8"}
+{"domain":"astronomy","question":"What is the relic radiation left over from the early universe called?","answer":"Cosmic microwave background"}
+{"domain":"astronomy","question":"Which two physicists discovered the cosmic microwave background in 1965?","answer":"Penzias and Wilson"}
+{"domain":"astronomy","question":"What does the redshift of distant galaxies provide evidence for?","answer":"Expanding universe"}
+{"domain":"astronomy","question":"What law states that a galaxy's recession speed is proportional to its distance?","answer":"Hubble's law"}
+{"domain":"astronomy","question":"What is the unknown energy that drives the accelerating expansion of the universe called?","answer":"Dark energy"}
+{"domain":"astronomy","question":"About what percent of the universe's total energy content is dark energy?","answer":"68"}
+{"domain":"astronomy","question":"About what percent of the universe's total energy content is ordinary matter?","answer":"5"}
+{"domain":"astronomy","question":"About what percent of the universe's total energy content is dark matter?","answer":"27"}
+{"domain":"astronomy","question":"What is the present temperature of the cosmic microwave background, in kelvins, to one decimal place?","answer":"2.7"}
+{"domain":"astronomy","question":"What is the epoch when neutral atoms first formed and the universe became transparent called?","answer":"Recombination"}
+{"domain":"astronomy","question":"What is the proposed period of extremely rapid expansion just after the Big Bang called?","answer":"Cosmic inflation"}
+{"domain":"astronomy","question":"What is the Hubble constant in kilometers per second per megaparsec, to the nearest ten?","answer":"70"}
+{"domain":"astronomy","question":"What is the scenario in which the universe expands forever and becomes cold and dilute called?","answer":"Heat death"}
+{"domain":"astronomy","question":"What is the shift of light from receding galaxies toward longer wavelengths called?","answer":"Redshift"}
+{"domain":"astronomy","question":"What is the large-scale structure of filaments and voids formed by galaxies called?","answer":"Cosmic web"}
+{"domain":"astronomy","question":"What process formed most of the universe's hydrogen and helium in the first few minutes after the Big Bang?","answer":"Big Bang nucleosynthesis"}
+{"domain":"astronomy","question":"What was the first artificial satellite placed into orbit around Earth?","answer":"Sputnik 1"}
+{"domain":"astronomy","question":"In which year was Sputnik 1 launched?","answer":"1957"}
+{"domain":"astronomy","question":"Who was the first human to travel into space?","answer":"Yuri Gagarin"}
+{"domain":"astronomy","question":"In which year did Yuri Gagarin become the first human in space?","answer":"1961"}
+{"domain":"astronomy","question":"Who was the first American to orbit Earth?","answer":"John Glenn"}
+{"domain":"astronomy","question":"Which Apollo mission first landed humans on the Moon?","answer":"Apollo 11"}
+{"domain":"astronomy","question":"Who was the first person to walk on the Moon?","answer":"Neil Armstrong"}
+{"domain":"astronomy","question":"In which year did Apollo 11 land on the Moon?","answer":"1969"}
+{"domain":"astronomy","question":"Which Apollo mission survived an oxygen tank explosion and returned its crew safely to Earth?","answer":"Apollo 13"}
+{"domain":"astronomy","question":"Which space telescope launched in 1990 and observes mainly in visible and ultraviolet light?","answer":"Hubble Space Telescope"}
+{"domain":"astronomy","question":"Which large infrared space telescope was launched in December 2021?","answer":"James Webb Space Telescope"}
+{"domain":"astronomy","question":"At which Lagrange point does the James Webb Space Telescope orbit the Sun?","answer":"L2"}
+{"domain":"astronomy","question":"Which Mars rover landed in Gale Crater in 2012?","answer":"Curiosity"}
+{"domain":"astronomy","question":"Which Mars rover landed in Jezero Crater in 2021?","answer":"Perseverance"}
+{"domain":"astronomy","question":"Which small helicopter made the first powered flight on another planet?","answer":"Ingenuity"}
+{"domain":"astronomy","question":"Which spacecraft made the first flyby of Pluto in 2015?","answer":"New Horizons"}
+{"domain":"astronomy","question":"Which spacecraft orbited Saturn from 2004 to 2017?","answer":"Cassini"}
+{"domain":"astronomy","question":"What is the most distant human-made object from Earth?","answer":"Voyager 1"}
+{"domain":"astronomy","question":"In which year did Voyager 1 enter interstellar space?","answer":"2012"}
+{"domain":"astronomy","question":"Which company developed the Falcon 9 rocket and the Crew Dragon spacecraft?","answer":"SpaceX"}
+{"domain":"astronomy","question":"What is the name of the crew capsule built for NASA's Artemis Moon missions?","answer":"Orion"}
+{"domain":"astronomy","question":"What is the name of NASA's heavy-lift rocket for the Artemis Moon missions?","answer":"Space Launch System"}
+{"domain":"astronomy","question":"Which space station has hosted continuous human occupation since November 2000?","answer":"International Space Station"}
+{"domain":"astronomy","question":"Which Soviet space station operated in orbit from 1986 to 2001?","answer":"Mir"}
+{"domain":"astronomy","question":"Which Soviet spacecraft made the first soft landing on the Moon in 1966?","answer":"Luna 9"}
+{"domain":"astronomy","question":"Which Apollo mission was the first crewed spacecraft to orbit the Moon?","answer":"Apollo 8"}
+{"domain":"astronomy","question":"Which space shuttle broke apart shortly after launch in January 1986?","answer":"Challenger"}
+{"domain":"astronomy","question":"Which space shuttle broke apart during reentry in February 2003?","answer":"Columbia"}
+{"domain":"astronomy","question":"What is the boundary where the solar wind slows and meets the interstellar medium called?","answer":"Heliopause"}
+{"domain":"astronomy","question":"What is the apparent yearly path of the Sun among the stars called?","answer":"Ecliptic"}
+{"domain":"astronomy","question":"What is a recognized pattern of stars in the sky called?","answer":"Constellation"}
+{"domain":"astronomy","question":"What occurs when the Moon passes directly between the Sun and Earth?","answer":"Solar eclipse"}
+{"domain":"astronomy","question":"What occurs when Earth passes directly between the Sun and the Moon?","answer":"Lunar eclipse"}
+{"domain":"earth_science","question":"What theory states that Earth's lithosphere is divided into large plates that move over time?","answer":"Plate tectonics"}
+{"domain":"earth_science","question":"What is the rigid outer layer of Earth, including the crust and uppermost mantle, called?","answer":"Lithosphere"}
+{"domain":"earth_science","question":"What is the soft, slowly flowing layer of the upper mantle beneath the lithosphere called?","answer":"Asthenosphere"}
+{"domain":"earth_science","question":"What is a plate boundary where two plates move apart called?","answer":"Divergent boundary"}
+{"domain":"earth_science","question":"What is a plate boundary where two plates move toward each other called?","answer":"Convergent boundary"}
+{"domain":"earth_science","question":"What is a plate boundary where two plates slide horizontally past each other called?","answer":"Transform boundary"}
+{"domain":"earth_science","question":"What is the process by which dense oceanic lithosphere sinks into the mantle called?","answer":"Subduction"}
+{"domain":"earth_science","question":"What is the deep, narrow depression on the ocean floor formed by subduction called?","answer":"Ocean trench"}
+{"domain":"earth_science","question":"What supercontinent began to break apart about 200 million years ago?","answer":"Pangaea"}
+{"domain":"earth_science","question":"Who proposed the theory of continental drift in 1912?","answer":"Alfred Wegener"}
+{"domain":"earth_science","question":"What is the process by which new oceanic crust forms at mid-ocean ridges called?","answer":"Seafloor spreading"}
+{"domain":"earth_science","question":"What is the longest mountain system on Earth, located on the ocean floor?","answer":"Mid-ocean ridge"}
+{"domain":"earth_science","question":"What is the thick layer of Earth between the crust and the outer core called?","answer":"Mantle"}
+{"domain":"earth_science","question":"What is Earth's liquid layer composed mainly of iron and nickel called?","answer":"Outer core"}
+{"domain":"earth_science","question":"What is Earth's solid, dense innermost layer called?","answer":"Inner core"}
+{"domain":"earth_science","question":"What is hot, molten rock beneath Earth's surface called?","answer":"Magma"}
+{"domain":"earth_science","question":"What is molten rock that reaches Earth's surface called?","answer":"Lava"}
+{"domain":"earth_science","question":"What is the opening in Earth's crust through which lava, ash, and gases escape called?","answer":"Volcano"}
+{"domain":"earth_science","question":"What is the sudden shaking of the ground caused by movement along faults called?","answer":"Earthquake"}
+{"domain":"earth_science","question":"What is the point on Earth's surface directly above an earthquake's focus called?","answer":"Epicenter"}
+{"domain":"earth_science","question":"What instrument records earthquake waves?","answer":"Seismograph"}
+{"domain":"earth_science","question":"What giant ocean wave is triggered by an undersea earthquake or landslide?","answer":"Tsunami"}
+{"domain":"earth_science","question":"What is the well-known strike-slip fault in California called?","answer":"San Andreas Fault"}
+{"domain":"earth_science","question":"What is the process by which mountains are built by plate collision called?","answer":"Orogeny"}
+{"domain":"earth_science","question":"What is the highest mountain range on Earth, formed by the collision of India with Asia?","answer":"Himalayas"}
+{"domain":"earth_science","question":"What is the belt of frequent earthquakes and volcanoes around the Pacific Ocean called?","answer":"Ring of Fire"}
+{"domain":"earth_science","question":"What is a volcanic region fed by magma rising from deep within a plate called?","answer":"Hot spot"}
+{"domain":"earth_science","question":"What is a naturally occurring, inorganic solid with a definite chemical composition and ordered internal structure called?","answer":"Mineral"}
+{"domain":"earth_science","question":"What is the hardest natural mineral on the Mohs scale?","answer":"Diamond"}
+{"domain":"earth_science","question":"What is the softest mineral on the Mohs scale?","answer":"Talc"}
+{"domain":"earth_science","question":"What mineral property refers to the color of its powder?","answer":"Streak"}
+{"domain":"earth_science","question":"What mineral property describes how a mineral reflects light?","answer":"Luster"}
+{"domain":"earth_science","question":"What is the tendency of a mineral to break along smooth flat planes called?","answer":"Cleavage"}
+{"domain":"earth_science","question":"What is the tendency of a mineral to break along irregular surfaces called?","answer":"Fracture"}
+{"domain":"earth_science","question":"Which mineral is the main component of limestone and marble?","answer":"Calcite"}
+{"domain":"earth_science","question":"What is the most abundant mineral group in Earth's crust?","answer":"Silicates"}
+{"domain":"earth_science","question":"What are the three main types of rock?","answer":"Igneous, sedimentary, and metamorphic"}
+{"domain":"earth_science","question":"What type of rock forms from the cooling and solidification of magma or lava?","answer":"Igneous rock"}
+{"domain":"earth_science","question":"What type of rock forms from the compaction and cementation of sediments?","answer":"Sedimentary rock"}
+{"domain":"earth_science","question":"What type of rock forms when existing rock is altered by heat and pressure?","answer":"Metamorphic rock"}
+{"domain":"earth_science","question":"What is the dark, fine-grained volcanic rock that makes up most of the ocean floor?","answer":"Basalt"}
+{"domain":"earth_science","question":"What is the coarse-grained intrusive igneous rock made mainly of quartz and feldspar?","answer":"Granite"}
+{"domain":"earth_science","question":"What is the glassy igneous rock formed by very rapid cooling of lava?","answer":"Obsidian"}
+{"domain":"earth_science","question":"What metamorphic rock forms from limestone under heat and pressure?","answer":"Marble"}
+{"domain":"earth_science","question":"What metamorphic rock forms from sandstone?","answer":"Quartzite"}
+{"domain":"earth_science","question":"What metamorphic rock forms from shale?","answer":"Slate"}
+{"domain":"earth_science","question":"What is loose, unconsolidated material deposited by water, wind, or ice called?","answer":"Sediment"}
+{"domain":"earth_science","question":"What is the process by which sediments are pressed together under their own weight called?","answer":"Compaction"}
+{"domain":"earth_science","question":"What is the process by which dissolved minerals glue sediment grains together called?","answer":"Cementation"}
+{"domain":"earth_science","question":"What is the most abundant sedimentary rock?","answer":"Shale"}
+{"domain":"earth_science","question":"What is the light, highly porous volcanic rock filled with gas bubbles called?","answer":"Pumice"}
+{"domain":"earth_science","question":"What is the breakdown of rocks at Earth's surface by water, air, and living things called?","answer":"Weathering"}
+{"domain":"earth_science","question":"What is the layer of gases surrounding Earth called?","answer":"Atmosphere"}
+{"domain":"earth_science","question":"Which layer of the atmosphere contains most of Earth's weather?","answer":"Troposphere"}
+{"domain":"earth_science","question":"Which atmospheric layer contains the ozone layer?","answer":"Stratosphere"}
+{"domain":"earth_science","question":"Which atmospheric layer is the coldest and is where most meteors burn up?","answer":"Mesosphere"}
+{"domain":"earth_science","question":"Which atmospheric layer contains the auroras and the orbit of the International Space Station?","answer":"Thermosphere"}
+{"domain":"earth_science","question":"What is the outermost layer of Earth's atmosphere, which gradually fades into space, called?","answer":"Exosphere"}
+{"domain":"earth_science","question":"What is the most abundant gas in Earth's atmosphere?","answer":"Nitrogen"}
+{"domain":"earth_science","question":"What is the second most abundant gas in Earth's atmosphere?","answer":"Oxygen"}
+{"domain":"earth_science","question":"Which atmospheric gas absorbs most of the harmful ultraviolet radiation from the Sun?","answer":"Ozone"}
+{"domain":"earth_science","question":"What is the force exerted by the weight of air called?","answer":"Atmospheric pressure"}
+{"domain":"earth_science","question":"What is the temperature at which air becomes saturated with water vapor called?","answer":"Dew point"}
+{"domain":"earth_science","question":"What is the ratio of actual water vapor in the air to the maximum it can hold at that temperature called?","answer":"Relative humidity"}
+{"domain":"earth_science","question":"What are tiny particles in the air on which water vapor condenses called?","answer":"Condensation nuclei"}
+{"domain":"earth_science","question":"What is the boundary between the troposphere and the stratosphere called?","answer":"Tropopause"}
+{"domain":"earth_science","question":"What is the transfer of heat by the movement of air or liquid called?","answer":"Convection"}
+{"domain":"earth_science","question":"What is the transfer of heat through direct contact between materials called?","answer":"Conduction"}
+{"domain":"earth_science","question":"What is the transfer of heat by electromagnetic waves called?","answer":"Radiation"}
+{"domain":"earth_science","question":"Which gas is the most abundant greenhouse gas in Earth's atmosphere?","answer":"Water vapor"}
+{"domain":"earth_science","question":"What is the fraction of incoming sunlight that a surface reflects called?","answer":"Albedo"}
+{"domain":"earth_science","question":"What is the narrow band of fast winds near the top of the troposphere called?","answer":"Jet stream"}
+{"domain":"earth_science","question":"What is the tropical circulation cell between the equator and about 30 degrees latitude called?","answer":"Hadley cell"}
+{"domain":"earth_science","question":"What is the apparent deflection of moving air caused by Earth's rotation called?","answer":"Coriolis effect"}
+{"domain":"earth_science","question":"What is the equatorial belt of calm winds and low pressure called?","answer":"Doldrums"}
+{"domain":"earth_science","question":"What is the state of the atmosphere at a particular place and time called?","answer":"Weather"}
+{"domain":"earth_science","question":"What is the long-term average pattern of weather in a region called?","answer":"Climate"}
+{"domain":"earth_science","question":"Which instrument measures atmospheric pressure?","answer":"Barometer"}
+{"domain":"earth_science","question":"Which instrument measures temperature?","answer":"Thermometer"}
+{"domain":"earth_science","question":"Which instrument measures wind speed?","answer":"Anemometer"}
+{"domain":"earth_science","question":"Which instrument measures humidity?","answer":"Hygrometer"}
+{"domain":"earth_science","question":"Which instrument measures rainfall?","answer":"Rain gauge"}
+{"domain":"earth_science","question":"What is a large body of air with uniform temperature and moisture properties called?","answer":"Air mass"}
+{"domain":"earth_science","question":"What is the boundary between two air masses called?","answer":"Front"}
+{"domain":"earth_science","question":"What type of front forms when cold air pushes under a warm air mass?","answer":"Cold front"}
+{"domain":"earth_science","question":"What type of front forms when warm air rises over a retreating cold air mass?","answer":"Warm front"}
+{"domain":"earth_science","question":"What type of front forms when two air masses stall against each other?","answer":"Stationary front"}
+{"domain":"earth_science","question":"What is a rapidly rotating funnel of air extending from a thunderstorm to the ground called?","answer":"Tornado"}
+{"domain":"earth_science","question":"What is the generic term for a large rotating tropical storm with sustained winds of at least 119 kilometers per hour?","answer":"Tropical cyclone"}
+{"domain":"earth_science","question":"What is a low, gray cloud layer that often produces drizzle called?","answer":"Stratus"}
+{"domain":"earth_science","question":"What is a fluffy white cloud with a flat base and a cauliflower-like top called?","answer":"Cumulus"}
+{"domain":"earth_science","question":"What is a tall, towering cloud that produces thunderstorms called?","answer":"Cumulonimbus"}
+{"domain":"earth_science","question":"What are thin, wispy high-altitude clouds made of ice crystals called?","answer":"Cirrus"}
+{"domain":"earth_science","question":"What is the calm central region of a tropical cyclone called?","answer":"Eye"}
+{"domain":"earth_science","question":"What is the sudden electrical discharge during a thunderstorm called?","answer":"Lightning"}
+{"domain":"earth_science","question":"What is a prolonged period of abnormally low rainfall called?","answer":"Drought"}
+{"domain":"earth_science","question":"What is a severe snowstorm with strong winds and very low visibility called?","answer":"Blizzard"}
+{"domain":"earth_science","question":"What type of tornado alert means a tornado has been sighted or indicated by radar?","answer":"Tornado warning"}
+{"domain":"earth_science","question":"What is the main cause of Earth's seasons?","answer":"Earth's axial tilt"}
+{"domain":"earth_science","question":"What is the process by which atmospheric gases trap outgoing infrared radiation and warm Earth's surface called?","answer":"Greenhouse effect"}
+{"domain":"earth_science","question":"What is the periodic warming of the eastern tropical Pacific Ocean that affects global weather called?","answer":"El Nino"}
+{"domain":"earth_science","question":"What is the periodic cooling of the eastern tropical Pacific Ocean called?","answer":"La Nina"}
+{"domain":"earth_science","question":"What is the dry region on the leeward side of a mountain range called?","answer":"Rain shadow"}
+{"domain":"earth_science","question":"What is the scientific study of weather and weather forecasting called?","answer":"Meteorology"}
+{"domain":"earth_science","question":"What is the scientific study of climate and long-term atmospheric patterns called?","answer":"Climatology"}
+{"domain":"earth_science","question":"What is the largest and deepest ocean on Earth?","answer":"Pacific Ocean"}
+{"domain":"earth_science","question":"What is the second largest ocean on Earth?","answer":"Atlantic Ocean"}
+{"domain":"earth_science","question":"Which ocean lies between Africa, Asia, Australia, and the Southern Ocean?","answer":"Indian Ocean"}
+{"domain":"earth_science","question":"Which ocean surrounds the North Pole?","answer":"Arctic Ocean"}
+{"domain":"earth_science","question":"Which ocean surrounds Antarctica?","answer":"Southern Ocean"}
+{"domain":"earth_science","question":"What is the deepest ocean trench on Earth?","answer":"Mariana Trench"}
+{"domain":"earth_science","question":"What is the broad, flat region of the deep ocean floor called?","answer":"Abyssal plain"}
+{"domain":"earth_science","question":"What is the regular rise and fall of sea level caused mainly by the Moon's gravity called?","answer":"Tide"}
+{"domain":"earth_science","question":"What is the tide with the largest range that occurs at new and full moons called?","answer":"Spring tide"}
+{"domain":"earth_science","question":"What is the tide with the smallest range that occurs at first and third quarter moons called?","answer":"Neap tide"}
+{"domain":"earth_science","question":"What is the global ocean circulation driven by differences in temperature and salinity called?","answer":"Thermohaline circulation"}
+{"domain":"earth_science","question":"What warm ocean current flows along the east coast of the United States?","answer":"Gulf Stream"}
+{"domain":"earth_science","question":"What is the scientific study of the ocean called?","answer":"Oceanography"}
+{"domain":"earth_science","question":"What is the average depth of the world ocean in kilometers, to one decimal place?","answer":"3.7"}
+{"domain":"earth_science","question":"Which compound is the most abundant dissolved salt in seawater?","answer":"Sodium chloride"}
+{"domain":"earth_science","question":"Which property of seawater, caused by dissolved salts, increases its density?","answer":"Salinity"}
+{"domain":"earth_science","question":"What is the sunlit upper layer of the ocean where photosynthesis can occur called?","answer":"Photic zone"}
+{"domain":"earth_science","question":"What is the ocean layer of rapid temperature decrease with depth called?","answer":"Thermocline"}
+{"domain":"earth_science","question":"Which warm ocean current flows northward along the east coast of Japan?","answer":"Kuroshio Current"}
+{"domain":"earth_science","question":"What are free-floating, often microscopic organisms in water called?","answer":"Plankton"}
+{"domain":"earth_science","question":"What is the upward movement of deep, nutrient-rich water toward the ocean surface called?","answer":"Upwelling"}
+{"domain":"earth_science","question":"What is the largest coral reef system in the world?","answer":"Great Barrier Reef"}
+{"domain":"earth_science","question":"What is the primary cause of ocean tides?","answer":"Moon's gravity"}
+{"domain":"earth_science","question":"What is the coastal area where a river meets the sea and freshwater mixes with saltwater called?","answer":"Estuary"}
+{"domain":"earth_science","question":"What is the continuous movement of water among the oceans, atmosphere, and land called?","answer":"Water cycle"}
+{"domain":"earth_science","question":"What is water stored underground in soil and rock called?","answer":"Groundwater"}
+{"domain":"earth_science","question":"What is the upper surface of the saturated zone of groundwater called?","answer":"Water table"}
+{"domain":"earth_science","question":"What is the movement of water from the land surface into the soil called?","answer":"Infiltration"}
+{"domain":"earth_science","question":"What is a porous rock or sediment layer that stores and transmits groundwater called?","answer":"Aquifer"}
+{"domain":"earth_science","question":"What is a stream or river that flows into a larger river called?","answer":"Tributary"}
+{"domain":"earth_science","question":"What is the land area drained by a river and its tributaries called?","answer":"Drainage basin"}
+{"domain":"earth_science","question":"What is the largest freshwater lake by surface area in the world?","answer":"Lake Superior"}
+{"domain":"earth_science","question":"What is the deepest freshwater lake in the world?","answer":"Lake Baikal"}
+{"domain":"earth_science","question":"What is the largest lake in the world by surface area?","answer":"Caspian Sea"}
+{"domain":"earth_science","question":"What is the scientific study of water and its movement on Earth called?","answer":"Hydrology"}
+{"domain":"earth_science","question":"What is a large moving mass of ice formed on land by compacted snow called?","answer":"Glacier"}
+{"domain":"earth_science","question":"What is the process by which weathered material is moved by water, wind, or ice called?","answer":"Erosion"}
+{"domain":"earth_science","question":"What is the process by which eroded sediment is laid down in a new place called?","answer":"Deposition"}
+{"domain":"earth_science","question":"What is the series of processes that continually changes rocks among the three rock types called?","answer":"Rock cycle"}
+{"domain":"earth_science","question":"What are the two main types of weathering?","answer":"Mechanical and chemical"}
+{"domain":"earth_science","question":"What type of weathering breaks rock into smaller pieces without changing its chemical makeup?","answer":"Mechanical weathering"}
+{"domain":"earth_science","question":"What type of weathering alters or dissolves minerals in rock?","answer":"Chemical weathering"}
+{"domain":"earth_science","question":"What is the most common agent of erosion on Earth's land surface?","answer":"Flowing water"}
+{"domain":"earth_science","question":"What is the deposit of sediment formed where a river enters a lake or ocean called?","answer":"Delta"}
+{"domain":"earth_science","question":"What is a fan-shaped deposit of sediment at the base of a mountain canyon called?","answer":"Alluvial fan"}
+{"domain":"earth_science","question":"What is the ridge of glacial till deposited at the end of a glacier called?","answer":"Terminal moraine"}
+{"domain":"earth_science","question":"What is a deep, steep-sided valley carved by a river called?","answer":"Canyon"}
+{"domain":"earth_science","question":"What is the landscape formed by the dissolving of limestone, with caves and sinkholes, called?","answer":"Karst topography"}
+{"domain":"earth_science","question":"What is the process by which a glacier breaks off icebergs into the sea called?","answer":"Calving"}
+{"domain":"earth_science","question":"What is the longest river in Africa?","answer":"Nile"}
+{"domain":"earth_science","question":"What is the largest hot desert in the world?","answer":"Sahara"}
+{"domain":"earth_science","question":"What is the highest mountain above sea level in the world?","answer":"Mount Everest"}
+{"domain":"earth_science","question":"What is the lowest land point on Earth's surface?","answer":"Shore of the Dead Sea"}
+{"domain":"earth_science","question":"What is the largest island in the world?","answer":"Greenland"}
+{"domain":"earth_science","question":"What is the largest continent by area?","answer":"Asia"}
+{"domain":"earth_science","question":"What is the smallest continent by area?","answer":"Australia"}
+{"domain":"earth_science","question":"What is the scientific study of Earth's rocks, structure, and history called?","answer":"Geology"}
+{"domain":"earth_science","question":"What is the branch of geology that studies rock layers and their sequence?","answer":"Stratigraphy"}
+{"domain":"earth_science","question":"What principle states that in undisturbed rock layers, older layers lie below younger ones?","answer":"Superposition"}
+{"domain":"earth_science","question":"What is the largest division of geologic time called?","answer":"Eon"}
+{"domain":"earth_science","question":"What is the current geologic eon called?","answer":"Phanerozoic"}
+{"domain":"earth_science","question":"What is the current geologic period called?","answer":"Quaternary"}
+{"domain":"earth_science","question":"What is the current geologic era called?","answer":"Cenozoic"}
+{"domain":"earth_science","question":"What is the mass extinction that wiped out the dinosaurs about 66 million years ago called?","answer":"Cretaceous-Paleogene extinction"}
+{"domain":"earth_science","question":"What is a fossil used to define and correlate rock layers called?","answer":"Index fossil"}
+{"domain":"earth_science","question":"What is the method of dating rocks by measuring radioactive decay called?","answer":"Radiometric dating"}
+{"domain":"earth_science","question":"What is the geologic era known as the age of dinosaurs called?","answer":"Mesozoic Era"}

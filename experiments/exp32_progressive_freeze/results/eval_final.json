@@ -1,0 +1,592 @@
+{
+ "nll": {
+  "freeze": 1.40543,
+  "fineweb": 4.24689,
+  "finemath": 3.49552,
+  "openwebmath": 3.89773,
+  "python": 2.67531,
+  "tinystories": 2.44295,
+  "synth_arith": 0.65791,
+  "synth_reason": 0.35837,
+  "synth_code": 0.13412,
+  "macro_nll": 2.14603
+ },
+ "icl": {
+  "random_chance": 0.0312,
+  "k0": {
+   "acc": 0.015,
+   "copy_last_acc": null,
+   "n": 200
+  },
+  "k1": {
+   "acc": 1.0,
+   "copy_last_acc": 1.0,
+   "n": 200
+  },
+  "k2": {
+   "acc": 1.0,
+   "copy_last_acc": 0.505,
+   "n": 200
+  },
+  "k4": {
+   "acc": 1.0,
+   "copy_last_acc": 0.245,
+   "n": 200
+  },
+  "k8": {
+   "acc": 1.0,
+   "copy_last_acc": 0.07,
+   "n": 200
+  },
+  "k8_unseen_query": {
+   "acc": 0.015,
+   "n": 200
+  },
+  "has_icl": true
+ },
+ "arithmetic": {
+  "n": 175,
+  "acc": 0.3029,
+  "by_kind": {
+   "add": 0.0,
+   "sub": 0.0,
+   "mul": 0.04,
+   "div": 0.28,
+   "missing": 0.0,
+   "linear": 0.8,
+   "percent": 1.0
+  },
+  "examples": [
+   {
+    "kind": "add",
+    "answer": 9288,
+    "pred": 10442,
+    "ok": false,
+    "out": "Add 899 and 8389. 899 + 8389 = 10442. Answer: 10442"
+   },
+   {
+    "kind": "add",
+    "answer": 9511,
+    "pred": 9783,
+    "ok": false,
+    "out": "Add 1889 and 7622. 1889 + 7622 = 9783. Answer: 9783"
+   },
+   {
+    "kind": "add",
+    "answer": 5323,
+    "pred": 5142,
+    "ok": false,
+    "out": "Add 2692 and 2631. 2692 + 2631 = 5142. Answer: 5142"
+   },
+   {
+    "kind": "add",
+    "answer": 14099,
+    "pred": 15509,
+    "ok": false,
+    "out": "Add 6209 and 7890. 6209 + 7890 = 15509. Answer: 15509"
+   },
+   {
+    "kind": "add",
+    "answer": 6814,
+    "pred": 7304,
+    "ok": false,
+    "out": "Add 4370 and 2444. 4370 + 2444 = 7304. Answer: 7304"
+   },
+   {
+    "kind": "add",
+    "answer": 9899,
+    "pred": 10287,
+    "ok": false,
+    "out": "Add 4135 and 5764. 4135 + 5764 = 10287. Answer: 10287"
+   },
+   {
+    "kind": "add",
+    "answer": 14329,
+    "pred": 14509,
+    "ok": false,
+    "out": "Add 8742 and 5587. 8742 + 5587 = 14509. Answer: 14509"
+   },
+   {
+    "kind": "add",
+    "answer": 10733,
+    "pred": 10283,
+    "ok": false,
+    "out": "Add 2221 and 8512. 2221 + 8512 = 10283. Answer: 10283"
+   },
+   {
+    "kind": "add",
+    "answer": 5141,
+    "pred": 5149,
+    "ok": false,
+    "out": "Add 4139 and 1002. 4139 + 1002 = 5149. Answer: 5149"
+   },
+   {
+    "kind": "add",
+    "answer": 14360,
+    "pred": 14506,
+    "ok": false,
+    "out": "Add 6095 and 8265. 6095 + 8265 = 14506. Answer: 14506"
+   },
+   {
+    "kind": "add",
+    "answer": 11684,
+    "pred": 11302,
+    "ok": false,
+    "out": "Add 6013 and 5671. 6013 + 5671 = 11302. Answer: 11302"
+   },
+   {
+    "kind": "add",
+    "answer": 4976,
+    "pred": 5874,
+    "ok": false,
+    "out": "Add 694 and 4282. 694 + 4282 = 5874. Answer: 5874"
+   },
+   {
+    "kind": "add",
+    "answer": 7473,
+    "pred": 7487,
+    "ok": false,
+    "out": "Add 3187 and 4286. 3187 + 4286 = 7487. Answer: 7487"
+   },
+   {
+    "kind": "add",
+    "answer": 9649,
+    "pred": 9767,
+    "ok": false,
+    "out": "Add 7151 and 2498. 7151 + 2498 = 9767. Answer: 9767"
+   }
+  ]
+ },
+ "reasoning": {
+  "n": 100,
+  "acc": 0.73,
+  "by_kind": {
+   "shop": 0.2857,
+   "average": 1.0,
+   "compare_products": 1.0,
+   "boxes": 0.2353,
+   "sequence": 1.0,
+   "discount": 1.0,
+   "minutes": 1.0,
+   "linear2": 0.6
+  },
+  "examples": [
+   {
+    "kind": "shop",
+    "answer": 125,
+    "pred": 131,
+    "ok": false,
+    "out": "Start with 90 apples. 90 + 67 = 157. 157 - 32 = 131. Answer: 131"
+   },
+   {
+    "kind": "average",
+    "answer": 29,
+    "pred": 29,
+    "ok": true,
+    "out": "Add the numbers: 35 + 15 + 37 = 87. Divide by 3: 87 / 3 = 29. Answer: 29"
+   },
+   {
+    "kind": "compare_products",
+    "answer": 130,
+    "pred": 130,
+    "ok": true,
+    "out": "10 * 13 = 130. 8 * 6 = 48. The larger product is 130. Answer: 130"
+   },
+   {
+    "kind": "boxes",
+    "answer": 109,
+    "pred": 109,
+    "ok": true,
+    "out": "Boxes hold 19 * 5 = 95 pencils. 95 + 14 = 109. Answer: 109"
+   },
+   {
+    "kind": "sequence",
+    "answer": 18,
+    "pred": 18,
+    "ok": true,
+    "out": "The difference is 4 each time. 14 + 4 = 18. Answer: 18"
+   },
+   {
+    "kind": "average",
+    "answer": 11,
+    "pred": 11,
+    "ok": true,
+    "out": "Add the numbers: 11 + 15 + 7 = 33. Divide by 3: 33 / 3 = 11. Answer: 11"
+   },
+   {
+    "kind": "compare_products",
+    "answer": 176,
+    "pred": 176,
+    "ok": true,
+    "out": "16 * 11 = 176. 5 * 5 = 25. The larger product is 176. Answer: 176"
+   },
+   {
+    "kind": "discount",
+    "answer": 100,
+    "pred": 100,
+    "ok": true,
+    "out": "50% of 200 is 200 * 50 / 100 = 100. 200 - 100 = 100. Answer: 100"
+   },
+   {
+    "kind": "average",
+    "answer": 21,
+    "pred": 21,
+    "ok": true,
+    "out": "Add the numbers: 23 + 18 + 22 = 63. Divide by 3: 63 / 3 = 21. Answer: 21"
+   },
+   {
+    "kind": "minutes",
+    "answer": 699,
+    "pred": 699,
+    "ok": true,
+    "out": "Each hour has 60 minutes. 11 * 60 = 660. 660 + 39 = 699. Answer: 699"
+   }
+  ]
+ },
+ "format": {
+  "n": 32,
+  "end_token_rate": 0.9062,
+  "nonempty_rate": 1.0,
+  "corrupted_rate": 0.0,
+  "examples": [
+   "Answer: Hot spot",
+   "The answer is Horse latitudes.",
+   "The answer is Simile.",
+   "The answer is Simile.",
+   "The answer is Hellenistic period.",
+   "The answer is Humid subtropical climate."
+  ]
+ },
+ "code": {
+  "n": 10,
+  "pass_rate": 0.0,
+  "results": [
+   {
+    "name": "add",
+    "passed": false,
+    "code": "\ndef add:\n    return a + b\n"
+   },
+   {
+    "name": "sub",
+    "passed": false,
+    "code": "\ndef sub:\n    return a - b\n"
+   },
+   {
+    "name": "mul",
+    "passed": false,
+    "code": "\ndef mul:\n    return a * b\n"
+   },
+   {
+    "name": "square",
+    "passed": false,
+    "code": "\ndef square:\n    return n * n\n"
+   },
+   {
+    "name": "max2",
+    "passed": false,
+    "code": "\ndef max2:\n    return a if a > b else b\n"
+   },
+   {
+    "name": "absval",
+    "passed": false,
+    "code": "\ndef absval:\n    return -n if n < 0 else n\n"
+   },
+   {
+    "name": "is_even",
+    "passed": false,
+    "code": "\ndef is_even:\n    return n % 2 == 0\n"
+   },
+   {
+    "name": "factorial",
+    "passed": false,
+    "code": "\ndef factorial:\n    r = 1\n    for i in range(2, n + 1):\n        r *= i\n    return r\n"
+   },
+   {
+    "name": "sum_list",
+    "passed": false,
+    "code": "\ndef sum_list:\n    s = 0\n    for x in xs:\n        s += x\n    return s\n"
+   },
+   {
+    "name": "reverse_str",
+    "passed": false,
+    "code": "\ndef reverse_str:\n    return s[::-1]\n"
+   }
+  ]
+ },
+ "gsm8k": {
+  "n": 100,
+  "acc": 0.01,
+  "answer_phrase_rate": 0.02,
+  "examples": [
+   {
+    "q": "Janet\u2019s ducks lay 16 eggs per day. She eats three for breakfast every morning and bakes muffins for ",
+    "gt": 18,
+    "pred": null,
+    "out": "The answer is Portmanteau."
+   },
+   {
+    "q": "A robe takes 2 bolts of blue fiber and half that much white fiber.  How many bolts in total does it ",
+    "gt": 3,
+    "pred": 2,
+    "out": "The answer is 2."
+   },
+   {
+    "q": "Josh decides to try flipping a house.  He buys a house for $80,000 and then puts in $50,000 in repai",
+    "gt": 70000,
+    "pred": 20,
+    "out": "The answer is 20 years old."
+   },
+   {
+    "q": "James decides to run 3 sprints 3 times a week.  He runs 60 meters each sprint.  How many total meter",
+    "gt": 540,
+    "pred": 6,
+    "out": "The answer is 6 years."
+   },
+   {
+    "q": "Every day, Wendi feeds each of her chickens three cups of mixed chicken feed, containing seeds, meal",
+    "gt": 20,
+    "pred": 18,
+    "out": "The answer is 18 per cent."
+   },
+   {
+    "q": "Kylar went to the store to buy glasses for his new apartment. One glass costs $5, but every second g",
+    "gt": 64,
+    "pred": 60,
+    "out": "The answer is 60."
+   },
+   {
+    "q": "Toulouse has twice as many sheep as Charleston. Charleston has 4 times as many sheep as Seattle. How",
+    "gt": 260,
+    "pred": 1593,
+    "out": "The answer is Brattle of Adela in 1593."
+   },
+   {
+    "q": "Carla is downloading a 200 GB file. Normally she can download 2 GB/minute, but 40% of the way throug",
+    "gt": 160,
+    "pred": null,
+    "out": "The answer is Start Date Line."
+   }
+  ]
+ },
+ "curated_facts": {
+  "seen_facts_unseen_prefix": {
+   "n": 200,
+   "acc": 0.96,
+   "by_domain": {
+    "history": 0.9545,
+    "earth_science": 1.0,
+    "art_music": 1.0,
+    "biology": 1.0,
+    "mathematics": 0.88,
+    "physics": 0.9412,
+    "chemistry": 0.9524,
+    "geography": 1.0,
+    "psychology": 0.9,
+    "technology": 1.0,
+    "economics": 1.0,
+    "civics": 1.0,
+    "language": 1.0,
+    "astronomy": 1.0,
+    "literature": 1.0,
+    "environment": 1.0,
+    "health": 1.0
+   },
+   "examples": [
+    {
+     "domain": "history",
+     "q": "Which 1993 treaty established the European Union?",
+     "gold": "Maastricht Treaty",
+     "out": "Maastricht Treaty.",
+     "ok": true
+    },
+    {
+     "domain": "earth_science",
+     "q": "What type of front forms when two air masses stall against each other?",
+     "gold": "Stationary front",
+     "out": "Stationary front.",
+     "ok": true
+    },
+    {
+     "domain": "art_music",
+     "q": "Which abstract movement used grids of rectangles and primary colors, associated with Piet Mondrian?",
+     "gold": "De Stijl",
+     "out": "Answer: De Stijl",
+     "ok": true
+    },
+    {
+     "domain": "biology",
+     "q": "What is the basic functional unit of the nervous system?",
+     "gold": "Neuron",
+     "out": "Neuron.",
+     "ok": true
+    },
+    {
+     "domain": "mathematics",
+     "q": "What is the square root of 144?",
+     "gold": "12",
+     "out": "12.",
+     "ok": true
+    },
+    {
+     "domain": "mathematics",
+     "q": "A price rises from 50 to 65. What is the percentage increase?",
+     "gold": "30%",
+     "out": "Answer: 30%",
+     "ok": true
+    },
+    {
+     "domain": "mathematics",
+     "q": "In a normal distribution, how do the mean, median, and mode compare?",
+     "gold": "They are equal",
+     "out": "They are equal.",
+     "ok": true
+    },
+    {
+     "domain": "biology",
+     "q": "What term describes a species at serious risk of extinction in the wild?",
+     "gold": "Endangered species",
+     "out": "Endangered species.",
+     "ok": true
+    },
+    {
+     "domain": "physics",
+     "q": "What is the SI unit of electrical power?",
+     "gold": "watt",
+     "out": "Answer: watt",
+     "ok": true
+    },
+    {
+     "domain": "chemistry",
+     "q": "Which family of elements includes lithium, sodium, and potassium?",
+     "gold": "Alkali metals",
+     "out": "Alkali metals.",
+     "ok": true
+    },
+    {
+     "domain": "geography",
+     "q": "Which country is home to Angel Falls, the world's highest uninterrupted waterfall?",
+     "gold": "Venezuela",
+     "out": "Venezuela.",
+     "ok": true
+    },
+    {
+     "domain": "psychology",
+     "q": "What is the ability to focus on one voice amid background noise called?",
+     "gold": "Cocktail party effect",
+     "out": "Cocktail party effect.",
+     "ok": true
+    }
+   ]
+  },
+  "heldout_facts": {
+   "n": 117,
+   "acc": 0.0171,
+   "by_domain": {
+    "art_music": 0.0,
+    "astronomy": 0.0,
+    "biology": 0.0,
+    "chemistry": 0.0,
+    "civics": 0.0,
+    "earth_science": 0.1429,
+    "economics": 0.0,
+    "environment": 0.0,
+    "geography": 0.0,
+    "health": 0.0,
+    "history": 0.0,
+    "language": 0.0,
+    "literature": 0.0,
+    "mathematics": 0.0,
+    "physics": 0.0769,
+    "psychology": 0.0,
+    "technology": 0.0
+   },
+   "examples": [
+    {
+     "domain": "art_music",
+     "q": "What is the lowest standard male singing voice called?",
+     "gold": "Bass",
+     "out": "Answer: Soprano",
+     "ok": false
+    },
+    {
+     "domain": "art_music",
+     "q": "Who painted The Scream?",
+     "gold": "Edvard Munch",
+     "out": "The answer is Hybrid cross.",
+     "ok": false
+    },
+    {
+     "domain": "art_music",
+     "q": "What is a piece of music written for four musicians called?",
+     "gold": "Quartet",
+     "out": "The answer is B. Cell.",
+     "ok": false
+    },
+    {
+     "domain": "astronomy",
+     "q": "What is the explosive death of a massive star called?",
+     "gold": "Supernova",
+     "out": "The answer is Clankeake.",
+     "ok": false
+    },
+    {
+     "domain": "astronomy",
+     "q": "What is the relic radiation left over from the early universe called?",
+     "gold": "Cosmic microwave background",
+     "out": "The answer is Cosmic web.",
+     "ok": false
+    },
+    {
+     "domain": "astronomy",
+     "q": "What is the widely accepted theory that the universe began from an extremely hot, dense state?",
+     "gold": "Big Bang theory",
+     "out": "The answer is Inner core.",
+     "ok": false
+    },
+    {
+     "domain": "astronomy",
+     "q": "What process supplies the energy of a main-sequence star like the Sun?",
+     "gold": "Hydrogen fusion",
+     "out": "Answer: reinforated with the Sun",
+     "ok": false
+    },
+    {
+     "domain": "astronomy",
+     "q": "What diagram plots stars according to luminosity and surface temperature?",
+     "gold": "Hertzsprung-Russell diagram",
+     "out": "The answer is Boyle's law.",
+     "ok": false
+    },
+    {
+     "domain": "astronomy",
+     "q": "Which two physicists discovered the cosmic microwave background in 1965?",
+     "gold": "Penzias and Wilson",
+     "out": "Answer: Hadley cell",
+     "ok": false
+    },
+    {
+     "domain": "biology",
+     "q": "What type of interaction benefits one species and harms the other?",
+     "gold": "Parasitism",
+     "out": "Answer: Transverse effect",
+     "ok": false
+    },
+    {
+     "domain": "biology",
+     "q": "What is the process by which a seed begins to grow into a new plant?",
+     "gold": "Germination",
+     "out": "Answer: Roots",
+     "ok": false
+    },
+    {
+     "domain": "biology",
+     "q": "What is the process by which plants convert light energy into chemical energy?",
+     "gold": "Photosynthesis",
+     "out": "Answer: Helium",
+     "ok": false
+    }
+   ]
+  }
+ },
+ "elapsed_s": 30.4
+}

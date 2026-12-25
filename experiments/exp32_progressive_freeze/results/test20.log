@@ -1,0 +1,47 @@
+[test20] ckpt=/content/exp32/ckpts/pf11m_300m_final.pt step=18750 tokens=300000000 total=11,017,156 active=11,017,156 active_slices=[0, 1, 2, 3, 4, 5, 6, 7] device=cuda
+[mathematics] Q: What is the square root of 144?
+  A: 12.
+[mathematics] Q: Solve for x: 3x + 7 = 28.
+  A: Subtract 7 from both sides: 3x = 21. Divide by 3: x = 7. Answer: 7
+[mathematics] Q: What is 15% of 240?
+  A: 15% means 15/100. 15/100 * 240 = 36. Answer: 36
+[physics] Q: What is the SI unit of force?
+  A: newton.
+[physics] Q: State Newton's second law of motion.
+  A: Answer: F = ma
+[physics] Q: A 5 kg object accelerates at 4 m/s^2. What is the net force in newtons?
+  A: Answer: the same law
+[chemistry] Q: What is the chemical formula of water?
+  A: H2O.
+[biology] Q: What is the basic structural and functional unit of life?
+  A: Cell.
+[astronomy] Q: How many planets are in the Solar System?
+  A: 8
+[psychology] Q: Who founded the first experimental psychology laboratory in 1879?
+  A: Answer: Wilhelm Wundt
+[psychology] Q: What is classical conditioning?
+  A: Answer: particles in similarity
+[psychology] Q: What is the average IQ score?
+  A: The answer is
+
+The answer is 10 V.
+[history] Q: In what year did World War II end?
+  A: Answer: World War II
+[history] Q: Who was the first President of the United States?
+  A: The answer is President Abraham Lincoln assassinated?
+
+Answer: 1865
+[history] Q: In what year did the Berlin Wall fall?
+  A: 1989.
+[geography] Q: What is the capital of Japan?
+  A: Tokyo.
+[geography] Q: What is the longest river in Africa?
+  A: Nile.
+[geography] Q: Which is the largest ocean on Earth?
+  A: The answer is Arctic Ocean.
+[general] Q: A shop has 35 apples. It gets 18 more and then sells 22. How many apples are left?
+  A: Start with 35 apples. 35 + 18 = 53. 53 - 22 = 27. Answer: 27
+[code] Q: Write a Python function add(a, b) that returns the sum of a and b.
+  A: def add:
+    return a + b
+[test20] saved /content/exp32/results/test20_outputs.json elapsed=2.3s
