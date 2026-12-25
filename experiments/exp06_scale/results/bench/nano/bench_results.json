@@ -1,0 +1,86 @@
+{
+ "checkpoint": "/content/anthracite/exp6/runs/scaling/nano/final.pt",
+ "model_name": "nano",
+ "params": 476104,
+ "config": {
+  "vocab_size": 2048,
+  "d_model": 128,
+  "n_heads": 4,
+  "n_loops": 4,
+  "d_ff": 384,
+  "seq_len": 512
+ },
+ "limit": 200,
+ "wikitext_limit": 100000,
+ "max_seq": 512,
+ "tasks": {
+  "wikitext": {
+   "task_type": "bits_per_byte",
+   "n_tokens": 99528,
+   "n_bytes": 268309,
+   "nll_per_token": 5.251119983588161,
+   "ppl": 190.77981911605406,
+   "bits_per_byte": 2.8101953903041044,
+   "elapsed_s": 3.2
+  },
+  "lambada": {
+   "task_type": "last_word",
+   "n": 200,
+   "acc_exact_teacher_greedy": 0.0,
+   "acc_first_token": 0.02,
+   "se_exact": 2.23606797749979e-06,
+   "mean_gold_nll_per_tok": 5.536403162638346,
+   "elapsed_s": 3.6
+  },
+  "piqa": {
+   "task_type": "multiple_choice",
+   "n": 200,
+   "n_choices": 2,
+   "acc": 0.525,
+   "se": 0.035311117229563836,
+   "mean_gold_nll_per_tok": 5.039123490154581,
+   "elapsed_s": 3.1
+  },
+  "hellaswag": {
+   "task_type": "multiple_choice",
+   "n": 200,
+   "n_choices": 4,
+   "acc": 0.215,
+   "se": 0.029049526674285075,
+   "mean_gold_nll_per_tok": 4.731088576570428,
+   "elapsed_s": 5.3
+  },
+  "arceasy": {
+   "task_type": "multiple_choice",
+   "n": 200,
+   "n_choices": 4,
+   "acc": 0.26,
+   "se": 0.031016124838541645,
+   "mean_gold_nll_per_tok": 5.209359206408768,
+   "elapsed_s": 6.2
+  },
+  "winogrande": {
+   "task_type": "multiple_choice",
+   "n": 200,
+   "n_choices": 2,
+   "acc": 0.48,
+   "se": 0.03532704346531139,
+   "mean_gold_nll_per_tok": 5.379773225921599,
+   "elapsed_s": 3.4
+  },
+  "openbookqa": {
+   "task_type": "multiple_choice",
+   "n": 200,
+   "n_choices": 4,
+   "acc": 0.25,
+   "se": 0.030618621784789725,
+   "mean_gold_nll_per_tok": 5.576566604249127,
+   "elapsed_s": 14.9
+  }
+ },
+ "notes": {
+  "wikitext": "bits per byte on WikiText-103 raw test; EOS between non-empty lines; tokenizer-specific",
+  "lambada": "strict teacher-forced greedy exact match of all continuation tokens + first-token match",
+  "multiple_choice": "length-normalized log-likelihood of ' '+choice given prompt"
+ }
+}

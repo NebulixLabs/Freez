@@ -1,0 +1,210 @@
+{
+ "criteria": [
+  {
+   "name": "C1_scaling_runs_complete_and_finite",
+   "pass": false,
+   "detail": "scaling_results.json missing"
+  },
+  {
+   "name": "C2_monotone_bpb_N_and_D",
+   "pass": false,
+   "detail": "scaling_results.json missing"
+  },
+  {
+   "name": "C3_scaling_fit_and_loro",
+   "pass": false,
+   "detail": "scaling_results.json missing"
+  },
+  {
+   "name": "C4_mem_gain>=1%_CI>0",
+   "pass": false,
+   "detail": {
+    "rel": -0.0009296752799945652,
+    "ci95": [
+     -0.004033918448840268,
+     0.005745069531258196
+    ]
+   }
+  },
+  {
+   "name": "C5_gate_beats_controls_test_mem",
+   "pass": false,
+   "detail": {
+    "global": {
+     "gate_minus_control": -0.0015790462493896484,
+     "control_minus_gate": 0.0015790462493896484,
+     "ci95": [
+      -0.004033918448840268,
+      0.005745069531258196
+     ],
+     "control_nll": 1.6985998153686523
+    },
+    "top1": {
+     "gate_minus_control": -0.0754098892211914,
+     "control_minus_gate": 0.0754098892211914,
+     "ci95": [
+      0.04115427690339857,
+      0.10982785254964256
+     ],
+     "control_nll": 1.772430658340454
+    },
+    "random": {
+     "gate_minus_control": -0.004239797592163086,
+     "control_minus_gate": 0.004239797592163086,
+     "ci95": [
+      0.003184940098435618,
+      0.0052124376816209406
+     ],
+     "control_nll": 1.7012605667114258
+    },
+    "entropy": {
+     "gate_minus_control": -0.008168458938598633,
+     "control_minus_gate": 0.008168458938598633,
+     "ci95": [
+      -0.00740750016484526,
+      0.02882065934682032
+     ],
+     "control_nll": 1.7051892280578613
+    }
+   }
+  },
+  {
+   "name": "C5b_test_gen_harm<=1%",
+   "pass": true,
+   "detail": {
+    "rel": -0.0021040839031638845,
+    "ci95": [
+     0.0018227343971375376,
+     0.004226807446684688
+    ]
+   }
+  },
+  {
+   "name": "C6_controls_worse",
+   "pass": false,
+   "detail": {
+    "wrong": -9.5367431640625e-07,
+    "shuffled": -9.298324584960938e-06,
+    "random": 0.004239797592163086
+   }
+  },
+  {
+   "name": "C7_index_integrity>=0.999",
+   "pass": true,
+   "detail": {
+    "criterion": {
+     "name": "C7_index_integrity>=0.999",
+     "pass": true,
+     "detail": {
+      "n": 480,
+      "stage1_match": 1.0,
+      "stage2_match": 1.0,
+      "elapsed_s": 0.5
+     }
+    },
+    "index_integrity": {
+     "n": 480,
+     "stage1_match": 1.0,
+     "stage2_match": 1.0,
+     "elapsed_s": 0.5
+    },
+    "verified": true
+   }
+  },
+  {
+   "name": "C8_freeze_beats_rag_leakfree",
+   "pass": false,
+   "detail": "rag_results.json missing"
+  },
+  {
+   "name": "C9_downstream_benchmark_improves_with_scale",
+   "pass": false,
+   "detail": {
+    "improved_tasks": [],
+    "trends": {
+     "wikitext_limit_200": {
+      "n_models": 1,
+      "slope": null,
+      "monotone": null,
+      "ci_imp": null,
+      "rows": [
+       {
+        "model_name": "smoke2",
+        "params": 5048136,
+        "metric": "bits_per_byte",
+        "higher_is_better": false,
+        "value": 6.750523743594597,
+        "n": 199,
+        "task": "wikitext"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "name": "C10_artifacts_and_preregistration",
+   "pass": false,
+   "detail": {
+    "preregistration": {
+     "checked": false
+    },
+    "artifacts": {
+     ".\\runs\\smoke2_gate_full\\freeze_eval_results.json": true,
+     ".\\runs\\smoke2_freeze_full\\centroids.pt": true,
+     ".\\runs\\smoke2_freeze_full\\experts.pt": true,
+     ".\\runs\\smoke2_freeze_full\\codes1.npy": true,
+     ".\\runs\\smoke2_freeze_full\\codes2.npy": true,
+     ".\\runs\\smoke2_freeze_full\\freeze_meta.json": true
+    },
+    "benchmarks_present": true
+   }
+  }
+ ],
+ "components": {
+  "scaling": {
+   "path": null,
+   "present": false
+  },
+  "freeze_eval": {
+   "path": ".\\runs\\smoke2_gate_full\\freeze_eval_results.json",
+   "present": true
+  },
+  "rag": {
+   "path": null,
+   "present": false
+  },
+  "bench": {
+   "models": [
+    {
+     "model_name": "smoke2",
+     "params": 5048136,
+     "path": ".\\runs\\smoke2\\final.pt"
+    }
+   ],
+   "trends": {
+    "wikitext_limit_200": {
+     "n_models": 1,
+     "status": "need>=3 models",
+     "rows": [
+      {
+       "model_name": "smoke2",
+       "params": 5048136,
+       "metric": "bits_per_byte",
+       "higher_is_better": false,
+       "value": 6.750523743594597,
+       "n": 199,
+       "task": "wikitext"
+      }
+     ]
+    }
+   },
+   "improved_tasks": [],
+   "criterion_9_pass": false
+  }
+ },
+ "n_criteria": 11,
+ "n_pass": 2,
+ "all_pass": false,
+ "note": "Criteria are evaluated exactly as pre-registered; failures are reported, not hidden. Exp6 small-scale results cannot establish frontier-model superiority."
+}

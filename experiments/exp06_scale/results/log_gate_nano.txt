@@ -1,0 +1,41 @@
+[gate] model=/content/anthracite/exp6/runs/scaling/nano/final.pt d=128 seq=512 K=64 rank=8 device=cuda
+[info] 16,384/32,768 25,122 pos/s elapsed 1s
+[info] 16,384/32,768 64,768 pos/s elapsed 0s
+[gate] calib windows mem=64 gen=64 train=103 val=25 rows train=52,736 val=12,800 info time 2s
+[gate] step 100 train 4.6955 val 4.6416 best 4.6415@50 elapsed 1s
+[gate] step 200 train 4.6952 val 4.6418 best 4.6415@50 elapsed 2s
+[gate] step 300 train 4.6950 val 4.6419 best 4.6415@50 elapsed 4s
+[gate] step 400 train 4.6948 val 4.6418 best 4.6415@50 elapsed 5s
+[gate] trained: best_step=50 best_val_nll=4.6415
+[gate] calib val base 4.6417 entropy-router 4.6417 tau inf
+[info] 16,384/49,152 31,399 pos/s elapsed 1s
+[info] 32,768/49,152 40,291 pos/s elapsed 1s
+[eval] test_mem: base_nll 4.6953 bpt 6.7739
+[eval]   global       nll 4.6953 rel -0.00% gain +0.00000 CI [+0.00000, +0.00000]
+[eval]   global_gate  nll 4.6951 rel -0.00% gain +0.00023 CI [-0.00030, +0.00073]
+[eval]   top1         nll 4.7080 rel +0.27% gain -0.01273 CI [-0.01561, -0.00994]
+[eval]   uniform      nll 4.6977 rel +0.05% gain -0.00240 CI [-0.00367, -0.00128]
+[eval]   gate         nll 4.6951 rel -0.00% gain +0.00023 CI [-0.00030, +0.00075]
+[eval]   entropy      nll 4.6953 rel -0.00% gain +0.00000 CI [+0.00000, +0.00000]
+[eval]   random       nll 4.6955 rel +0.00% gain -0.00018 CI [-0.00039, +0.00004]
+[eval]   wrong        nll 4.6955 rel +0.01% gain -0.00026 CI [-0.00058, +0.00005]
+[eval]   shuffled     nll 4.6953 rel +0.00% gain -0.00004 CI [-0.00030, +0.00024]
+[eval]   oracle       nll 4.6418 rel -1.14% gain +0.05346 CI [+0.05101, +0.05591]
+[eval]   best_cand    nll 4.6418 rel -1.14% gain +0.05346 CI [+0.05110, +0.05610]
+[info] 16,384/49,152 60,151 pos/s elapsed 0s
+[info] 32,768/49,152 49,603 pos/s elapsed 1s
+[eval] test_gen: base_nll 4.6612 bpt 6.7247
+[eval]   global       nll 4.6612 rel +0.00% gain +0.00000 CI [+0.00000, +0.00000]
+[eval]   global_gate  nll 4.6606 rel -0.01% gain +0.00063 CI [+0.00020, +0.00108]
+[eval]   top1         nll 4.6701 rel +0.19% gain -0.00888 CI [-0.01148, -0.00610]
+[eval]   uniform      nll 4.6630 rel +0.04% gain -0.00176 CI [-0.00275, -0.00069]
+[eval]   gate         nll 4.6606 rel -0.01% gain +0.00063 CI [+0.00020, +0.00107]
+[eval]   entropy      nll 4.6612 rel +0.00% gain +0.00000 CI [+0.00000, +0.00000]
+[eval]   random       nll 4.6615 rel +0.01% gain -0.00028 CI [-0.00053, -0.00003]
+[eval]   wrong        nll 4.6613 rel +0.00% gain -0.00008 CI [-0.00038, +0.00023]
+[eval]   shuffled     nll 4.6616 rel +0.01% gain -0.00036 CI [-0.00065, -0.00005]
+[eval]   oracle       nll 4.6098 rel -1.10% gain +0.05138 CI [+0.04905, +0.05379]
+[eval]   best_cand    nll 4.6098 rel -1.10% gain +0.05138 CI [+0.04890, +0.05392]
+[verify] {'n': 49248, 'stage1_match': 1.0, 'stage2_match': 0.9999796946068876, 'elapsed_s': 0.2}
+[criteria] [{"name": "C4_mem_gain>=1%_CI>0", "pass": false}, {"name": "C5_gate_beats_controls_test_mem", "pass": false}, {"name": "C5b_test_gen_harm<=1%", "pass": true}, {"name": "C6_controls_worse", "pass": true}, {"name": "C7_index_integrity>=0.999", "pass": true}]
+[gate] done in 13s -> /content/anthracite/exp6_scale/results/freeze_eval

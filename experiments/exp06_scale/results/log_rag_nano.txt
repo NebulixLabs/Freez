@@ -1,0 +1,7 @@
+[rag] index built in 0.1s M=45,454 size=18.3MB
+[rag] test_mem: base 4.7159 rag 4.7192 freeze_gate 4.7147 free_minus_rag +0.00459 CI [0.0026546417735517024, 0.006515095941722393]
+[rag]   ms/query {"base_forward": 1.94, "freeze_gate": 1.93, "rag_retrieval": 1.42, "rag_forward": 0.67, "rag_total": 2.09, "freeze_total": 3.88}
+[rag] test_gen: base 4.6853 rag 4.6882 freeze_gate 4.6849 free_minus_rag +0.00337 CI [0.0012905651703476906, 0.005703647155314684]
+[rag]   ms/query {"base_forward": 0.62, "freeze_gate": 0.48, "rag_retrieval": 1.3, "rag_forward": 0.65, "rag_total": 1.95, "freeze_total": 1.11}
+[rag] criterion 8: {'pass': True, 'nll_freeze_beats_rag_ci': True, 'faster': True, 'smaller': True}
+[rag] saved -> /content/anthracite/exp6_scale/results/rag

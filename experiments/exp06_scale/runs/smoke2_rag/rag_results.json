@@ -1,0 +1,80 @@
+{
+ "args": {
+  "data": ".\\data_mini",
+  "ckpt": ".\\runs\\smoke2\\final.pt",
+  "freeze": ".\\runs\\smoke2_freeze",
+  "gate": ".\\runs\\smoke2_gate2\\gate.pt",
+  "out": ".\\runs\\smoke2_rag",
+  "splits": "test_gen",
+  "queries": 8,
+  "batch": 4,
+  "ctx": 32,
+  "target": 32,
+  "topk": 2,
+  "chunk": 22,
+  "seed": 0
+ },
+ "index_size_bytes": 157220,
+ "freeze_size_bytes": 98929,
+ "freeze_corpus_tokens": 0,
+ "n_index_chunks": 681,
+ "splits": {
+  "test_gen": {
+   "split": "test_gen",
+   "n_queries": 8,
+   "ctx": 32,
+   "target": 32,
+   "topk": 2,
+   "chunk": 22,
+   "nll_base": 1.5828677117824554,
+   "nll_rag": 1.5837634801864624,
+   "nll_freeze_gate": 1.5805453658103943,
+   "rag_gain_vs_base": {
+    "mean_gain": -0.000895768404006958,
+    "ci95": [
+     -0.0037731237709522246,
+     0.0021291822195053096
+    ],
+    "n": 8,
+    "n_boot": 1000
+   },
+   "freeze_gain_vs_base": {
+    "mean_gain": 0.0023223459720611572,
+    "ci95": [
+     -0.0035283543169498444,
+     0.0119121752679348
+    ],
+    "n": 8,
+    "n_boot": 1000
+   },
+   "freeze_minus_rag": {
+    "mean_gain": 0.0032181143760681152,
+    "ci95": [
+     -0.0038685258477926254,
+     0.014141571894288062
+    ],
+    "n": 8,
+    "n_boot": 1000
+   },
+   "ms_per_query": {
+    "base_forward": 89.86985000046843,
+    "freeze_gate": 260.03291249980975,
+    "rag_retrieval": 1.2738250006805174,
+    "rag_forward": 183.46727500011184,
+    "rag_total": 184.74110000079236,
+    "freeze_total": 349.9027625002782
+   }
+  }
+ },
+ "notes": {
+  "rag": "TF-IDF unigram over token ids; index only freeze_fit (disjoint from test_mem/test_gen); top-4 chunks prepended",
+  "latency": "batched CPU wall-clock per query, batch=4",
+  "size": "Freeze counts 2 code bytes per corpus token + centroids + slices + gate.pt; RAG counts sparse index + chunk ids + idf"
+ },
+ "criterion_8": {
+  "pass": false,
+  "nll_freeze_beats_rag_ci": false,
+  "faster": false,
+  "smaller": true
+ }
+}

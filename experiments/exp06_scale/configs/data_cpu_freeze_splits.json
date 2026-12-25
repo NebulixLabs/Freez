@@ -1,0 +1,36 @@
+{
+ "profile": "cpu_freeze_lite",
+ "total_tokens": 46500000,
+ "vocab_size": 2048,
+ "tokenizer": "/content/anthracite/exp6/data_cpu_freeze/tokenizer.json",
+ "splits": {
+  "train": {
+   "start": 0,
+   "tokens": 40000000
+  },
+  "val": {
+   "start": 40000000,
+   "tokens": 2000000
+  },
+  "freeze_fit": {
+   "start": 42000000,
+   "tokens": 2000000
+  },
+  "calib_mem": {
+   "start": 44000000,
+   "tokens": 500000
+  },
+  "test_mem": {
+   "start": 44500000,
+   "tokens": 500000
+  },
+  "calib_gen": {
+   "start": 54000000,
+   "tokens": 500000
+  },
+  "test_gen": {
+   "start": 56000000,
+   "tokens": 1000000
+  }
+ }
+}

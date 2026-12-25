@@ -1,0 +1,37 @@
+{
+ "profile": "mini_synthetic",
+ "total_tokens": 60000,
+ "vocab_size": 2048,
+ "tokenizer": "data_mini\\tokenizer.json",
+ "splits": {
+  "train": {
+   "start": 0,
+   "tokens": 20000
+  },
+  "val": {
+   "start": 20000,
+   "tokens": 5000
+  },
+  "freeze_fit": {
+   "start": 25000,
+   "tokens": 15000
+  },
+  "calib_mem": {
+   "start": 40000,
+   "tokens": 5000
+  },
+  "test_mem": {
+   "start": 45000,
+   "tokens": 5000
+  },
+  "calib_gen": {
+   "start": 50000,
+   "tokens": 5000
+  },
+  "test_gen": {
+   "start": 55000,
+   "tokens": 5000
+  }
+ },
+ "synthetic": true
+}

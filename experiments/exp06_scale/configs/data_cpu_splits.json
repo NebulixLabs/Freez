@@ -1,0 +1,40 @@
+{
+ "profile": "cpu_micro",
+ "total_tokens": 58000000,
+ "vocab_size": 2048,
+ "tokenizer": "/content/anthracite/exp6/data_cpu/tokenizer.json",
+ "splits": {
+  "train": {
+   "start": 0,
+   "tokens": 40000000
+  },
+  "val": {
+   "start": 40000000,
+   "tokens": 2000000
+  },
+  "freeze_fit": {
+   "start": 42000000,
+   "tokens": 8000000
+  },
+  "calib_mem": {
+   "start": 50000000,
+   "tokens": 2000000
+  },
+  "test_mem": {
+   "start": 52000000,
+   "tokens": 2000000
+  },
+  "calib_gen": {
+   "start": 54000000,
+   "tokens": 2000000
+  },
+  "test_gen": {
+   "start": 56000000,
+   "tokens": 2000000
+  }
+ },
+ "docs": 54272,
+ "chars": 167509759,
+ "chars_per_token": 2.883385206857926,
+ "stream_seconds": 149.2
+}

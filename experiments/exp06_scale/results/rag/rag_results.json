@@ -1,0 +1,126 @@
+{
+ "args": {
+  "data": "/content/anthracite/exp6/data_cpu_freeze",
+  "ckpt": "/content/anthracite/exp6/runs/scaling/nano/final.pt",
+  "freeze": "/content/anthracite/exp6_scale/results/freeze_nano",
+  "gate": "/content/anthracite/exp6_scale/results/freeze_eval/gate.pt",
+  "out": "/content/anthracite/exp6_scale/results/rag",
+  "splits": "test_mem,test_gen",
+  "queries": 128,
+  "batch": 8,
+  "ctx": 256,
+  "target": 64,
+  "topk": 4,
+  "chunk": 44,
+  "seed": 0
+ },
+ "index_size_bytes": 18260708,
+ "freeze_size_bytes": 6606961,
+ "freeze_corpus_tokens": 3000000,
+ "n_index_chunks": 45454,
+ "splits": {
+  "test_mem": {
+   "split": "test_mem",
+   "n_queries": 128,
+   "ctx": 256,
+   "target": 64,
+   "topk": 4,
+   "chunk": 44,
+   "nll_base": 4.715897226706147,
+   "nll_rag": 4.719244237989187,
+   "nll_freeze_gate": 4.714656334370375,
+   "rag_gain_vs_base": {
+    "mean_gain": -0.0033470112830400467,
+    "ci95": [
+     -0.004965906497091055,
+     -0.0016007253434509041
+    ],
+    "n": 128,
+    "n_boot": 1000
+   },
+   "freeze_gain_vs_base": {
+    "mean_gain": 0.0012408923357725143,
+    "ci95": [
+     0.00022877999581396582,
+     0.0022223694249987602
+    ],
+    "n": 128,
+    "n_boot": 1000
+   },
+   "freeze_minus_rag": {
+    "mean_gain": 0.004587903618812561,
+    "ci95": [
+     0.0026546417735517024,
+     0.006515095941722393
+    ],
+    "n": 128,
+    "n_boot": 1000
+   },
+   "ms_per_query": {
+    "base_forward": 1.9448038359346498,
+    "freeze_gate": 1.9333565859387392,
+    "rag_retrieval": 1.4196039218763445,
+    "rag_forward": 0.6708589531285725,
+    "rag_total": 2.090462875004917,
+    "freeze_total": 3.878160421873389
+   }
+  },
+  "test_gen": {
+   "split": "test_gen",
+   "n_queries": 128,
+   "ctx": 256,
+   "target": 64,
+   "topk": 4,
+   "chunk": 44,
+   "nll_base": 4.685269081965089,
+   "nll_rag": 4.688223283737898,
+   "nll_freeze_gate": 4.684855125844479,
+   "rag_gain_vs_base": {
+    "mean_gain": -0.0029542017728090286,
+    "ci95": [
+     -0.005248604109510779,
+     -0.0010629524942487487
+    ],
+    "n": 128,
+    "n_boot": 1000
+   },
+   "freeze_gain_vs_base": {
+    "mean_gain": 0.0004139561206102371,
+    "ci95": [
+     -0.00043516722507774824,
+     0.0012655045837163925
+    ],
+    "n": 128,
+    "n_boot": 1000
+   },
+   "freeze_minus_rag": {
+    "mean_gain": 0.0033681578934192657,
+    "ci95": [
+     0.0012905651703476906,
+     0.005703647155314684
+    ],
+    "n": 128,
+    "n_boot": 1000
+   },
+   "ms_per_query": {
+    "base_forward": 0.6248660390646421,
+    "freeze_gate": 0.4826778359419137,
+    "rag_retrieval": 1.2997341250002847,
+    "rag_forward": 0.6517595156250167,
+    "rag_total": 1.9514936406253014,
+    "freeze_total": 1.1075438750065558
+   }
+  }
+ },
+ "notes": {
+  "rag": "TF-IDF unigram over token ids; index only freeze_fit (disjoint from test_mem/test_gen); top-4 chunks prepended",
+  "latency": "batched CPU wall-clock per query, batch=8",
+  "size": "Freeze counts 2 code bytes per corpus token + centroids + slices + gate.pt; RAG counts sparse index + chunk ids + idf"
+ },
+ "criterion_8": {
+  "pass": true,
+  "nll_freeze_beats_rag_ci": true,
+  "faster": true,
+  "smaller": true
+ }
+}

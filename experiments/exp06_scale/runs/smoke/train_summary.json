@@ -1,0 +1,39 @@
+{
+ "config": "v3_tiny",
+ "params": {
+  "total": 5048136,
+  "tok_emb": 4194304,
+  "loop_emb": 1024,
+  "block": 852544,
+  "ln_f": 256
+ },
+ "steps": 195,
+ "tokens_seen": 49920,
+ "final_val": {
+  "nll": 10.054478923166831,
+  "ppl": 23259.732443949375,
+  "tokens": 8128
+ },
+ "elapsed_s": 230.1,
+ "args": {
+  "data": ".\\data_synth",
+  "config": "v3_tiny",
+  "out": ".\\runs\\smoke",
+  "tokens": 50000,
+  "steps": null,
+  "seq": 128,
+  "batch": 2,
+  "grad_accum": 1,
+  "lr": 0.003,
+  "warmup": 100,
+  "min_lr_frac": 0.1,
+  "wd": 0.1,
+  "clip": 1.0,
+  "eval_every": 50,
+  "save_every": 500,
+  "eval_windows": 64,
+  "log_every": 20,
+  "seed": 0,
+  "resume": null
+ }
+}

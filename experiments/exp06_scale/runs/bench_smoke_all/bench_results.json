@@ -1,0 +1,82 @@
+{
+ "checkpoint": ".\\runs\\rand_pico\\ckpt.pt",
+ "model_name": "rand_pico",
+ "params": 317160,
+ "config": {
+  "vocab_size": 2048,
+  "d_model": 96,
+  "n_heads": 3,
+  "n_loops": 4,
+  "d_ff": 288,
+  "seq_len": 512
+ },
+ "limit": 3,
+ "wikitext_limit": 300,
+ "max_seq": 512,
+ "tasks": {
+  "wikitext": {
+   "task_type": "bits_per_byte",
+   "n_tokens": 299,
+   "n_bytes": 688,
+   "nll_per_token": 7.665029264214047,
+   "ppl": 2132.455185659705,
+   "bits_per_byte": 4.805859902060124,
+   "elapsed_s": 16.2
+  },
+  "lambada": {
+   "error": "RuntimeError: The size of tensor a (3) must match the size of tensor b (157) at non-singleton dimension 1",
+   "trace": "Traceback (most recent call last):\n  File \"C:\\Users\\I\\OpenAnthracite\\experiments\\exp6_scale\\exp6_bench.py\", line 229, in main\n    r = run_lambada(model, tok, device, max_seq, args.limit)\n  File \"C:\\Users\\I\\OpenAnthracite\\experiments\\exp6_scale\\exp6_bench.py\", line 184, in run_lambada\n    f, fi = greedy_teacher_acc(model, ctx, cont, device, max_seq)\n            ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\I\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\torch\\utils\\_contextlib.py\", line 124, in decorate_context\n    return func(*args, **kwargs)\n  File \"C:\\Users\\I\\OpenAnthracite\\experiments\\exp6_scale\\exp6_bench.py\", line 88, in greedy_teacher_acc\n    match = (pred[start:] == y[start:])\n             ^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: The size of tensor a (3) must match the size of tensor b (157) at non-singleton dimension 1\n",
+   "elapsed_s": 13.5
+  },
+  "piqa": {
+   "task_type": "multiple_choice",
+   "n": 3,
+   "n_choices": 2,
+   "acc": 0.6666666666666666,
+   "se": 0.2721655269759087,
+   "mean_gold_nll_per_tok": 7.654689618080429,
+   "elapsed_s": 4.4
+  },
+  "hellaswag": {
+   "task_type": "multiple_choice",
+   "n": 3,
+   "n_choices": 4,
+   "acc": 0.0,
+   "se": 1.825741858350554e-05,
+   "mean_gold_nll_per_tok": 7.684609028649709,
+   "elapsed_s": 2.7
+  },
+  "arceasy": {
+   "task_type": "multiple_choice",
+   "n": 3,
+   "n_choices": 4,
+   "acc": 0.0,
+   "se": 1.825741858350554e-05,
+   "mean_gold_nll_per_tok": 7.630177210247706,
+   "elapsed_s": 3.3
+  },
+  "winogrande": {
+   "task_type": "multiple_choice",
+   "n": 3,
+   "n_choices": 2,
+   "acc": 0.6666666666666666,
+   "se": 0.2721655269759087,
+   "mean_gold_nll_per_tok": 7.60831309261485,
+   "elapsed_s": 3.3
+  },
+  "openbookqa": {
+   "task_type": "multiple_choice",
+   "n": 3,
+   "n_choices": 4,
+   "acc": 0.6666666666666666,
+   "se": 0.2721655269759087,
+   "mean_gold_nll_per_tok": 7.544416498254847,
+   "elapsed_s": 3.1
+  }
+ },
+ "notes": {
+  "wikitext": "bits per byte on WikiText-103 raw test; EOS between non-empty lines; tokenizer-specific",
+  "lambada": "strict teacher-forced greedy exact match of all continuation tokens + first-token match",
+  "multiple_choice": "length-normalized log-likelihood of ' '+choice given prompt"
+ }
+}

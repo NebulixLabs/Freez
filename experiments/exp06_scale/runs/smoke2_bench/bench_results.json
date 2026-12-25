@@ -1,0 +1,37 @@
+{
+ "checkpoint": ".\\runs\\smoke2\\final.pt",
+ "model_name": "smoke2",
+ "params": 5048136,
+ "config": {
+  "vocab_size": 16384,
+  "d_model": 256,
+  "n_heads": 8,
+  "n_loops": 4,
+  "d_ff": 768,
+  "seq_len": 512
+ },
+ "limit": 3,
+ "wikitext_limit": 200,
+ "max_seq": 512,
+ "tasks": {
+  "wikitext": {
+   "task_type": "bits_per_byte",
+   "n_tokens": 199,
+   "n_bytes": 445,
+   "nll_per_token": 10.463328605920227,
+   "ppl": 35007.88517879948,
+   "bits_per_byte": 6.750523743594597,
+   "elapsed_s": 168.6
+  },
+  "piqa": {
+   "error": "RuntimeError: Dataset scripts are no longer supported, but found piqa.py",
+   "trace": "Traceback (most recent call last):\n  File \"C:\\Users\\I\\OpenAnthracite\\experiments\\exp6_scale\\exp6_bench.py\", line 218, in main\n    ds = load_dataset(\"piqa\", split=\"validation\")\n  File \"C:\\Users\\I\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\datasets\\load.py\", line 1696, in load_dataset\n    builder_instance = load_dataset_builder(\n        path=path,\n    ...<10 lines>...\n        **config_kwargs,\n    )\n  File \"C:\\Users\\I\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\datasets\\load.py\", line 1323, in load_dataset_builder\n    dataset_module = dataset_module_factory(\n        path,\n    ...<5 lines>...\n        cache_dir=cache_dir,\n    )\n  File \"C:\\Users\\I\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\datasets\\load.py\", line 1215, in dataset_module_factory\n    raise e1 from None\n  File \"C:\\Users\\I\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\datasets\\load.py\", line 1175, in dataset_module_factory\n    raise RuntimeError(f\"Dataset scripts are no longer supported, but found {filename}\")\nRuntimeError: Dataset scripts are no longer supported, but found piqa.py\n",
+   "elapsed_s": 2.6
+  }
+ },
+ "notes": {
+  "wikitext": "bits per byte on WikiText-103 raw test; EOS between non-empty lines; tokenizer-specific",
+  "lambada": "strict teacher-forced greedy exact match of all continuation tokens + first-token match",
+  "multiple_choice": "length-normalized log-likelihood of ' '+choice given prompt"
+ }
+}

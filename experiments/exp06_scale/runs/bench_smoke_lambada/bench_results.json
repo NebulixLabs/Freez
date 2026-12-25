@@ -1,0 +1,32 @@
+{
+ "checkpoint": ".\\runs\\rand_pico\\ckpt.pt",
+ "model_name": "rand_pico",
+ "params": 317160,
+ "config": {
+  "vocab_size": 2048,
+  "d_model": 96,
+  "n_heads": 3,
+  "n_loops": 4,
+  "d_ff": 288,
+  "seq_len": 512
+ },
+ "limit": 5,
+ "wikitext_limit": 0,
+ "max_seq": 512,
+ "tasks": {
+  "lambada": {
+   "task_type": "last_word",
+   "n": 5,
+   "acc_exact_teacher_greedy": 0.0,
+   "acc_first_token": 0.0,
+   "se_exact": 1.4142135623730951e-05,
+   "mean_gold_nll_per_tok": 7.6761387507120755,
+   "elapsed_s": 9.2
+  }
+ },
+ "notes": {
+  "wikitext": "bits per byte on WikiText-103 raw test; EOS between non-empty lines; tokenizer-specific",
+  "lambada": "strict teacher-forced greedy exact match of all continuation tokens + first-token match",
+  "multiple_choice": "length-normalized log-likelihood of ' '+choice given prompt"
+ }
+}

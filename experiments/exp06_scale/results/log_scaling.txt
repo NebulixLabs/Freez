@@ -1,0 +1,13 @@
+[scaling] 40 points, 4 runs, N=[317160, 476104, 837000, 1378120], D range 409,600..3,997,696
+[scaling] E=0.0000 A=5.48 alpha=0.0522 B=92.3 beta=0.2057 R2log=0.9686 RMSE_bpt=0.1279
+[scaling] LORO micro: rmse_bpt 0.2991 max_abs 0.4160
+[scaling] LORO nano: rmse_bpt 0.1437 max_abs 0.2039
+[scaling] LORO pico: rmse_bpt 0.0804 max_abs 0.1516
+[scaling] LORO small_n: rmse_bpt 0.2950 max_abs 0.5557
+[scaling] proj 10x_N     N=13,781,200 D=3,997,696 point 6.3695 CI95 [6.2100, 6.7240]
+[scaling] proj 100x_N    N=137,812,000 D=3,997,696 point 6.1066 CI95 [5.8625, 6.7240]
+[scaling] proj 10x_D     N=1,378,120 D=39,976,960 point 5.1384 CI95 [4.8317, 5.6549]
+[scaling] proj 100x_D    N=1,378,120 D=399,769,600 point 4.1872 CI95 [3.5313, 5.2054]
+[scaling] proj 10x_both  N=13,781,200 D=39,976,960 point 4.8419 CI95 [4.6120, 5.4896]
+[scaling] proj 100x_both N=137,812,000 D=399,769,600 point 3.6278 CI95 [3.2247, 4.9146]
+[scaling] saved -> /content/anthracite/exp6_scale/results/scaling

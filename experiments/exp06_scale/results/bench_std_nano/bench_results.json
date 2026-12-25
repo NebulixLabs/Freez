@@ -1,0 +1,86 @@
+{
+ "checkpoint": "/content/anthracite/exp6/runs/baseline/standard_nano/final.pt",
+ "model_name": "standard_nano",
+ "params": 513184,
+ "config": {
+  "vocab_size": 2048,
+  "d_model": 112,
+  "n_heads": 4,
+  "n_layers": 2,
+  "d_ff": 272,
+  "seq_len": 512
+ },
+ "limit": 200,
+ "wikitext_limit": 100000,
+ "max_seq": 512,
+ "tasks": {
+  "wikitext": {
+   "task_type": "bits_per_byte",
+   "n_tokens": 99528,
+   "n_bytes": 268309,
+   "nll_per_token": 5.034914822375676,
+   "ppl": 153.68650140323118,
+   "bits_per_byte": 2.6944907883719056,
+   "elapsed_s": 3.1
+  },
+  "lambada": {
+   "task_type": "last_word",
+   "n": 200,
+   "acc_exact_teacher_greedy": 0.0,
+   "acc_first_token": 0.02,
+   "se_exact": 2.23606797749979e-06,
+   "mean_gold_nll_per_tok": 5.399046548763911,
+   "elapsed_s": 2.5
+  },
+  "piqa": {
+   "task_type": "multiple_choice",
+   "n": 200,
+   "n_choices": 2,
+   "acc": 0.56,
+   "se": 0.035099857549568486,
+   "mean_gold_nll_per_tok": 4.812932092951069,
+   "elapsed_s": 2.0
+  },
+  "hellaswag": {
+   "task_type": "multiple_choice",
+   "n": 200,
+   "n_choices": 4,
+   "acc": 0.23,
+   "se": 0.02975735203273302,
+   "mean_gold_nll_per_tok": 4.477944150346254,
+   "elapsed_s": 3.0
+  },
+  "arceasy": {
+   "task_type": "multiple_choice",
+   "n": 200,
+   "n_choices": 4,
+   "acc": 0.25,
+   "se": 0.030618621784789725,
+   "mean_gold_nll_per_tok": 5.028414722115076,
+   "elapsed_s": 3.2
+  },
+  "winogrande": {
+   "task_type": "multiple_choice",
+   "n": 200,
+   "n_choices": 2,
+   "acc": 0.48,
+   "se": 0.03532704346531139,
+   "mean_gold_nll_per_tok": 5.181896434792765,
+   "elapsed_s": 2.1
+  },
+  "openbookqa": {
+   "task_type": "multiple_choice",
+   "n": 200,
+   "n_choices": 4,
+   "acc": 0.23,
+   "se": 0.02975735203273302,
+   "mean_gold_nll_per_tok": 5.411540507773294,
+   "elapsed_s": 3.6
+  }
+ },
+ "notes": {
+  "wikitext": "bits per byte on WikiText-103 raw test; EOS between non-empty lines; tokenizer-specific",
+  "lambada": "strict teacher-forced greedy exact match of all continuation tokens + first-token match",
+  "multiple_choice": "length-normalized log-likelihood of ' '+choice given prompt"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "profile": "synthetic",
+ "total_tokens": 2000000,
+ "vocab_size": 16384,
+ "tokenizer": ".\\data_synth\\tokenizer.json",
+ "splits": {
+  "train": {
+   "start": 0,
+   "tokens": 1200000
+  },
+  "val": {
+   "start": 1200000,
+   "tokens": 100000
+  },
+  "freeze_fit": {
+   "start": 1300000,
+   "tokens": 300000
+  },
+  "calib_mem": {
+   "start": 1600000,
+   "tokens": 100000
+  },
+  "test_mem": {
+   "start": 1700000,
+   "tokens": 100000
+  },
+  "calib_gen": {
+   "start": 1800000,
+   "tokens": 100000
+  },
+  "test_gen": {
+   "start": 1900000,
+   "tokens": 100000
+  }
+ },
+ "synthetic": true,
+ "seed": 0
+}

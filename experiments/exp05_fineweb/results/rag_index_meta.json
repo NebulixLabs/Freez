@@ -1,0 +1,15 @@
+{
+ "n_chunks": 1562500,
+ "chunk_tokens": 64,
+ "vocab": 4096,
+ "nnz": 82794990,
+ "csr_bytes": 668609924,
+ "csc_index_bytes": 662376308,
+ "idf_bytes": 16384,
+ "raw_corpus_tokens": 100000000,
+ "raw_corpus_bytes": 200000000,
+ "total_store_bytes": 862392692,
+ "bytes_per_corpus_token": 8.62392692,
+ "idf_sha256": "0faf51a54a38707f318a29a8c6d2fa9dbabce804c96ae873e3272820d42c8470",
+ "build_time_s": 6.7
+}

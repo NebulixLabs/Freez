@@ -1,0 +1,1182 @@
+{
+ "criteria": [
+  {
+   "name": "C1_scaling_runs_complete_and_finite",
+   "pass": false,
+   "detail": {
+    "runs": {
+     "micro": {
+      "complete": true,
+      "finite": true,
+      "last_train_nll": 4.920662879943848,
+      "final_val_nll": 4.841096702620475,
+      "final_train_lt_val": false,
+      "n_val_evals": 10
+     },
+     "nano": {
+      "complete": true,
+      "finite": true,
+      "last_train_nll": 4.773266315460205,
+      "final_val_nll": 4.672795185604207,
+      "final_train_lt_val": false,
+      "n_val_evals": 10
+     },
+     "pico": {
+      "complete": true,
+      "finite": true,
+      "last_train_nll": 4.852468490600586,
+      "final_val_nll": 4.764280076596135,
+      "final_train_lt_val": false,
+      "n_val_evals": 10
+     },
+     "small_n": {
+      "complete": true,
+      "finite": true,
+      "last_train_nll": 4.707123279571533,
+      "final_val_nll": 4.603879506807271,
+      "final_train_lt_val": false,
+      "n_val_evals": 10
+     }
+    },
+    "runs_dir": "/content/anthracite/exp6/runs/scaling"
+   }
+  },
+  {
+   "name": "C2_monotone_bpb_N_and_D",
+   "pass": false,
+   "detail": {
+    "N_final_bpt": [
+     6.873403239911335,
+     6.741418441361014,
+     6.984226205334473,
+     6.641994133321177
+    ],
+    "N_final_D": [
+     3997696,
+     3997696,
+     3997696,
+     3997696
+    ],
+    "same_D": true,
+    "N_monotone_decreasing": false,
+    "D_runs": {
+     "pico": {
+      "n": 10,
+      "monotone_decreasing": true,
+      "bpt": [
+       9.27658695702906,
+       8.51062177082281,
+       8.107109971498907,
+       7.786406944853193,
+       7.5151964944717315,
+       7.267061223585935,
+       7.092346171600946,
+       6.9739999217088116,
+       6.908037333657297,
+       6.873403239911335
+      ],
+      "D": [
+       409600,
+       819200,
+       1228800,
+       1638400,
+       2048000,
+       2457600,
+       2867200,
+       3276800,
+       3686400,
+       3997696
+      ]
+     },
+     "nano": {
+      "n": 10,
+      "monotone_decreasing": true,
+      "bpt": [
+       9.314115582735624,
+       8.252685930924164,
+       7.901150775462553,
+       7.5908853819558,
+       7.340977894136006,
+       7.105994370134995,
+       6.947407879419043,
+       6.844366074165397,
+       6.7692080160133505,
+       6.741418441361014
+      ],
+      "D": [
+       409600,
+       819200,
+       1228800,
+       1638400,
+       2048000,
+       2457600,
+       2867200,
+       3276800,
+       3686400,
+       3997696
+      ]
+     },
+     "micro": {
+      "n": 10,
+      "monotone_decreasing": true,
+      "bpt": [
+       9.429598662763707,
+       8.368871384059638,
+       7.956135078848012,
+       7.697901729830152,
+       7.502664321313056,
+       7.335019268110365,
+       7.190299304369841,
+       7.08053670521666,
+       7.0146505407355875,
+       6.984226205334473
+      ],
+      "D": [
+       409600,
+       819200,
+       1228800,
+       1638400,
+       2048000,
+       2457600,
+       2867200,
+       3276800,
+       3686400,
+       3997696
+      ]
+     },
+     "small_n": {
+      "n": 10,
+      "monotone_decreasing": true,
+      "bpt": [
+       8.773288462362856,
+       8.082501151018013,
+       7.686018338503993,
+       7.421585461202362,
+       7.2102691193492365,
+       7.000250255001536,
+       6.861043989081725,
+       6.748028520166954,
+       6.677309577230689,
+       6.641994133321177
+      ],
+      "D": [
+       409600,
+       819200,
+       1228800,
+       1638400,
+       2048000,
+       2457600,
+       2867200,
+       3276800,
+       3686400,
+       3997696
+      ]
+     }
+    }
+   }
+  },
+  {
+   "name": "C3_scaling_fit_and_loro",
+   "pass": false,
+   "detail": {
+    "r2_log": 0.9685798419872572,
+    "r2_linear": 0.9704573559340028,
+    "rmse_bpt": 0.12791268152948693,
+    "max_loro_rmse_bpt": 0.2990680633184146,
+    "lr_n": 4,
+    "fit": {
+     "E": 6.184609269643499e-14,
+     "A": 5.475630067163431,
+     "alpha": 0.052219722793362705,
+     "B": 92.34876522740582,
+     "beta": 0.20571768350678596,
+     "r2_log": 0.9685798419872572,
+     "r2_linear": 0.9704573559340028,
+     "rmse_log": 0.016791727171120627,
+     "rmse_bpt": 0.12791268152948693,
+     "se_param": {
+      "E": 67.30970022901796,
+      "logA": 7.436875923200852,
+      "alpha": 1.2919012985051825,
+      "logB": 0.832832087677586,
+      "beta": 0.09017395823959788
+     },
+     "bootstrap_ci95_params": {
+      "E": [
+       3.567156304620404e-16,
+       4.379798081357147
+      ],
+      "A": [
+       3.794049917313339,
+       22954310357.663128
+      ],
+      "alpha": [
+       0.022505814351784614,
+       1.9999999999999998
+      ],
+      "B": [
+       49.830034600539186,
+       543.3905784403481
+      ],
+      "beta": [
+       0.13313791761482074,
+       0.37416805912476664
+      ]
+     },
+     "n_boot_ok": 1000
+    }
+   }
+  },
+  {
+   "name": "C4_mem_gain>=1%_CI>0",
+   "pass": false,
+   "detail": {
+    "rel": -4.895200607327626e-05,
+    "ci95": [
+     -0.000296053982501121,
+     0.0007462654919104732
+    ]
+   }
+  },
+  {
+   "name": "C5_gate_beats_controls_test_mem",
+   "pass": false,
+   "detail": {
+    "global": {
+     "gate_minus_control": -0.00022983551025390625,
+     "control_minus_gate": 0.00022983551025390625,
+     "ci95": [
+      -0.0003387370423553193,
+      0.0007308428902452609
+     ],
+     "control_nll": 4.695291042327881
+    },
+    "top1": {
+     "gate_minus_control": -0.012958526611328125,
+     "control_minus_gate": 0.012958526611328125,
+     "ci95": [
+      0.010407357479727845,
+      0.015546727382847318
+     ],
+     "control_nll": 4.708019733428955
+    },
+    "random": {
+     "gate_minus_control": -0.00040531158447265625,
+     "control_minus_gate": 0.00040531158447265625,
+     "ci95": [
+      -0.0001678937276229438,
+      0.0009673417484426256
+     ],
+     "control_nll": 4.6954665184021
+    },
+    "entropy": {
+     "gate_minus_control": -0.00022983551025390625,
+     "control_minus_gate": 0.00022983551025390625,
+     "ci95": [
+      -0.0003205726551215093,
+      0.0007635430947819561
+     ],
+     "control_nll": 4.695291042327881
+    }
+   }
+  },
+  {
+   "name": "C5b_test_gen_harm<=1%",
+   "pass": true,
+   "detail": {
+    "rel": -0.00013501642097140114,
+    "ci95": [
+     0.00019977648924509597,
+     0.0010746780862575633
+    ]
+   }
+  },
+  {
+   "name": "C6_controls_worse",
+   "pass": true,
+   "detail": {
+    "wrong": 0.00048828125,
+    "shuffled": 0.0002684593200683594,
+    "random": 0.00040531158447265625
+   }
+  },
+  {
+   "name": "C7_index_integrity>=0.999",
+   "pass": true,
+   "detail": {
+    "criterion": {
+     "name": "C7_index_integrity>=0.999",
+     "pass": true,
+     "detail": {
+      "n": 49248,
+      "stage1_match": 1.0,
+      "stage2_match": 0.9999796946068876,
+      "elapsed_s": 0.2
+     }
+    },
+    "index_integrity": {
+     "n": 49248,
+     "stage1_match": 1.0,
+     "stage2_match": 0.9999796946068876,
+     "elapsed_s": 0.2
+    },
+    "verified": true
+   }
+  },
+  {
+   "name": "C8_freeze_beats_rag_leakfree",
+   "pass": true,
+   "detail": {
+    "pass": true,
+    "nll_freeze_beats_rag_ci": true,
+    "faster": true,
+    "smaller": true
+   }
+  },
+  {
+   "name": "C9_downstream_benchmark_improves_with_scale",
+   "pass": true,
+   "detail": {
+    "improved_tasks": [
+     "hellaswag",
+     "openbookqa"
+    ],
+    "trends": {
+     "wikitext_limit_100000": {
+      "n_models": 4,
+      "slope": {
+       "slope_per_decade": -0.08292997602974579,
+       "se": 0.08657751662759046,
+       "ci95": [
+        -0.455442964277761,
+        0.28958301221826943
+       ],
+       "n": 4,
+       "intercept": 3.303846856455884
+      },
+      "monotone": false,
+      "ci_imp": false,
+      "rows": [
+       {
+        "model_name": "pico",
+        "params": 317160,
+        "metric": "bits_per_byte",
+        "higher_is_better": false,
+        "value": 2.847728884274543,
+        "n": 99528,
+        "task": "wikitext"
+       },
+       {
+        "model_name": "nano",
+        "params": 476104,
+        "metric": "bits_per_byte",
+        "higher_is_better": false,
+        "value": 2.8101953903041044,
+        "n": 99528,
+        "task": "wikitext"
+       },
+       {
+        "model_name": "micro",
+        "params": 837000,
+        "metric": "bits_per_byte",
+        "higher_is_better": false,
+        "value": 2.8609682697513974,
+        "n": 99528,
+        "task": "wikitext"
+       },
+       {
+        "model_name": "small_n",
+        "params": 1378120,
+        "metric": "bits_per_byte",
+        "higher_is_better": false,
+        "value": 2.7691199112489047,
+        "n": 99528,
+        "task": "wikitext"
+       }
+      ]
+     },
+     "lambada": {
+      "n_models": 4,
+      "slope": {
+       "slope_per_decade": 0.0,
+       "se": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "n": 4,
+       "intercept": 0.0
+      },
+      "monotone": false,
+      "ci_imp": false,
+      "rows": [
+       {
+        "model_name": "pico",
+        "params": 317160,
+        "metric": "acc_exact_teacher_greedy",
+        "higher_is_better": true,
+        "value": 0.0,
+        "n": 200,
+        "task": "lambada"
+       },
+       {
+        "model_name": "nano",
+        "params": 476104,
+        "metric": "acc_exact_teacher_greedy",
+        "higher_is_better": true,
+        "value": 0.0,
+        "n": 200,
+        "task": "lambada"
+       },
+       {
+        "model_name": "micro",
+        "params": 837000,
+        "metric": "acc_exact_teacher_greedy",
+        "higher_is_better": true,
+        "value": 0.0,
+        "n": 200,
+        "task": "lambada"
+       },
+       {
+        "model_name": "small_n",
+        "params": 1378120,
+        "metric": "acc_exact_teacher_greedy",
+        "higher_is_better": true,
+        "value": 0.0,
+        "n": 200,
+        "task": "lambada"
+       }
+      ]
+     },
+     "piqa": {
+      "n_models": 4,
+      "slope": {
+       "slope_per_decade": 0.03921085708271801,
+       "se": 0.02888201533003542,
+       "ci95": [
+        -0.08505842501618471,
+        0.16348013918162072
+       ],
+       "n": 4,
+       "intercept": 0.31717518887271534
+      },
+      "monotone": false,
+      "ci_imp": false,
+      "rows": [
+       {
+        "model_name": "pico",
+        "params": 317160,
+        "metric": "acc",
+        "higher_is_better": true,
+        "value": 0.54,
+        "n": 200,
+        "task": "piqa"
+       },
+       {
+        "model_name": "nano",
+        "params": 476104,
+        "metric": "acc",
+        "higher_is_better": true,
+        "value": 0.525,
+        "n": 200,
+        "task": "piqa"
+       },
+       {
+        "model_name": "micro",
+        "params": 837000,
+        "metric": "acc",
+        "higher_is_better": true,
+        "value": 0.56,
+        "n": 200,
+        "task": "piqa"
+       },
+       {
+        "model_name": "small_n",
+        "params": 1378120,
+        "metric": "acc",
+        "higher_is_better": true,
+        "value": 0.555,
+        "n": 200,
+        "task": "piqa"
+       }
+      ]
+     },
+     "hellaswag": {
+      "n_models": 4,
+      "slope": {
+       "slope_per_decade": 0.08593353460208292,
+       "se": 0.02891284891087579,
+       "ci95": [
+        -0.03846841368758892,
+        0.21033548289175474
+       ],
+       "n": 4,
+       "intercept": -0.27304516329925715
+      },
+      "monotone": true,
+      "ci_imp": false,
+      "rows": [
+       {
+        "model_name": "pico",
+        "params": 317160,
+        "metric": "acc",
+        "higher_is_better": true,
+        "value": 0.205,
+        "n": 200,
+        "task": "hellaswag"
+       },
+       {
+        "model_name": "nano",
+        "params": 476104,
+        "metric": "acc",
+        "higher_is_better": true,
+        "value": 0.215,
+        "n": 200,
+        "task": "hellaswag"
+       },
+       {
+        "model_name": "micro",
+        "params": 837000,
+        "metric": "acc",
+        "higher_is_better": true,
+        "value": 0.22,
+        "n": 200,
+        "task": "hellaswag"
+       },
+       {
+        "model_name": "small_n",
+        "params": 1378120,
+        "metric": "acc",
+        "higher_is_better": true,
+        "value": 0.265,
+        "n": 200,
+        "task": "hellaswag"
+       }
+      ]
+     },
+     "arceasy": {
+      "n_models": 4,
+      "slope": {
+       "slope_per_decade": 0.01416404878219779,
+       "se": 0.030025200288481418,
+       "ci95": [
+        -0.11502396119871017,
+        0.14335205876310575
+       ],
+       "n": 4,
+       "intercept": 0.19645336129622348
+      },
+      "monotone": false,
+      "ci_imp": false,
+      "rows": [
+       {
+        "model_name": "pico",
+        "params": 317160,
+        "metric": "acc",
+        "higher_is_better": true,
+        "value": 0.285,
+        "n": 200,
+        "task": "arceasy"
+       },
+       {
+        "model_name": "nano",
+        "params": 476104,
+        "metric": "acc",
+        "higher_is_better": true,
+        "value": 0.26,
+        "n": 200,
+        "task": "arceasy"
+       },
+       {
+        "model_name": "micro",
+        "params": 837000,
+        "metric": "acc",
+        "higher_is_better": true,
+        "value": 0.285,
+        "n": 200,
+        "task": "arceasy"
+       },
+       {
+        "model_name": "small_n",
+        "params": 1378120,
+        "metric": "acc",
+        "higher_is_better": true,
+        "value": 0.285,
+        "n": 200,
+        "task": "arceasy"
+       }
+      ]
+     },
+     "winogrande": {
+      "n_models": 4,
+      "slope": {
+       "slope_per_decade": 0.05299659421976468,
+       "se": 0.025809189628344636,
+       "ci95": [
+        -0.05805138598587773,
+        0.1640445744254071
+       ],
+       "n": 4,
+       "intercept": 0.17582663471786836
+      },
+      "monotone": false,
+      "ci_imp": false,
+      "rows": [
+       {
+        "model_name": "pico",
+        "params": 317160,
+        "metric": "acc",
+        "higher_is_better": true,
+        "value": 0.47,
+        "n": 200,
+        "task": "winogrande"
+       },
+       {
+        "model_name": "nano",
+        "params": 476104,
+        "metric": "acc",
+        "higher_is_better": true,
+        "value": 0.48,
+        "n": 200,
+        "task": "winogrande"
+       },
+       {
+        "model_name": "micro",
+        "params": 837000,
+        "metric": "acc",
+        "higher_is_better": true,
+        "value": 0.475,
+        "n": 200,
+        "task": "winogrande"
+       },
+       {
+        "model_name": "small_n",
+        "params": 1378120,
+        "metric": "acc",
+        "higher_is_better": true,
+        "value": 0.51,
+        "n": 200,
+        "task": "winogrande"
+       }
+      ]
+     },
+     "openbookqa": {
+      "n_models": 4,
+      "slope": {
+       "slope_per_decade": 0.029675209880103387,
+       "se": 0.005216153937518171,
+       "ci95": [
+        0.007231910902325549,
+        0.052118508857881225
+       ],
+       "n": 4,
+       "intercept": 0.07882966570751512
+      },
+      "monotone": true,
+      "ci_imp": true,
+      "rows": [
+       {
+        "model_name": "pico",
+        "params": 317160,
+        "metric": "acc",
+        "higher_is_better": true,
+        "value": 0.24,
+        "n": 200,
+        "task": "openbookqa"
+       },
+       {
+        "model_name": "nano",
+        "params": 476104,
+        "metric": "acc",
+        "higher_is_better": true,
+        "value": 0.25,
+        "n": 200,
+        "task": "openbookqa"
+       },
+       {
+        "model_name": "micro",
+        "params": 837000,
+        "metric": "acc",
+        "higher_is_better": true,
+        "value": 0.255,
+        "n": 200,
+        "task": "openbookqa"
+       },
+       {
+        "model_name": "small_n",
+        "params": 1378120,
+        "metric": "acc",
+        "higher_is_better": true,
+        "value": 0.26,
+        "n": 200,
+        "task": "openbookqa"
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "name": "C10_artifacts_and_preregistration",
+   "pass": false,
+   "detail": {
+    "preregistration": {
+     "checked": true,
+     "n_files": 14,
+     "mismatches": [
+      {
+       "file": "exp6_rag.py",
+       "expected": "f2b61974bf2aac6aa2148021bb3be3564027ba72ad08ce14008573502c7d08b0",
+       "got": "d9332cb36e68f7e18e87ccd3f4f976efb6a418a74e10abd6f6301e8cb8b636eb"
+      }
+     ]
+    },
+    "artifacts": {
+     "/content/anthracite/exp6_scale/results/scaling/scaling_results.json": true,
+     "/content/anthracite/exp6_scale/results/freeze_eval/freeze_eval_results.json": true,
+     "/content/anthracite/exp6_scale/results/rag/rag_results.json": true,
+     "/content/anthracite/exp6_scale/results/freeze_nano/centroids.pt": true,
+     "/content/anthracite/exp6_scale/results/freeze_nano/experts.pt": true,
+     "/content/anthracite/exp6_scale/results/freeze_nano/codes1.npy": true,
+     "/content/anthracite/exp6_scale/results/freeze_nano/codes2.npy": true,
+     "/content/anthracite/exp6_scale/results/freeze_nano/freeze_meta.json": true
+    },
+    "benchmarks_present": true
+   }
+  }
+ ],
+ "components": {
+  "scaling": {
+   "path": "/content/anthracite/exp6_scale/results/scaling/scaling_results.json",
+   "present": true
+  },
+  "freeze_eval": {
+   "path": "/content/anthracite/exp6_scale/results/freeze_eval/freeze_eval_results.json",
+   "present": true
+  },
+  "rag": {
+   "path": "/content/anthracite/exp6_scale/results/rag/rag_results.json",
+   "present": true
+  },
+  "bench": {
+   "models": [
+    {
+     "model_name": "pico",
+     "params": 317160,
+     "path": "/content/anthracite/exp6/runs/scaling/pico/final.pt"
+    },
+    {
+     "model_name": "nano",
+     "params": 476104,
+     "path": "/content/anthracite/exp6/runs/scaling/nano/final.pt"
+    },
+    {
+     "model_name": "micro",
+     "params": 837000,
+     "path": "/content/anthracite/exp6/runs/scaling/micro/final.pt"
+    },
+    {
+     "model_name": "small_n",
+     "params": 1378120,
+     "path": "/content/anthracite/exp6/runs/scaling/small_n/final.pt"
+    }
+   ],
+   "trends": {
+    "wikitext_limit_100000": {
+     "n_models": 4,
+     "metric": "bits_per_byte",
+     "higher_is_better": false,
+     "rows": [
+      {
+       "model_name": "pico",
+       "params": 317160,
+       "metric": "bits_per_byte",
+       "higher_is_better": false,
+       "value": 2.847728884274543,
+       "n": 99528,
+       "task": "wikitext"
+      },
+      {
+       "model_name": "nano",
+       "params": 476104,
+       "metric": "bits_per_byte",
+       "higher_is_better": false,
+       "value": 2.8101953903041044,
+       "n": 99528,
+       "task": "wikitext"
+      },
+      {
+       "model_name": "micro",
+       "params": 837000,
+       "metric": "bits_per_byte",
+       "higher_is_better": false,
+       "value": 2.8609682697513974,
+       "n": 99528,
+       "task": "wikitext"
+      },
+      {
+       "model_name": "small_n",
+       "params": 1378120,
+       "metric": "bits_per_byte",
+       "higher_is_better": false,
+       "value": 2.7691199112489047,
+       "n": 99528,
+       "task": "wikitext"
+      }
+     ],
+     "slope": {
+      "slope_per_decade": -0.08292997602974579,
+      "se": 0.08657751662759046,
+      "ci95": [
+       -0.455442964277761,
+       0.28958301221826943
+      ],
+      "n": 4,
+      "intercept": 3.303846856455884
+     },
+     "monotone_improving": false,
+     "ci_excludes_zero_improving": false
+    },
+    "lambada": {
+     "n_models": 4,
+     "metric": "acc_exact_teacher_greedy",
+     "higher_is_better": true,
+     "rows": [
+      {
+       "model_name": "pico",
+       "params": 317160,
+       "metric": "acc_exact_teacher_greedy",
+       "higher_is_better": true,
+       "value": 0.0,
+       "n": 200,
+       "task": "lambada"
+      },
+      {
+       "model_name": "nano",
+       "params": 476104,
+       "metric": "acc_exact_teacher_greedy",
+       "higher_is_better": true,
+       "value": 0.0,
+       "n": 200,
+       "task": "lambada"
+      },
+      {
+       "model_name": "micro",
+       "params": 837000,
+       "metric": "acc_exact_teacher_greedy",
+       "higher_is_better": true,
+       "value": 0.0,
+       "n": 200,
+       "task": "lambada"
+      },
+      {
+       "model_name": "small_n",
+       "params": 1378120,
+       "metric": "acc_exact_teacher_greedy",
+       "higher_is_better": true,
+       "value": 0.0,
+       "n": 200,
+       "task": "lambada"
+      }
+     ],
+     "slope": {
+      "slope_per_decade": 0.0,
+      "se": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n": 4,
+      "intercept": 0.0
+     },
+     "monotone_improving": false,
+     "ci_excludes_zero_improving": false
+    },
+    "piqa": {
+     "n_models": 4,
+     "metric": "acc",
+     "higher_is_better": true,
+     "rows": [
+      {
+       "model_name": "pico",
+       "params": 317160,
+       "metric": "acc",
+       "higher_is_better": true,
+       "value": 0.54,
+       "n": 200,
+       "task": "piqa"
+      },
+      {
+       "model_name": "nano",
+       "params": 476104,
+       "metric": "acc",
+       "higher_is_better": true,
+       "value": 0.525,
+       "n": 200,
+       "task": "piqa"
+      },
+      {
+       "model_name": "micro",
+       "params": 837000,
+       "metric": "acc",
+       "higher_is_better": true,
+       "value": 0.56,
+       "n": 200,
+       "task": "piqa"
+      },
+      {
+       "model_name": "small_n",
+       "params": 1378120,
+       "metric": "acc",
+       "higher_is_better": true,
+       "value": 0.555,
+       "n": 200,
+       "task": "piqa"
+      }
+     ],
+     "slope": {
+      "slope_per_decade": 0.03921085708271801,
+      "se": 0.02888201533003542,
+      "ci95": [
+       -0.08505842501618471,
+       0.16348013918162072
+      ],
+      "n": 4,
+      "intercept": 0.31717518887271534
+     },
+     "monotone_improving": false,
+     "ci_excludes_zero_improving": false
+    },
+    "hellaswag": {
+     "n_models": 4,
+     "metric": "acc",
+     "higher_is_better": true,
+     "rows": [
+      {
+       "model_name": "pico",
+       "params": 317160,
+       "metric": "acc",
+       "higher_is_better": true,
+       "value": 0.205,
+       "n": 200,
+       "task": "hellaswag"
+      },
+      {
+       "model_name": "nano",
+       "params": 476104,
+       "metric": "acc",
+       "higher_is_better": true,
+       "value": 0.215,
+       "n": 200,
+       "task": "hellaswag"
+      },
+      {
+       "model_name": "micro",
+       "params": 837000,
+       "metric": "acc",
+       "higher_is_better": true,
+       "value": 0.22,
+       "n": 200,
+       "task": "hellaswag"
+      },
+      {
+       "model_name": "small_n",
+       "params": 1378120,
+       "metric": "acc",
+       "higher_is_better": true,
+       "value": 0.265,
+       "n": 200,
+       "task": "hellaswag"
+      }
+     ],
+     "slope": {
+      "slope_per_decade": 0.08593353460208292,
+      "se": 0.02891284891087579,
+      "ci95": [
+       -0.03846841368758892,
+       0.21033548289175474
+      ],
+      "n": 4,
+      "intercept": -0.27304516329925715
+     },
+     "monotone_improving": true,
+     "ci_excludes_zero_improving": false
+    },
+    "arceasy": {
+     "n_models": 4,
+     "metric": "acc",
+     "higher_is_better": true,
+     "rows": [
+      {
+       "model_name": "pico",
+       "params": 317160,
+       "metric": "acc",
+       "higher_is_better": true,
+       "value": 0.285,
+       "n": 200,
+       "task": "arceasy"
+      },
+      {
+       "model_name": "nano",
+       "params": 476104,
+       "metric": "acc",
+       "higher_is_better": true,
+       "value": 0.26,
+       "n": 200,
+       "task": "arceasy"
+      },
+      {
+       "model_name": "micro",
+       "params": 837000,
+       "metric": "acc",
+       "higher_is_better": true,
+       "value": 0.285,
+       "n": 200,
+       "task": "arceasy"
+      },
+      {
+       "model_name": "small_n",
+       "params": 1378120,
+       "metric": "acc",
+       "higher_is_better": true,
+       "value": 0.285,
+       "n": 200,
+       "task": "arceasy"
+      }
+     ],
+     "slope": {
+      "slope_per_decade": 0.01416404878219779,
+      "se": 0.030025200288481418,
+      "ci95": [
+       -0.11502396119871017,
+       0.14335205876310575
+      ],
+      "n": 4,
+      "intercept": 0.19645336129622348
+     },
+     "monotone_improving": false,
+     "ci_excludes_zero_improving": false
+    },
+    "winogrande": {
+     "n_models": 4,
+     "metric": "acc",
+     "higher_is_better": true,
+     "rows": [
+      {
+       "model_name": "pico",
+       "params": 317160,
+       "metric": "acc",
+       "higher_is_better": true,
+       "value": 0.47,
+       "n": 200,
+       "task": "winogrande"
+      },
+      {
+       "model_name": "nano",
+       "params": 476104,
+       "metric": "acc",
+       "higher_is_better": true,
+       "value": 0.48,
+       "n": 200,
+       "task": "winogrande"
+      },
+      {
+       "model_name": "micro",
+       "params": 837000,
+       "metric": "acc",
+       "higher_is_better": true,
+       "value": 0.475,
+       "n": 200,
+       "task": "winogrande"
+      },
+      {
+       "model_name": "small_n",
+       "params": 1378120,
+       "metric": "acc",
+       "higher_is_better": true,
+       "value": 0.51,
+       "n": 200,
+       "task": "winogrande"
+      }
+     ],
+     "slope": {
+      "slope_per_decade": 0.05299659421976468,
+      "se": 0.025809189628344636,
+      "ci95": [
+       -0.05805138598587773,
+       0.1640445744254071
+      ],
+      "n": 4,
+      "intercept": 0.17582663471786836
+     },
+     "monotone_improving": false,
+     "ci_excludes_zero_improving": false
+    },
+    "openbookqa": {
+     "n_models": 4,
+     "metric": "acc",
+     "higher_is_better": true,
+     "rows": [
+      {
+       "model_name": "pico",
+       "params": 317160,
+       "metric": "acc",
+       "higher_is_better": true,
+       "value": 0.24,
+       "n": 200,
+       "task": "openbookqa"
+      },
+      {
+       "model_name": "nano",
+       "params": 476104,
+       "metric": "acc",
+       "higher_is_better": true,
+       "value": 0.25,
+       "n": 200,
+       "task": "openbookqa"
+      },
+      {
+       "model_name": "micro",
+       "params": 837000,
+       "metric": "acc",
+       "higher_is_better": true,
+       "value": 0.255,
+       "n": 200,
+       "task": "openbookqa"
+      },
+      {
+       "model_name": "small_n",
+       "params": 1378120,
+       "metric": "acc",
+       "higher_is_better": true,
+       "value": 0.26,
+       "n": 200,
+       "task": "openbookqa"
+      }
+     ],
+     "slope": {
+      "slope_per_decade": 0.029675209880103387,
+      "se": 0.005216153937518171,
+      "ci95": [
+       0.007231910902325549,
+       0.052118508857881225
+      ],
+      "n": 4,
+      "intercept": 0.07882966570751512
+     },
+     "monotone_improving": true,
+     "ci_excludes_zero_improving": true
+    }
+   },
+   "improved_tasks": [
+    "hellaswag",
+    "openbookqa"
+   ],
+   "criterion_9_pass": true
+  }
+ },
+ "n_criteria": 11,
+ "n_pass": 5,
+ "all_pass": false,
+ "note": "Criteria are evaluated exactly as pre-registered; failures are reported, not hidden. Exp6 small-scale results cannot establish frontier-model superiority."
+}
