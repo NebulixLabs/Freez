@@ -1,0 +1,21 @@
+[s16] args {"arm": "separate", "model": "Qwen/Qwen2.5-0.5B-Instruct", "cache_dir": "/content/freeze_v11/cache", "out_dir": "/content/freeze_v11/results", "tag": "active_all_seed0", "seed": 0, "n_slices": 8, "n_entities": 10, "n_eval_per_slice": 12, "layers": "8,12,16,20,23", "rank": 224, "epochs": 12, "lr": 0.0003, "weight_decay": 0.01, "train_batch": 8, "max_new_tokens": 8, "eval_every": 2, "speed_queries": 24}
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<01:47,  2.69it/s]Loading weights:  47%|████▋     | 135/290 [00:00<00:00, 373.02it/s]Loading weights:  74%|███████▍  | 214/290 [00:00<00:00, 420.70it/s]Loading weights:  97%|█████████▋| 280/290 [00:00<00:00, 442.89it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 374.99it/s]
+[s16] LOADED params=494,032,768 D=896 layers=[8, 12, 16, 20, 23] rank=224 n_slices=8 slice_params=2,007,040 extra=16,056,320 total_active=510,089,088 (0.5101B, extra 3.250%) base_sha=9e9ceda1a6fe9138 (5.5s)
+[s16] DATA slices=8 facts=320 train_pairs=3840 eval_queries=96 known_qa=104 example={'q': 'What is the melting point of Zorblax-01, a compound in kelvin?', 'a': '354'}
+[s16] BASE heldout=1/96 (0.0104) known=82/104 (0.7885) gen=3.6s
+[s16] BASE fineweb_nll=3.16625 (64 windows x 128 tokens)
+[s16sep][defrost slice=0] ex=480 epochs=12 loss 2.2438 -> 0.0001 train=58.8s
+[s16sep][defrost slice=1] ex=480 epochs=12 loss 2.2077 -> 0.0 train=58.6s
+[s16sep][defrost slice=2] ex=480 epochs=12 loss 3.5135 -> 0.0001 train=56.9s
+[s16sep][defrost slice=3] ex=480 epochs=12 loss 3.3974 -> 0.0001 train=57.9s
+[s16sep][defrost slice=4] ex=480 epochs=12 loss 2.568 -> 0.0001 train=59.1s
+[s16sep][defrost slice=5] ex=480 epochs=12 loss 3.235 -> 0.0001 train=56.8s
+[s16sep][defrost slice=6] ex=480 epochs=12 loss 3.0713 -> 0.0001 train=58.9s
+[s16sep][defrost slice=7] ex=480 epochs=12 loss 4.3008 -> 0.0001 train=58.5s
+[s16] ARM=separate POST all_active_sum=0/96 (0.0000) oracle_single=96/96 (1.0000)
+[s16] ARM=separate KNOWN all_active=0/104 (0.0000) base_correct_retained=0/82 fineweb_nll base=3.16625 -> sum=9.65405
+[s16] ARM=separate SPEED base=30.68ms/query sum=13.02ms/query
+[s16] ARM=separate REMOVAL changed=0/8 reload_identical=8/8 base_unchanged=True
+[s16] ARM=separate TRAIN 467.66s loss None -> None
+[s16] DONE arm=separate elapsed=486.4s saved=/content/freeze_v11/results/active_all_seed0_separate.json

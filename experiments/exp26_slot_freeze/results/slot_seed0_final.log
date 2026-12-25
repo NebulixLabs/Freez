@@ -1,0 +1,73 @@
+[s15] args {"model": "Qwen/Qwen2.5-0.5B-Instruct", "cache_dir": "/content/freeze_v10/cache", "out_dir": "/content/freeze_v10/results", "work_dir": "/content/freeze_v10/cache", "tag": "slot_seed0", "seed": 0, "skip_tokens": 10000000, "pool_docs": 10000, "n_slots": 16, "train_tokens_per_slot": 131072, "eval_tokens_per_slot": 8192, "max_doc_tokens": 2200, "rank": 32, "epochs": 2, "lr": 0.0001, "weight_decay": 0.01, "batch_windows": 8, "loss_start": 32, "probes_per_slot": 10, "open_probes_per_slot": 8, "nll_windows_per_slot": 64, "nll_rag_windows_per_slot": 4, "dense_w": 0.5, "speed_queries": 16, "speed_repeats": 2, "speed_max_new_tokens": 8, "skip_rag": false, "retrain": false, "skip_data_cache": false, "skip_train": false, "skip_latency": false, "bench_in_mean": 0}
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<01:48,  2.66it/s]Loading weights:  51%|█████     | 147/290 [00:00<00:00, 398.86it/s]Loading weights:  79%|███████▉  | 230/290 [00:00<00:00, 448.48it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 383.75it/s]
+[s15] model=Qwen/Qwen2.5-0.5B-Instruct params=494,032,768 D=896 rank=32 slot_params=57,344 sha=9e9ceda1a6fe9138…
+[s15] loaded cached data /content/freeze_v10/cache/slot_seed0_data.pt (262.5 MB)
+[s15] sentence index: 63,320 sentences, tfidf vocab=50,881 (1.9s)
+[s15] slot 0: reused cached adapter /content/freeze_v10/results/adapters/slot_seed0_slot0.pt
+[s15] slot 0: held-out NLL base=2.89583 adapter=2.88621 gain=+0.00962 (windows=64 tokens=4096)
+[s15] slot 1: reused cached adapter /content/freeze_v10/results/adapters/slot_seed0_slot1.pt
+[s15] slot 1: held-out NLL base=2.74624 adapter=2.75840 gain=-0.01216 (windows=64 tokens=4096)
+[s15] slot 2: reused cached adapter /content/freeze_v10/results/adapters/slot_seed0_slot2.pt
+[s15] slot 2: held-out NLL base=2.75174 adapter=2.75578 gain=-0.00403 (windows=64 tokens=4096)
+[s15] slot 3: reused cached adapter /content/freeze_v10/results/adapters/slot_seed0_slot3.pt
+[s15] slot 3: held-out NLL base=2.81499 adapter=2.80749 gain=+0.00750 (windows=64 tokens=4096)
+[s15] slot 4: reused cached adapter /content/freeze_v10/results/adapters/slot_seed0_slot4.pt
+[s15] slot 4: held-out NLL base=3.17183 adapter=3.18323 gain=-0.01139 (windows=64 tokens=4096)
+[s15] slot 5: reused cached adapter /content/freeze_v10/results/adapters/slot_seed0_slot5.pt
+[s15] slot 5: held-out NLL base=2.69287 adapter=2.69480 gain=-0.00193 (windows=64 tokens=4096)
+[s15] slot 6: reused cached adapter /content/freeze_v10/results/adapters/slot_seed0_slot6.pt
+[s15] slot 6: held-out NLL base=3.03876 adapter=3.05404 gain=-0.01528 (windows=64 tokens=4096)
+[s15] slot 7: reused cached adapter /content/freeze_v10/results/adapters/slot_seed0_slot7.pt
+[s15] slot 7: held-out NLL base=2.59426 adapter=2.60192 gain=-0.00765 (windows=64 tokens=4096)
+[s15] slot 8: reused cached adapter /content/freeze_v10/results/adapters/slot_seed0_slot8.pt
+[s15] slot 8: held-out NLL base=2.68378 adapter=2.68398 gain=-0.00020 (windows=64 tokens=4096)
+[s15] slot 9: reused cached adapter /content/freeze_v10/results/adapters/slot_seed0_slot9.pt
+[s15] slot 9: held-out NLL base=2.88396 adapter=2.88537 gain=-0.00141 (windows=64 tokens=4096)
+[s15] slot 10: reused cached adapter /content/freeze_v10/results/adapters/slot_seed0_slot10.pt
+[s15] slot 10: held-out NLL base=2.87068 adapter=2.86531 gain=+0.00537 (windows=64 tokens=4096)
+[s15] slot 11: reused cached adapter /content/freeze_v10/results/adapters/slot_seed0_slot11.pt
+[s15] slot 11: held-out NLL base=2.86635 adapter=2.87281 gain=-0.00645 (windows=64 tokens=4096)
+[s15] slot 12: reused cached adapter /content/freeze_v10/results/adapters/slot_seed0_slot12.pt
+[s15] slot 12: held-out NLL base=2.86057 adapter=2.84551 gain=+0.01506 (windows=64 tokens=4096)
+[s15] slot 13: reused cached adapter /content/freeze_v10/results/adapters/slot_seed0_slot13.pt
+[s15] slot 13: held-out NLL base=2.57393 adapter=2.57932 gain=-0.00539 (windows=64 tokens=4096)
+[s15] slot 14: reused cached adapter /content/freeze_v10/results/adapters/slot_seed0_slot14.pt
+[s15] slot 14: held-out NLL base=2.96479 adapter=2.96469 gain=+0.00010 (windows=64 tokens=4096)
+[s15] slot 15: reused cached adapter /content/freeze_v10/results/adapters/slot_seed0_slot15.pt
+[s15] slot 15: held-out NLL base=2.91943 adapter=2.91960 gain=-0.00017 (windows=64 tokens=4096)
+[s15] TRAINING done slots=16 total_train_s=157.8 extract_s=105.9 adapter_params=917,504 (+0.18572%) base_unchanged=True
+[s15] NLL(full 1024 windows): base=2.83313 adapter=2.83490 gain=-0.00178
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 4224.53it/s]
+[s15] NLL(subset 64): base                 nll=2.75141
+[s15] NLL(subset 64): adapter_oracle       nll=2.75893
+[s15] NLL(subset 64): adapter_routed       nll=2.75324
+[s15] NLL(subset 64): adapter_wrong        nll=2.75475
+[s15] NLL(subset 64): rag_minilm_top4      nll=2.82513
+[s15] NLL(subset 64): slot_rag_top4        nll=2.85268
+[s15] NLL(subset 64): slot_full            nll=2.84338
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 5118.64it/s]
+[s15] MiniLM probe query encode 160 in 0.1s
+[s15] RETRIEVAL recall@4: {'dense': 1.0, 'tfidf': 1.0, 'hybrid': 1.0, 'minilm': 1.0}
+[s15] PROBE base_plain           acc=0.5000 (80/160) ci=[0.4188, 0.575] invalid=0 gen_s=1.8
+[s15] PROBE adapter_oracle       acc=0.5125 (82/160) ci=[0.4313, 0.5875] invalid=0 gen_s=1.6
+[s15] PROBE adapter_routed       acc=0.5125 (82/160) ci=[0.4313, 0.5875] invalid=0 gen_s=1.5
+[s15] PROBE adapter_wrong_slot   acc=0.5188 (83/160) ci=[0.4437, 0.5938] invalid=0 gen_s=1.6
+[s15] PROBE rag_minilm_top4      acc=0.9187 (147/160) ci=[0.875, 0.9563] invalid=0 gen_s=3.2
+[s15] PROBE slot_rag_top4        acc=0.9250 (148/160) ci=[0.8812, 0.9625] invalid=0 gen_s=3.3
+[s15] PROBE slot_full            acc=0.9313 (149/160) ci=[0.8875, 0.9688] invalid=0 gen_s=3.4
+[s15] VERIFY base_draft                   acc=0.0547 hedge=0.000 unsupported=0.297
+[s15] VERIFY adapter_routed_draft         acc=0.0625 hedge=0.000 unsupported=0.266
+[s15] VERIFY adapter_token_gated          acc=0.0703 hedge=0.000 unsupported=0.188
+[s15] VERIFY slot_rag_top4_ctx            acc=0.6328 hedge=0.000 unsupported=0.078
+[s15] VERIFY slot_full_ctx_adapter        acc=0.6250 hedge=0.000 unsupported=0.078
+[s15] VERIFY verified_repair_from_gated   acc=0.1094 hedge=0.000 unsupported=0.125
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 9370.21it/s]
+[s15] SPEED base_plain             total=184.7ms (p50=223.9 p95=302.5) pre=0.0 gen=184.7 ans_tok=5.6 acc=0.000
+[s15] SPEED slot_adapter_only      total=194.1ms (p50=223.2 p95=297.3) pre=4.0 gen=190.1 ans_tok=5.6 acc=0.000
+[s15] SPEED slot_full              total=188.2ms (p50=180.6 p95=286.2) pre=11.0 gen=177.2 ans_tok=5.2 acc=0.625
+[s15] SPEED slot_rag_top4          total=185.4ms (p50=184.5 p95=266.9) pre=10.9 gen=174.5 ans_tok=5.2 acc=0.625
+[s15] SPEED rag_minilm_top4        total=170.5ms (p50=166.1 p95=242.5) pre=10.6 gen=159.9 ans_tok=4.2 acc=0.562
+[s15] REMOVAL slot=0 correct 1/8 -> 1/8 after remove; changed=0 identical_after_reload=8/8 base_unchanged=True
+[s15] DONE total_elapsed_s=130.4 saved=/content/freeze_v10/results/s15_slot_seed0.json

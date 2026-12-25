@@ -1,0 +1,760 @@
+{
+ "source": "subagent-authored curated JSONL QA (data_src/*.jsonl), tokenized and cycled",
+ "authored_items": 2880,
+ "train_items": 2763,
+ "heldout_facts": 117,
+ "heldout_items": [
+  {
+   "domain": "art_music",
+   "question": "What is the lowest standard male singing voice called?",
+   "answer": "Bass",
+   "src": "general_knowledge.jsonl"
+  },
+  {
+   "domain": "art_music",
+   "question": "Who painted The Scream?",
+   "answer": "Edvard Munch",
+   "src": "general_knowledge.jsonl"
+  },
+  {
+   "domain": "art_music",
+   "question": "What is a piece of music written for four musicians called?",
+   "answer": "Quartet",
+   "src": "general_knowledge.jsonl"
+  },
+  {
+   "domain": "astronomy",
+   "question": "What is the explosive death of a massive star called?",
+   "answer": "Supernova",
+   "src": "chem_bio_astro.jsonl"
+  },
+  {
+   "domain": "astronomy",
+   "question": "What is the relic radiation left over from the early universe called?",
+   "answer": "Cosmic microwave background",
+   "src": "chem_bio_astro.jsonl"
+  },
+  {
+   "domain": "astronomy",
+   "question": "What is the widely accepted theory that the universe began from an extremely hot, dense state?",
+   "answer": "Big Bang theory",
+   "src": "chem_bio_astro.jsonl"
+  },
+  {
+   "domain": "astronomy",
+   "question": "What process supplies the energy of a main-sequence star like the Sun?",
+   "answer": "Hydrogen fusion",
+   "src": "chem_bio_astro.jsonl"
+  },
+  {
+   "domain": "astronomy",
+   "question": "What diagram plots stars according to luminosity and surface temperature?",
+   "answer": "Hertzsprung-Russell diagram",
+   "src": "chem_bio_astro.jsonl"
+  },
+  {
+   "domain": "astronomy",
+   "question": "Which two physicists discovered the cosmic microwave background in 1965?",
+   "answer": "Penzias and Wilson",
+   "src": "chem_bio_astro.jsonl"
+  },
+  {
+   "domain": "biology",
+   "question": "What type of interaction benefits one species and harms the other?",
+   "answer": "Parasitism",
+   "src": "chem_bio_astro.jsonl"
+  },
+  {
+   "domain": "biology",
+   "question": "What is the process by which a seed begins to grow into a new plant?",
+   "answer": "Germination",
+   "src": "chem_bio_astro.jsonl"
+  },
+  {
+   "domain": "biology",
+   "question": "What is the process by which plants convert light energy into chemical energy?",
+   "answer": "Photosynthesis",
+   "src": "chem_bio_astro.jsonl"
+  },
+  {
+   "domain": "biology",
+   "question": "What is an organism that gets energy by eating other organisms called?",
+   "answer": "Consumer",
+   "src": "chem_bio_astro.jsonl"
+  },
+  {
+   "domain": "biology",
+   "question": "Which network of protein fibers maintains cell shape and enables internal movement?",
+   "answer": "Cytoskeleton",
+   "src": "chem_bio_astro.jsonl"
+  },
+  {
+   "domain": "biology",
+   "question": "Which Mendelian law states that the two alleles for a trait separate during gamete formation?",
+   "answer": "Law of segregation",
+   "src": "chem_bio_astro.jsonl"
+  },
+  {
+   "domain": "biology",
+   "question": "Which greenhouse gas is most responsible for human-driven climate warming?",
+   "answer": "Carbon dioxide",
+   "src": "chem_bio_astro.jsonl"
+  },
+  {
+   "domain": "biology",
+   "question": "What level of protein structure refers to the overall three-dimensional folding of one polypeptide?",
+   "answer": "Tertiary structure",
+   "src": "chem_bio_astro.jsonl"
+  },
+  {
+   "domain": "biology",
+   "question": "What type of cell division produces two genetically identical diploid cells?",
+   "answer": "Mitosis",
+   "src": "chem_bio_astro.jsonl"
+  },
+  {
+   "domain": "biology",
+   "question": "Where does most chemical digestion and nutrient absorption occur in the human body?",
+   "answer": "Small intestine",
+   "src": "chem_bio_astro.jsonl"
+  },
+  {
+   "domain": "biology",
+   "question": "Which acid in gastric juice helps digest food and kill pathogens?",
+   "answer": "Hydrochloric acid",
+   "src": "chem_bio_astro.jsonl"
+  },
+  {
+   "domain": "chemistry",
+   "question": "Which has a larger radius, a chlorine atom or a chloride ion?",
+   "answer": "Chloride ion",
+   "src": "chem_bio_astro.jsonl"
+  },
+  {
+   "domain": "chemistry",
+   "question": "What is a reaction that proceeds without a continuous input of outside energy called?",
+   "answer": "Spontaneous reaction",
+   "src": "chem_bio_astro.jsonl"
+  },
+  {
+   "domain": "chemistry",
+   "question": "What is the molar volume of an ideal gas at STP, to one decimal place, in liters per mole?",
+   "answer": "22.4",
+   "src": "chem_bio_astro.jsonl"
+  },
+  {
+   "domain": "chemistry",
+   "question": "What is the most abundant element in the universe?",
+   "answer": "Hydrogen",
+   "src": "chem_bio_astro.jsonl"
+  },
+  {
+   "domain": "chemistry",
+   "question": "Which element has the symbol Cu?",
+   "answer": "Copper",
+   "src": "chem_bio_astro.jsonl"
+  },
+  {
+   "domain": "chemistry",
+   "question": "What is the chemical formula for sulfur dioxide?",
+   "answer": "SO2",
+   "src": "chem_bio_astro.jsonl"
+  },
+  {
+   "domain": "chemistry",
+   "question": "What is the pH of a neutral aqueous solution at 25 degrees Celsius?",
+   "answer": "7",
+   "src": "chem_bio_astro.jsonl"
+  },
+  {
+   "domain": "chemistry",
+   "question": "Which type of solid contains a sea of delocalized electrons?",
+   "answer": "Metallic solid",
+   "src": "chem_bio_astro.jsonl"
+  },
+  {
+   "domain": "chemistry",
+   "question": "What type of reaction has the general form AB forming A + B?",
+   "answer": "Decomposition reaction",
+   "src": "chem_bio_astro.jsonl"
+  },
+  {
+   "domain": "chemistry",
+   "question": "Which metal is liquid at room temperature?",
+   "answer": "Mercury",
+   "src": "chem_bio_astro.jsonl"
+  },
+  {
+   "domain": "civics",
+   "question": "What does ILO stand for?",
+   "answer": "International Labour Organization",
+   "src": "general_knowledge.jsonl"
+  },
+  {
+   "domain": "civics",
+   "question": "Which amendment to the US Constitution protects the right to remain silent?",
+   "answer": "Fifth Amendment",
+   "src": "general_knowledge.jsonl"
+  },
+  {
+   "domain": "civics",
+   "question": "What is a direct vote by the electorate on a single political question called?",
+   "answer": "Referendum",
+   "src": "general_knowledge.jsonl"
+  },
+  {
+   "domain": "earth_science",
+   "question": "What is a porous rock or sediment layer that stores and transmits groundwater called?",
+   "answer": "Aquifer",
+   "src": "chem_bio_astro.jsonl"
+  },
+  {
+   "domain": "earth_science",
+   "question": "What type of weathering breaks rock into smaller pieces without changing its chemical makeup?",
+   "answer": "Mechanical weathering",
+   "src": "chem_bio_astro.jsonl"
+  },
+  {
+   "domain": "earth_science",
+   "question": "What is hot, molten rock beneath Earth's surface called?",
+   "answer": "Magma",
+   "src": "chem_bio_astro.jsonl"
+  },
+  {
+   "domain": "earth_science",
+   "question": "What is the softest mineral on the Mohs scale?",
+   "answer": "Talc",
+   "src": "chem_bio_astro.jsonl"
+  },
+  {
+   "domain": "earth_science",
+   "question": "What type of rock forms when existing rock is altered by heat and pressure?",
+   "answer": "Metamorphic rock",
+   "src": "chem_bio_astro.jsonl"
+  },
+  {
+   "domain": "earth_science",
+   "question": "What is the smallest continent by area?",
+   "answer": "Australia",
+   "src": "chem_bio_astro.jsonl"
+  },
+  {
+   "domain": "earth_science",
+   "question": "What is the most abundant mineral group in Earth's crust?",
+   "answer": "Silicates",
+   "src": "chem_bio_astro.jsonl"
+  },
+  {
+   "domain": "economics",
+   "question": "What does GDP stand for?",
+   "answer": "Gross Domestic Product",
+   "src": "general_knowledge.jsonl"
+  },
+  {
+   "domain": "economics",
+   "question": "What is the policy of reducing trade barriers called?",
+   "answer": "Trade liberalization",
+   "src": "general_knowledge.jsonl"
+  },
+  {
+   "domain": "economics",
+   "question": "What is the total return on an investment expressed as a percentage of its cost called?",
+   "answer": "Rate of return",
+   "src": "general_knowledge.jsonl"
+  },
+  {
+   "domain": "environment",
+   "question": "Which atmospheric layer contains most weather?",
+   "answer": "Troposphere",
+   "src": "general_knowledge.jsonl"
+  },
+  {
+   "domain": "environment",
+   "question": "What is the main cause of ocean acidification?",
+   "answer": "Absorption of carbon dioxide",
+   "src": "general_knowledge.jsonl"
+  },
+  {
+   "domain": "geography",
+   "question": "What is the capital of Germany?",
+   "answer": "Berlin",
+   "src": "psych_history_geo.jsonl"
+  },
+  {
+   "domain": "geography",
+   "question": "What is the capital of Hungary?",
+   "answer": "Budapest",
+   "src": "psych_history_geo.jsonl"
+  },
+  {
+   "domain": "geography",
+   "question": "Which country has its capital at Gitega?",
+   "answer": "Burundi",
+   "src": "psych_history_geo.jsonl"
+  },
+  {
+   "domain": "geography",
+   "question": "Which climate type has hot, dry summers and mild, wet winters?",
+   "answer": "Mediterranean climate",
+   "src": "psych_history_geo.jsonl"
+  },
+  {
+   "domain": "geography",
+   "question": "What is the capital of Mozambique?",
+   "answer": "Maputo",
+   "src": "psych_history_geo.jsonl"
+  },
+  {
+   "domain": "geography",
+   "question": "What is the capital of Italy?",
+   "answer": "Rome",
+   "src": "psych_history_geo.jsonl"
+  },
+  {
+   "domain": "geography",
+   "question": "Which is the most populous country in South America?",
+   "answer": "Brazil",
+   "src": "psych_history_geo.jsonl"
+  },
+  {
+   "domain": "geography",
+   "question": "Which Central Asian country is one of the world's two doubly landlocked countries?",
+   "answer": "Uzbekistan",
+   "src": "psych_history_geo.jsonl"
+  },
+  {
+   "domain": "geography",
+   "question": "What is the capital of Latvia?",
+   "answer": "Riga",
+   "src": "psych_history_geo.jsonl"
+  },
+  {
+   "domain": "geography",
+   "question": "Which strait is the key oil passage between the Persian Gulf and Gulf of Oman?",
+   "answer": "Strait of Hormuz",
+   "src": "psych_history_geo.jsonl"
+  },
+  {
+   "domain": "geography",
+   "question": "Which chain of five freshwater lakes lies on the US-Canada border?",
+   "answer": "Great Lakes",
+   "src": "psych_history_geo.jsonl"
+  },
+  {
+   "domain": "geography",
+   "question": "Which geological valley system runs from Lebanon to Mozambique?",
+   "answer": "Great Rift Valley",
+   "src": "psych_history_geo.jsonl"
+  },
+  {
+   "domain": "geography",
+   "question": "What is the capital of Portugal?",
+   "answer": "Lisbon",
+   "src": "psych_history_geo.jsonl"
+  },
+  {
+   "domain": "geography",
+   "question": "Which climate type is cooler and wetter than surrounding lowlands because of altitude?",
+   "answer": "Highland climate",
+   "src": "psych_history_geo.jsonl"
+  },
+  {
+   "domain": "health",
+   "question": "What is the passage of food through the digestive tract called?",
+   "answer": "Digestion",
+   "src": "general_knowledge.jsonl"
+  },
+  {
+   "domain": "health",
+   "question": "Where does most nutrient absorption occur in the digestive system?",
+   "answer": "Small intestine",
+   "src": "general_knowledge.jsonl"
+  },
+  {
+   "domain": "health",
+   "question": "What is a biological preparation that trains the immune system to fight a pathogen called?",
+   "answer": "Vaccine",
+   "src": "general_knowledge.jsonl"
+  },
+  {
+   "domain": "history",
+   "question": "In which year was the Suez Canal opened?",
+   "answer": "1869",
+   "src": "psych_history_geo.jsonl"
+  },
+  {
+   "domain": "history",
+   "question": "Which 1842 treaty ceded Hong Kong Island to Britain after the First Opium War?",
+   "answer": "Treaty of Nanking",
+   "src": "psych_history_geo.jsonl"
+  },
+  {
+   "domain": "history",
+   "question": "Which Polish trade union led by Lech Walesa challenged communist rule in 1980?",
+   "answer": "Solidarity",
+   "src": "psych_history_geo.jsonl"
+  },
+  {
+   "domain": "history",
+   "question": "Which Korean king created the Hangul alphabet in the 15th century?",
+   "answer": "Sejong the Great",
+   "src": "psych_history_geo.jsonl"
+  },
+  {
+   "domain": "history",
+   "question": "Which Chinese leader launched economic reforms after 1978?",
+   "answer": "Deng Xiaoping",
+   "src": "psych_history_geo.jsonl"
+  },
+  {
+   "domain": "history",
+   "question": "In which year was the Chinese Communist Party founded?",
+   "answer": "1921",
+   "src": "psych_history_geo.jsonl"
+  },
+  {
+   "domain": "history",
+   "question": "Who wrote The Prince, a 1513 political treatise?",
+   "answer": "Niccolo Machiavelli",
+   "src": "psych_history_geo.jsonl"
+  },
+  {
+   "domain": "history",
+   "question": "What island capital did the Aztecs found in Lake Texcoco in 1325?",
+   "answer": "Tenochtitlan",
+   "src": "psych_history_geo.jsonl"
+  },
+  {
+   "domain": "history",
+   "question": "In which year was Nelson Mandela released from prison?",
+   "answer": "1990",
+   "src": "psych_history_geo.jsonl"
+  },
+  {
+   "domain": "history",
+   "question": "Which Chinese dynasty ruled from 1368 to 1644 and built the Forbidden City?",
+   "answer": "Ming dynasty",
+   "src": "psych_history_geo.jsonl"
+  },
+  {
+   "domain": "history",
+   "question": "Which Norse explorer is credited with reaching North America around 1000 CE?",
+   "answer": "Leif Erikson",
+   "src": "psych_history_geo.jsonl"
+  },
+  {
+   "domain": "history",
+   "question": "Who is traditionally credited with founding Daoism and writing the Daodejing?",
+   "answer": "Laozi",
+   "src": "psych_history_geo.jsonl"
+  },
+  {
+   "domain": "language",
+   "question": "How many official languages does the United Nations have?",
+   "answer": "Six",
+   "src": "general_knowledge.jsonl"
+  },
+  {
+   "domain": "language",
+   "question": "What is the grammatical case for the subject of a sentence?",
+   "answer": "Nominative",
+   "src": "general_knowledge.jsonl"
+  },
+  {
+   "domain": "language",
+   "question": "What is a language with no remaining native speakers called?",
+   "answer": "Extinct language",
+   "src": "general_knowledge.jsonl"
+  },
+  {
+   "domain": "literature",
+   "question": "Who wrote the play Romeo and Juliet?",
+   "answer": "William Shakespeare",
+   "src": "general_knowledge.jsonl"
+  },
+  {
+   "domain": "literature",
+   "question": "Who wrote The Little Prince?",
+   "answer": "Antoine de Saint-Exup\u00e9ry",
+   "src": "general_knowledge.jsonl"
+  },
+  {
+   "domain": "literature",
+   "question": "Who wrote Les Mis\u00e9rables?",
+   "answer": "Victor Hugo",
+   "src": "general_knowledge.jsonl"
+  },
+  {
+   "domain": "mathematics",
+   "question": "What is the next term in 2, 3, 5, 8, 13, ...?",
+   "answer": "21",
+   "src": "math_physics.jsonl"
+  },
+  {
+   "domain": "mathematics",
+   "question": "What is the transpose of [[1, 2], [3, 4]]?",
+   "answer": "[[1, 3], [2, 4]]",
+   "src": "math_physics.jsonl"
+  },
+  {
+   "domain": "mathematics",
+   "question": "What is 250% as a decimal?",
+   "answer": "2.5",
+   "src": "math_physics.jsonl"
+  },
+  {
+   "domain": "mathematics",
+   "question": "What is 5/8 as a percentage?",
+   "answer": "62.5%",
+   "src": "math_physics.jsonl"
+  },
+  {
+   "domain": "mathematics",
+   "question": "What is 84 - 37?",
+   "answer": "47",
+   "src": "math_physics.jsonl"
+  },
+  {
+   "domain": "mathematics",
+   "question": "What does it mean for two integers to be relatively prime?",
+   "answer": "Their gcd is 1",
+   "src": "math_physics.jsonl"
+  },
+  {
+   "domain": "mathematics",
+   "question": "What is the limit definition of the derivative f'(x)?",
+   "answer": "lim_(h->0) (f(x + h) - f(x))/h",
+   "src": "math_physics.jsonl"
+  },
+  {
+   "domain": "mathematics",
+   "question": "What is the 8th term of the geometric sequence 2, 6, 18, ...?",
+   "answer": "4374",
+   "src": "math_physics.jsonl"
+  },
+  {
+   "domain": "mathematics",
+   "question": "What is the sum of the roots of x^2 - 7x + 10 = 0?",
+   "answer": "7",
+   "src": "math_physics.jsonl"
+  },
+  {
+   "domain": "mathematics",
+   "question": "What is 2^5 + 3^3?",
+   "answer": "59",
+   "src": "math_physics.jsonl"
+  },
+  {
+   "domain": "mathematics",
+   "question": "What is the definite integral of x^2 from 0 to 2?",
+   "answer": "8/3",
+   "src": "math_physics.jsonl"
+  },
+  {
+   "domain": "mathematics",
+   "question": "What is the probability of rolling a sum of 7 with two fair dice?",
+   "answer": "1/6",
+   "src": "math_physics.jsonl"
+  },
+  {
+   "domain": "mathematics",
+   "question": "What is the formula for the sum of the first n positive integers?",
+   "answer": "n(n + 1)/2",
+   "src": "math_physics.jsonl"
+  },
+  {
+   "domain": "physics",
+   "question": "What property determines an object's inertia?",
+   "answer": "mass",
+   "src": "math_physics.jsonl"
+  },
+  {
+   "domain": "physics",
+   "question": "What is absolute zero in degrees Celsius?",
+   "answer": "-273.15 C",
+   "src": "math_physics.jsonl"
+  },
+  {
+   "domain": "physics",
+   "question": "In what unit is sound loudness level usually measured?",
+   "answer": "decibels",
+   "src": "math_physics.jsonl"
+  },
+  {
+   "domain": "physics",
+   "question": "What is the equivalent capacitance of 3 F and 6 F capacitors in series?",
+   "answer": "2 F",
+   "src": "math_physics.jsonl"
+  },
+  {
+   "domain": "physics",
+   "question": "What is the formula for heat needed to change temperature without a phase change?",
+   "answer": "Q = mc delta T",
+   "src": "math_physics.jsonl"
+  },
+  {
+   "domain": "physics",
+   "question": "Period is the reciprocal of what wave quantity?",
+   "answer": "frequency",
+   "src": "math_physics.jsonl"
+  },
+  {
+   "domain": "physics",
+   "question": "What is the maximum number of electrons in the n = 2 shell?",
+   "answer": "8",
+   "src": "math_physics.jsonl"
+  },
+  {
+   "domain": "physics",
+   "question": "In an isolated system, what happens to total momentum during a collision?",
+   "answer": "It is conserved",
+   "src": "math_physics.jsonl"
+  },
+  {
+   "domain": "physics",
+   "question": "What is the relationship between linear speed, radius, and angular speed in circular motion?",
+   "answer": "v = r omega",
+   "src": "math_physics.jsonl"
+  },
+  {
+   "domain": "physics",
+   "question": "Express the hertz in SI base units.",
+   "answer": "s^-1",
+   "src": "math_physics.jsonl"
+  },
+  {
+   "domain": "physics",
+   "question": "What is 25 degrees Celsius in kelvin?",
+   "answer": "298.15 K",
+   "src": "math_physics.jsonl"
+  },
+  {
+   "domain": "physics",
+   "question": "What is the equivalent resistance of two 10 ohm resistors in parallel?",
+   "answer": "5 ohms",
+   "src": "math_physics.jsonl"
+  },
+  {
+   "domain": "physics",
+   "question": "A projectile is launched at 30 degrees with speed 20 m/s and g = 10 m/s^2. How long does it take to reach maximum height?",
+   "answer": "1 s",
+   "src": "math_physics.jsonl"
+  },
+  {
+   "domain": "psychology",
+   "question": "What is rote repetition of information to keep it in short-term memory called?",
+   "answer": "Maintenance rehearsal",
+   "src": "psych_history_geo.jsonl"
+  },
+  {
+   "domain": "psychology",
+   "question": "Which bundle of fibers connects the two cerebral hemispheres?",
+   "answer": "Corpus callosum",
+   "src": "psych_history_geo.jsonl"
+  },
+  {
+   "domain": "psychology",
+   "question": "Who proposed four stages of cognitive development?",
+   "answer": "Jean Piaget",
+   "src": "psych_history_geo.jsonl"
+  },
+  {
+   "domain": "psychology",
+   "question": "Who developed an eight-stage theory of psychosocial development?",
+   "answer": "Erik Erikson",
+   "src": "psych_history_geo.jsonl"
+  },
+  {
+   "domain": "psychology",
+   "question": "Who established the neuron doctrine using Golgi staining?",
+   "answer": "Santiago Ramon y Cajal",
+   "src": "psych_history_geo.jsonl"
+  },
+  {
+   "domain": "psychology",
+   "question": "What debate asks whether heredity or environment shapes behavior?",
+   "answer": "Nature versus nurture",
+   "src": "psych_history_geo.jsonl"
+  },
+  {
+   "domain": "psychology",
+   "question": "What mood disorder requires at least two weeks of depressed mood or loss of interest?",
+   "answer": "Major depressive disorder",
+   "src": "psych_history_geo.jsonl"
+  },
+  {
+   "domain": "psychology",
+   "question": "Who founded rational emotive behavior therapy?",
+   "answer": "Albert Ellis",
+   "src": "psych_history_geo.jsonl"
+  },
+  {
+   "domain": "technology",
+   "question": "What does CPU stand for?",
+   "answer": "Central Processing Unit",
+   "src": "general_knowledge.jsonl"
+  },
+  {
+   "domain": "technology",
+   "question": "Which protocol encrypts web traffic between a browser and a server?",
+   "answer": "HTTPS",
+   "src": "general_knowledge.jsonl"
+  },
+  {
+   "domain": "technology",
+   "question": "What does RAM stand for?",
+   "answer": "Random Access Memory",
+   "src": "general_knowledge.jsonl"
+  }
+ ],
+ "train_item_count": 2763,
+ "target_tokens": 50000000,
+ "actual_tokens": 50000000,
+ "val_tokens": 80000,
+ "examples_tokenized": 1626832,
+ "cycles_over_authored_items": 588,
+ "domain_examples": {
+  "mathematics": 181937,
+  "technology": 39452,
+  "earth_science": 97156,
+  "psychology": 118933,
+  "history": 170166,
+  "environment": 34740,
+  "chemistry": 141316,
+  "physics": 180771,
+  "geography": 190767,
+  "astronomy": 84190,
+  "language": 39449,
+  "civics": 39447,
+  "economics": 39440,
+  "literature": 39442,
+  "biology": 151314,
+  "health": 38860,
+  "art_music": 39452
+ },
+ "seed": 5032,
+ "elapsed_s": 117.8,
+ "format": "<|user|>\\n[optional prefix + question]\\n<|assistant|>\\n[answer or Answer: answer]<|end|>",
+ "wrappers": [
+  "",
+  "Answer concisely. ",
+  "Knowledge question: ",
+  "Give a short factual answer. ",
+  "From general world knowledge, "
+ ],
+ "answer_styles": [
+  "raw",
+  "Answer: ",
+  "raw.",
+  "The answer is "
+ ],
+ "note": "Facts/questions were authored by subagents; Python only formats, cycles and tokenizes them. Held-out facts are excluded from training.",
+ "source_files": [
+  "chem_bio_astro.jsonl",
+  "general_knowledge.jsonl",
+  "math_physics.jsonl",
+  "psych_history_geo.jsonl"
+ ],
+ "sha256_train": "93ae74b2efb5b9a6276fb01bd5283a688c48f686c389f3dc0467c07cceef2380",
+ "sha256_val": "901571505e7e9f72932738e87ca771c9784241370e3bec29182d6c828eee5faf"
+}

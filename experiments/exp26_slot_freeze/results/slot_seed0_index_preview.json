@@ -1,0 +1,638 @@
+{
+ "n_sentences": 63320,
+ "n_slots": 16,
+ "per_slot_counts": [
+  3892,
+  3861,
+  3633,
+  4229,
+  3816,
+  3669,
+  3761,
+  4021,
+  4099,
+  3748,
+  3759,
+  4187,
+  4175,
+  3776,
+  4191,
+  4503
+ ],
+ "artifact_sha256": "51d40f549624015e517fc9ba4e75181e91931ffa0f9ae771d5303a3ec7ec66ba",
+ "artifact_bytes": 171153039,
+ "provenance_fields": [
+  "url",
+  "date"
+ ],
+ "sample": [
+  {
+   "slot": 0,
+   "sentence": "The Recipe for a Perfect Story Students will be able to identify and describe story elements.",
+   "url": "https://www.education.com/lesson-plan/the-recipe-for-a-perfect-story/",
+   "date": "",
+   "in_mean_dim": 896,
+   "in_mean_head": [
+    -0.029,
+    -0.0408,
+    0.0006,
+    0.002
+   ],
+   "minilm_head": [
+    0.037,
+    0.0556,
+    0.0933,
+    0.0934
+   ]
+  },
+  {
+   "slot": 0,
+   "sentence": "Introduction (5 minutes) - Explain to your students that they will learn about all the parts that make a story.",
+   "url": "https://www.education.com/lesson-plan/the-recipe-for-a-perfect-story/",
+   "date": "",
+   "in_mean_dim": 896,
+   "in_mean_head": [
+    -0.0494,
+    -0.0401,
+    -0.0063,
+    0.0118
+   ],
+   "minilm_head": [
+    0.0189,
+    0.0744,
+    0.1079,
+    0.0587
+   ]
+  },
+  {
+   "slot": 1,
+   "sentence": "International law may be defined as a body of law formed as a result of international customs, treaties, and organizations that governs relations among or between nations.",
+   "url": "https://uslegal.com/international-law/",
+   "date": "",
+   "in_mean_dim": 896,
+   "in_mean_head": [
+    -0.0168,
+    -0.0415,
+    -0.018,
+    -0.0347
+   ],
+   "minilm_head": [
+    -0.0223,
+    0.0155,
+    -0.033,
+    -0.0552
+   ]
+  },
+  {
+   "slot": 1,
+   "sentence": "International Customs are customs evolved over the centuries.",
+   "url": "https://uslegal.com/international-law/",
+   "date": "",
+   "in_mean_dim": 896,
+   "in_mean_head": [
+    0.0052,
+    0.0177,
+    -0.0196,
+    -0.0128
+   ],
+   "minilm_head": [
+    -0.0283,
+    0.0262,
+    -0.0204,
+    -0.0394
+   ]
+  },
+  {
+   "slot": 2,
+   "sentence": "2010 BGD Practical 3 - Gametogenesis - 1 Introduction - 2 Female Gametogenesis - 3 Male Gametogenesis - 4 Differences in Mammalian Meioses - 5 Additional Information - 6 Terms - 7 Glossary Links Gametes are formed in the gonads; male testis and female ovary by the mechanism of meiotic cell division.",
+   "url": "https://embryology.med.unsw.edu.au/embryology/index.php?title=2010_BGD_Practical_3_-_Gametogenesis&oldid=91458",
+   "date": "",
+   "in_mean_dim": 896,
+   "in_mean_head": [
+    -0.0161,
+    -0.0019,
+    -0.0282,
+    -0.0428
+   ],
+   "minilm_head": [
+    -0.0515,
+    -0.0382,
+    -0.0247,
+    -0.0798
+   ]
+  },
+  {
+   "slot": 2,
+   "sentence": "The generation of gametes, and their regulation, is substantially different in males and females.",
+   "url": "https://embryology.med.unsw.edu.au/embryology/index.php?title=2010_BGD_Practical_3_-_Gametogenesis&oldid=91458",
+   "date": "",
+   "in_mean_dim": 896,
+   "in_mean_head": [
+    -0.0577,
+    -0.033,
+    -0.0221,
+    -0.0144
+   ],
+   "minilm_head": [
+    0.0331,
+    -0.0169,
+    -0.0266,
+    -0.0352
+   ]
+  },
+  {
+   "slot": 3,
+   "sentence": "By: Valerie Pokladowski 2\u2019s Lead Teacher: LPP-Germania Communication is key.",
+   "url": "http://lppschools.com/news/",
+   "date": "",
+   "in_mean_dim": 896,
+   "in_mean_head": [
+    -0.0385,
+    0.0054,
+    0.0377,
+    -0.0439
+   ],
+   "minilm_head": [
+    -0.0122,
+    -0.0014,
+    -0.0393,
+    0.0067
+   ]
+  },
+  {
+   "slot": 3,
+   "sentence": "We hear this phrase often enough, but in a preschool setting it can be quite difficult to bring that phrase to fruition.",
+   "url": "http://lppschools.com/news/",
+   "date": "",
+   "in_mean_dim": 896,
+   "in_mean_head": [
+    -0.0303,
+    -0.0627,
+    0.0045,
+    -0.0228
+   ],
+   "minilm_head": [
+    -0.0104,
+    0.0237,
+    0.02,
+    0.0437
+   ]
+  },
+  {
+   "slot": 4,
+   "sentence": "About the UTM coordinate system The U.S.",
+   "url": "http://www.cap-ny153.org/topographicmaps.htm",
+   "date": "",
+   "in_mean_dim": 896,
+   "in_mean_head": [
+    -0.0188,
+    0.0291,
+    0.037,
+    0.0142
+   ],
+   "minilm_head": [
+    0.0361,
+    -0.0703,
+    -0.0235,
+    -0.0257
+   ]
+  },
+  {
+   "slot": 4,
+   "sentence": "Army adopted the Universal Transverse Mercator projection and grid system in 1947 for designating rectangular coordinates on large-scale military maps.",
+   "url": "http://www.cap-ny153.org/topographicmaps.htm",
+   "date": "",
+   "in_mean_dim": 896,
+   "in_mean_head": [
+    -0.0443,
+    -0.0271,
+    -0.0186,
+    -0.0324
+   ],
+   "minilm_head": [
+    -0.0071,
+    0.0755,
+    -0.0858,
+    -0.0876
+   ]
+  },
+  {
+   "slot": 5,
+   "sentence": "Sniffing volcano breath may improve forecasts of eruptions New tools measure volcanic carbon dioxide added to atmosphere On average, 40 volcanoes on land erupt into the atmosphere each month, while scores of others on the seafloor erupt into the ocean.",
+   "url": "https://dco.tw.rpi.edu/feature/exhaling-earth-scientists-closer-forecasting-volcanic-eruptions",
+   "date": "",
+   "in_mean_dim": 896,
+   "in_mean_head": [
+    -0.0164,
+    0.0,
+    0.0049,
+    -0.0017
+   ],
+   "minilm_head": [
+    0.0337,
+    -0.0099,
+    0.0821,
+    0.026
+   ]
+  },
+  {
+   "slot": 5,
+   "sentence": "A new time-lapse animation uniting volcanoes, earthquakes, and gaseous emissions reveals unforgettably the large, rigid plates that make the outermost shell of Earth and suggests the immense heat and energy beneath them seeking to escape.",
+   "url": "https://dco.tw.rpi.edu/feature/exhaling-earth-scientists-closer-forecasting-volcanic-eruptions",
+   "date": "",
+   "in_mean_dim": 896,
+   "in_mean_head": [
+    -0.0193,
+    -0.003,
+    0.0255,
+    -0.0261
+   ],
+   "minilm_head": [
+    -0.0148,
+    0.0462,
+    0.1111,
+    0.0336
+   ]
+  },
+  {
+   "slot": 6,
+   "sentence": "The origin of language in the human species is a widely discussed topic.",
+   "url": "http://blog.world-mysteries.com/science/the-origin-of-language/",
+   "date": "",
+   "in_mean_dim": 896,
+   "in_mean_head": [
+    -0.0375,
+    0.0429,
+    -0.0172,
+    -0.0372
+   ],
+   "minilm_head": [
+    0.0214,
+    0.0249,
+    0.0154,
+    0.0157
+   ]
+  },
+  {
+   "slot": 6,
+   "sentence": "Despite this, there is no consensus on ultimate origin or age.",
+   "url": "http://blog.world-mysteries.com/science/the-origin-of-language/",
+   "date": "",
+   "in_mean_dim": 896,
+   "in_mean_head": [
+    -0.0437,
+    0.0113,
+    0.008,
+    0.0092
+   ],
+   "minilm_head": [
+    -0.0412,
+    0.0911,
+    -0.0769,
+    -0.0343
+   ]
+  },
+  {
+   "slot": 7,
+   "sentence": "This course assumes CS170, or equivalent, as a prerequisite.",
+   "url": "https://lucatrevisan.wordpress.com/2009/01/20/cs276-lecture-1-introduction/",
+   "date": "",
+   "in_mean_dim": 896,
+   "in_mean_head": [
+    -0.0202,
+    -0.0321,
+    -0.0173,
+    -0.0384
+   ],
+   "minilm_head": [
+    -0.0743,
+    -0.0125,
+    -0.0393,
+    -0.0109
+   ]
+  },
+  {
+   "slot": 7,
+   "sentence": "We will assume that the reader is familiar with the notions of algorithm and running time, as well as with basic notions of algebra (for example arithmetic in finite fields), discrete math and probability.",
+   "url": "https://lucatrevisan.wordpress.com/2009/01/20/cs276-lecture-1-introduction/",
+   "date": "",
+   "in_mean_dim": 896,
+   "in_mean_head": [
+    -0.0357,
+    -0.0228,
+    -0.0101,
+    -0.0344
+   ],
+   "minilm_head": [
+    -0.0089,
+    0.0349,
+    -0.0458,
+    -0.0179
+   ]
+  },
+  {
+   "slot": 8,
+   "sentence": "Vitamins are the organic compounds which are required in small quantities for normal growth, reproduction and maintenance of the human body.",
+   "url": "https://www.viviennebalonwu.com/2017/04/an-introduction-to-vitamins.html",
+   "date": "",
+   "in_mean_dim": 896,
+   "in_mean_head": [
+    -0.0312,
+    -0.0257,
+    0.0009,
+    -0.0495
+   ],
+   "minilm_head": [
+    -0.0231,
+    -0.001,
+    -0.0874,
+    0.0162
+   ]
+  },
+  {
+   "slot": 8,
+   "sentence": "They are different from other organic food stuff because they do not go through the degradation processes to provide energy and do not enter the tissue structure.",
+   "url": "https://www.viviennebalonwu.com/2017/04/an-introduction-to-vitamins.html",
+   "date": "",
+   "in_mean_dim": 896,
+   "in_mean_head": [
+    -0.0486,
+    0.0117,
+    -0.0073,
+    -0.0055
+   ],
+   "minilm_head": [
+    0.0196,
+    -0.0763,
+    0.0158,
+    -0.0161
+   ]
+  },
+  {
+   "slot": 9,
+   "sentence": "Prepare the following wordstrips: I can strengthen my testimony that\u2014 Jesus Christ is Heavenly Father\u2019s Son and our Savior.",
+   "url": "https://www.lds.org/manual/primary-5-doctrine-and-covenants-and-church-history/lesson-46-strengthening-our-testimonies-of-the-restored-gospel?lang=eng&country=au",
+   "date": "",
+   "in_mean_dim": 896,
+   "in_mean_head": [
+    -0.0338,
+    -0.0059,
+    -0.0643,
+    -0.0254
+   ],
+   "minilm_head": [
+    -0.0027,
+    0.059,
+    0.0295,
+    -0.056
+   ]
+  },
+  {
+   "slot": 9,
+   "sentence": "Joseph Smith was the prophet through whom Jesus Christ restored his church to the earth.",
+   "url": "https://www.lds.org/manual/primary-5-doctrine-and-covenants-and-church-history/lesson-46-strengthening-our-testimonies-of-the-restored-gospel?lang=eng&country=au",
+   "date": "",
+   "in_mean_dim": 896,
+   "in_mean_head": [
+    -0.0129,
+    -0.0363,
+    0.0015,
+    -0.0276
+   ],
+   "minilm_head": [
+    -0.0242,
+    0.1158,
+    0.035,
+    0.0518
+   ]
+  },
+  {
+   "slot": 10,
+   "sentence": "(Appeared in an anthology: \u201cGod, the universe and men \u2013 Why do we exist?\u201d (ed.",
+   "url": "https://cosmictusk.com/rare-bill-napier-essay-giant-comets-messengers-of-life-and-death/",
+   "date": "",
+   "in_mean_dim": 896,
+   "in_mean_head": [
+    -0.0151,
+    -0.0043,
+    -0.013,
+    -0.042
+   ],
+   "minilm_head": [
+    -0.0525,
+    0.018,
+    -0.046,
+    0.0744
+   ]
+  },
+  {
+   "slot": 10,
+   "sentence": "Wabbel, T.D.), Patmos, Dusseldorf, 2003 (original in German).",
+   "url": "https://cosmictusk.com/rare-bill-napier-essay-giant-comets-messengers-of-life-and-death/",
+   "date": "",
+   "in_mean_dim": 896,
+   "in_mean_head": [
+    -0.0417,
+    -0.0207,
+    -0.0227,
+    -0.0488
+   ],
+   "minilm_head": [
+    -0.0612,
+    0.0757,
+    -0.0444,
+    -0.0122
+   ]
+  },
+  {
+   "slot": 11,
+   "sentence": "G. angulata inhabits cold creeks and streams from low to mid-elevations.",
+   "url": "http://xerces.org/western-ridged-mussel/",
+   "date": "",
+   "in_mean_dim": 896,
+   "in_mean_head": [
+    -0.035,
+    -0.0205,
+    -0.0961,
+    -0.0321
+   ],
+   "minilm_head": [
+    0.0253,
+    -0.0221,
+    0.0635,
+    -0.0021
+   ]
+  },
+  {
+   "slot": 11,
+   "sentence": "Hardhead, Pit sculpin and Tule perch are documented fish hosts for G. angulata in northern California, although little is known about the fish species that serve as hosts for this mussel throughout other parts of its range.",
+   "url": "http://xerces.org/western-ridged-mussel/",
+   "date": "",
+   "in_mean_dim": 896,
+   "in_mean_head": [
+    -0.056,
+    -0.0014,
+    0.0021,
+    -0.0247
+   ],
+   "minilm_head": [
+    0.0255,
+    -0.0087,
+    0.0363,
+    -0.027
+   ]
+  },
+  {
+   "slot": 12,
+   "sentence": "In practice, analysts often want to know whether the means of two populations are equal or whether one is larger than the other.",
+   "url": "https://analystnotes.com/cfa-study-notes-hypothesis-tests-concerning-differences-between-means.html",
+   "date": "",
+   "in_mean_dim": 896,
+   "in_mean_head": [
+    -0.0252,
+    0.0293,
+    0.0177,
+    -0.0116
+   ],
+   "minilm_head": [
+    0.0778,
+    0.046,
+    -0.0453,
+    0.0411
+   ]
+  },
+  {
+   "slot": 12,
+   "sentence": "If it is reasonable to believe that the samples are from populations at least approximately normally distributed and that the samples are also independent of each other, whether a mean value differs between the two populations can be tested.",
+   "url": "https://analystnotes.com/cfa-study-notes-hypothesis-tests-concerning-differences-between-means.html",
+   "date": "",
+   "in_mean_dim": 896,
+   "in_mean_head": [
+    -0.0301,
+    -0.0088,
+    -0.0124,
+    -0.0313
+   ],
+   "minilm_head": [
+    0.0312,
+    0.0271,
+    -0.0379,
+    -0.0418
+   ]
+  },
+  {
+   "slot": 13,
+   "sentence": "History of the Colosseum We have to look back before the Roman Colosseum was actually built to gain an insight into the history of the Colosseum and why the terrifying Arena of Death was ever built.",
+   "url": "http://www.tribunesandtriumphs.org/colosseum/history-of-the-colosseum.htm",
+   "date": "",
+   "in_mean_dim": 896,
+   "in_mean_head": [
+    -0.0189,
+    -0.0019,
+    -0.0187,
+    -0.0015
+   ],
+   "minilm_head": [
+    0.0383,
+    0.0508,
+    0.0351,
+    0.0436
+   ]
+  },
+  {
+   "slot": 13,
+   "sentence": "The scale of the Gladiatorial Games increased from just a small number of participants to the massive numbers of gladiators seen in the spectacles of Roman Colosseum watched by up to 80,000 people.",
+   "url": "http://www.tribunesandtriumphs.org/colosseum/history-of-the-colosseum.htm",
+   "date": "",
+   "in_mean_dim": 896,
+   "in_mean_head": [
+    -0.0279,
+    -0.0259,
+    0.007,
+    0.0012
+   ],
+   "minilm_head": [
+    0.1104,
+    0.0306,
+    -0.0141,
+    -0.0659
+   ]
+  },
+  {
+   "slot": 14,
+   "sentence": "Sentences are made up of different kinds of words, and it makes it easier to refer to them if we give them names depending on what they do.",
+   "url": "https://caxton1485.wordpress.com/2013/11/19/grammar-basics-words-2/",
+   "date": "",
+   "in_mean_dim": 896,
+   "in_mean_head": [
+    -0.0177,
+    -0.0504,
+    0.027,
+    0.0101
+   ],
+   "minilm_head": [
+    0.0108,
+    -0.0074,
+    0.0649,
+    0.057
+   ]
+  },
+  {
+   "slot": 14,
+   "sentence": "Many of us may have been taught at school that words are divided into groups known as parts of speech.",
+   "url": "https://caxton1485.wordpress.com/2013/11/19/grammar-basics-words-2/",
+   "date": "",
+   "in_mean_dim": 896,
+   "in_mean_head": [
+    -0.0346,
+    -0.0061,
+    0.0079,
+    -0.0034
+   ],
+   "minilm_head": [
+    0.0681,
+    -0.0433,
+    0.0217,
+    0.0244
+   ]
+  },
+  {
+   "slot": 15,
+   "sentence": "Common steps and sub-activities GAPS stands for Gut and Psychology Syndrome.",
+   "url": "https://allaboutheaven.org/commonsteps/GAPS-Diet",
+   "date": "",
+   "in_mean_dim": 896,
+   "in_mean_head": [
+    -0.0473,
+    0.0099,
+    -0.0303,
+    -0.0034
+   ],
+   "minilm_head": [
+    0.0149,
+    -0.0206,
+    0.0084,
+    0.0421
+   ]
+  },
+  {
+   "slot": 15,
+   "sentence": "Natasha Campbell-McBride, who also designed the GAPS diet.",
+   "url": "https://allaboutheaven.org/commonsteps/GAPS-Diet",
+   "date": "",
+   "in_mean_dim": 896,
+   "in_mean_head": [
+    -0.0748,
+    0.0268,
+    -0.0224,
+    -0.037
+   ],
+   "minilm_head": [
+    -0.0814,
+    -0.0068,
+    -0.0371,
+    0.1
+   ]
+  }
+ ]
+}

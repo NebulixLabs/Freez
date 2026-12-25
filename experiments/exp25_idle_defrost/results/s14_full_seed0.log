@@ -1,0 +1,90 @@
+[s14] args {"model": "Qwen/Qwen2.5-0.5B-Instruct", "cache_dir": "/content/freeze_v9/cache", "out_dir": "/content/freeze_v9/results", "tag": "full_seed0", "seed": 0, "n_slices": 8, "n_entities": 10, "n_eval_per_slice": 12, "layers": "8,12,16,20,23", "rank": 32, "epochs": 12, "lr": 0.001, "train_batch": 8, "micro_batch": 8, "loss_fp16": 1, "idle_grace": 0.0, "interf_queries": 12, "interf_tokens": 8, "interf_repeats": 4, "stream_gap": 0.55, "stream_max_new_tokens": 8, "speed_queries": 24, "speed_repeats": 3, "speed_max_new_tokens": 32, "forced_len": 32, "forced_queries": 8, "forced_reps": 2, "skip_microstep": false, "bench_loss_fp16": 0, "skip_interference": false, "skip_stream": false, "skip_speed": false, "skip_rag": false, "skip_removal": false}
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<01:23,  3.48it/s]Loading weights:  47%|████▋     | 135/290 [00:00<00:00, 438.13it/s]Loading weights:  72%|███████▏  | 210/290 [00:00<00:00, 460.65it/s]Loading weights:  94%|█████████▍| 273/290 [00:00<00:00, 478.77it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 420.34it/s]
+[s14] model loaded params=494,032,768 D=896 layers=[8, 12, 16, 20, 23] rank=32 slice_params=286,720 load=5.3s
+[s14] data: K=8 train_pairs=[480, 480, 480, 480, 480, 480, 480, 480] eval_per_slice=[12, 12, 12, 12, 12, 12, 12, 12] cal_unk=40 known=104
+[s14] base gen: known_correct=82/104 unknown eval acc=0.0104 (1/96) (4.1s)
+[s14] embeddings in_mean fast: max_abs_diff_vs_if_lib=1.490e-08 (0.13s)
+[s14] GATE selected=probe_in_mean_fast cv_bal=1.000 test acc=1.000 bal=1.000 AUROC=1.0 TPR_unk=1.000 TNR_known=1.000
+[s14] ROUTER in_mean acc=1.0000 per_slice=[1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 5073.02it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 4436.09it/s]
+[s14] RAG built {'n_chunks': 320, 'minilm_load_and_index_s': 2.98, 'minilm_embedder_params': 22713216, 'chunk_internal_in_mean_mean_token_len': 29.0, 'minilm_embedding_bytes_fp32': 491520}
+[s14] micro-step timing (scratch slice 99)...
+   mb1_fp16loss1 {'micro_batch': 1, 'loss_fp16': True, 'n': 8, 'mean_ms': 75.85, 'median_ms': 59.41, 'max_ms': 191.28}
+   mb2_fp16loss1 {'micro_batch': 2, 'loss_fp16': True, 'n': 8, 'mean_ms': 69.65, 'median_ms': 68.48, 'max_ms': 79.3}
+   mb4_fp16loss1 {'micro_batch': 4, 'loss_fp16': True, 'n': 8, 'mean_ms': 70.53, 'median_ms': 68.95, 'max_ms': 79.57}
+   mb8_fp16loss1 {'micro_batch': 8, 'loss_fp16': True, 'n': 8, 'mean_ms': 69.17, 'median_ms': 70.28, 'max_ms': 72.18}
+[worker] START slice=0 queued_wait=0.00s
+[worker][interf] waiting: pending=0 current=0 ready=[] elapsed=10.0s
+[worker][interf] waiting: pending=0 current=0 ready=[] elapsed=20.0s
+[worker][interf] waiting: pending=0 current=0 ready=[] elapsed=30.0s
+[worker][interf] waiting: pending=0 current=0 ready=[] elapsed=40.0s
+[worker] DONE slice=0 train_s=55.64 q2r_s=55.64 batches=720 micro=720 loss 2.2439 -> 0.0001
+[s14] INTERFERENCE control_mean=106.9ms active_mean=96.0ms delta=-10.8ms lock_wait_mean=44.14ms lock_wait_p95=73.42ms lock_wait_max=132.71ms probes_during_training=48/48
+[worker] START slice=1 queued_wait=0.11s
+[s14] stream step 20/116 ready=[0] t=10.8s
+[s14] stream step 40/116 ready=[0] t=18.9s
+[s14] stream step 60/116 ready=[0] t=25.8s
+[s14] stream step 80/116 ready=[0] t=36.2s
+[s14] stream step 100/116 ready=[0] t=45.1s
+[worker][stream] waiting: pending=6 current=1 ready=[0] elapsed=10.0s
+[worker] DONE slice=1 train_s=66.13 q2r_s=66.25 batches=720 micro=720 loss 2.2073 -> 0.0
+[worker] START slice=7 queued_wait=65.66s
+[worker][stream] waiting: pending=5 current=7 ready=[0, 1] elapsed=20.0s
+[worker][stream] waiting: pending=5 current=7 ready=[0, 1] elapsed=30.0s
+[worker][stream] waiting: pending=5 current=7 ready=[0, 1] elapsed=40.1s
+[worker][stream] waiting: pending=5 current=7 ready=[0, 1] elapsed=50.1s
+[worker][stream] waiting: pending=5 current=7 ready=[0, 1] elapsed=60.1s
+[worker] DONE slice=7 train_s=51.73 q2r_s=117.39 batches=720 micro=720 loss 4.3005 -> 0.0001
+[worker] START slice=6 queued_wait=115.82s
+[worker][stream] waiting: pending=4 current=6 ready=[0, 1, 7] elapsed=70.1s
+[worker][stream] waiting: pending=4 current=6 ready=[0, 1, 7] elapsed=80.1s
+[worker][stream] waiting: pending=4 current=6 ready=[0, 1, 7] elapsed=90.1s
+[worker][stream] waiting: pending=4 current=6 ready=[0, 1, 7] elapsed=100.1s
+[worker][stream] waiting: pending=4 current=6 ready=[0, 1, 7] elapsed=110.1s
+[worker] DONE slice=6 train_s=52.82 q2r_s=168.64 batches=720 micro=720 loss 3.071 -> 0.0001
+[worker] START slice=3 queued_wait=167.99s
+[worker][stream] waiting: pending=3 current=3 ready=[0, 1, 6, 7] elapsed=120.1s
+[worker][stream] waiting: pending=3 current=3 ready=[0, 1, 6, 7] elapsed=130.2s
+[worker][stream] waiting: pending=3 current=3 ready=[0, 1, 6, 7] elapsed=140.2s
+[worker][stream] waiting: pending=3 current=3 ready=[0, 1, 6, 7] elapsed=150.2s
+[worker][stream] waiting: pending=3 current=3 ready=[0, 1, 6, 7] elapsed=160.2s
+[worker][stream] waiting: pending=3 current=3 ready=[0, 1, 6, 7] elapsed=170.2s
+[worker] DONE slice=3 train_s=53.45 q2r_s=221.44 batches=720 micro=720 loss 3.3975 -> 0.0001
+[worker] START slice=4 queued_wait=218.81s
+[worker][stream] waiting: pending=2 current=4 ready=[0, 1, 3, 6, 7] elapsed=180.2s
+[worker][stream] waiting: pending=2 current=4 ready=[0, 1, 3, 6, 7] elapsed=190.2s
+[worker][stream] waiting: pending=2 current=4 ready=[0, 1, 3, 6, 7] elapsed=200.2s
+[worker][stream] waiting: pending=2 current=4 ready=[0, 1, 3, 6, 7] elapsed=210.2s
+[worker][stream] waiting: pending=2 current=4 ready=[0, 1, 3, 6, 7] elapsed=220.3s
+[worker] DONE slice=4 train_s=52.91 q2r_s=271.73 batches=720 micro=720 loss 2.5676 -> 0.0001
+[worker] START slice=5 queued_wait=270.09s
+[worker][stream] waiting: pending=1 current=5 ready=[0, 1, 3, 4, 6, 7] elapsed=230.3s
+[worker][stream] waiting: pending=1 current=5 ready=[0, 1, 3, 4, 6, 7] elapsed=240.3s
+[worker][stream] waiting: pending=1 current=5 ready=[0, 1, 3, 4, 6, 7] elapsed=250.3s
+[worker][stream] waiting: pending=1 current=5 ready=[0, 1, 3, 4, 6, 7] elapsed=260.3s
+[worker][stream] waiting: pending=1 current=5 ready=[0, 1, 3, 4, 6, 7] elapsed=270.3s
+[worker] DONE slice=5 train_s=53.05 q2r_s=323.14 batches=720 micro=720 loss 3.2356 -> 0.0001
+[worker] START slice=2 queued_wait=320.00s
+[worker][stream] waiting: pending=0 current=2 ready=[0, 1, 3, 4, 5, 6, 7] elapsed=280.3s
+[worker][stream] waiting: pending=0 current=2 ready=[0, 1, 3, 4, 5, 6, 7] elapsed=290.3s
+[worker][stream] waiting: pending=0 current=2 ready=[0, 1, 3, 4, 5, 6, 7] elapsed=300.3s
+[worker][stream] waiting: pending=0 current=2 ready=[0, 1, 3, 4, 5, 6, 7] elapsed=310.3s
+[worker][stream] waiting: pending=0 current=2 ready=[0, 1, 3, 4, 5, 6, 7] elapsed=320.4s
+[worker][stream] waiting: pending=0 current=2 ready=[0, 1, 3, 4, 5, 6, 7] elapsed=330.4s
+[worker] DONE slice=2 train_s=53.97 q2r_s=373.96 batches=720 micro=720 loss 3.5134 -> 0.0001
+[s14] STREAM served=116 in 52.56s | unknown adapter-ready n=12 acc=1.0 | before-ready n=84 acc=0.0119 | gate-miss n=0 | known n=20 acc=1.0 | slot_wait p95=71.438ms max=132.695ms | time_to_all_defrosted=385.67s (wait after stream 333.11s) | total_defrost_train_s=439.7
+[s14] POST-DEFROST ready=8/8 oracle_route_acc=1.0000 e2e_gate_router_acc=1.0000 (base 0.0104) active_params=496,326,528 (+0.46429%) base_unchanged=True
+[s14] SPEED base_plain               total=174.7ms (p50=129.6 p95=459.8) pre=0.0 gen=174.7 ans_tok=4.5 acc=0.000
+[s14] SPEED freeze_fast              total=128.9ms (p50=130.2 p95=195.1) pre=2.9 gen=126.0 ans_tok=2.7 acc=1.000
+[s14] SPEED rag_minilm_gpu_top4      total=125.7ms (p50=125.0 p95=188.1) pre=8.1 gen=117.6 ans_tok=2.6 acc=0.833
+[s14] SPEED rag_minilm_cpu_top4      total=136.6ms (p50=138.5 p95=203.3) pre=19.8 gen=116.8 ans_tok=2.6 acc=0.833
+[s14] SPEED rag_internal_vec_top4    total=120.1ms (p50=118.7 p95=192.0) pre=0.8 gen=119.3 ans_tok=2.6 acc=0.875
+[s14] FORCED(32) base_plain               total=938.1ms pre=0.0 gen=938.1
+[s14] FORCED(32) freeze_fast              total=1033.9ms pre=3.0 gen=1030.9
+[s14] FORCED(32) rag_minilm_gpu_top4      total=988.3ms pre=7.7 gen=980.6
+[s14] FORCED(32) rag_minilm_cpu_top4      total=959.3ms pre=20.0 gen=939.3
+[s14] REMOVAL identical_answers=12/12 base_unchanged=True
+[s14] DONE total_elapsed_s=586.4 saved=/content/freeze_v9/results/s14_full_seed0.json

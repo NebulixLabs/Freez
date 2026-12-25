@@ -1,0 +1,9 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<01:52,  2.56it/s]Loading weights:  51%|█████▏    | 149/290 [00:00<00:00, 392.97it/s]Loading weights:  80%|████████  | 233/290 [00:00<00:00, 426.99it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 377.51it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 4295.69it/s]
+[stress] loaded in 13.2s sentences=63320 probes=160
+[stress] full     words=22.7 recall4=dense:1.000,tfidf:1.000,hybrid:1.000,minilm:1.000 route=1.000 mc_acc=0.9250 (148/160) 5.2s
+[stress] drop40   words=14.2 recall4=dense:0.950,tfidf:0.969,hybrid:0.981,minilm:0.919 route=0.925 mc_acc=0.8438 (135/160) 4.7s
+[stress] window8  words=7.9 recall4=dense:0.781,tfidf:0.931,hybrid:0.969,minilm:0.706 route=0.744 mc_acc=0.9125 (146/160) 4.1s
+[stress] DONE /content/freeze_v10/results/s15_stress_queries.json 27.2

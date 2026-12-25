@@ -1,0 +1,470 @@
+{
+ "format_version": 1,
+ "tag": "slot_seed0",
+ "created_at": "2026-12-22 04:30:25",
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "base_params": 494032768,
+ "base_sha256": "9e9ceda1a6fe91389a6fb93463ad4213deee6f2bf5e6043415a7a41ce24cf70e",
+ "adapter_tap": "post-norm hidden state (model.model.norm output), inside base model before lm_head",
+ "rank": 32,
+ "slot_params": 57344,
+ "n_slots": 16,
+ "training": {
+  "data": "HuggingFaceFW/fineweb-edu sample-10BT raw text, no QA pairs",
+  "objective": "next-token CE, all tokens positions 32..127 of 128-token windows",
+  "epochs": 2,
+  "lr": 0.0001,
+  "batch_windows": 8,
+  "total_train_tokens": 2110397
+ },
+ "retrieval": {
+  "dense": "base embed_tokens in_mean (no transformer forward)",
+  "lexical": "TF-IDF cosine",
+  "hybrid_dense_w": 0.5,
+  "top_k": 4
+ },
+ "verification": {
+  "token_gate": "live numeric-prefix evidence gate during greedy decoding",
+  "claim_check": "numeric + capitalised entity spans vs top-k slot evidence",
+  "repair": "conflict prompt -> corrected answer or explicit hedge"
+ },
+ "slots": [
+  {
+   "slot": 0,
+   "topic": "students, learning, school, teachers",
+   "keywords": [
+    "students",
+    "learning",
+    "school",
+    "teachers",
+    "student"
+   ],
+   "n_train_docs": 164,
+   "n_eval_docs": 5,
+   "train_tokens": 131972,
+   "eval_tokens": 9997,
+   "n_sentences": 3892,
+   "source_urls_sample": [
+    "https://www.education.com/lesson-plan/the-recipe-for-a-perfect-story/",
+    "https://im.kendallhunt.com/k5/families/kindergarten/unit-1/family-materials.html",
+    "http://edchat.blogspot.com/2011/01/importance-and-scope-of-co-curricular.html"
+   ],
+   "adapter_path": "/content/freeze_v10/results/adapters/slot_seed0_slot0.pt",
+   "adapter_sha256": "81eb030a4a7f4cdb07146ecb00ab8ad2e3eaa97db776ae81117a5e5a348d1663",
+   "adapter_params": 57344,
+   "train_s": 9.87,
+   "first_loss": 3.01534,
+   "last_loss": 3.00607
+  },
+  {
+   "slot": 1,
+   "topic": "government, rights, law, people",
+   "keywords": [
+    "government",
+    "rights",
+    "law",
+    "people",
+    "states"
+   ],
+   "n_train_docs": 97,
+   "n_eval_docs": 4,
+   "train_tokens": 131827,
+   "eval_tokens": 8800,
+   "n_sentences": 3861,
+   "source_urls_sample": [
+    "https://uslegal.com/international-law/",
+    "https://ameliahensley.com/nelson-the-anti-apartheid-movement-and-advocate-for/",
+    "https://byjus.com/cbse-notes/class-8-social-science-history-chapter-9-the-making-of-the-national-movement-1870s-1947/"
+   ],
+   "adapter_path": "/content/freeze_v10/results/adapters/slot_seed0_slot1.pt",
+   "adapter_sha256": "88f3b6f9692a8def63602dacf5c5c3e63503f4b72f22f6373ebcabeaa7006e63",
+   "adapter_params": 57344,
+   "train_s": 9.91,
+   "first_loss": 2.95655,
+   "last_loss": 2.94875
+  },
+  {
+   "slot": 2,
+   "topic": "study, health, researchers, research",
+   "keywords": [
+    "study",
+    "health",
+    "researchers",
+    "research",
+    "disease"
+   ],
+   "n_train_docs": 111,
+   "n_eval_docs": 4,
+   "train_tokens": 131705,
+   "eval_tokens": 8800,
+   "n_sentences": 3633,
+   "source_urls_sample": [
+    "https://embryology.med.unsw.edu.au/embryology/index.php?title=2010_BGD_Practical_3_-_Gametogenesis&oldid=91458",
+    "https://www.sicotests.com/psyarticle.asp?id=238",
+    "http://e-tsc.eu/"
+   ],
+   "adapter_path": "/content/freeze_v10/results/adapters/slot_seed0_slot2.pt",
+   "adapter_sha256": "c92a4f7348f33159daee3acbe7c7f81373060fd6ccf23e5547ff9fb143feffb4",
+   "adapter_params": 57344,
+   "train_s": 10.03,
+   "first_loss": 2.73105,
+   "last_loss": 2.72301
+  },
+  {
+   "slot": 3,
+   "topic": "children, child, parents, kids",
+   "keywords": [
+    "children",
+    "child",
+    "parents",
+    "kids",
+    "school"
+   ],
+   "n_train_docs": 106,
+   "n_eval_docs": 6,
+   "train_tokens": 132146,
+   "eval_tokens": 8660,
+   "n_sentences": 4229,
+   "source_urls_sample": [
+    "http://lppschools.com/news/",
+    "http://jamanetwork.com/journals/jamapediatrics/fullarticle/384463",
+    "https://dartcenter.org/resources/glossary-terms-early-child-development"
+   ],
+   "adapter_path": "/content/freeze_v10/results/adapters/slot_seed0_slot3.pt",
+   "adapter_sha256": "38d3084e5eb616b74da943e5bd0baec88a4232a8664a4a182a8abdc9ecd1b38e",
+   "adapter_params": 57344,
+   "train_s": 9.89,
+   "first_loss": 3.00905,
+   "last_loss": 3.00073
+  },
+  {
+   "slot": 4,
+   "topic": "city, area, river, built",
+   "keywords": [
+    "city",
+    "area",
+    "river",
+    "built",
+    "north"
+   ],
+   "n_train_docs": 98,
+   "n_eval_docs": 4,
+   "train_tokens": 131088,
+   "eval_tokens": 8800,
+   "n_sentences": 3816,
+   "source_urls_sample": [
+    "http://www.cap-ny153.org/topographicmaps.htm",
+    "https://opentextbc.ca/preconfederation/chapter/9-9-manufacturing-railways-and-industry-early-days/",
+    "https://www.ancient-origins.net/artifacts-other-artifacts/pompeii-0012252"
+   ],
+   "adapter_path": "/content/freeze_v10/results/adapters/slot_seed0_slot4.pt",
+   "adapter_sha256": "a7aaf9f61a7d5f48dcbff4d5355e72fa7bc3dcb8d12141bbf45d6c20b7c70bf8",
+   "adapter_params": 57344,
+   "train_s": 9.8,
+   "first_loss": 2.97629,
+   "last_loss": 2.96856
+  },
+  {
+   "slot": 5,
+   "topic": "climate, change, water, global",
+   "keywords": [
+    "climate",
+    "change",
+    "water",
+    "global",
+    "energy"
+   ],
+   "n_train_docs": 117,
+   "n_eval_docs": 4,
+   "train_tokens": 131927,
+   "eval_tokens": 8800,
+   "n_sentences": 3669,
+   "source_urls_sample": [
+    "https://dco.tw.rpi.edu/feature/exhaling-earth-scientists-closer-forecasting-volcanic-eruptions",
+    "https://www.greenmatters.com/p/global-warming-effects",
+    "https://www.peterandrewsoam.com/media-releases/category/all"
+   ],
+   "adapter_path": "/content/freeze_v10/results/adapters/slot_seed0_slot5.pt",
+   "adapter_sha256": "303a982f9db867c467789887c07122827f428a61c67d0700adc1349ba189e578",
+   "adapter_params": 57344,
+   "train_s": 9.78,
+   "first_loss": 2.96102,
+   "last_loss": 2.95329
+  },
+  {
+   "slot": 6,
+   "topic": "history, century, book, world",
+   "keywords": [
+    "history",
+    "century",
+    "book",
+    "world",
+    "art"
+   ],
+   "n_train_docs": 100,
+   "n_eval_docs": 4,
+   "train_tokens": 132154,
+   "eval_tokens": 8800,
+   "n_sentences": 3761,
+   "source_urls_sample": [
+    "http://blog.world-mysteries.com/science/the-origin-of-language/",
+    "http://piereligion.org/celtic.html",
+    "https://www.newworldencyclopedia.org/entry/Russian_Symbolism"
+   ],
+   "adapter_path": "/content/freeze_v10/results/adapters/slot_seed0_slot6.pt",
+   "adapter_sha256": "ee80ac7cde76d5f7fb7f5afdd08f5e42bb1defd015e360270de03fd6f1ccf220",
+   "adapter_params": 57344,
+   "train_s": 9.86,
+   "first_loss": 3.10656,
+   "last_loss": 3.0994
+  },
+  {
+   "slot": 7,
+   "topic": "data, computer, software, use",
+   "keywords": [
+    "data",
+    "computer",
+    "software",
+    "use",
+    "using"
+   ],
+   "n_train_docs": 102,
+   "n_eval_docs": 4,
+   "train_tokens": 131606,
+   "eval_tokens": 8798,
+   "n_sentences": 4021,
+   "source_urls_sample": [
+    "https://lucatrevisan.wordpress.com/2009/01/20/cs276-lecture-1-introduction/",
+    "https://en.wikipedia.org/wiki/History_of_numerical_control",
+    "https://oracle-patches.com/en/databases/3307-sql-structured-query-language"
+   ],
+   "adapter_path": "/content/freeze_v10/results/adapters/slot_seed0_slot7.pt",
+   "adapter_sha256": "94b3bd2b9bb2de6e69dc01293b42d9ad59e3758f65b3c63ba3fe881f1b3cd6e2",
+   "adapter_params": 57344,
+   "train_s": 9.88,
+   "first_loss": 2.86857,
+   "last_loss": 2.85982
+  },
+  {
+   "slot": 8,
+   "topic": "diet, foods, food, healthy",
+   "keywords": [
+    "diet",
+    "foods",
+    "food",
+    "healthy",
+    "body"
+   ],
+   "n_train_docs": 81,
+   "n_eval_docs": 6,
+   "train_tokens": 132299,
+   "eval_tokens": 8473,
+   "n_sentences": 4099,
+   "source_urls_sample": [
+    "https://www.viviennebalonwu.com/2017/04/an-introduction-to-vitamins.html",
+    "https://www.karelsavry.us/metabolism/digestion_and_absorption_of_carbohydrates.html",
+    "https://resetfactor.com/how-to-count-net-carbs/"
+   ],
+   "adapter_path": "/content/freeze_v10/results/adapters/slot_seed0_slot8.pt",
+   "adapter_sha256": "c87cccf3c4071386e5b164892ac8d7bd94ff4e806626d501d301ac53b2d99ae1",
+   "adapter_params": 57344,
+   "train_s": 9.85,
+   "first_loss": 2.58017,
+   "last_loss": 2.57385
+  },
+  {
+   "slot": 9,
+   "topic": "god, jesus, church, christ",
+   "keywords": [
+    "god",
+    "jesus",
+    "church",
+    "christ",
+    "bible"
+   ],
+   "n_train_docs": 68,
+   "n_eval_docs": 5,
+   "train_tokens": 132049,
+   "eval_tokens": 8884,
+   "n_sentences": 3748,
+   "source_urls_sample": [
+    "https://www.lds.org/manual/primary-5-doctrine-and-covenants-and-church-history/lesson-46-strengthening-our-testimonies-of-the-restored-gospel?lang=eng&country=au",
+    "https://en.wikipedia.org/wiki/Ethical_tradition",
+    "https://www.masjed.ir/en/article/2511/Mosque-Architectural-Aspects"
+   ],
+   "adapter_path": "/content/freeze_v10/results/adapters/slot_seed0_slot9.pt",
+   "adapter_sha256": "71e59a69028e774b3caa64ba53d0bdbc2489b384bed35fdbaaaacca11542f2c3",
+   "adapter_params": 57344,
+   "train_s": 9.83,
+   "first_loss": 3.04869,
+   "last_loss": 3.04313
+  },
+  {
+   "slot": 10,
+   "topic": "earth, space, nasa, moon",
+   "keywords": [
+    "earth",
+    "space",
+    "nasa",
+    "moon",
+    "sun"
+   ],
+   "n_train_docs": 129,
+   "n_eval_docs": 8,
+   "train_tokens": 131900,
+   "eval_tokens": 8402,
+   "n_sentences": 3759,
+   "source_urls_sample": [
+    "https://cosmictusk.com/rare-bill-napier-essay-giant-comets-messengers-of-life-and-death/",
+    "https://interestingengineering.com/everything-you-need-to-know-about-nasas-cooling-systems-that-will-keep-parker-solar-probe-from-melting-in-the-sun",
+    "https://genicsblog.com/universe/fuzzy-dark-matter-hiding-in-the-universes-shadowland/"
+   ],
+   "adapter_path": "/content/freeze_v10/results/adapters/slot_seed0_slot10.pt",
+   "adapter_sha256": "931f0b8d39a5633d70883ec8d2a4f59504a0a042e502a615db21ebe28894b0b8",
+   "adapter_params": 57344,
+   "train_s": 9.82,
+   "first_loss": 2.91875,
+   "last_loss": 2.90918
+  },
+  {
+   "slot": 11,
+   "topic": "species, plants, plant, tree",
+   "keywords": [
+    "species",
+    "plants",
+    "plant",
+    "tree",
+    "trees"
+   ],
+   "n_train_docs": 112,
+   "n_eval_docs": 4,
+   "train_tokens": 132846,
+   "eval_tokens": 8800,
+   "n_sentences": 4187,
+   "source_urls_sample": [
+    "http://xerces.org/western-ridged-mussel/",
+    "http://www.iran-carpet.com/fa/blog/detail/1886",
+    "http://towhee.net/history/earlyexplorers.html"
+   ],
+   "adapter_path": "/content/freeze_v10/results/adapters/slot_seed0_slot11.pt",
+   "adapter_sha256": "9828979b9c9ada2eaa5270a0e1546dbe3cfcd84a73b5eba4dc617af44b8ccfbc",
+   "adapter_params": 57344,
+   "train_s": 9.86,
+   "first_loss": 2.92018,
+   "last_loss": 2.91227
+  },
+  {
+   "slot": 12,
+   "topic": "used, water, energy, materials",
+   "keywords": [
+    "used",
+    "water",
+    "energy",
+    "materials",
+    "use"
+   ],
+   "n_train_docs": 117,
+   "n_eval_docs": 24,
+   "train_tokens": 131170,
+   "eval_tokens": 8419,
+   "n_sentences": 4175,
+   "source_urls_sample": [
+    "https://analystnotes.com/cfa-study-notes-hypothesis-tests-concerning-differences-between-means.html",
+    "https://www.uzinggo.com/perimeter-area-square-rectangle/area-perimeter-polygons/geometry",
+    "http://www.bestreferat.ru/referat-93025.html"
+   ],
+   "adapter_path": "/content/freeze_v10/results/adapters/slot_seed0_slot12.pt",
+   "adapter_sha256": "5445f4e731edde3057e9354f461d23b1517a70691011786abc05808fd629c917",
+   "adapter_params": 57344,
+   "train_s": 9.87,
+   "first_loss": 2.74573,
+   "last_loss": 2.73647
+  },
+  {
+   "slot": 13,
+   "topic": "war, military, united, world",
+   "keywords": [
+    "war",
+    "military",
+    "united",
+    "world",
+    "states"
+   ],
+   "n_train_docs": 102,
+   "n_eval_docs": 4,
+   "train_tokens": 132141,
+   "eval_tokens": 8800,
+   "n_sentences": 3776,
+   "source_urls_sample": [
+    "http://www.tribunesandtriumphs.org/colosseum/history-of-the-colosseum.htm",
+    "http://www.newworldencyclopedia.org/entry/World_War_I",
+    "http://www.globalsecurity.org/military/world/vietnam/hist-2nd-indochina.htm"
+   ],
+   "adapter_path": "/content/freeze_v10/results/adapters/slot_seed0_slot13.pt",
+   "adapter_sha256": "d5f154b3428765d402bd7f181ffbf15966f0ca68ddebef32fd41fc20b82c21ba",
+   "adapter_params": 57344,
+   "train_s": 9.85,
+   "first_loss": 2.93672,
+   "last_loss": 2.92906
+  },
+  {
+   "slot": 14,
+   "topic": "like, make, people, words",
+   "keywords": [
+    "like",
+    "make",
+    "people",
+    "words",
+    "way"
+   ],
+   "n_train_docs": 127,
+   "n_eval_docs": 4,
+   "train_tokens": 131760,
+   "eval_tokens": 8800,
+   "n_sentences": 4191,
+   "source_urls_sample": [
+    "https://caxton1485.wordpress.com/2013/11/19/grammar-basics-words-2/",
+    "https://wordinquiry.wordpress.com/2014/09/16/the-moving-dead-hybrids-and-mongrels/",
+    "http://www.rainbowreaders.com/materials/43-consistent-generalizations-of-the-english-language/"
+   ],
+   "adapter_path": "/content/freeze_v10/results/adapters/slot_seed0_slot14.pt",
+   "adapter_sha256": "16f2b0ded57c8ba14223b6ca1993b55980ccafd8f59696f0908d07105091f87b",
+   "adapter_params": 57344,
+   "train_s": 9.86,
+   "first_loss": 3.05181,
+   "last_loss": 3.04201
+  },
+  {
+   "slot": 15,
+   "topic": "symptoms, pain, body, cause",
+   "keywords": [
+    "symptoms",
+    "pain",
+    "body",
+    "cause",
+    "disease"
+   ],
+   "n_train_docs": 121,
+   "n_eval_docs": 4,
+   "train_tokens": 131807,
+   "eval_tokens": 8800,
+   "n_sentences": 4503,
+   "source_urls_sample": [
+    "https://allaboutheaven.org/commonsteps/GAPS-Diet",
+    "https://eheadspace.org.au/health-professionals/information-and-guidelines/understanding-self-harm-for-health-professionals/",
+    "https://fertilitypedia.org/edu/risk-factors/hypertension"
+   ],
+   "adapter_path": "/content/freeze_v10/results/adapters/slot_seed0_slot15.pt",
+   "adapter_sha256": "8b1ff8d5c9be8e8105f637e730804f30a1be4c8149803abe317a98d96e0606cc",
+   "adapter_params": 57344,
+   "train_s": 9.83,
+   "first_loss": 2.46033,
+   "last_loss": 2.45041
+  }
+ ],
+ "index_artifact": {
+  "path": "/content/freeze_v10/results/slot_seed0_slot_index.npz",
+  "bytes": 171153039,
+  "sha256": "51d40f549624015e517fc9ba4e75181e91931ffa0f9ae771d5303a3ec7ec66ba"
+ }
+}

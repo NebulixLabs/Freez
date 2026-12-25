@@ -1,0 +1,310 @@
+{
+ "n_probes": 160,
+ "dense_w": 0.5,
+ "variants": {
+  "full": {
+   "n": 160,
+   "mean_query_words": 22.68,
+   "recall_at_4": {
+    "dense": {
+     "n": 160,
+     "correct": 160,
+     "accuracy": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ]
+    },
+    "tfidf": {
+     "n": 160,
+     "correct": 160,
+     "accuracy": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ]
+    },
+    "hybrid": {
+     "n": 160,
+     "correct": 160,
+     "accuracy": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ]
+    },
+    "minilm": {
+     "n": 160,
+     "correct": 160,
+     "accuracy": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "routing_acc": 1.0,
+   "slot_hybrid_top4_mc_acc": {
+    "n": 160,
+    "correct": 148,
+    "accuracy": 0.925,
+    "ci95": [
+     0.8812,
+     0.9625
+    ],
+    "mean_answer_tokens": 1.0
+   },
+   "elapsed_s": 5.2,
+   "examples": [
+    {
+     "probe_id": 0,
+     "slot": 0,
+     "query": "My idea is to put the words in the standards for the day up next to my \"I ____\" as I go over the standards and just review that academic vocabulary.",
+     "gold": "Can Statements",
+     "gold_sentence_hit_at_4": true,
+     "mc_correct": true,
+     "mc_raw": "D"
+    },
+    {
+     "probe_id": 1,
+     "slot": 0,
+     "query": "The ALL ____ are practical examples of how joy and data can come together in learning.",
+     "gold": "Case Studies",
+     "gold_sentence_hit_at_4": true,
+     "mc_correct": true,
+     "mc_raw": "D"
+    },
+    {
+     "probe_id": 2,
+     "slot": 0,
+     "query": "Specific, ____, Achieveable, Realistic, Timebound, Agreed This paragraph strikes a chord with me: \u201cIn most school settings, educators have focused more on the completion of work and assignments than on a true development",
+     "gold": "Measurable",
+     "gold_sentence_hit_at_4": true,
+     "mc_correct": true,
+     "mc_raw": "A"
+    },
+    {
+     "probe_id": 3,
+     "slot": 0,
+     "query": "The idea is simple: each ____ has a sensor allowing it to read and follow lines on paper or on tablet screens.",
+     "gold": "Ozobot",
+     "gold_sentence_hit_at_4": true,
+     "mc_correct": true,
+     "mc_raw": "B"
+    },
+    {
+     "probe_id": 4,
+     "slot": 0,
+     "query": "For project participant Ma Huoy, aged ____, the opportunity to build her knowledge and support others\u2019 learning is key.",
+     "gold": "53",
+     "gold_sentence_hit_at_4": true,
+     "mc_correct": true,
+     "mc_raw": "C"
+    }
+   ]
+  },
+  "drop40": {
+   "n": 160,
+   "mean_query_words": 14.16,
+   "recall_at_4": {
+    "dense": {
+     "n": 160,
+     "correct": 152,
+     "accuracy": 0.95,
+     "ci95": [
+      0.9125,
+      0.9812
+     ]
+    },
+    "tfidf": {
+     "n": 160,
+     "correct": 155,
+     "accuracy": 0.9688,
+     "ci95": [
+      0.9375,
+      0.9938
+     ]
+    },
+    "hybrid": {
+     "n": 160,
+     "correct": 157,
+     "accuracy": 0.9812,
+     "ci95": [
+      0.9563,
+      1.0
+     ]
+    },
+    "minilm": {
+     "n": 160,
+     "correct": 147,
+     "accuracy": 0.9187,
+     "ci95": [
+      0.875,
+      0.9563
+     ]
+    }
+   },
+   "routing_acc": 0.925,
+   "slot_hybrid_top4_mc_acc": {
+    "n": 160,
+    "correct": 135,
+    "accuracy": 0.8438,
+    "ci95": [
+     0.7875,
+     0.8938
+    ],
+    "mean_answer_tokens": 1.0
+   },
+   "elapsed_s": 4.7,
+   "examples": [
+    {
+     "probe_id": 0,
+     "slot": 0,
+     "query": "My idea words standards for the next to my ____\" as just vocabulary.",
+     "gold": "Can Statements",
+     "gold_sentence_hit_at_4": true,
+     "mc_correct": true,
+     "mc_raw": "D"
+    },
+    {
+     "probe_id": 1,
+     "slot": 0,
+     "query": "The ALL ____ are practical of and data can together in learning.",
+     "gold": "Case Studies",
+     "gold_sentence_hit_at_4": true,
+     "mc_correct": true,
+     "mc_raw": "D"
+    },
+    {
+     "probe_id": 2,
+     "slot": 0,
+     "query": "Specific, ____, Realistic, paragraph chord with me: school educators have more on completion of and assignments than a true development of understanding.",
+     "gold": "Measurable",
+     "gold_sentence_hit_at_4": true,
+     "mc_correct": true,
+     "mc_raw": "A"
+    },
+    {
+     "probe_id": 3,
+     "slot": 0,
+     "query": "The simple: each ____ a sensor allowing to and lines paper or on tablet",
+     "gold": "Ozobot",
+     "gold_sentence_hit_at_4": true,
+     "mc_correct": true,
+     "mc_raw": "B"
+    },
+    {
+     "probe_id": 4,
+     "slot": 0,
+     "query": "For participant Ma Huoy, aged ____, the her knowledge and support learning is",
+     "gold": "53",
+     "gold_sentence_hit_at_4": true,
+     "mc_correct": true,
+     "mc_raw": "C"
+    }
+   ]
+  },
+  "window8": {
+   "n": 160,
+   "mean_query_words": 7.91,
+   "recall_at_4": {
+    "dense": {
+     "n": 160,
+     "correct": 125,
+     "accuracy": 0.7812,
+     "ci95": [
+      0.7188,
+      0.8438
+     ]
+    },
+    "tfidf": {
+     "n": 160,
+     "correct": 149,
+     "accuracy": 0.9313,
+     "ci95": [
+      0.8938,
+      0.9688
+     ]
+    },
+    "hybrid": {
+     "n": 160,
+     "correct": 155,
+     "accuracy": 0.9688,
+     "ci95": [
+      0.9375,
+      0.9938
+     ]
+    },
+    "minilm": {
+     "n": 160,
+     "correct": 113,
+     "accuracy": 0.7063,
+     "ci95": [
+      0.6312,
+      0.775
+     ]
+    }
+   },
+   "routing_acc": 0.7438,
+   "slot_hybrid_top4_mc_acc": {
+    "n": 160,
+    "correct": 146,
+    "accuracy": 0.9125,
+    "ci95": [
+     0.8688,
+     0.95
+    ],
+    "mean_answer_tokens": 1.01
+   },
+   "elapsed_s": 4.1,
+   "examples": [
+    {
+     "probe_id": 0,
+     "slot": 0,
+     "query": "next to my \"I ____\" as I go over",
+     "gold": "Can Statements",
+     "gold_sentence_hit_at_4": true,
+     "mc_correct": true,
+     "mc_raw": "D"
+    },
+    {
+     "probe_id": 1,
+     "slot": 0,
+     "query": "The ALL ____ are practical examples of",
+     "gold": "Case Studies",
+     "gold_sentence_hit_at_4": true,
+     "mc_correct": true,
+     "mc_raw": "D"
+    },
+    {
+     "probe_id": 2,
+     "slot": 0,
+     "query": "Specific, ____, Achieveable, Realistic, Timebound, Agreed",
+     "gold": "Measurable",
+     "gold_sentence_hit_at_4": true,
+     "mc_correct": true,
+     "mc_raw": "A"
+    },
+    {
+     "probe_id": 3,
+     "slot": 0,
+     "query": "idea is simple: each ____ has a sensor allowing",
+     "gold": "Ozobot",
+     "gold_sentence_hit_at_4": true,
+     "mc_correct": true,
+     "mc_raw": "B"
+    },
+    {
+     "probe_id": 4,
+     "slot": 0,
+     "query": "participant Ma Huoy, aged ____, the opportunity to build",
+     "gold": "53",
+     "gold_sentence_hit_at_4": true,
+     "mc_correct": true,
+     "mc_raw": "C"
+    }
+   ]
+  }
+ },
+ "total_elapsed_s": 27.2
+}

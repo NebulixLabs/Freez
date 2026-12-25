@@ -1,0 +1,20 @@
+{
+ "slot": 4,
+ "n_windows": 1024,
+ "epochs": 2,
+ "batch_windows": 8,
+ "loss_start": 32,
+ "epoch_losses": [
+  2.97629,
+  2.96856
+ ],
+ "first_loss": 2.97629,
+ "last_loss": 2.96856,
+ "train_s": 9.8,
+ "n_params": 57344,
+ "extract_s": 6.57,
+ "n_train_tokens": 131072,
+ "n_train_docs": 98,
+ "adapter_path": "/content/freeze_v10/results/adapters/slot_seed0_slot4.pt",
+ "adapter_sha256": "a7aaf9f61a7d5f48dcbff4d5355e72fa7bc3dcb8d12141bbf45d6c20b7c70bf8"
+}

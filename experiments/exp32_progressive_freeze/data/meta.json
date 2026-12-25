@@ -1,0 +1,133 @@
+{
+ "tokenizer": "/content/exp32/data/tokenizer.json",
+ "vocab_size": 16384,
+ "specials": {
+  "<pad>": 0,
+  "<eos>": 1,
+  "<bos>": 2,
+  "<|user|>": 3,
+  "<|assistant|>": 4,
+  "<|system|>": 5,
+  "<|end|>": 6,
+  "<|code|>": 7,
+  "<|/code|>": 8
+ },
+ "icl_tokens": {
+  "MARK": 16384,
+  "QUERY": 16385,
+  "VAL0": 16386,
+  "NVAL": 32,
+  "TOTAL_VOCAB": 16418
+ },
+ "source_order": [
+  "freeze",
+  "fineweb",
+  "finemath",
+  "openwebmath",
+  "python",
+  "tinystories",
+  "synth_arith",
+  "synth_reason",
+  "synth_code"
+ ],
+ "sources": {
+  "freeze": {
+   "train_tokens": 76000000,
+   "val_tokens": 80000,
+   "path": "local generated Freeze knowledge corpus",
+   "cfg": null,
+   "val_file": "val_freeze.bin"
+  },
+  "fineweb": {
+   "train_tokens": 64000000,
+   "val_tokens": 150000,
+   "docs": 62637,
+   "path": "HuggingFaceFW/fineweb-edu",
+   "cfg": "sample-10BT",
+   "val_file": "val_fineweb.bin"
+  },
+  "finemath": {
+   "train_tokens": 20000000,
+   "val_tokens": 120000,
+   "docs": 15335,
+   "path": "HuggingFaceTB/finemath",
+   "cfg": "finemath-3plus",
+   "val_file": "val_finemath.bin"
+  },
+  "openwebmath": {
+   "train_tokens": 13000000,
+   "val_tokens": 120000,
+   "docs": 9166,
+   "path": "open-web-math/open-web-math",
+   "cfg": null,
+   "val_file": "val_openwebmath.bin"
+  },
+  "python": {
+   "train_tokens": 26000000,
+   "val_tokens": 120000,
+   "docs": 14307,
+   "path": "codeparrot/codeparrot-clean",
+   "cfg": null,
+   "val_file": "val_python.bin"
+  },
+  "tinystories": {
+   "train_tokens": 20000000,
+   "val_tokens": 120000,
+   "docs": 91063,
+   "path": "roneneldan/TinyStories",
+   "cfg": null,
+   "val_file": "val_tinystories.bin"
+  },
+  "synth_arith": {
+   "train_tokens": 14000000,
+   "val_tokens": 100000,
+   "path": "local generator synth_arith",
+   "cfg": null,
+   "val_file": "val_synth_arith.bin"
+  },
+  "synth_reason": {
+   "train_tokens": 12000000,
+   "val_tokens": 100000,
+   "path": "local generator synth_reason",
+   "cfg": null,
+   "val_file": "val_synth_reason.bin"
+  },
+  "synth_code": {
+   "train_tokens": 10000000,
+   "val_tokens": 80000,
+   "path": "local generator synth_code",
+   "cfg": null,
+   "val_file": "val_synth_code.bin"
+  }
+ },
+ "dataset": "9-source mix: 50M Freeze knowledge + FineWeb-Edu + FineMath-3+ + OpenWebMath + codeparrot-clean + TinyStories + synthetic arith/reason/code",
+ "freeze_train_tokens": 50000000,
+ "freeze_meta": "freeze_meta.json",
+ "train_tokens": 255000000,
+ "source_prefix_offsets": {
+  "freeze": 0,
+  "fineweb": 76000000,
+  "finemath": 140000000,
+  "openwebmath": 160000000,
+  "python": 173000000,
+  "tinystories": 199000000,
+  "synth_arith": 219000000,
+  "synth_reason": 233000000,
+  "synth_code": 245000000
+ },
+ "elapsed_s": 652.5,
+ "sha256": {
+  "tokenizer.json": "cf10d9eda1e990c5872450966320d79b7e533adb8b4d478746f1ed2f437027a8",
+  "train.bin": "9a439f7004450d261d556407fe61dc37650e44bbe3f199755732711f7193598d",
+  "freeze_train.bin": "93ae74b2efb5b9a6276fb01bd5283a688c48f686c389f3dc0467c07cceef2380",
+  "val_freeze.bin": "901571505e7e9f72932738e87ca771c9784241370e3bec29182d6c828eee5faf",
+  "val_fineweb.bin": "2a4b65e3f040bf7502c42766c14e06ead25765302db585d93183eb4c362ce32f",
+  "val_finemath.bin": "49ee7ac655c60b9909c8b0aef9a79dd9dea9a868bb904e9b128efdb48f382cef",
+  "val_openwebmath.bin": "b53b2819d9ab086b883c9490550476c086eb0aa8f3651d4c320180365deffcc9",
+  "val_python.bin": "8a5be90faf308209a1b5f8fa26f75021d04554cb2ae1eb6420db5da1a2978b54",
+  "val_tinystories.bin": "b80a7c763e815483c0f0c018daa0287c67211d32e2b390bcd64ba53a8dc4971b",
+  "val_synth_arith.bin": "d28efe336ea201ff123a7b5b98e44e5e5613e0994fa55976bbaaa7aa0ef81eb1",
+  "val_synth_reason.bin": "61bd4404e24764ffe9a95da1e1ef3ffff04b17c9771b76d4cd3d62a3dbe90c55",
+  "val_synth_code.bin": "d33a35a8c963a8bbd7ca4d936e5c88a422ce42dee1d7cd4594cf2228cdbdfaf2"
+ }
+}

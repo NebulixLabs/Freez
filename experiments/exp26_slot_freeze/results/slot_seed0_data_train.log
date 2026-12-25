@@ -1,0 +1,115 @@
+[s15] args {"model": "Qwen/Qwen2.5-0.5B-Instruct", "cache_dir": "/content/freeze_v10/cache", "out_dir": "/content/freeze_v10/results", "work_dir": "/content/freeze_v10/cache", "tag": "slot_seed0", "seed": 0, "skip_tokens": 10000000, "pool_docs": 10000, "n_slots": 16, "train_tokens_per_slot": 131072, "eval_tokens_per_slot": 8192, "max_doc_tokens": 2200, "rank": 32, "epochs": 2, "lr": 0.0001, "weight_decay": 0.01, "batch_windows": 8, "loss_start": 32, "probes_per_slot": 10, "open_probes_per_slot": 8, "nll_windows_per_slot": 64, "nll_rag_windows_per_slot": 4, "dense_w": 0.5, "speed_queries": 16, "speed_repeats": 2, "speed_max_new_tokens": 8, "skip_rag": false, "retrain": true, "skip_data_cache": false, "skip_train": false, "skip_latency": false, "bench_in_mean": 0}
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<01:29,  3.24it/s]Loading weights:  43%|████▎     | 125/290 [00:00<00:00, 393.78it/s]Loading weights:  68%|██████▊   | 198/290 [00:00<00:00, 437.88it/s]Loading weights:  90%|█████████ | 261/290 [00:00<00:00, 475.68it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 406.22it/s]
+[s15] model=Qwen/Qwen2.5-0.5B-Instruct params=494,032,768 D=896 rank=32 slot_params=57,344 sha=9e9ceda1a6fe9138…
+[s15] loaded cached data /content/freeze_v10/cache/slot_seed0_data.pt (262.5 MB)
+[s15] sentence index: 63,320 sentences, tfidf vocab=50,881 (1.5s)
+[s15] slot 0: raw train windows=1024 tokens=131,072
+[train] slot=0 epoch=1/2 loss=3.0153 elapsed=5.0s
+[train] slot=0 epoch=2/2 loss=3.0061 elapsed=9.9s
+[s15] slot 0: trained 57,344 params in 9.87s (extract 6.77s) loss 3.01534 -> 3.00607 sha=81eb030a4a7f…
+[s15] slot 0: held-out NLL base=2.89583 adapter=2.88621 gain=+0.00962 (windows=64 tokens=4096)
+[s15] slot 1: raw train windows=1024 tokens=131,072
+[train] slot=1 epoch=1/2 loss=2.9566 elapsed=4.9s
+[train] slot=1 epoch=2/2 loss=2.9487 elapsed=9.9s
+[s15] slot 1: trained 57,344 params in 9.91s (extract 6.55s) loss 2.95655 -> 2.94875 sha=88f3b6f9692a…
+[s15] slot 1: held-out NLL base=2.74624 adapter=2.75840 gain=-0.01216 (windows=64 tokens=4096)
+[s15] slot 2: raw train windows=1024 tokens=131,072
+[train] slot=2 epoch=1/2 loss=2.7311 elapsed=5.0s
+[train] slot=2 epoch=2/2 loss=2.7230 elapsed=10.0s
+[s15] slot 2: trained 57,344 params in 10.03s (extract 6.75s) loss 2.73105 -> 2.72301 sha=c92a4f7348f3…
+[s15] slot 2: held-out NLL base=2.75174 adapter=2.75578 gain=-0.00403 (windows=64 tokens=4096)
+[s15] slot 3: raw train windows=1024 tokens=131,072
+[train] slot=3 epoch=1/2 loss=3.0090 elapsed=4.9s
+[train] slot=3 epoch=2/2 loss=3.0007 elapsed=9.9s
+[s15] slot 3: trained 57,344 params in 9.89s (extract 6.71s) loss 3.00905 -> 3.00073 sha=38d3084e5eb6…
+[s15] slot 3: held-out NLL base=2.81499 adapter=2.80749 gain=+0.00750 (windows=64 tokens=4096)
+[s15] slot 4: raw train windows=1024 tokens=131,072
+[train] slot=4 epoch=1/2 loss=2.9763 elapsed=4.9s
+[train] slot=4 epoch=2/2 loss=2.9686 elapsed=9.8s
+[s15] slot 4: trained 57,344 params in 9.8s (extract 6.57s) loss 2.97629 -> 2.96856 sha=a7aaf9f61a7d…
+[s15] slot 4: held-out NLL base=3.17183 adapter=3.18323 gain=-0.01139 (windows=64 tokens=4096)
+[s15] slot 5: raw train windows=1024 tokens=131,072
+[train] slot=5 epoch=1/2 loss=2.9610 elapsed=4.9s
+[train] slot=5 epoch=2/2 loss=2.9533 elapsed=9.8s
+[s15] slot 5: trained 57,344 params in 9.78s (extract 6.57s) loss 2.96102 -> 2.95329 sha=303a982f9db8…
+[s15] slot 5: held-out NLL base=2.69287 adapter=2.69480 gain=-0.00193 (windows=64 tokens=4096)
+[s15] slot 6: raw train windows=1024 tokens=131,072
+[train] slot=6 epoch=1/2 loss=3.1066 elapsed=4.9s
+[train] slot=6 epoch=2/2 loss=3.0994 elapsed=9.9s
+[s15] slot 6: trained 57,344 params in 9.86s (extract 6.56s) loss 3.10656 -> 3.0994 sha=ee80ac7cde76…
+[s15] slot 6: held-out NLL base=3.03876 adapter=3.05404 gain=-0.01528 (windows=64 tokens=4096)
+[s15] slot 7: raw train windows=1024 tokens=131,072
+[train] slot=7 epoch=1/2 loss=2.8686 elapsed=5.0s
+[train] slot=7 epoch=2/2 loss=2.8598 elapsed=9.9s
+[s15] slot 7: trained 57,344 params in 9.88s (extract 6.62s) loss 2.86857 -> 2.85982 sha=94b3bd2b9bb2…
+[s15] slot 7: held-out NLL base=2.59426 adapter=2.60192 gain=-0.00765 (windows=64 tokens=4096)
+[s15] slot 8: raw train windows=1024 tokens=131,072
+[train] slot=8 epoch=1/2 loss=2.5802 elapsed=4.9s
+[train] slot=8 epoch=2/2 loss=2.5739 elapsed=9.8s
+[s15] slot 8: trained 57,344 params in 9.85s (extract 6.62s) loss 2.58017 -> 2.57385 sha=c87cccf3c407…
+[s15] slot 8: held-out NLL base=2.68378 adapter=2.68398 gain=-0.00020 (windows=64 tokens=4096)
+[s15] slot 9: raw train windows=1024 tokens=131,072
+[train] slot=9 epoch=1/2 loss=3.0487 elapsed=4.9s
+[train] slot=9 epoch=2/2 loss=3.0431 elapsed=9.8s
+[s15] slot 9: trained 57,344 params in 9.83s (extract 6.57s) loss 3.04869 -> 3.04313 sha=71e59a69028e…
+[s15] slot 9: held-out NLL base=2.88396 adapter=2.88537 gain=-0.00141 (windows=64 tokens=4096)
+[s15] slot 10: raw train windows=1024 tokens=131,072
+[train] slot=10 epoch=1/2 loss=2.9188 elapsed=4.9s
+[train] slot=10 epoch=2/2 loss=2.9092 elapsed=9.8s
+[s15] slot 10: trained 57,344 params in 9.82s (extract 6.58s) loss 2.91875 -> 2.90918 sha=931f0b8d39a5…
+[s15] slot 10: held-out NLL base=2.87068 adapter=2.86531 gain=+0.00537 (windows=64 tokens=4096)
+[s15] slot 11: raw train windows=1024 tokens=131,072
+[train] slot=11 epoch=1/2 loss=2.9202 elapsed=4.9s
+[train] slot=11 epoch=2/2 loss=2.9123 elapsed=9.9s
+[s15] slot 11: trained 57,344 params in 9.86s (extract 6.59s) loss 2.92018 -> 2.91227 sha=9828979b9c9a…
+[s15] slot 11: held-out NLL base=2.86635 adapter=2.87281 gain=-0.00645 (windows=64 tokens=4096)
+[s15] slot 12: raw train windows=1024 tokens=131,072
+[train] slot=12 epoch=1/2 loss=2.7457 elapsed=5.0s
+[train] slot=12 epoch=2/2 loss=2.7365 elapsed=9.9s
+[s15] slot 12: trained 57,344 params in 9.87s (extract 6.61s) loss 2.74573 -> 2.73647 sha=5445f4e731ed…
+[s15] slot 12: held-out NLL base=2.86057 adapter=2.84551 gain=+0.01506 (windows=64 tokens=4096)
+[s15] slot 13: raw train windows=1024 tokens=131,072
+[train] slot=13 epoch=1/2 loss=2.9367 elapsed=4.9s
+[train] slot=13 epoch=2/2 loss=2.9291 elapsed=9.8s
+[s15] slot 13: trained 57,344 params in 9.85s (extract 6.61s) loss 2.93672 -> 2.92906 sha=d5f154b34287…
+[s15] slot 13: held-out NLL base=2.57393 adapter=2.57932 gain=-0.00539 (windows=64 tokens=4096)
+[s15] slot 14: raw train windows=1024 tokens=131,072
+[train] slot=14 epoch=1/2 loss=3.0518 elapsed=4.9s
+[train] slot=14 epoch=2/2 loss=3.0420 elapsed=9.9s
+[s15] slot 14: trained 57,344 params in 9.86s (extract 6.58s) loss 3.05181 -> 3.04201 sha=16f2b0ded57c…
+[s15] slot 14: held-out NLL base=2.96479 adapter=2.96469 gain=+0.00010 (windows=64 tokens=4096)
+[s15] slot 15: raw train windows=1024 tokens=131,072
+[train] slot=15 epoch=1/2 loss=2.4603 elapsed=4.9s
+[train] slot=15 epoch=2/2 loss=2.4504 elapsed=9.8s
+[s15] slot 15: trained 57,344 params in 9.83s (extract 6.61s) loss 2.46033 -> 2.45041 sha=8b1ff8d5c9be…
+[s15] slot 15: held-out NLL base=2.91943 adapter=2.91960 gain=-0.00017 (windows=64 tokens=4096)
+[s15] TRAINING done slots=16 total_train_s=157.8 extract_s=105.9 adapter_params=917,504 (+0.18572%) base_unchanged=True
+[s15] NLL(full 1024 windows): base=2.83313 adapter=2.83490 gain=-0.00178
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 4530.91it/s]
+[s15] NLL(subset 64): base                 nll=2.75141
+[s15] NLL(subset 64): adapter_oracle       nll=2.75893
+[s15] NLL(subset 64): adapter_routed       nll=2.75324
+[s15] NLL(subset 64): adapter_wrong        nll=2.75475
+[s15] NLL(subset 64): rag_minilm_top4      nll=2.82513
+[s15] NLL(subset 64): slot_rag_top4        nll=2.85268
+[s15] NLL(subset 64): slot_full            nll=2.84338
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 4152.46it/s]
+[s15] MiniLM probe query encode 160 in 0.2s
+[s15] RETRIEVAL recall@4: {'dense': 1.0, 'tfidf': 1.0, 'hybrid': 1.0, 'minilm': 1.0}
+[s15] PROBE base_plain           acc=0.5000 (80/160) ci=[0.4188, 0.575] invalid=0 gen_s=1.8
+[s15] PROBE adapter_oracle       acc=0.5125 (82/160) ci=[0.4313, 0.5875] invalid=0 gen_s=1.8
+[s15] PROBE adapter_routed       acc=0.5125 (82/160) ci=[0.4313, 0.5875] invalid=0 gen_s=1.6
+[s15] PROBE adapter_wrong_slot   acc=0.5188 (83/160) ci=[0.4437, 0.5938] invalid=0 gen_s=1.6
+[s15] PROBE rag_minilm_top4      acc=0.9187 (147/160) ci=[0.875, 0.9563] invalid=0 gen_s=3.3
+[s15] PROBE slot_rag_top4        acc=0.9250 (148/160) ci=[0.8812, 0.9625] invalid=0 gen_s=3.4
+[s15] PROBE slot_full            acc=0.9313 (149/160) ci=[0.8875, 0.9688] invalid=0 gen_s=3.6
+Traceback (most recent call last):
+  File "/content/freeze_v10/code/s15_slot_freeze.py", line 1031, in <module>
+    main()
+    ~~~~^^
+  File "/content/freeze_v10/code/s15_slot_freeze.py", line 735, in main
+    repaired_txt[i] = rep_out[j]
+    ~~~~~~~~~~~~^^^
+IndexError: list assignment index out of range

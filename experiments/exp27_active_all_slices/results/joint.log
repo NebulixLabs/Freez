@@ -1,0 +1,26 @@
+[s16] args {"arm": "joint", "model": "Qwen/Qwen2.5-0.5B-Instruct", "cache_dir": "/content/freeze_v11/cache", "out_dir": "/content/freeze_v11/results", "tag": "active_all_seed0", "seed": 0, "n_slices": 8, "n_entities": 10, "n_eval_per_slice": 12, "layers": "8,12,16,20,23", "rank": 224, "epochs": 12, "lr": 0.0003, "weight_decay": 0.01, "train_batch": 8, "max_new_tokens": 8, "eval_every": 2, "speed_queries": 24}
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<01:34,  3.06it/s]Loading weights:  47%|████▋     | 137/290 [00:00<00:00, 408.26it/s]Loading weights:  73%|███████▎  | 213/290 [00:00<00:00, 440.79it/s]Loading weights:  96%|█████████▌| 277/290 [00:00<00:00, 466.28it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 397.49it/s]
+[s16] LOADED params=494,032,768 D=896 layers=[8, 12, 16, 20, 23] rank=224 n_slices=8 slice_params=2,007,040 extra=16,056,320 total_active=510,089,088 (0.5101B, extra 3.250%) base_sha=9e9ceda1a6fe9138 (6.2s)
+[s16] DATA slices=8 facts=320 train_pairs=3840 eval_queries=96 known_qa=104 example={'q': 'What is the melting point of Zorblax-01, a compound in kelvin?', 'a': '354'}
+[s16] BASE heldout=1/96 (0.0104) known=82/104 (0.7885) gen=3.6s
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[s16] BASE fineweb_nll=3.16625 (64 windows x 128 tokens)
+[s16joint] ep=1/12 loss=1.1770 47.3s
+[s16joint] ep=2/12 loss=0.6498 heldout=48/96 (0.5000) 46.9s
+[s16joint] ep=3/12 loss=0.3564 47.4s
+[s16joint] ep=4/12 loss=0.2741 heldout=74/96 (0.7708) 47.5s
+[s16joint] ep=5/12 loss=0.2145 47.7s
+[s16joint] ep=6/12 loss=0.1761 heldout=86/96 (0.8958) 47.7s
+[s16joint] ep=7/12 loss=0.1680 47.2s
+[s16joint] ep=8/12 loss=0.1445 heldout=86/96 (0.8958) 47.3s
+[s16joint] ep=9/12 loss=0.1404 47.7s
+[s16joint] ep=10/12 loss=0.1237 heldout=85/96 (0.8854) 48.4s
+[s16joint] ep=11/12 loss=0.1161 47.8s
+[s16joint] ep=12/12 loss=0.1057 heldout=82/96 (0.8542) 47.8s
+[s16] ARM=joint POST all_active_sum=82/96 (0.8542) oracle_single=15/96 (0.1562)
+[s16] ARM=joint KNOWN all_active=1/104 (0.0096) base_correct_retained=1/82 fineweb_nll base=3.16625 -> sum=18.29644
+[s16] ARM=joint SPEED base=27.12ms/query sum=15.89ms/query
+[s16] ARM=joint REMOVAL changed=0/8 reload_identical=8/8 base_unchanged=True
+[s16] ARM=joint TRAIN 580.23s loss 3.6033 -> 0.005
+[s16] DONE arm=joint elapsed=604.0s saved=/content/freeze_v11/results/active_all_seed0_joint.json
