@@ -1,0 +1,203 @@
+{
+ "experiment": "exp5_fineweb_anthracite_v2",
+ "title": "Anthracite v2 (998,880 params) trained on 20M FineWeb tokens; Freeze VQ memory built from 100M tokens; router calibration; basic RAG vs Freeze speed+accuracy comparison",
+ "profile": "full",
+ "preregistered_local_time": "2026-12-18 17:44:39",
+ "status_before_run": "PRE-REGISTERED: criteria/checks/config frozen before FULL execution; no post-hoc relaxation",
+ "config": {
+  "tokenizer_docs": 5000,
+  "train_tokens": 20000000,
+  "freeze_fit_tokens": 90000000,
+  "calib_mem_tokens": 3000000,
+  "test_mem_tokens": 7000000,
+  "calib_gen_tokens": 3000000,
+  "test_gen_tokens": 7000000,
+  "seq_len": 512,
+  "batch_size": 16,
+  "train_lr": 0.002,
+  "min_lr_ratio": 0.1,
+  "warmup_steps": 100,
+  "weight_decay": 0.1,
+  "grad_clip": 1.0,
+  "eval_every": 200,
+  "val_tokens": 524288,
+  "chunk": 64,
+  "n_experts": 64,
+  "expert_rank": 8,
+  "sample_prob": 0.8,
+  "kmeans_iters": 25,
+  "expert_steps": 400,
+  "expert_batch": 512,
+  "expert_eval_every": 50,
+  "expert_lr": 0.01,
+  "expert_wd": 0.0001,
+  "max_expert_samples": 20000,
+  "global_samples": 40000,
+  "global_steps": 400,
+  "router_lr_samples": 300000,
+  "router_lracc_samples": 250000,
+  "router_hgb_samples": 400000,
+  "frz_batch_windows": 16,
+  "eval_batch_windows": 8,
+  "eval_tokens": {
+   "train": 524288,
+   "freeze_fit": 524288,
+   "calib_mem": 1048576,
+   "calib_gen": 1048576,
+   "test_mem": 2097152,
+   "test_gen": 2097152
+  },
+  "gen_prompts": 4,
+  "gen_prompt_len": 128,
+  "gen_new_tokens": 48,
+  "crit_min_rel_gain": 0.005,
+  "crit_min_index_integrity": 0.999,
+  "rag_n_queries_mem": 2048,
+  "rag_n_queries_gen": 2048,
+  "rag_context_len": 64,
+  "rag_topk": 4,
+  "rag_blend_lambda": 0.5,
+  "rag_eval_batch": 64,
+  "rag_latency_queries": 128,
+  "rag_latency_repeats": 5,
+  "rag_batch_size": 64,
+  "seed": 1234
+ },
+ "splits_layout": {
+  "token_order": [
+   "train",
+   "freeze_fit",
+   "calib_mem",
+   "test_mem",
+   "calib_gen",
+   "test_gen"
+  ],
+  "note": "contiguous disjoint uint16 tokens; Freeze corpus = freeze_fit + calib_mem + test_mem (100M tokens = 100,000,000); expert slices fit on freeze_fit only; routers calibrated on calib_mem+calib_gen only; test_mem/test_gen untouched final tests",
+  "frozen_splits_for_fit": [
+   "freeze_fit"
+  ],
+  "router_calibration_splits": [
+   "calib_mem",
+   "calib_gen"
+  ],
+  "final_tests": [
+   "test_mem",
+   "test_gen"
+  ]
+ },
+ "criteria": {
+  "verdict_rule": "experiment verdict PASS iff all criteria are true; no criterion relaxed after FULL starts",
+  "keys": [
+   "base_trained_sanity",
+   "base_ppl_reasonable",
+   "router_improves_memory",
+   "router_beats_entropy_test_mem",
+   "router_beats_always_test_mem",
+   "router_beats_random_test_mem",
+   "router_beats_global_adapter",
+   "router_no_harm_general",
+   "oracle_upper_bound",
+   "controls_worse_than_router",
+   "index_integrity",
+   "active_params_grow",
+   "train_not_harmed",
+   "best_is_calibrated_on_val"
+  ],
+  "descriptions": {
+   "base_trained_sanity": "train base PPL < test_gen base PPL AND train base PPL < test_mem base PPL",
+   "base_ppl_reasonable": "1.0 < test_gen base PPL < 500.0",
+   "router_improves_memory": "best test_mem PPL <= base test_mem PPL * (1 - crit_min_rel_gain=0.005)",
+   "router_beats_entropy_test_mem": "best test_mem PPL < entropy-router test_mem PPL (strict)",
+   "router_beats_always_test_mem": "best test_mem PPL < always-adapter test_mem PPL (strict)",
+   "router_beats_random_test_mem": "best test_mem PPL < random_matched test_mem PPL (strict)",
+   "router_beats_global_adapter": "best test_mem PPL < global_adapter_routed (same routing mask, global slice) test_mem PPL",
+   "router_no_harm_general": "best test_gen PPL <= base test_gen PPL * 1.01",
+   "oracle_upper_bound": "oracle test_mem PPL <= best test_mem PPL * (1 + 1e-6)",
+   "controls_worse_than_router": "wrong_cluster, shuffled_keys, random_cluster test_mem PPL all > best test_mem PPL (same best routing mask)",
+   "index_integrity": "re-encoded aligned Freeze-corpus windows match stored codes.npy at rate >= crit_min_index_integrity=0.999",
+   "active_params_grow": "best-router distinct defrozen slices on test_mem >= max(2, K // 4) (16 for FULL K=64)",
+   "train_not_harmed": "best-router train PPL <= base train PPL * 1.01",
+   "best_is_calibrated_on_val": "argmin over routers of calibration-val total NLL equals info['best']"
+  },
+  "gain_eps_for_accept_label": 0.01,
+  "bootstrap": "window-level paired bootstrap n_boot=500 for Exp5 eval; query-level paired bootstrap n_boot=1000 for RAG comparison"
+ },
+ "rag_compare": {
+  "verdict_rule": "benchmark checks verdict PASS iff all checks are true",
+  "checks": [
+   "queries_identical_across_methods",
+   "split_counts_ok",
+   "queries_grid_aligned",
+   "index_sizes_recorded",
+   "latency_measured",
+   "bootstrap_done",
+   "all_methods_ran",
+   "exact_memory_retrieval_sanity"
+  ],
+  "check_descriptions": {
+   "queries_identical_across_methods": "all methods scored on the same per-split query arrays (same contexts/targets); recorded query count equals configured rag_n_queries_*",
+   "split_counts_ok": "test_mem has rag_n_queries_mem queries and test_gen has rag_n_queries_gen queries",
+   "queries_grid_aligned": "every query context start lies on the 64-token chunk grid relative to corpus start (fs + k*64)",
+   "index_sizes_recorded": "RAG total store bytes > 0, Freeze index bytes > 0, storage ratio > 0",
+   "latency_measured": "single-query median/p95 and batched q/s finite > 0 for all 7 methods; all 5 component timings finite > 0",
+   "bootstrap_done": "all pre-listed paired bootstrap contrasts computed for both splits with finite 95% CIs (copy accuracy-only NLL gain null allowed)",
+   "all_methods_ran": "all 8 methods finite accuracy in [0,1]; every method except rag_copy_top1 has finite NLL and PPL",
+   "exact_memory_retrieval_sanity": "on test_mem (queries inside corpus) TF-IDF top-1 similarity >= 0.999 on >= 95% of queries"
+  },
+  "corpus": "same 100M-token Freeze corpus [freeze_fit.start, test_mem.end); chunk=64 tokens; 1,562,500 aligned chunks",
+  "rag_index": "lexical sublinear TF-IDF: tf=log1p(count), idf=log((1+N)/(1+df))+1, rows L2-normalized, stored as scipy CSC postings (exact dtypes/sizes recorded in rag_index_meta.json) plus float32 idf; raw uint16 corpus kept as RAG document store",
+  "methods": {
+   "base": "frozen base LM (no Freeze) on 64-token query chunk -> next-token logits",
+   "freeze_always": "base LM + nearest-centroid VQ lookup + rank-8 residual slice applied, no router",
+   "freeze_router": "base LM + nearest-centroid lookup + slice applied only when the Exp5 calibrated best router accepts (same router_models.pkl/features as Exp5 eval)",
+   "rag_prompt_top1": "basic RAG: prepend top-1 retrieved 64-token chunk before query chunk (128 tokens), base LM forward",
+   "rag_prompt_top4": "basic RAG (primary RAG baseline): prepend top-4 retrieved chunks before query chunk (320 tokens), base LM forward",
+   "rag_blend_top1": "0.5 * base LM next-token distribution + 0.5 * top-1 retrieved continuation token (log-linear mixture)",
+   "rag_blend_top4": "0.5 * base LM distribution + 0.5 * top-4 retrieved continuation tokens weighted by normalized top-4 TF-IDF similarity",
+   "rag_copy_top1": "pure retrieval copy: predict top-1 retrieved chunk's continuation token (accuracy only, latency included)"
+  },
+  "primary_rag_baseline": "rag_prompt_top4 (retrieve-then-read: top-4 retrieved chunks prepended to query chunk, frozen base LM predicts next token); rag_prompt_top1 is the same with top-1",
+  "diagnostic_rag_methods": "rag_blend_top1/top4 and rag_copy_top1 are retrieval-lookup baselines. Note: test_mem queries are themselves stored verbatim in the 100M RAG corpus, so on test_mem nearest-chunk retrieval can find the query chunk itself and copy its true continuation (trivially perfect for copy_top1). test_gen queries lie outside the corpus, so those methods cannot copy the answer there. They measure verbatim memory lookup, not RAG generation; report both splits separately.",
+  "queries": "aligned 64-token chunks; context=[s,s+64), target=tokens[s+64]; sampled without replacement with fixed seeds from test_mem (inside corpus, real memory retrieval) and test_gen (outside corpus, generalization); identical queries/targets for every method",
+  "rag_n_queries_mem": 2048,
+  "rag_n_queries_gen": 2048,
+  "context_len": 64,
+  "topk": 4,
+  "blend_lambda": 0.5,
+  "latency_protocol": {
+   "single_query": "median/p95 over rag_latency_queries x rag_latency_repeats timed end-to-end calls with torch.cuda.synchronize after each call; prefix warmup",
+   "batch": "rag_batch_size queries per timed batch; median q/s over rag_latency_repeats",
+   "components": [
+    "base_forward_64tok_single",
+    "rag_retrieve_top1_single",
+    "rag_retrieve_top4_single",
+    "rag_prompt_top4_forward_single (pre-retrieved prompt tensor)",
+    "freeze_lookup_slice_logits_single (precomputed hidden)",
+    "freeze_accept_stats_single (precomputed logits/hidden)",
+    "freeze_router_score_best_single (precomputed accept features; only the selected best router is evaluated)"
+   ],
+   "timed_split": "test_mem queries",
+   "hardware": "Colab T4 GPU, same session/device for all methods",
+   "router_inference": "freeze_router latency includes accept-feature computation and scoring by ONLY the selected best router (what would be deployed); scoring all 6 routers is not included because only one router is deployed"
+  },
+  "storage_reporting": "RAG store = raw uint16 corpus + CSC TF-IDF index + idf; Freeze store = 100MB uint8 codes + codebook float32; also report total with expert slices + router model file"
+ },
+ "code_sha256": {
+  "exp5_core.py": "47631d06e2bb9890b0fb0785bfc60c5d4ad6bce4bb50ec467b0cdc271b137709",
+  "exp5_run.py": "0579333cff3f4d94161b82c61f2a40f1ffa7d634d9cd8095b969e3a518ab1aaf",
+  "exp5_freeze.py": "8c6860e626c2e45bc9c8017f9d1854eb4bc381c09a40d842577da57de6d2ad83",
+  "exp5_eval.py": "87870906046e5e6143b646b70b0c7b59083500bf1f9724a4d0b8f4e727b40bed",
+  "exp5_plots.py": "fda336c713409180742f16af836fba710c0be24307fcf974389d4a3f2529e6ce",
+  "exp5_rag_compare.py": "919c75cd5f3859ee8e5a24400137fc14dcb8a57cdc8f091fd39bfc3a86638233",
+  "exp5_rag_plots.py": "756d1c1ef2ebfb97349a34fa07817f96f3ebdd9948799270c5fe66bd601265b2"
+ },
+ "files_hashed": [
+  "exp5_core.py",
+  "exp5_run.py",
+  "exp5_freeze.py",
+  "exp5_eval.py",
+  "exp5_plots.py",
+  "exp5_rag_compare.py",
+  "exp5_rag_plots.py"
+ ]
+}

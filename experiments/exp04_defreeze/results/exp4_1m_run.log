@@ -1,0 +1,48 @@
+
+=== scale=1m seed=0 | base=986,880 pool=143,360 (35 x 4,096) total=1,130,240 ===
+  base trained: 300 ep, lr=0.002, loss 6.8583 -> 0.0005, time 161.5s
+  train_200 : PPL=1.0005 acc=1.000 ent mean=0.0061 max=0.0113
+  freeze_1400 (BASE, unseen): PPL=103977.7 acc=0.018 ent mean=0.833 max=3.515
+  router tau calibrated on train only: 2*0.0113+0.02 = 0.0427
+  slices fit: 94.7s | chunk loss 11.552 -> 0.0044 | acc 0.018 -> 0.999
+  base          : PPL= 103977.6635 acc=0.018 ent=0.83 routed=   0/1399 defrozen= 0 active=986,880
+  router        : PPL=      3.7487 acc=0.914 ent=0.02 routed=1280/1399 defrozen=35 active=1,130,240 ret_owner_acc=0.996 sim_mean=1.000
+  oracle        : PPL=      1.0044 acc=0.999 ent=0.02 routed=1399/1399 defrozen=35 active=1,130,240 ret_owner_acc=1.000 sim_mean=1.000
+  wrong_slices  : PPL=485165195.4098 acc=0.014 ent=0.72 routed=1280/1399 defrozen=35 active=1,130,240 ret_owner_acc=0.000 sim_mean=1.000
+  random_slices : PPL= 140577.5639 acc=0.017 ent=0.91 routed=1280/1399 defrozen=35 active=1,130,240 ret_owner_acc=0.996 sim_mean=1.000
+  shuffled_keys : PPL=485165195.4098 acc=0.027 ent=0.64 routed=1280/1399 defrozen=35 active=1,130,240 ret_owner_acc=0.025 sim_mean=1.000
+  train_200 via router: routed=0/199 PPL=1.0005 acc=1.000 defrozen=0 active=986,880
+  generation demo: base 1/184 exact tokens, freeze-router 141/184
+  verdict: FAIL  (failed criteria: ['generation_router_high'])  time 286.9s
+
+=== scale=1m seed=1 | base=986,880 pool=143,360 (35 x 4,096) total=1,130,240 ===
+  base trained: 300 ep, lr=0.002, loss 6.6320 -> 0.0004, time 138.1s
+  train_200 : PPL=1.0004 acc=1.000 ent mean=0.0054 max=0.0129
+  freeze_1400 (BASE, unseen): PPL=84587.8 acc=0.018 ent mean=0.941 max=3.832
+  router tau calibrated on train only: 2*0.0129+0.02 = 0.0457
+  slices fit: 95.1s | chunk loss 11.346 -> 0.0023 | acc 0.018 -> 1.000
+  base          : PPL=  84587.8374 acc=0.018 ent=0.94 routed=   0/1399 defrozen= 0 active=986,880
+  router        : PPL=      2.6663 acc=0.937 ent=0.02 routed=1306/1399 defrozen=35 active=1,130,240 ret_owner_acc=0.996 sim_mean=1.000
+  oracle        : PPL=      1.0023 acc=1.000 ent=0.02 routed=1399/1399 defrozen=35 active=1,130,240 ret_owner_acc=1.000 sim_mean=1.000
+  wrong_slices  : PPL=485165195.4098 acc=0.011 ent=0.75 routed=1306/1399 defrozen=35 active=1,130,240 ret_owner_acc=0.000 sim_mean=1.000
+  random_slices : PPL= 108457.4653 acc=0.019 ent=1.03 routed=1306/1399 defrozen=35 active=1,130,240 ret_owner_acc=0.996 sim_mean=1.000
+  shuffled_keys : PPL=485165195.4098 acc=0.043 ent=0.68 routed=1306/1399 defrozen=35 active=1,130,240 ret_owner_acc=0.033 sim_mean=1.000
+  train_200 via router: routed=0/199 PPL=1.0004 acc=1.000 defrozen=0 active=986,880
+  generation demo: base 5/184 exact tokens, freeze-router 160/184
+  verdict: PASS  (failed criteria: [])  time 263.9s
+
+=== scale=1m seed=2 | base=986,880 pool=143,360 (35 x 4,096) total=1,130,240 ===
+  base trained: 300 ep, lr=0.002, loss 6.7428 -> 0.0005, time 135.6s
+  train_200 : PPL=1.0005 acc=1.000 ent mean=0.0060 max=0.0124
+  freeze_1400 (BASE, unseen): PPL=52959.6 acc=0.014 ent mean=1.073 max=4.112
+  router tau calibrated on train only: 2*0.0124+0.02 = 0.0447
+  slices fit: 95.5s | chunk loss 10.877 -> 0.0023 | acc 0.014 -> 1.000
+  base          : PPL=  52959.6194 acc=0.014 ent=1.07 routed=   0/1399 defrozen= 0 active=986,880
+  router        : PPL=      2.4926 acc=0.941 ent=0.02 routed=1316/1399 defrozen=35 active=1,130,240 ret_owner_acc=0.996 sim_mean=1.000
+  oracle        : PPL=      1.0023 acc=1.000 ent=0.02 routed=1399/1399 defrozen=35 active=1,130,240 ret_owner_acc=1.000 sim_mean=1.000
+  wrong_slices  : PPL=485165195.4098 acc=0.010 ent=0.75 routed=1316/1399 defrozen=35 active=1,130,240 ret_owner_acc=0.000 sim_mean=1.000
+  random_slices : PPL=  73935.9655 acc=0.015 ent=1.11 routed=1316/1399 defrozen=35 active=1,130,240 ret_owner_acc=0.996 sim_mean=1.000
+  shuffled_keys : PPL=485165195.4098 acc=0.040 ent=0.65 routed=1316/1399 defrozen=35 active=1,130,240 ret_owner_acc=0.034 sim_mean=1.000
+  train_200 via router: routed=0/199 PPL=1.0005 acc=1.000 defrozen=0 active=986,880
+  generation demo: base 1/184 exact tokens, freeze-router 161/184
+  verdict: PASS  (failed criteria: [])  time 268.1s
