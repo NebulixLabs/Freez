@@ -1,0 +1,70 @@
+{
+ "args": {
+  "model": "HuggingFaceTB/SmolLM2-360M",
+  "data": "/content/freeze_v3/data/tokens_smol.npz",
+  "corpus_tokens": 1000000,
+  "pos_start": 63,
+  "dims": "32,64",
+  "dev_examples": 400,
+  "test_examples": 0,
+  "k": "8,32",
+  "batch": 8,
+  "dbatch": 32,
+  "run_vq": false,
+  "out": "/content/freeze_v3/results/p1_knn_probe.json"
+ },
+ "Nk": 499968,
+ "dev_base_nll": 2.793170690536499,
+ "dev_base_nll_fp32ref": 2.714337,
+ "variants": {
+  "d32_k8": {
+   "dim": 32,
+   "k": 8,
+   "self_retrieval": 1.0,
+   "dev_best_nll": 2.803453,
+   "dev_gain_vs_base": -0.010282,
+   "T": 0.02,
+   "lam": 0.02,
+   "search_s_dev": 1.08,
+   "keys_bytes": 17998848,
+   "keys_mb": 18.0
+  },
+  "d32_k32": {
+   "dim": 32,
+   "k": 32,
+   "self_retrieval": 1.0,
+   "dev_best_nll": 2.801216,
+   "dev_gain_vs_base": -0.008045,
+   "T": 0.05,
+   "lam": 0.02,
+   "search_s_dev": 1.08,
+   "keys_bytes": 17998848,
+   "keys_mb": 18.0
+  },
+  "d64_k8": {
+   "dim": 64,
+   "k": 8,
+   "self_retrieval": 1.0,
+   "dev_best_nll": 2.802969,
+   "dev_gain_vs_base": -0.009799,
+   "T": 0.02,
+   "lam": 0.02,
+   "search_s_dev": 1.06,
+   "keys_bytes": 33997824,
+   "keys_mb": 34.0
+  },
+  "d64_k32": {
+   "dim": 64,
+   "k": 32,
+   "self_retrieval": 1.0,
+   "dev_best_nll": 2.801219,
+   "dev_gain_vs_base": -0.008048,
+   "T": 0.02,
+   "lam": 0.02,
+   "search_s_dev": 1.06,
+   "keys_bytes": 33997824,
+   "keys_mb": 34.0
+  }
+ },
+ "elapsed_s": 81.2
+}
