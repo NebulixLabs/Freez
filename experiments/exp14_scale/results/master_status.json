@@ -1,0 +1,26 @@
+{
+ "train_agi2v2_full": {
+  "rc": 0,
+  "elapsed_s": 512.9
+ },
+ "train_agi2v2_no_memory": {
+  "rc": 0,
+  "elapsed_s": 244.2
+ },
+ "train_agi2v2_no_gate": {
+  "rc": 0,
+  "elapsed_s": 517.3
+ },
+ "train_agi2v2_minimal": {
+  "rc": 0,
+  "elapsed_s": 210.1
+ },
+ "train_std_2m": {
+  "rc": 0,
+  "elapsed_s": 111.7
+ },
+ "freeze_horizon": {
+  "rc": 1,
+  "elapsed_s": 13.5
+ }
+}

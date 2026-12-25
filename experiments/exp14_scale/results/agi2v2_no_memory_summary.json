@@ -1,0 +1,61 @@
+{
+ "config_name": "agi2v2_no_memory",
+ "params": {
+  "total": 1858401,
+  "tok_emb": 1048576,
+  "block": 803392,
+  "ln_f": 256,
+  "think_gate": 4113
+ },
+ "model_cfg": {
+  "arch": "anthracite_agi2_v2",
+  "vocab_size": 4096,
+  "d_model": 256,
+  "n_heads": 8,
+  "n_loops": 8,
+  "d_ff": 704,
+  "seq_len": 32,
+  "n_memory": 8,
+  "gate_init": -1.0,
+  "use_loop_memory": false,
+  "use_think_gate": true,
+  "poisson_depth": true,
+  "gate_aux_weight": 0.01
+ },
+ "steps": 2441,
+ "tokens_seen": 9998336,
+ "final_val": {
+  "nll": 4.5927,
+  "ppl": 98.763,
+  "tokens": 16384
+ },
+ "thinkgate": {
+  "adaptive": false,
+  "mean_easy_loops": 8.0,
+  "mean_hard_loops": 8.0,
+  "n_easy": 10,
+  "n_hard": 90,
+  "loop_diff": 0.0,
+  "easy_gate_means": [
+   0.6223,
+   0.6185,
+   0.6157,
+   0.6128,
+   0.6109,
+   0.6099,
+   0.6091,
+   0.6082
+  ],
+  "hard_gate_means": [
+   0.6226,
+   0.6195,
+   0.617,
+   0.6142,
+   0.6123,
+   0.6112,
+   0.6104,
+   0.6095
+  ]
+ },
+ "elapsed_s": 239.5
+}

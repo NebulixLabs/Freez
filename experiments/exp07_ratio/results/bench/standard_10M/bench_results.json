@@ -1,0 +1,78 @@
+{
+ "checkpoint": "/content/anthracite/exp7_scale/results/ratio_runs/standard_10M/final.pt",
+ "model_name": "standard_10M",
+ "params": 796880,
+ "config": {
+  "vocab_size": 2048,
+  "d_model": 112,
+  "n_heads": 4,
+  "n_layers": 4,
+  "d_ff": 272,
+  "seq_len": 512,
+  "arch": "standard"
+ },
+ "limit": 200,
+ "wikitext_limit": 50000,
+ "max_seq": 512,
+ "tasks": {
+  "wikitext": {
+   "task_type": "bits_per_byte",
+   "n_tokens": 49920,
+   "n_bytes": 132400,
+   "nll_per_token": 4.553782595120944,
+   "ppl": 94.99104225678673,
+   "bits_per_byte": 2.4770423020996346,
+   "elapsed_s": 3.8
+  },
+  "piqa": {
+   "task_type": "multiple_choice",
+   "n": 200,
+   "n_choices": 2,
+   "acc": 0.495,
+   "se": 0.03535357124817803,
+   "mean_gold_nll_per_tok": 4.381680297145263,
+   "elapsed_s": 3.3
+  },
+  "hellaswag": {
+   "task_type": "multiple_choice",
+   "n": 200,
+   "n_choices": 4,
+   "acc": 0.285,
+   "se": 0.03191982142807193,
+   "mean_gold_nll_per_tok": 4.066373004217306,
+   "elapsed_s": 5.5
+  },
+  "arceasy": {
+   "task_type": "multiple_choice",
+   "n": 200,
+   "n_choices": 4,
+   "acc": 0.245,
+   "se": 0.030411757594719844,
+   "mean_gold_nll_per_tok": 4.7378399027300455,
+   "elapsed_s": 5.7
+  },
+  "winogrande": {
+   "task_type": "multiple_choice",
+   "n": 200,
+   "n_choices": 2,
+   "acc": 0.48,
+   "se": 0.03532704346531139,
+   "mean_gold_nll_per_tok": 4.836504910542336,
+   "elapsed_s": 3.6
+  },
+  "openbookqa": {
+   "task_type": "multiple_choice",
+   "n": 200,
+   "n_choices": 4,
+   "acc": 0.26,
+   "se": 0.031016124838541645,
+   "mean_gold_nll_per_tok": 5.141888303168899,
+   "elapsed_s": 6.3
+  }
+ },
+ "notes": {
+  "wikitext": "bits per byte on WikiText-103 raw test; EOS between non-empty lines; tokenizer-specific",
+  "lambada": "strict teacher-forced greedy exact match of all continuation tokens + first-token match",
+  "multiple_choice": "length-normalized log-likelihood of ' '+choice given prompt"
+ }
+}

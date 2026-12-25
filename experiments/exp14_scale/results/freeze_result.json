@@ -1,0 +1,35 @@
+{
+ "base_nll": 3.7171,
+ "freeze_nll": 3.7157,
+ "oracle_nll": 3.7149,
+ "freeze_gain": 0.0014,
+ "oracle_gain": 0.0023,
+ "gate_vs_oracle_gap": 0.0008,
+ "n_tokens": 100096,
+ "adapters_used": 118,
+ "no_adapter_frac": 0.0,
+ "elapsed_s": 266.0,
+ "config": {
+  "model": "Nebulixlabs/Horizon-10M-Base",
+  "freeze_tokens": 5000000,
+  "eval_tokens": 100000,
+  "seq": 128,
+  "batch": 1,
+  "K": 128,
+  "rank": 8,
+  "subsample": 8,
+  "lora_epochs": 2,
+  "gate_epochs": 8,
+  "out": "/content/exp14/freeze"
+ },
+ "model_params": 10059840,
+ "d_model": 320,
+ "n_clusters": 128,
+ "n_hidden_vecs": 625008,
+ "cluster_counts": {
+  "min": 659,
+  "median": 4907,
+  "max": 11717,
+  "empty": 0
+ }
+}

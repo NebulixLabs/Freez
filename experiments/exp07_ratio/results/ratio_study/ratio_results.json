@@ -1,0 +1,90 @@
+{
+ "rows": [
+  {
+   "run": "v3_nano_2M",
+   "config": "v3_nano",
+   "tokens": 2000000,
+   "notes": "D/N=4.2 (undertrained)",
+   "n_params": 476104,
+   "final_val_nll": 4.9962,
+   "final_val_bpb": 7.208,
+   "tokens_per_param": 4.2,
+   "chinchilla_optimal_tokens": 9522080,
+   "undertrain_factor": 4.76,
+   "steps": 244
+  },
+  {
+   "run": "v3_nano_5M",
+   "config": "v3_nano",
+   "tokens": 5000000,
+   "notes": "D/N=10.5 (near Chinchilla)",
+   "n_params": 476104,
+   "final_val_nll": 4.3878,
+   "final_val_bpb": 6.3303,
+   "tokens_per_param": 10.5,
+   "chinchilla_optimal_tokens": 9522080,
+   "undertrain_factor": 1.9,
+   "steps": 610
+  },
+  {
+   "run": "v3_nano_10M",
+   "config": "v3_nano",
+   "tokens": 10000000,
+   "notes": "D/N=21 (Chinchilla-optimal)",
+   "n_params": 476104,
+   "final_val_nll": 4.1335,
+   "final_val_bpb": 5.9634,
+   "tokens_per_param": 21.0,
+   "chinchilla_optimal_tokens": 9522080,
+   "undertrain_factor": 0.95,
+   "steps": 1220
+  },
+  {
+   "run": "v3_nano_20M",
+   "config": "v3_nano",
+   "tokens": 20000000,
+   "notes": "D/N=42 (over-trained)",
+   "n_params": 476104,
+   "final_val_nll": 3.9833,
+   "final_val_bpb": 5.7467,
+   "tokens_per_param": 42.01,
+   "chinchilla_optimal_tokens": 9522080,
+   "undertrain_factor": 0.48,
+   "steps": 2441
+  },
+  {
+   "run": "v4_nano_10M",
+   "config": "v4_nano",
+   "tokens": 10000000,
+   "notes": "MoLE, 8 loops, 2 experts",
+   "n_params": 437624,
+   "final_val_nll": 4.1411,
+   "final_val_bpb": 5.9744,
+   "tokens_per_param": 22.85,
+   "chinchilla_optimal_tokens": 8752480,
+   "undertrain_factor": 0.88,
+   "steps": 1220
+  },
+  {
+   "run": "standard_10M",
+   "config": "standard_nano",
+   "tokens": 10000000,
+   "notes": "Standard transformer (larger baseline)",
+   "n_params": 796880,
+   "final_val_nll": 4.0383,
+   "final_val_bpb": 5.826,
+   "tokens_per_param": 12.55,
+   "chinchilla_optimal_tokens": 15937600,
+   "undertrain_factor": 1.59,
+   "steps": 1220
+  }
+ ],
+ "curves": {
+  "v3_nano_2M": [],
+  "v3_nano_5M": [],
+  "v3_nano_10M": [],
+  "v3_nano_20M": [],
+  "v4_nano_10M": [],
+  "standard_10M": []
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "config_name": "agi2v2_no_gate",
+ "params": {
+  "total": 2118993,
+  "tok_emb": 1048576,
+  "block": 803392,
+  "ln_f": 256,
+  "loop_memory": 264705
+ },
+ "model_cfg": {
+  "arch": "anthracite_agi2_v2",
+  "vocab_size": 4096,
+  "d_model": 256,
+  "n_heads": 8,
+  "n_loops": 8,
+  "d_ff": 704,
+  "seq_len": 32,
+  "n_memory": 8,
+  "gate_init": -1.0,
+  "use_loop_memory": true,
+  "use_think_gate": false,
+  "poisson_depth": false,
+  "gate_aux_weight": 0.01
+ },
+ "steps": 2441,
+ "tokens_seen": 9998336,
+ "final_val": {
+  "nll": 4.839,
+  "ppl": 126.345,
+  "tokens": 16384
+ },
+ "thinkgate": {
+  "adaptive": false,
+  "reason": "think_gate disabled"
+ },
+ "elapsed_s": 513.0
+}

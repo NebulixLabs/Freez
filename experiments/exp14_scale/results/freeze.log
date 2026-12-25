@@ -1,0 +1,20 @@
+[freeze] Loading Nebulixlabs/Horizon-10M-Base...
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] A new version of the following files was downloaded from https://huggingface.co/Nebulixlabs/Horizon-10M-Base:
+- modeling_horizon.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+Loading weights:   0%|          | 0/45 [00:00<?, ?it/s]Loading weights: 100%|██████████| 45/45 [00:00<00:00, 4496.90it/s]
+Traceback (most recent call last):
+  File "/content/freeze_horizon.py", line 508, in <module>
+    main()
+    ~~~~^^
+  File "/content/freeze_horizon.py", line 451, in main
+    d_model = model.config.hidden_size
+              ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/transformers/configuration_utils.py", line 661, in __getattribute__
+    return super().__getattribute__(key)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/transformers/integrations/heterogeneity/configuration_utils.py", line 312, in __getattribute__
+    return super().__getattribute__(key)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+AttributeError: 'HorizonConfig' object has no attribute 'hidden_size'
