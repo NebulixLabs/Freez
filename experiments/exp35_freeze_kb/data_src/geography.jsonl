@@ -1,0 +1,650 @@
+{"question":"Capital of Japan?","answer":"Tokyo","domain":"geography","subdomain":"world"}
+{"question":"Capital of France?","answer":"Paris","domain":"geography","subdomain":"world"}
+{"question":"Capital of Australia?","answer":"Canberra","domain":"geography","subdomain":"world"}
+{"question":"Capital of Canada?","answer":"Ottawa","domain":"geography","subdomain":"world"}
+{"question":"Capital of Brazil?","answer":"Brasília","domain":"geography","subdomain":"world"}
+{"question":"Capital of China?","answer":"Beijing","domain":"geography","subdomain":"world"}
+{"question":"Capital of Russia?","answer":"Moscow","domain":"geography","subdomain":"world"}
+{"question":"Capital of the United States?","answer":"Washington, D.C.","domain":"geography","subdomain":"world"}
+{"question":"Capital of the United Kingdom?","answer":"London","domain":"geography","subdomain":"world"}
+{"question":"Capital of Germany?","answer":"Berlin","domain":"geography","subdomain":"world"}
+{"question":"Capital of Italy?","answer":"Rome","domain":"geography","subdomain":"world"}
+{"question":"Capital of Spain?","answer":"Madrid","domain":"geography","subdomain":"world"}
+{"question":"Capital of Portugal?","answer":"Lisbon","domain":"geography","subdomain":"world"}
+{"question":"Capital of Greece?","answer":"Athens","domain":"geography","subdomain":"world"}
+{"question":"Capital of Egypt?","answer":"Cairo","domain":"geography","subdomain":"world"}
+{"question":"Administrative capital of South Africa?","answer":"Pretoria","domain":"geography","subdomain":"world"}
+{"question":"Capital of Nigeria?","answer":"Abuja","domain":"geography","subdomain":"world"}
+{"question":"Capital of Kenya?","answer":"Nairobi","domain":"geography","subdomain":"world"}
+{"question":"Capital of Ethiopia?","answer":"Addis Ababa","domain":"geography","subdomain":"world"}
+{"question":"Capital of Morocco?","answer":"Rabat","domain":"geography","subdomain":"world"}
+{"question":"Capital of Algeria?","answer":"Algiers","domain":"geography","subdomain":"world"}
+{"question":"Capital of Tunisia?","answer":"Tunis","domain":"geography","subdomain":"world"}
+{"question":"Capital of Ghana?","answer":"Accra","domain":"geography","subdomain":"world"}
+{"question":"Capital of Senegal?","answer":"Dakar","domain":"geography","subdomain":"world"}
+{"question":"Capital of Tanzania?","answer":"Dodoma","domain":"geography","subdomain":"world"}
+{"question":"Capital of Turkey?","answer":"Ankara","domain":"geography","subdomain":"world"}
+{"question":"Capital of Saudi Arabia?","answer":"Riyadh","domain":"geography","subdomain":"world"}
+{"question":"Capital of Iran?","answer":"Tehran","domain":"geography","subdomain":"world"}
+{"question":"Capital of Iraq?","answer":"Baghdad","domain":"geography","subdomain":"world"}
+{"question":"Capital of Jordan?","answer":"Amman","domain":"geography","subdomain":"world"}
+{"question":"Capital of Lebanon?","answer":"Beirut","domain":"geography","subdomain":"world"}
+{"question":"Capital of Syria?","answer":"Damascus","domain":"geography","subdomain":"world"}
+{"question":"Capital of the UAE?","answer":"Abu Dhabi","domain":"geography","subdomain":"world"}
+{"question":"Capital of Qatar?","answer":"Doha","domain":"geography","subdomain":"world"}
+{"question":"Capital of Kuwait?","answer":"Kuwait City","domain":"geography","subdomain":"world"}
+{"question":"Capital of Oman?","answer":"Muscat","domain":"geography","subdomain":"world"}
+{"question":"Capital of Yemen?","answer":"Sana'a","domain":"geography","subdomain":"world"}
+{"question":"Capital of Pakistan?","answer":"Islamabad","domain":"geography","subdomain":"world"}
+{"question":"Capital of Bangladesh?","answer":"Dhaka","domain":"geography","subdomain":"world"}
+{"question":"Capital of Nepal?","answer":"Kathmandu","domain":"geography","subdomain":"world"}
+{"question":"Capital of Bhutan?","answer":"Thimphu","domain":"geography","subdomain":"world"}
+{"question":"Capital of Myanmar?","answer":"Naypyidaw","domain":"geography","subdomain":"world"}
+{"question":"Capital of Thailand?","answer":"Bangkok","domain":"geography","subdomain":"world"}
+{"question":"Capital of Vietnam?","answer":"Hanoi","domain":"geography","subdomain":"world"}
+{"question":"Capital of Cambodia?","answer":"Phnom Penh","domain":"geography","subdomain":"world"}
+{"question":"Capital of Laos?","answer":"Vientiane","domain":"geography","subdomain":"world"}
+{"question":"Capital of Malaysia?","answer":"Kuala Lumpur","domain":"geography","subdomain":"world"}
+{"question":"Capital of the Philippines?","answer":"Manila","domain":"geography","subdomain":"world"}
+{"question":"Capital of South Korea?","answer":"Seoul","domain":"geography","subdomain":"world"}
+{"question":"Capital of North Korea?","answer":"Pyongyang","domain":"geography","subdomain":"world"}
+{"question":"Capital of Mongolia?","answer":"Ulaanbaatar","domain":"geography","subdomain":"world"}
+{"question":"Capital of Kazakhstan?","answer":"Astana","domain":"geography","subdomain":"world"}
+{"question":"Capital of Uzbekistan?","answer":"Tashkent","domain":"geography","subdomain":"world"}
+{"question":"Capital of Turkmenistan?","answer":"Ashgabat","domain":"geography","subdomain":"world"}
+{"question":"Capital of Kyrgyzstan?","answer":"Bishkek","domain":"geography","subdomain":"world"}
+{"question":"Capital of Tajikistan?","answer":"Dushanbe","domain":"geography","subdomain":"world"}
+{"question":"Capital of Afghanistan?","answer":"Kabul","domain":"geography","subdomain":"world"}
+{"question":"Capital of Azerbaijan?","answer":"Baku","domain":"geography","subdomain":"world"}
+{"question":"Capital of Armenia?","answer":"Yerevan","domain":"geography","subdomain":"world"}
+{"question":"Capital of the nation of Georgia?","answer":"Tbilisi","domain":"geography","subdomain":"world"}
+{"question":"Capital of Ukraine?","answer":"Kyiv","domain":"geography","subdomain":"world"}
+{"question":"Capital of Belarus?","answer":"Minsk","domain":"geography","subdomain":"world"}
+{"question":"Capital of Poland?","answer":"Warsaw","domain":"geography","subdomain":"world"}
+{"question":"Capital of Czechia?","answer":"Prague","domain":"geography","subdomain":"world"}
+{"question":"Capital of Slovakia?","answer":"Bratislava","domain":"geography","subdomain":"world"}
+{"question":"Capital of Hungary?","answer":"Budapest","domain":"geography","subdomain":"world"}
+{"question":"Capital of Austria?","answer":"Vienna","domain":"geography","subdomain":"world"}
+{"question":"Capital of Switzerland?","answer":"Bern","domain":"geography","subdomain":"world"}
+{"question":"Capital of the Netherlands?","answer":"Amsterdam","domain":"geography","subdomain":"world"}
+{"question":"Capital of Belgium?","answer":"Brussels","domain":"geography","subdomain":"world"}
+{"question":"Capital of Denmark?","answer":"Copenhagen","domain":"geography","subdomain":"world"}
+{"question":"Capital of Norway?","answer":"Oslo","domain":"geography","subdomain":"world"}
+{"question":"Capital of Sweden?","answer":"Stockholm","domain":"geography","subdomain":"world"}
+{"question":"Capital of Finland?","answer":"Helsinki","domain":"geography","subdomain":"world"}
+{"question":"Capital of Iceland?","answer":"Reykjavik","domain":"geography","subdomain":"world"}
+{"question":"Capital of Ireland?","answer":"Dublin","domain":"geography","subdomain":"world"}
+{"question":"Capital of Romania?","answer":"Bucharest","domain":"geography","subdomain":"world"}
+{"question":"Capital of Serbia?","answer":"Belgrade","domain":"geography","subdomain":"world"}
+{"question":"Capital of Croatia?","answer":"Zagreb","domain":"geography","subdomain":"world"}
+{"question":"Capital of Bosnia and Herzegovina?","answer":"Sarajevo","domain":"geography","subdomain":"world"}
+{"question":"Capital of Lithuania?","answer":"Vilnius","domain":"geography","subdomain":"world"}
+{"question":"Capital of Latvia?","answer":"Riga","domain":"geography","subdomain":"world"}
+{"question":"Capital of Estonia?","answer":"Tallinn","domain":"geography","subdomain":"world"}
+{"question":"Capital of Malta?","answer":"Valletta","domain":"geography","subdomain":"world"}
+{"question":"Capital of Cyprus?","answer":"Nicosia","domain":"geography","subdomain":"world"}
+{"question":"Capital of Mexico?","answer":"Mexico City","domain":"geography","subdomain":"world"}
+{"question":"Capital of Guatemala?","answer":"Guatemala City","domain":"geography","subdomain":"world"}
+{"question":"Capital of Honduras?","answer":"Tegucigalpa","domain":"geography","subdomain":"world"}
+{"question":"Capital of El Salvador?","answer":"San Salvador","domain":"geography","subdomain":"world"}
+{"question":"Capital of Nicaragua?","answer":"Managua","domain":"geography","subdomain":"world"}
+{"question":"Capital of Costa Rica?","answer":"San José","domain":"geography","subdomain":"world"}
+{"question":"Capital of Panama?","answer":"Panama City","domain":"geography","subdomain":"world"}
+{"question":"Capital of Cuba?","answer":"Havana","domain":"geography","subdomain":"world"}
+{"question":"Capital of Jamaica?","answer":"Kingston","domain":"geography","subdomain":"world"}
+{"question":"Capital of Haiti?","answer":"Port-au-Prince","domain":"geography","subdomain":"world"}
+{"question":"Capital of the Dominican Republic?","answer":"Santo Domingo","domain":"geography","subdomain":"world"}
+{"question":"Capital of the Bahamas?","answer":"Nassau","domain":"geography","subdomain":"world"}
+{"question":"Capital of Trinidad and Tobago?","answer":"Port of Spain","domain":"geography","subdomain":"world"}
+{"question":"Capital of Colombia?","answer":"Bogotá","domain":"geography","subdomain":"world"}
+{"question":"Capital of Venezuela?","answer":"Caracas","domain":"geography","subdomain":"world"}
+{"question":"Capital of Ecuador?","answer":"Quito","domain":"geography","subdomain":"world"}
+{"question":"Capital of Peru?","answer":"Lima","domain":"geography","subdomain":"world"}
+{"question":"Constitutional capital of Bolivia?","answer":"Sucre","domain":"geography","subdomain":"world"}
+{"question":"Capital of Chile?","answer":"Santiago","domain":"geography","subdomain":"world"}
+{"question":"Capital of Argentina?","answer":"Buenos Aires","domain":"geography","subdomain":"world"}
+{"question":"Capital of Uruguay?","answer":"Montevideo","domain":"geography","subdomain":"world"}
+{"question":"Capital of Paraguay?","answer":"Asunción","domain":"geography","subdomain":"world"}
+{"question":"Capital of New Zealand?","answer":"Wellington","domain":"geography","subdomain":"world"}
+{"question":"Capital of Papua New Guinea?","answer":"Port Moresby","domain":"geography","subdomain":"world"}
+{"question":"Capital of Fiji?","answer":"Suva","domain":"geography","subdomain":"world"}
+{"question":"Currency of Japan?","answer":"Japanese yen","domain":"geography","subdomain":"world"}
+{"question":"Currency of China?","answer":"Renminbi","domain":"geography","subdomain":"world"}
+{"question":"Currency of the United States?","answer":"US dollar","domain":"geography","subdomain":"world"}
+{"question":"Currency of the United Kingdom?","answer":"Pound sterling","domain":"geography","subdomain":"world"}
+{"question":"Currency of Germany?","answer":"Euro","domain":"geography","subdomain":"world"}
+{"question":"Currency of France?","answer":"Euro","domain":"geography","subdomain":"world"}
+{"question":"Currency of Italy?","answer":"Euro","domain":"geography","subdomain":"world"}
+{"question":"Currency of Spain?","answer":"Euro","domain":"geography","subdomain":"world"}
+{"question":"Currency of Switzerland?","answer":"Swiss franc","domain":"geography","subdomain":"world"}
+{"question":"Currency of Canada?","answer":"Canadian dollar","domain":"geography","subdomain":"world"}
+{"question":"Currency of Australia?","answer":"Australian dollar","domain":"geography","subdomain":"world"}
+{"question":"Currency of New Zealand?","answer":"New Zealand dollar","domain":"geography","subdomain":"world"}
+{"question":"Currency of Russia?","answer":"Russian ruble","domain":"geography","subdomain":"world"}
+{"question":"Currency of Brazil?","answer":"Brazilian real","domain":"geography","subdomain":"world"}
+{"question":"Currency of Mexico?","answer":"Mexican peso","domain":"geography","subdomain":"world"}
+{"question":"Currency of Argentina?","answer":"Argentine peso","domain":"geography","subdomain":"world"}
+{"question":"Currency of Chile?","answer":"Chilean peso","domain":"geography","subdomain":"world"}
+{"question":"Currency of Colombia?","answer":"Colombian peso","domain":"geography","subdomain":"world"}
+{"question":"Currency of Peru?","answer":"Peruvian sol","domain":"geography","subdomain":"world"}
+{"question":"Currency of South Korea?","answer":"South Korean won","domain":"geography","subdomain":"world"}
+{"question":"Currency of Thailand?","answer":"Thai baht","domain":"geography","subdomain":"world"}
+{"question":"Currency of Vietnam?","answer":"Vietnamese dong","domain":"geography","subdomain":"world"}
+{"question":"Currency of Indonesia?","answer":"Indonesian rupiah","domain":"geography","subdomain":"world"}
+{"question":"Currency of Malaysia?","answer":"Malaysian ringgit","domain":"geography","subdomain":"world"}
+{"question":"Currency of the Philippines?","answer":"Philippine peso","domain":"geography","subdomain":"world"}
+{"question":"Currency of Singapore?","answer":"Singapore dollar","domain":"geography","subdomain":"world"}
+{"question":"Currency of Pakistan?","answer":"Pakistani rupee","domain":"geography","subdomain":"world"}
+{"question":"Currency of Bangladesh?","answer":"Bangladeshi taka","domain":"geography","subdomain":"world"}
+{"question":"Currency of Sri Lanka?","answer":"Sri Lankan rupee","domain":"geography","subdomain":"world"}
+{"question":"Currency of Nepal?","answer":"Nepalese rupee","domain":"geography","subdomain":"world"}
+{"question":"Currency of Bhutan?","answer":"Ngultrum","domain":"geography","subdomain":"world"}
+{"question":"Currency of the Maldives?","answer":"Maldivian rufiyaa","domain":"geography","subdomain":"world"}
+{"question":"Currency of Iran?","answer":"Iranian rial","domain":"geography","subdomain":"world"}
+{"question":"Currency of Iraq?","answer":"Iraqi dinar","domain":"geography","subdomain":"world"}
+{"question":"Currency of Saudi Arabia?","answer":"Saudi riyal","domain":"geography","subdomain":"world"}
+{"question":"Currency of the UAE?","answer":"UAE dirham","domain":"geography","subdomain":"world"}
+{"question":"Currency of Qatar?","answer":"Qatari riyal","domain":"geography","subdomain":"world"}
+{"question":"Currency of Kuwait?","answer":"Kuwaiti dinar","domain":"geography","subdomain":"world"}
+{"question":"Currency of Turkey?","answer":"Turkish lira","domain":"geography","subdomain":"world"}
+{"question":"Currency of Egypt?","answer":"Egyptian pound","domain":"geography","subdomain":"world"}
+{"question":"Currency of South Africa?","answer":"South African rand","domain":"geography","subdomain":"world"}
+{"question":"Currency of Nigeria?","answer":"Nigerian naira","domain":"geography","subdomain":"world"}
+{"question":"Currency of Kenya?","answer":"Kenyan shilling","domain":"geography","subdomain":"world"}
+{"question":"Currency of Ghana?","answer":"Ghanaian cedi","domain":"geography","subdomain":"world"}
+{"question":"Currency of Ethiopia?","answer":"Ethiopian birr","domain":"geography","subdomain":"world"}
+{"question":"Currency of Morocco?","answer":"Moroccan dirham","domain":"geography","subdomain":"world"}
+{"question":"Currency of Algeria?","answer":"Algerian dinar","domain":"geography","subdomain":"world"}
+{"question":"Currency of Tunisia?","answer":"Tunisian dinar","domain":"geography","subdomain":"world"}
+{"question":"Currency of Poland?","answer":"Polish złoty","domain":"geography","subdomain":"world"}
+{"question":"Currency of Czechia?","answer":"Czech koruna","domain":"geography","subdomain":"world"}
+{"question":"Currency of Hungary?","answer":"Hungarian forint","domain":"geography","subdomain":"world"}
+{"question":"Currency of Sweden?","answer":"Swedish krona","domain":"geography","subdomain":"world"}
+{"question":"Currency of Norway?","answer":"Norwegian krone","domain":"geography","subdomain":"world"}
+{"question":"Currency of Denmark?","answer":"Danish krone","domain":"geography","subdomain":"world"}
+{"question":"Currency of Ukraine?","answer":"Ukrainian hryvnia","domain":"geography","subdomain":"world"}
+{"question":"Currency of Kazakhstan?","answer":"Kazakhstani tenge","domain":"geography","subdomain":"world"}
+{"question":"Currency of Mongolia?","answer":"Mongolian tögrög","domain":"geography","subdomain":"world"}
+{"question":"Currency of Myanmar?","answer":"Burmese kyat","domain":"geography","subdomain":"world"}
+{"question":"Currency of Cuba?","answer":"Cuban peso","domain":"geography","subdomain":"world"}
+{"question":"Currency of Costa Rica?","answer":"Costa Rican colón","domain":"geography","subdomain":"world"}
+{"question":"Largest continent?","answer":"Asia","domain":"geography","subdomain":"world"}
+{"question":"Second-largest continent?","answer":"Africa","domain":"geography","subdomain":"world"}
+{"question":"Smallest continent?","answer":"Australia","domain":"geography","subdomain":"world"}
+{"question":"Continent with most countries?","answer":"Africa","domain":"geography","subdomain":"world"}
+{"question":"Continent with no permanent residents?","answer":"Antarctica","domain":"geography","subdomain":"world"}
+{"question":"Continent containing the Sahara?","answer":"Africa","domain":"geography","subdomain":"world"}
+{"question":"Continent containing the Amazon rainforest?","answer":"South America","domain":"geography","subdomain":"world"}
+{"question":"Continent containing Mount Everest?","answer":"Asia","domain":"geography","subdomain":"world"}
+{"question":"Continent containing the Andes?","answer":"South America","domain":"geography","subdomain":"world"}
+{"question":"Continent containing the Alps?","answer":"Europe","domain":"geography","subdomain":"world"}
+{"question":"Only continent in all four hemispheres?","answer":"Africa","domain":"geography","subdomain":"world"}
+{"question":"Largest continent by population?","answer":"Asia","domain":"geography","subdomain":"world"}
+{"question":"Continent of Kenya?","answer":"Africa","domain":"geography","subdomain":"world"}
+{"question":"Continent of Brazil?","answer":"South America","domain":"geography","subdomain":"world"}
+{"question":"Continent of Canada?","answer":"North America","domain":"geography","subdomain":"world"}
+{"question":"Continent of France?","answer":"Europe","domain":"geography","subdomain":"world"}
+{"question":"Continent of China?","answer":"Asia","domain":"geography","subdomain":"world"}
+{"question":"Continent of Argentina?","answer":"South America","domain":"geography","subdomain":"world"}
+{"question":"Continent of Mongolia?","answer":"Asia","domain":"geography","subdomain":"world"}
+{"question":"Continent of Switzerland?","answer":"Europe","domain":"geography","subdomain":"world"}
+{"question":"Which country is the Land of the Rising Sun?","answer":"Japan","domain":"geography","subdomain":"world"}
+{"question":"Which country is the Land of the Free?","answer":"United States","domain":"geography","subdomain":"world"}
+{"question":"Which country is Land Down Under?","answer":"Australia","domain":"geography","subdomain":"world"}
+{"question":"Which country is Land of a Thousand Lakes?","answer":"Finland","domain":"geography","subdomain":"world"}
+{"question":"Which country is the Land of Smiles?","answer":"Thailand","domain":"geography","subdomain":"world"}
+{"question":"Which country is Land of the Thunder Dragon?","answer":"Bhutan","domain":"geography","subdomain":"world"}
+{"question":"Which country is Land of the Pure?","answer":"Pakistan","domain":"geography","subdomain":"world"}
+{"question":"Which country is the Land of Fire?","answer":"Azerbaijan","domain":"geography","subdomain":"world"}
+{"question":"Which country is the Emerald Isle?","answer":"Ireland","domain":"geography","subdomain":"world"}
+{"question":"Which country is Land of the Pharaohs?","answer":"Egypt","domain":"geography","subdomain":"world"}
+{"question":"Which country is Land of the Incas?","answer":"Peru","domain":"geography","subdomain":"world"}
+{"question":"Which country is the Golden Land?","answer":"Myanmar","domain":"geography","subdomain":"world"}
+{"question":"Which country is Land of a Million Elephants?","answer":"Laos","domain":"geography","subdomain":"world"}
+{"question":"Which country is the Teardrop of India?","answer":"Sri Lanka","domain":"geography","subdomain":"world"}
+{"question":"Which country is Land of the Maple Leaf?","answer":"Canada","domain":"geography","subdomain":"world"}
+{"question":"Largest country by area?","answer":"Russia","domain":"geography","subdomain":"world"}
+{"question":"Smallest country by area?","answer":"Vatican City","domain":"geography","subdomain":"world"}
+{"question":"Most populous country?","answer":"India","domain":"geography","subdomain":"world"}
+{"question":"Second-most populous country?","answer":"China","domain":"geography","subdomain":"world"}
+{"question":"Largest country in Africa?","answer":"Algeria","domain":"geography","subdomain":"world"}
+{"question":"Most populous country in Africa?","answer":"Nigeria","domain":"geography","subdomain":"world"}
+{"question":"Largest country in South America?","answer":"Brazil","domain":"geography","subdomain":"world"}
+{"question":"Smallest country in South America?","answer":"Suriname","domain":"geography","subdomain":"world"}
+{"question":"Most populous country in South America?","answer":"Brazil","domain":"geography","subdomain":"world"}
+{"question":"Largest country in North America?","answer":"Canada","domain":"geography","subdomain":"world"}
+{"question":"Most populous country in North America?","answer":"United States","domain":"geography","subdomain":"world"}
+{"question":"Largest country in Central America?","answer":"Nicaragua","domain":"geography","subdomain":"world"}
+{"question":"Most populous country in Central America?","answer":"Guatemala","domain":"geography","subdomain":"world"}
+{"question":"Largest country in the Caribbean?","answer":"Cuba","domain":"geography","subdomain":"world"}
+{"question":"Smallest country in the Caribbean?","answer":"Saint Kitts and Nevis","domain":"geography","subdomain":"world"}
+{"question":"Largest country in Oceania?","answer":"Australia","domain":"geography","subdomain":"world"}
+{"question":"Most populous country in Oceania?","answer":"Australia","domain":"geography","subdomain":"world"}
+{"question":"Largest country in the Arab world?","answer":"Algeria","domain":"geography","subdomain":"world"}
+{"question":"Most populous Arab country?","answer":"Egypt","domain":"geography","subdomain":"world"}
+{"question":"Most populous country in the Americas?","answer":"United States","domain":"geography","subdomain":"world"}
+{"question":"Most populous country in Asia?","answer":"India","domain":"geography","subdomain":"world"}
+{"question":"Largest landlocked country?","answer":"Kazakhstan","domain":"geography","subdomain":"world"}
+{"question":"Smallest landlocked country?","answer":"Vatican City","domain":"geography","subdomain":"world"}
+{"question":"Largest island country?","answer":"Indonesia","domain":"geography","subdomain":"world"}
+{"question":"Smallest island country by area?","answer":"Nauru","domain":"geography","subdomain":"world"}
+{"question":"Only country occupying an entire continent?","answer":"Australia","domain":"geography","subdomain":"world"}
+{"question":"Country with longest coastline?","answer":"Canada","domain":"geography","subdomain":"world"}
+{"question":"Country with largest forest area?","answer":"Russia","domain":"geography","subdomain":"world"}
+{"question":"Country with most volcanoes?","answer":"Indonesia","domain":"geography","subdomain":"world"}
+{"question":"Country with largest Muslim population?","answer":"Indonesia","domain":"geography","subdomain":"world"}
+{"question":"Country with largest Hindu population?","answer":"India","domain":"geography","subdomain":"world"}
+{"question":"Most densely populated country?","answer":"Monaco","domain":"geography","subdomain":"world"}
+{"question":"Least densely populated sovereign state?","answer":"Mongolia","domain":"geography","subdomain":"world"}
+{"question":"Youngest sovereign state?","answer":"South Sudan","domain":"geography","subdomain":"world"}
+{"question":"Only African country with Spanish as official language?","answer":"Equatorial Guinea","domain":"geography","subdomain":"world"}
+{"question":"Only South American country speaking Portuguese?","answer":"Brazil","domain":"geography","subdomain":"world"}
+{"question":"Country whose name means \"little Venice\"?","answer":"Venezuela","domain":"geography","subdomain":"world"}
+{"question":"Highest administrative capital?","answer":"La Paz","domain":"geography","subdomain":"world"}
+{"question":"Northernmost capital?","answer":"Reykjavik","domain":"geography","subdomain":"world"}
+{"question":"Southernmost capital?","answer":"Wellington","domain":"geography","subdomain":"world"}
+{"question":"Lowest-lying capital?","answer":"Baku","domain":"geography","subdomain":"world"}
+{"question":"Longest border between two countries?","answer":"Canada–United States","domain":"geography","subdomain":"world"}
+{"question":"Country sharing longest border with Russia?","answer":"Kazakhstan","domain":"geography","subdomain":"world"}
+{"question":"Country sharing longest border with China?","answer":"Mongolia","domain":"geography","subdomain":"world"}
+{"question":"Country sharing longest border with Brazil?","answer":"Bolivia","domain":"geography","subdomain":"world"}
+{"question":"Country with most neighbours in South America?","answer":"Brazil","domain":"geography","subdomain":"world"}
+{"question":"Country with most neighbours in Africa?","answer":"DR Congo","domain":"geography","subdomain":"world"}
+{"question":"Country with most time zones?","answer":"France","domain":"geography","subdomain":"world"}
+{"question":"Largest exclusive economic zone?","answer":"France","domain":"geography","subdomain":"world"}
+{"question":"Smallest sovereign state by population?","answer":"Vatican City","domain":"geography","subdomain":"world"}
+{"question":"Largest country entirely in Europe?","answer":"Ukraine","domain":"geography","subdomain":"world"}
+{"question":"Largest country entirely in Asia?","answer":"China","domain":"geography","subdomain":"world"}
+{"question":"Most populous country entirely in Europe?","answer":"Germany","domain":"geography","subdomain":"world"}
+{"question":"Largest country in Southeast Asia?","answer":"Indonesia","domain":"geography","subdomain":"world"}
+{"question":"Most populous country in Southeast Asia?","answer":"Indonesia","domain":"geography","subdomain":"world"}
+{"question":"Largest ocean?","answer":"Pacific Ocean","domain":"geography","subdomain":"physical"}
+{"question":"Smallest ocean?","answer":"Arctic Ocean","domain":"geography","subdomain":"physical"}
+{"question":"Deepest ocean?","answer":"Pacific Ocean","domain":"geography","subdomain":"physical"}
+{"question":"Second-largest ocean?","answer":"Atlantic Ocean","domain":"geography","subdomain":"physical"}
+{"question":"Third-largest ocean?","answer":"Indian Ocean","domain":"geography","subdomain":"physical"}
+{"question":"Ocean between Africa and Australia?","answer":"Indian Ocean","domain":"geography","subdomain":"physical"}
+{"question":"Ocean between the Americas and Europe?","answer":"Atlantic Ocean","domain":"geography","subdomain":"physical"}
+{"question":"Ocean surrounding the North Pole?","answer":"Arctic Ocean","domain":"geography","subdomain":"physical"}
+{"question":"Ocean surrounding Antarctica?","answer":"Southern Ocean","domain":"geography","subdomain":"physical"}
+{"question":"Deepest ocean trench?","answer":"Mariana Trench","domain":"geography","subdomain":"physical"}
+{"question":"Deepest point in the ocean?","answer":"Challenger Deep","domain":"geography","subdomain":"physical"}
+{"question":"Largest coral reef system?","answer":"Great Barrier Reef","domain":"geography","subdomain":"physical"}
+{"question":"Largest bay in the world?","answer":"Bay of Bengal","domain":"geography","subdomain":"physical"}
+{"question":"Largest gulf in the world?","answer":"Gulf of Mexico","domain":"geography","subdomain":"physical"}
+{"question":"Largest peninsula in the world?","answer":"Arabian Peninsula","domain":"geography","subdomain":"physical"}
+{"question":"Strait between Spain and Morocco?","answer":"Strait of Gibraltar","domain":"geography","subdomain":"physical"}
+{"question":"Strait between Asia and North America?","answer":"Bering Strait","domain":"geography","subdomain":"physical"}
+{"question":"Strait between Australia and Papua New Guinea?","answer":"Torres Strait","domain":"geography","subdomain":"physical"}
+{"question":"Strait between India and Sri Lanka?","answer":"Palk Strait","domain":"geography","subdomain":"physical"}
+{"question":"Strait between Malaysia and Indonesia?","answer":"Strait of Malacca","domain":"geography","subdomain":"physical"}
+{"question":"Strait between Iran and Oman?","answer":"Strait of Hormuz","domain":"geography","subdomain":"physical"}
+{"question":"Strait between Yemen and Djibouti?","answer":"Bab-el-Mandeb","domain":"geography","subdomain":"physical"}
+{"question":"Strait between Italy and Sicily?","answer":"Strait of Messina","domain":"geography","subdomain":"physical"}
+{"question":"Strait between New Zealand's main islands?","answer":"Cook Strait","domain":"geography","subdomain":"physical"}
+{"question":"Strait between England and France?","answer":"Strait of Dover","domain":"geography","subdomain":"physical"}
+{"question":"Strait between Greenland and Iceland?","answer":"Denmark Strait","domain":"geography","subdomain":"physical"}
+{"question":"Strait between Australia and Tasmania?","answer":"Bass Strait","domain":"geography","subdomain":"physical"}
+{"question":"Strait between Japan and South Korea?","answer":"Korea Strait","domain":"geography","subdomain":"physical"}
+{"question":"Strait at South America's southern tip?","answer":"Strait of Magellan","domain":"geography","subdomain":"physical"}
+{"question":"Passage between Antarctica and South America?","answer":"Drake Passage","domain":"geography","subdomain":"physical"}
+{"question":"Strait between Sweden and Denmark?","answer":"Øresund","domain":"geography","subdomain":"physical"}
+{"question":"Strait between Corsica and Sardinia?","answer":"Strait of Bonifacio","domain":"geography","subdomain":"physical"}
+{"question":"Strait separating Europe and Asia?","answer":"Bosphorus","domain":"geography","subdomain":"physical"}
+{"question":"Channel between Mozambique and Madagascar?","answer":"Mozambique Channel","domain":"geography","subdomain":"physical"}
+{"question":"Canal connecting Mediterranean and Red Sea?","answer":"Suez Canal","domain":"geography","subdomain":"physical"}
+{"question":"Canal connecting Atlantic and Pacific?","answer":"Panama Canal","domain":"geography","subdomain":"physical"}
+{"question":"Longest canal in the world?","answer":"Grand Canal","domain":"geography","subdomain":"physical"}
+{"question":"Longest river in Africa?","answer":"Nile","domain":"geography","subdomain":"physical"}
+{"question":"Longest river in South America?","answer":"Amazon","domain":"geography","subdomain":"physical"}
+{"question":"Largest river by discharge?","answer":"Amazon","domain":"geography","subdomain":"physical"}
+{"question":"Longest river in Asia?","answer":"Yangtze","domain":"geography","subdomain":"physical"}
+{"question":"Longest river in Europe?","answer":"Volga","domain":"geography","subdomain":"physical"}
+{"question":"Longest river in Australia?","answer":"Murray","domain":"geography","subdomain":"physical"}
+{"question":"Longest river in Japan?","answer":"Shinano","domain":"geography","subdomain":"physical"}
+{"question":"Longest river in France?","answer":"Loire","domain":"geography","subdomain":"physical"}
+{"question":"Longest river in the UK?","answer":"Severn","domain":"geography","subdomain":"physical"}
+{"question":"Longest river in Italy?","answer":"Po","domain":"geography","subdomain":"physical"}
+{"question":"Longest river in Canada?","answer":"Mackenzie","domain":"geography","subdomain":"physical"}
+{"question":"Longest river in Pakistan?","answer":"Indus","domain":"geography","subdomain":"physical"}
+{"question":"Longest river in Myanmar?","answer":"Irrawaddy","domain":"geography","subdomain":"physical"}
+{"question":"Longest river in Colombia?","answer":"Magdalena","domain":"geography","subdomain":"physical"}
+{"question":"Longest river in Venezuela?","answer":"Orinoco","domain":"geography","subdomain":"physical"}
+{"question":"Longest river in Argentina?","answer":"Paraná","domain":"geography","subdomain":"physical"}
+{"question":"River through Cairo?","answer":"Nile","domain":"geography","subdomain":"physical"}
+{"question":"River through Paris?","answer":"Seine","domain":"geography","subdomain":"physical"}
+{"question":"River through London?","answer":"Thames","domain":"geography","subdomain":"physical"}
+{"question":"River through Rome?","answer":"Tiber","domain":"geography","subdomain":"physical"}
+{"question":"River through Baghdad?","answer":"Tigris","domain":"geography","subdomain":"physical"}
+{"question":"River through Vienna?","answer":"Danube","domain":"geography","subdomain":"physical"}
+{"question":"River through Berlin?","answer":"Spree","domain":"geography","subdomain":"physical"}
+{"question":"River through Moscow?","answer":"Moskva","domain":"geography","subdomain":"physical"}
+{"question":"River through Dhaka?","answer":"Buriganga","domain":"geography","subdomain":"physical"}
+{"question":"River through Lahore?","answer":"Ravi","domain":"geography","subdomain":"physical"}
+{"question":"River through Washington, D.C.?","answer":"Potomac","domain":"geography","subdomain":"physical"}
+{"question":"River bordering Manhattan?","answer":"Hudson","domain":"geography","subdomain":"physical"}
+{"question":"River through Melbourne?","answer":"Yarra","domain":"geography","subdomain":"physical"}
+{"question":"River through Dublin?","answer":"Liffey","domain":"geography","subdomain":"physical"}
+{"question":"River through Lisbon?","answer":"Tagus","domain":"geography","subdomain":"physical"}
+{"question":"River through Prague?","answer":"Vltava","domain":"geography","subdomain":"physical"}
+{"question":"Highest mountain in the world?","answer":"Mount Everest","domain":"geography","subdomain":"physical"}
+{"question":"Highest mountain in Africa?","answer":"Kilimanjaro","domain":"geography","subdomain":"physical"}
+{"question":"Highest mountain in South America?","answer":"Aconcagua","domain":"geography","subdomain":"physical"}
+{"question":"Highest mountain in North America?","answer":"Denali","domain":"geography","subdomain":"physical"}
+{"question":"Highest peak in the Alps?","answer":"Mont Blanc","domain":"geography","subdomain":"physical"}
+{"question":"Highest peak in Antarctica?","answer":"Vinson Massif","domain":"geography","subdomain":"physical"}
+{"question":"Highest peak in mainland Australia?","answer":"Mount Kosciuszko","domain":"geography","subdomain":"physical"}
+{"question":"Longest mountain range on land?","answer":"Andes","domain":"geography","subdomain":"physical"}
+{"question":"Highest mountain range?","answer":"Himalayas","domain":"geography","subdomain":"physical"}
+{"question":"Highest plateau?","answer":"Tibetan Plateau","domain":"geography","subdomain":"physical"}
+{"question":"Highest peak in the Rockies?","answer":"Mount Elbert","domain":"geography","subdomain":"physical"}
+{"question":"Highest peak in the Appalachians?","answer":"Mount Mitchell","domain":"geography","subdomain":"physical"}
+{"question":"Highest peak in the Sierra Nevada?","answer":"Mount Whitney","domain":"geography","subdomain":"physical"}
+{"question":"Highest peak in the Pyrenees?","answer":"Aneto","domain":"geography","subdomain":"physical"}
+{"question":"Highest peak in the Urals?","answer":"Mount Narodnaya","domain":"geography","subdomain":"physical"}
+{"question":"Highest peak in the Atlas Mountains?","answer":"Toubkal","domain":"geography","subdomain":"physical"}
+{"question":"Highest peak in Japan?","answer":"Mount Fuji","domain":"geography","subdomain":"physical"}
+{"question":"Highest peak in Russia?","answer":"Mount Elbrus","domain":"geography","subdomain":"physical"}
+{"question":"Highest peak in Turkey?","answer":"Mount Ararat","domain":"geography","subdomain":"physical"}
+{"question":"Highest peak in Iran?","answer":"Mount Damavand","domain":"geography","subdomain":"physical"}
+{"question":"Highest peak in Kenya?","answer":"Mount Kenya","domain":"geography","subdomain":"physical"}
+{"question":"Highest peak in Ethiopia?","answer":"Ras Dashen","domain":"geography","subdomain":"physical"}
+{"question":"Highest peak in New Zealand?","answer":"Aoraki / Mount Cook","domain":"geography","subdomain":"physical"}
+{"question":"Highest peak in Indonesia?","answer":"Puncak Jaya","domain":"geography","subdomain":"physical"}
+{"question":"Highest peak in the Philippines?","answer":"Mount Apo","domain":"geography","subdomain":"physical"}
+{"question":"Highest peak in Malaysia?","answer":"Mount Kinabalu","domain":"geography","subdomain":"physical"}
+{"question":"Highest peak in South Korea?","answer":"Hallasan","domain":"geography","subdomain":"physical"}
+{"question":"Highest peak in North Korea?","answer":"Mount Paektu","domain":"geography","subdomain":"physical"}
+{"question":"Highest peak in Greece?","answer":"Mount Olympus","domain":"geography","subdomain":"physical"}
+{"question":"Highest peak in Germany?","answer":"Zugspitze","domain":"geography","subdomain":"physical"}
+{"question":"Highest peak in the UK?","answer":"Ben Nevis","domain":"geography","subdomain":"physical"}
+{"question":"Highest peak in Canada?","answer":"Mount Logan","domain":"geography","subdomain":"physical"}
+{"question":"Highest peak in Mexico?","answer":"Pico de Orizaba","domain":"geography","subdomain":"physical"}
+{"question":"Highest peak in Chile?","answer":"Ojos del Salado","domain":"geography","subdomain":"physical"}
+{"question":"Third-highest mountain in the world?","answer":"Kangchenjunga","domain":"geography","subdomain":"physical"}
+{"question":"Farthest point from Earth's center?","answer":"Chimborazo","domain":"geography","subdomain":"physical"}
+{"question":"Largest hot desert in the world?","answer":"Sahara","domain":"geography","subdomain":"physical"}
+{"question":"Largest cold desert?","answer":"Antarctic Desert","domain":"geography","subdomain":"physical"}
+{"question":"Largest desert in Asia?","answer":"Arabian Desert","domain":"geography","subdomain":"physical"}
+{"question":"Largest desert in South America?","answer":"Patagonian Desert","domain":"geography","subdomain":"physical"}
+{"question":"Largest desert in Australia?","answer":"Great Victoria Desert","domain":"geography","subdomain":"physical"}
+{"question":"Largest sand desert?","answer":"Rub' al Khali","domain":"geography","subdomain":"physical"}
+{"question":"Driest desert in the world?","answer":"Atacama","domain":"geography","subdomain":"physical"}
+{"question":"Oldest desert in the world?","answer":"Namib","domain":"geography","subdomain":"physical"}
+{"question":"Desert in southern Africa?","answer":"Kalahari","domain":"geography","subdomain":"physical"}
+{"question":"Desert in Mongolia and China?","answer":"Gobi","domain":"geography","subdomain":"physical"}
+{"question":"Desert in western China?","answer":"Taklamakan","domain":"geography","subdomain":"physical"}
+{"question":"Desert in Israel?","answer":"Negev","domain":"geography","subdomain":"physical"}
+{"question":"Largest lake in the world?","answer":"Caspian Sea","domain":"geography","subdomain":"physical"}
+{"question":"Deepest lake in the world?","answer":"Lake Baikal","domain":"geography","subdomain":"physical"}
+{"question":"Longest lake in the world?","answer":"Lake Tanganyika","domain":"geography","subdomain":"physical"}
+{"question":"Largest lake in Africa?","answer":"Lake Victoria","domain":"geography","subdomain":"physical"}
+{"question":"Largest lake in North America?","answer":"Lake Superior","domain":"geography","subdomain":"physical"}
+{"question":"Largest lake in Europe?","answer":"Lake Ladoga","domain":"geography","subdomain":"physical"}
+{"question":"Largest lake in Central America?","answer":"Lake Nicaragua","domain":"geography","subdomain":"physical"}
+{"question":"Largest lake in the UK?","answer":"Lough Neagh","domain":"geography","subdomain":"physical"}
+{"question":"Largest lake in China?","answer":"Qinghai Lake","domain":"geography","subdomain":"physical"}
+{"question":"Largest lake in Canada?","answer":"Great Bear Lake","domain":"geography","subdomain":"physical"}
+{"question":"Largest lake in Australia?","answer":"Lake Eyre","domain":"geography","subdomain":"physical"}
+{"question":"Largest lake in New Zealand?","answer":"Lake Taupō","domain":"geography","subdomain":"physical"}
+{"question":"Largest lake in Switzerland?","answer":"Lake Geneva","domain":"geography","subdomain":"physical"}
+{"question":"Largest lake in Sweden?","answer":"Lake Vänern","domain":"geography","subdomain":"physical"}
+{"question":"Deepest lake in North America?","answer":"Great Slave Lake","domain":"geography","subdomain":"physical"}
+{"question":"Highest navigable lake?","answer":"Lake Titicaca","domain":"geography","subdomain":"physical"}
+{"question":"Salt lake in Utah?","answer":"Great Salt Lake","domain":"geography","subdomain":"physical"}
+{"question":"Shrinking lake in Central Asia?","answer":"Aral Sea","domain":"geography","subdomain":"physical"}
+{"question":"Largest island in the world?","answer":"Greenland","domain":"geography","subdomain":"physical"}
+{"question":"Second-largest island in the world?","answer":"New Guinea","domain":"geography","subdomain":"physical"}
+{"question":"Third-largest island in the world?","answer":"Borneo","domain":"geography","subdomain":"physical"}
+{"question":"Fourth-largest island in the world?","answer":"Madagascar","domain":"geography","subdomain":"physical"}
+{"question":"Fifth-largest island in the world?","answer":"Baffin Island","domain":"geography","subdomain":"physical"}
+{"question":"Largest island in the Mediterranean?","answer":"Sicily","domain":"geography","subdomain":"physical"}
+{"question":"Largest island in the Caribbean?","answer":"Cuba","domain":"geography","subdomain":"physical"}
+{"question":"Largest island in Europe?","answer":"Great Britain","domain":"geography","subdomain":"physical"}
+{"question":"Largest island in South America?","answer":"Tierra del Fuego","domain":"geography","subdomain":"physical"}
+{"question":"Largest island in the US?","answer":"Hawaii","domain":"geography","subdomain":"physical"}
+{"question":"Largest island in Japan?","answer":"Honshu","domain":"geography","subdomain":"physical"}
+{"question":"Largest island in the Philippines?","answer":"Luzon","domain":"geography","subdomain":"physical"}
+{"question":"Largest island in Australia?","answer":"Tasmania","domain":"geography","subdomain":"physical"}
+{"question":"Most populous island in the world?","answer":"Java","domain":"geography","subdomain":"physical"}
+{"question":"Most active volcano in Europe?","answer":"Mount Etna","domain":"geography","subdomain":"physical"}
+{"question":"Most active volcano in Japan?","answer":"Sakurajima","domain":"geography","subdomain":"physical"}
+{"question":"Volcano that destroyed Pompeii?","answer":"Mount Vesuvius","domain":"geography","subdomain":"physical"}
+{"question":"Volcano in Iceland that erupted in 2010?","answer":"Eyjafjallajökull","domain":"geography","subdomain":"physical"}
+{"question":"Volcano in the Philippines that erupted in 1991?","answer":"Mount Pinatubo","domain":"geography","subdomain":"physical"}
+{"question":"Volcano in Washington state that erupted in 1980?","answer":"Mount St. Helens","domain":"geography","subdomain":"physical"}
+{"question":"Volcano in Indonesia that erupted in 1883?","answer":"Krakatoa","domain":"geography","subdomain":"physical"}
+{"question":"Volcano in the Caribbean that erupted in 1902?","answer":"Mount Pelée","domain":"geography","subdomain":"physical"}
+{"question":"Volcano in Colombia that erupted in 1985?","answer":"Nevado del Ruiz","domain":"geography","subdomain":"physical"}
+{"question":"Highest peak in the Canary Islands?","answer":"Teide","domain":"geography","subdomain":"physical"}
+{"question":"Largest active volcano in the world?","answer":"Mauna Loa","domain":"geography","subdomain":"physical"}
+{"question":"Active volcano in Antarctica?","answer":"Mount Erebus","domain":"geography","subdomain":"physical"}
+{"question":"Active volcano in DR Congo?","answer":"Nyiragongo","domain":"geography","subdomain":"physical"}
+{"question":"Ecuador volcano that erupted in 2015?","answer":"Cotopaxi","domain":"geography","subdomain":"physical"}
+{"question":"Highest waterfall in the world?","answer":"Angel Falls","domain":"geography","subdomain":"physical"}
+{"question":"Highest waterfall in Africa?","answer":"Tugela Falls","domain":"geography","subdomain":"physical"}
+{"question":"Highest waterfall in the US?","answer":"Yosemite Falls","domain":"geography","subdomain":"physical"}
+{"question":"Famous waterfall in Yoho National Park?","answer":"Takakkaw Falls","domain":"geography","subdomain":"physical"}
+{"question":"Highest waterfall in Australia?","answer":"Wallaman Falls","domain":"geography","subdomain":"physical"}
+{"question":"Highest waterfall in New Zealand?","answer":"Sutherland Falls","domain":"geography","subdomain":"physical"}
+{"question":"Waterfall between the US and Canada?","answer":"Niagara Falls","domain":"geography","subdomain":"physical"}
+{"question":"Waterfall between Zambia and Zimbabwe?","answer":"Victoria Falls","domain":"geography","subdomain":"physical"}
+{"question":"Waterfall on the Argentina–Brazil border?","answer":"Iguazu Falls","domain":"geography","subdomain":"physical"}
+{"question":"Longest cave system in the world?","answer":"Mammoth Cave","domain":"geography","subdomain":"physical"}
+{"question":"Longest glacier outside polar regions?","answer":"Fedchenko Glacier","domain":"geography","subdomain":"physical"}
+{"question":"Largest delta in the world?","answer":"Ganges–Brahmaputra Delta","domain":"geography","subdomain":"physical"}
+{"question":"Capital of India?","answer":"New Delhi","domain":"geography","subdomain":"india"}
+{"question":"Currency of India?","answer":"Indian rupee","domain":"geography","subdomain":"india"}
+{"question":"Number of states in India?","answer":"28","domain":"geography","subdomain":"india"}
+{"question":"Number of union territories in India?","answer":"8","domain":"geography","subdomain":"india"}
+{"question":"Number of states and union territories?","answer":"36","domain":"geography","subdomain":"india"}
+{"question":"Largest state in India by area?","answer":"Rajasthan","domain":"geography","subdomain":"india"}
+{"question":"Smallest state in India by area?","answer":"Goa","domain":"geography","subdomain":"india"}
+{"question":"Most populous state in India?","answer":"Uttar Pradesh","domain":"geography","subdomain":"india"}
+{"question":"Least populous state in India?","answer":"Sikkim","domain":"geography","subdomain":"india"}
+{"question":"Largest union territory by area?","answer":"Ladakh","domain":"geography","subdomain":"india"}
+{"question":"Smallest union territory by area?","answer":"Lakshadweep","domain":"geography","subdomain":"india"}
+{"question":"Most populous union territory?","answer":"Delhi","domain":"geography","subdomain":"india"}
+{"question":"National animal of India?","answer":"Bengal tiger","domain":"geography","subdomain":"india"}
+{"question":"National bird of India?","answer":"Indian peacock","domain":"geography","subdomain":"india"}
+{"question":"National flower of India?","answer":"Lotus","domain":"geography","subdomain":"india"}
+{"question":"National tree of India?","answer":"Banyan","domain":"geography","subdomain":"india"}
+{"question":"National fruit of India?","answer":"Mango","domain":"geography","subdomain":"india"}
+{"question":"National river of India?","answer":"Ganga","domain":"geography","subdomain":"india"}
+{"question":"National aquatic animal of India?","answer":"Ganges river dolphin","domain":"geography","subdomain":"india"}
+{"question":"National heritage animal of India?","answer":"Indian elephant","domain":"geography","subdomain":"india"}
+{"question":"National emblem of India?","answer":"Lion Capital of Ashoka","domain":"geography","subdomain":"india"}
+{"question":"Standard meridian of India?","answer":"82.5° E","domain":"geography","subdomain":"india"}
+{"question":"Time difference between IST and GMT?","answer":"5.5 hours","domain":"geography","subdomain":"india"}
+{"question":"Which line separates India and Pakistan?","answer":"Radcliffe Line","domain":"geography","subdomain":"india"}
+{"question":"Which line separates India and China?","answer":"McMahon Line","domain":"geography","subdomain":"india"}
+{"question":"Which hemisphere contains India?","answer":"Northern and Eastern","domain":"geography","subdomain":"india"}
+{"question":"Capital of Rajasthan?","answer":"Jaipur","domain":"geography","subdomain":"india"}
+{"question":"Capital of Maharashtra?","answer":"Mumbai","domain":"geography","subdomain":"india"}
+{"question":"Capital of Uttar Pradesh?","answer":"Lucknow","domain":"geography","subdomain":"india"}
+{"question":"Capital of Karnataka?","answer":"Bengaluru","domain":"geography","subdomain":"india"}
+{"question":"Capital of Tamil Nadu?","answer":"Chennai","domain":"geography","subdomain":"india"}
+{"question":"Capital of Kerala?","answer":"Thiruvananthapuram","domain":"geography","subdomain":"india"}
+{"question":"Capital of Telangana?","answer":"Hyderabad","domain":"geography","subdomain":"india"}
+{"question":"Capital of Gujarat?","answer":"Gandhinagar","domain":"geography","subdomain":"india"}
+{"question":"Capital of West Bengal?","answer":"Kolkata","domain":"geography","subdomain":"india"}
+{"question":"Capital of Bihar?","answer":"Patna","domain":"geography","subdomain":"india"}
+{"question":"Capital of Odisha?","answer":"Bhubaneswar","domain":"geography","subdomain":"india"}
+{"question":"Capital of Madhya Pradesh?","answer":"Bhopal","domain":"geography","subdomain":"india"}
+{"question":"Capital of Assam?","answer":"Dispur","domain":"geography","subdomain":"india"}
+{"question":"Capital of Punjab?","answer":"Chandigarh","domain":"geography","subdomain":"india"}
+{"question":"Capital of Haryana?","answer":"Chandigarh","domain":"geography","subdomain":"india"}
+{"question":"Capital of Himachal Pradesh?","answer":"Shimla","domain":"geography","subdomain":"india"}
+{"question":"Capital of Jharkhand?","answer":"Ranchi","domain":"geography","subdomain":"india"}
+{"question":"Capital of Goa?","answer":"Panaji","domain":"geography","subdomain":"india"}
+{"question":"Capital of Sikkim?","answer":"Gangtok","domain":"geography","subdomain":"india"}
+{"question":"Capital of Ladakh?","answer":"Leh","domain":"geography","subdomain":"india"}
+{"question":"State with longest coastline in India?","answer":"Gujarat","domain":"geography","subdomain":"india"}
+{"question":"State with highest literacy rate?","answer":"Kerala","domain":"geography","subdomain":"india"}
+{"question":"State with highest sex ratio?","answer":"Kerala","domain":"geography","subdomain":"india"}
+{"question":"State with largest forest area?","answer":"Madhya Pradesh","domain":"geography","subdomain":"india"}
+{"question":"State with most tigers?","answer":"Madhya Pradesh","domain":"geography","subdomain":"india"}
+{"question":"State with largest mangrove forest?","answer":"West Bengal","domain":"geography","subdomain":"india"}
+{"question":"State with only floating national park?","answer":"Manipur","domain":"geography","subdomain":"india"}
+{"question":"Union territory with India's only active volcano?","answer":"Andaman and Nicobar Islands","domain":"geography","subdomain":"india"}
+{"question":"State with highest peak?","answer":"Sikkim","domain":"geography","subdomain":"india"}
+{"question":"State with largest salt lake?","answer":"Rajasthan","domain":"geography","subdomain":"india"}
+{"question":"State with largest lagoon?","answer":"Odisha","domain":"geography","subdomain":"india"}
+{"question":"Union territory with largest freshwater lake?","answer":"Jammu and Kashmir","domain":"geography","subdomain":"india"}
+{"question":"State with longest border with Bangladesh?","answer":"West Bengal","domain":"geography","subdomain":"india"}
+{"question":"State with longest border with Pakistan?","answer":"Rajasthan","domain":"geography","subdomain":"india"}
+{"question":"State bordering Nepal, Bhutan, and Bangladesh?","answer":"West Bengal","domain":"geography","subdomain":"india"}
+{"question":"State bordering China, Nepal, and Bhutan?","answer":"Sikkim","domain":"geography","subdomain":"india"}
+{"question":"State called Spice Garden of India?","answer":"Kerala","domain":"geography","subdomain":"india"}
+{"question":"State called Land of Five Rivers?","answer":"Punjab","domain":"geography","subdomain":"india"}
+{"question":"State called God's Own Country?","answer":"Kerala","domain":"geography","subdomain":"india"}
+{"question":"State called Tea Garden of India?","answer":"Assam","domain":"geography","subdomain":"india"}
+{"question":"State called Tiger State?","answer":"Madhya Pradesh","domain":"geography","subdomain":"india"}
+{"question":"City called Pink City?","answer":"Jaipur","domain":"geography","subdomain":"india"}
+{"question":"City called Blue City?","answer":"Jodhpur","domain":"geography","subdomain":"india"}
+{"question":"City called Silicon Valley of India?","answer":"Bengaluru","domain":"geography","subdomain":"india"}
+{"question":"City called City of Nawabs?","answer":"Lucknow","domain":"geography","subdomain":"india"}
+{"question":"City called City of Pearls?","answer":"Hyderabad","domain":"geography","subdomain":"india"}
+{"question":"City called Steel City?","answer":"Jamshedpur","domain":"geography","subdomain":"india"}
+{"question":"Longest river in India?","answer":"Ganga","domain":"geography","subdomain":"india"}
+{"question":"Longest river entirely in India?","answer":"Godavari","domain":"geography","subdomain":"india"}
+{"question":"Longest tributary of Ganga?","answer":"Yamuna","domain":"geography","subdomain":"india"}
+{"question":"Highest peak in India?","answer":"Kangchenjunga","domain":"geography","subdomain":"india"}
+{"question":"Highest peak entirely in India?","answer":"Nanda Devi","domain":"geography","subdomain":"india"}
+{"question":"Oldest mountain range in India?","answer":"Aravalli","domain":"geography","subdomain":"india"}
+{"question":"Highest waterfall in India?","answer":"Kunchikal Falls","domain":"geography","subdomain":"india"}
+{"question":"Largest freshwater lake in India?","answer":"Wular Lake","domain":"geography","subdomain":"india"}
+{"question":"Largest salt lake in India?","answer":"Sambhar Lake","domain":"geography","subdomain":"india"}
+{"question":"Largest lagoon in India?","answer":"Chilika Lake","domain":"geography","subdomain":"india"}
+{"question":"Largest desert in India?","answer":"Thar","domain":"geography","subdomain":"india"}
+{"question":"Only active volcano in India?","answer":"Barren Island","domain":"geography","subdomain":"india"}
+{"question":"Largest plateau in India?","answer":"Deccan Plateau","domain":"geography","subdomain":"india"}
+{"question":"Largest river island in India?","answer":"Majuli","domain":"geography","subdomain":"india"}
+{"question":"Highest mountain range in India?","answer":"Himalayas","domain":"geography","subdomain":"india"}
+{"question":"Largest state in South India?","answer":"Karnataka","domain":"geography","subdomain":"india"}
+{"question":"Financial capital of India?","answer":"Mumbai","domain":"geography","subdomain":"india"}
+{"question":"Layer of atmosphere closest to Earth?","answer":"Troposphere","domain":"geography","subdomain":"climate"}
+{"question":"Second layer of atmosphere?","answer":"Stratosphere","domain":"geography","subdomain":"climate"}
+{"question":"Layer containing ozone layer?","answer":"Stratosphere","domain":"geography","subdomain":"climate"}
+{"question":"Layer where meteors burn up?","answer":"Mesosphere","domain":"geography","subdomain":"climate"}
+{"question":"Layer containing auroras?","answer":"Thermosphere","domain":"geography","subdomain":"climate"}
+{"question":"Outermost atmospheric layer?","answer":"Exosphere","domain":"geography","subdomain":"climate"}
+{"question":"Layer where most weather occurs?","answer":"Troposphere","domain":"geography","subdomain":"climate"}
+{"question":"Coldest atmospheric layer?","answer":"Mesosphere","domain":"geography","subdomain":"climate"}
+{"question":"Gas most abundant in Earth's atmosphere?","answer":"Nitrogen","domain":"geography","subdomain":"climate"}
+{"question":"Second most abundant gas in atmosphere?","answer":"Oxygen","domain":"geography","subdomain":"climate"}
+{"question":"Most abundant greenhouse gas?","answer":"Water vapor","domain":"geography","subdomain":"climate"}
+{"question":"Ozone layer protects from?","answer":"Ultraviolet radiation","domain":"geography","subdomain":"climate"}
+{"question":"Standard sea-level atmospheric pressure?","answer":"101.325 kPa","domain":"geography","subdomain":"climate"}
+{"question":"Percentage of oxygen in air?","answer":"21%","domain":"geography","subdomain":"climate"}
+{"question":"Percentage of nitrogen in air?","answer":"78%","domain":"geography","subdomain":"climate"}
+{"question":"Layer reflecting radio waves?","answer":"Ionosphere","domain":"geography","subdomain":"climate"}
+{"question":"Temperature lapse rate in troposphere?","answer":"6.5°C per km","domain":"geography","subdomain":"climate"}
+{"question":"Which gas is main cause of ozone depletion?","answer":"Chlorofluorocarbons","domain":"geography","subdomain":"climate"}
+{"question":"Greenhouse gases trap what?","answer":"Heat","domain":"geography","subdomain":"climate"}
+{"question":"What protects Earth from solar wind?","answer":"Magnetic field","domain":"geography","subdomain":"climate"}
+{"question":"Tropic of Cancer latitude?","answer":"23.5° N","domain":"geography","subdomain":"climate"}
+{"question":"Tropic of Capricorn latitude?","answer":"23.5° S","domain":"geography","subdomain":"climate"}
+{"question":"Arctic Circle latitude?","answer":"66.5° N","domain":"geography","subdomain":"climate"}
+{"question":"Antarctic Circle latitude?","answer":"66.5° S","domain":"geography","subdomain":"climate"}
+{"question":"Equator latitude?","answer":"0°","domain":"geography","subdomain":"climate"}
+{"question":"Prime Meridian longitude?","answer":"0°","domain":"geography","subdomain":"climate"}
+{"question":"Line dividing Northern and Southern Hemispheres?","answer":"Equator","domain":"geography","subdomain":"climate"}
+{"question":"Latitude of North Pole?","answer":"90° N","domain":"geography","subdomain":"climate"}
+{"question":"Latitude of South Pole?","answer":"90° S","domain":"geography","subdomain":"climate"}
+{"question":"Distance of one degree latitude?","answer":"About 111 km","domain":"geography","subdomain":"climate"}
+{"question":"Time difference per 15° longitude?","answer":"1 hour","domain":"geography","subdomain":"climate"}
+{"question":"Earth rotates how many degrees per hour?","answer":"15°","domain":"geography","subdomain":"climate"}
+{"question":"How many standard time zones on Earth?","answer":"24","domain":"geography","subdomain":"climate"}
+{"question":"Climate zone near the equator?","answer":"Tropical","domain":"geography","subdomain":"climate"}
+{"question":"Climate zone between tropics and polar circles?","answer":"Temperate","domain":"geography","subdomain":"climate"}
+{"question":"Climate zone near the poles?","answer":"Polar","domain":"geography","subdomain":"climate"}
+{"question":"Climate with mild wet winters and hot dry summers?","answer":"Mediterranean","domain":"geography","subdomain":"climate"}
+{"question":"Climate of the Sahara?","answer":"Arid","domain":"geography","subdomain":"climate"}
+{"question":"Climate of the Amazon rainforest?","answer":"Tropical rainforest","domain":"geography","subdomain":"climate"}
+{"question":"Wettest place on Earth?","answer":"Mawsynram","domain":"geography","subdomain":"climate"}
+{"question":"Coldest continent?","answer":"Antarctica","domain":"geography","subdomain":"climate"}
+{"question":"Hottest continent?","answer":"Africa","domain":"geography","subdomain":"climate"}
+{"question":"Windiest continent?","answer":"Antarctica","domain":"geography","subdomain":"climate"}
+{"question":"Largest rainforest in the world?","answer":"Amazon","domain":"geography","subdomain":"climate"}
+{"question":"Monsoon winds blow onshore in which season?","answer":"Summer","domain":"geography","subdomain":"climate"}
+{"question":"El Niño involves warming of which ocean?","answer":"Pacific Ocean","domain":"geography","subdomain":"climate"}
+{"question":"Which climate is found in the UK?","answer":"Temperate oceanic","domain":"geography","subdomain":"climate"}
+{"question":"Which climate is found in the Sahel?","answer":"Semi-arid","domain":"geography","subdomain":"climate"}
+{"question":"Which climate is found in Siberia?","answer":"Subarctic","domain":"geography","subdomain":"climate"}
+{"question":"Which climate is found in the Himalayan highlands?","answer":"Alpine","domain":"geography","subdomain":"climate"}
+{"question":"Which biome has permafrost?","answer":"Tundra","domain":"geography","subdomain":"climate"}
+{"question":"Which biome is characterized by acacia trees?","answer":"Savanna","domain":"geography","subdomain":"climate"}
+{"question":"Which biome is found around the Mediterranean?","answer":"Chaparral","domain":"geography","subdomain":"climate"}
+{"question":"Which climate is found in Antarctica?","answer":"Polar","domain":"geography","subdomain":"climate"}
+{"question":"Instrument measuring atmospheric pressure?","answer":"Barometer","domain":"geography","subdomain":"climate"}
+{"question":"Instrument measuring rainfall?","answer":"Rain gauge","domain":"geography","subdomain":"climate"}
+{"question":"Instrument measuring wind speed?","answer":"Anemometer","domain":"geography","subdomain":"climate"}
+{"question":"Instrument measuring humidity?","answer":"Hygrometer","domain":"geography","subdomain":"climate"}
+{"question":"Instrument measuring temperature?","answer":"Thermometer","domain":"geography","subdomain":"climate"}
+{"question":"Instrument measuring wind direction?","answer":"Wind vane","domain":"geography","subdomain":"climate"}
+{"question":"Cloud producing thunderstorms?","answer":"Cumulonimbus","domain":"geography","subdomain":"climate"}
+{"question":"Thin, wispy high clouds?","answer":"Cirrus","domain":"geography","subdomain":"climate"}
+{"question":"Line joining equal temperature on map?","answer":"Isotherm","domain":"geography","subdomain":"climate"}
+{"question":"Line joining equal rainfall on map?","answer":"Isohyet","domain":"geography","subdomain":"climate"}
+{"question":"Line joining equal pressure on map?","answer":"Isobar","domain":"geography","subdomain":"climate"}
+{"question":"Map showing physical features?","answer":"Physical map","domain":"geography","subdomain":"maps"}
+{"question":"Map showing countries and borders?","answer":"Political map","domain":"geography","subdomain":"maps"}
+{"question":"Map showing elevation with contours?","answer":"Topographic map","domain":"geography","subdomain":"maps"}
+{"question":"Map showing climate patterns?","answer":"Climate map","domain":"geography","subdomain":"maps"}
+{"question":"Map showing population density?","answer":"Population map","domain":"geography","subdomain":"maps"}
+{"question":"Map of the world on a sphere?","answer":"Globe","domain":"geography","subdomain":"maps"}
+{"question":"Ratio of map distance to ground distance?","answer":"Map scale","domain":"geography","subdomain":"maps"}
+{"question":"Line on a map joining equal elevation?","answer":"Contour line","domain":"geography","subdomain":"maps"}
+{"question":"Horizontal lines on a globe?","answer":"Parallels","domain":"geography","subdomain":"maps"}
+{"question":"Vertical lines on a globe?","answer":"Meridians","domain":"geography","subdomain":"maps"}
+{"question":"Distance north or south of Equator?","answer":"Latitude","domain":"geography","subdomain":"maps"}
+{"question":"Distance east or west of Prime Meridian?","answer":"Longitude","domain":"geography","subdomain":"maps"}
+{"question":"Unit of latitude and longitude?","answer":"Degrees","domain":"geography","subdomain":"maps"}
+{"question":"Grid of latitude and longitude lines?","answer":"Graticule","domain":"geography","subdomain":"maps"}
+{"question":"Map projection keeping compass directions true?","answer":"Mercator projection","domain":"geography","subdomain":"maps"}
+{"question":"Map used by Google Maps?","answer":"Web Mercator","domain":"geography","subdomain":"maps"}
+{"question":"Direction pointer on a map?","answer":"Compass rose","domain":"geography","subdomain":"maps"}
+{"question":"Map legend also called?","answer":"Key","domain":"geography","subdomain":"maps"}
+{"question":"Large-scale map shows?","answer":"Small area in detail","domain":"geography","subdomain":"maps"}
+{"question":"Small-scale map shows?","answer":"Large area with less detail","domain":"geography","subdomain":"maps"}
+{"question":"Map that shows entire Earth?","answer":"World map","domain":"geography","subdomain":"maps"}
+{"question":"Map showing ocean floor?","answer":"Bathymetric map","domain":"geography","subdomain":"maps"}
+{"question":"Map showing stars?","answer":"Star chart","domain":"geography","subdomain":"maps"}
+{"question":"Map showing a city's streets?","answer":"Street map","domain":"geography","subdomain":"maps"}
+{"question":"Map showing lines of equal depth?","answer":"Isobath","domain":"geography","subdomain":"maps"}
+{"question":"Map color for water bodies?","answer":"Blue","domain":"geography","subdomain":"maps"}
+{"question":"Map color for forests?","answer":"Green","domain":"geography","subdomain":"maps"}
+{"question":"Four cardinal directions?","answer":"North, South, East, West","domain":"geography","subdomain":"maps"}
+{"question":"Map showing time zones?","answer":"Time zone map","domain":"geography","subdomain":"maps"}
+{"question":"Map showing tectonic plates?","answer":"Tectonic map","domain":"geography","subdomain":"maps"}
+{"question":"Map showing soil types?","answer":"Soil map","domain":"geography","subdomain":"maps"}
+{"question":"Map showing land use?","answer":"Land-use map","domain":"geography","subdomain":"maps"}
+{"question":"Map showing natural vegetation?","answer":"Vegetation map","domain":"geography","subdomain":"maps"}
+{"question":"Map showing mineral distribution?","answer":"Mineral map","domain":"geography","subdomain":"maps"}
+{"question":"Map showing transport routes?","answer":"Transport map","domain":"geography","subdomain":"maps"}
+{"question":"Map showing ancient geography?","answer":"Historical map","domain":"geography","subdomain":"maps"}
+{"question":"Map made by projecting globe onto a cylinder?","answer":"Cylindrical projection","domain":"geography","subdomain":"maps"}
+{"question":"Which map projection preserves area?","answer":"Equal-area projection","domain":"geography","subdomain":"maps"}
+{"question":"Which map projection preserves shape?","answer":"Conformal projection","domain":"geography","subdomain":"maps"}
+{"question":"Shortest route between two points on globe?","answer":"Great-circle route","domain":"geography","subdomain":"maps"}
+{"question":"Point at 0° latitude and 0° longitude?","answer":"Null Island","domain":"geography","subdomain":"maps"}
+{"question":"Map showing heights with colors?","answer":"Hypsometric map","domain":"geography","subdomain":"maps"}
+{"question":"International Date Line roughly follows which meridian?","answer":"180°","domain":"geography","subdomain":"maps"}
+{"question":"Crossing International Date Line westward?","answer":"Add a day","domain":"geography","subdomain":"maps"}
+{"question":"Which direction do parallels run?","answer":"East–west","domain":"geography","subdomain":"maps"}
+{"question":"Which direction do meridians run?","answer":"North–south","domain":"geography","subdomain":"maps"}
+{"question":"Which line separates North and South Korea?","answer":"38th parallel","domain":"geography","subdomain":"maps"}
+{"question":"Which line divides Pakistan and Afghanistan?","answer":"Durand Line","domain":"geography","subdomain":"maps"}
+{"question":"Which line divides the US and Canada at 49°N?","answer":"49th parallel","domain":"geography","subdomain":"maps"}
+{"question":"Which hemisphere contains Australia?","answer":"Southern and Eastern","domain":"geography","subdomain":"maps"}
+{"question":"Which hemisphere contains the Sahara?","answer":"Northern and Eastern","domain":"geography","subdomain":"maps"}
+{"question":"Which ocean lies at 0° latitude, 0° longitude?","answer":"Atlantic Ocean","domain":"geography","subdomain":"maps"}
+{"question":"How many time zones does Russia have?","answer":"11","domain":"geography","subdomain":"maps"}
+{"question":"On a map, north is usually which direction?","answer":"Up","domain":"geography","subdomain":"maps"}
+{"question":"Map scale using a divided line?","answer":"Graphic scale","domain":"geography","subdomain":"maps"}
+{"question":"Which map is used for navigation at sea?","answer":"Nautical chart","domain":"geography","subdomain":"maps"}
+{"question":"Which map shows weather conditions?","answer":"Weather map","domain":"geography","subdomain":"maps"}
+{"question":"Which map uses satellites to show Earth's surface?","answer":"Satellite map","domain":"geography","subdomain":"maps"}
+{"question":"Which map shows property boundaries?","answer":"Cadastral map","domain":"geography","subdomain":"maps"}
+{"question":"Which map shows languages spoken?","answer":"Linguistic map","domain":"geography","subdomain":"maps"}

@@ -1,0 +1,500 @@
+{"question":"Who founded Microsoft?","answer":"Bill Gates and Paul Allen","domain":"general","subdomain":"tech"}
+{"question":"Who co-founded Apple?","answer":"Steve Jobs and Steve Wozniak","domain":"general","subdomain":"tech"}
+{"question":"Full form of CPU?","answer":"Central Processing Unit","domain":"general","subdomain":"tech"}
+{"question":"Full form of RAM?","answer":"Random Access Memory","domain":"general","subdomain":"tech"}
+{"question":"Full form of ROM?","answer":"Read Only Memory","domain":"general","subdomain":"tech"}
+{"question":"Full form of HTTP?","answer":"HyperText Transfer Protocol","domain":"general","subdomain":"tech"}
+{"question":"Full form of HTML?","answer":"HyperText Markup Language","domain":"general","subdomain":"tech"}
+{"question":"Full form of URL?","answer":"Uniform Resource Locator","domain":"general","subdomain":"tech"}
+{"question":"Full form of DNS?","answer":"Domain Name System","domain":"general","subdomain":"tech"}
+{"question":"Full form of USB?","answer":"Universal Serial Bus","domain":"general","subdomain":"tech"}
+{"question":"Full form of PDF?","answer":"Portable Document Format","domain":"general","subdomain":"tech"}
+{"question":"Full form of Wi-Fi?","answer":"Wireless Fidelity","domain":"general","subdomain":"tech"}
+{"question":"Full form of AI?","answer":"Artificial Intelligence","domain":"general","subdomain":"tech"}
+{"question":"Full form of GPU?","answer":"Graphics Processing Unit","domain":"general","subdomain":"tech"}
+{"question":"Full form of OS?","answer":"Operating System","domain":"general","subdomain":"tech"}
+{"question":"Full form of SQL?","answer":"Structured Query Language","domain":"general","subdomain":"tech"}
+{"question":"Full form of LAN?","answer":"Local Area Network","domain":"general","subdomain":"tech"}
+{"question":"Full form of VPN?","answer":"Virtual Private Network","domain":"general","subdomain":"tech"}
+{"question":"Full form of IoT?","answer":"Internet of Things","domain":"general","subdomain":"tech"}
+{"question":"Full form of GUI?","answer":"Graphical User Interface","domain":"general","subdomain":"tech"}
+{"question":"Who created Linux?","answer":"Linus Torvalds","domain":"general","subdomain":"tech"}
+{"question":"Who created the World Wide Web?","answer":"Tim Berners-Lee","domain":"general","subdomain":"tech"}
+{"question":"Who developed Python?","answer":"Guido van Rossum","domain":"general","subdomain":"tech"}
+{"question":"Who created Java?","answer":"James Gosling","domain":"general","subdomain":"tech"}
+{"question":"Who created the C language?","answer":"Dennis Ritchie","domain":"general","subdomain":"tech"}
+{"question":"Who created C++?","answer":"Bjarne Stroustrup","domain":"general","subdomain":"tech"}
+{"question":"Who invented the telephone?","answer":"Alexander Graham Bell","domain":"general","subdomain":"tech"}
+{"question":"Who invented the light bulb?","answer":"Thomas Edison","domain":"general","subdomain":"tech"}
+{"question":"Who invented the telegraph?","answer":"Samuel Morse","domain":"general","subdomain":"tech"}
+{"question":"Who invented the radio?","answer":"Guglielmo Marconi","domain":"general","subdomain":"tech"}
+{"question":"Who invented television?","answer":"John Logie Baird","domain":"general","subdomain":"tech"}
+{"question":"Who invented the integrated circuit?","answer":"Jack Kilby","domain":"general","subdomain":"tech"}
+{"question":"What was the first microprocessor?","answer":"Intel 4004","domain":"general","subdomain":"tech"}
+{"question":"Who founded IBM?","answer":"Charles Ranlett Flint","domain":"general","subdomain":"tech"}
+{"question":"What does Ctrl+Z do?","answer":"Undo","domain":"general","subdomain":"tech"}
+{"question":"What does Ctrl+C do?","answer":"Copy","domain":"general","subdomain":"tech"}
+{"question":"What does Ctrl+V do?","answer":"Paste","domain":"general","subdomain":"tech"}
+{"question":"What does Ctrl+X do?","answer":"Cut","domain":"general","subdomain":"tech"}
+{"question":"What does Ctrl+S do?","answer":"Save","domain":"general","subdomain":"tech"}
+{"question":"What does Ctrl+P do?","answer":"Print","domain":"general","subdomain":"tech"}
+{"question":"What does Ctrl+F do?","answer":"Find","domain":"general","subdomain":"tech"}
+{"question":"What does Ctrl+A do?","answer":"Select all","domain":"general","subdomain":"tech"}
+{"question":"Full form of BIOS?","answer":"Basic Input Output System","domain":"general","subdomain":"tech"}
+{"question":"Full form of CDN?","answer":"Content Delivery Network","domain":"general","subdomain":"tech"}
+{"question":"Full form of API?","answer":"Application Programming Interface","domain":"general","subdomain":"tech"}
+{"question":"Full form of SSD?","answer":"Solid State Drive","domain":"general","subdomain":"tech"}
+{"question":"Full form of HDD?","answer":"Hard Disk Drive","domain":"general","subdomain":"tech"}
+{"question":"Full form of IP?","answer":"Internet Protocol","domain":"general","subdomain":"tech"}
+{"question":"Full form of TCP?","answer":"Transmission Control Protocol","domain":"general","subdomain":"tech"}
+{"question":"Full form of FTP?","answer":"File Transfer Protocol","domain":"general","subdomain":"tech"}
+{"question":"Full form of CSS?","answer":"Cascading Style Sheets","domain":"general","subdomain":"tech"}
+{"question":"Full form of ASCII?","answer":"American Standard Code for Information Interchange","domain":"general","subdomain":"tech"}
+{"question":"Who is the father of the computer?","answer":"Charles Babbage","domain":"general","subdomain":"tech"}
+{"question":"Who is the first computer programmer?","answer":"Ada Lovelace","domain":"general","subdomain":"tech"}
+{"question":"What was the first electronic computer?","answer":"ENIAC","domain":"general","subdomain":"tech"}
+{"question":"Full form of GDP?","answer":"Gross Domestic Product","domain":"general","subdomain":"economics"}
+{"question":"Full form of GNP?","answer":"Gross National Product","domain":"general","subdomain":"economics"}
+{"question":"Who wrote The Wealth of Nations?","answer":"Adam Smith","domain":"general","subdomain":"economics"}
+{"question":"Who wrote Das Kapital?","answer":"Karl Marx","domain":"general","subdomain":"economics"}
+{"question":"Who wrote The General Theory?","answer":"John Maynard Keynes","domain":"general","subdomain":"economics"}
+{"question":"Who coined creative destruction?","answer":"Joseph Schumpeter","domain":"general","subdomain":"economics"}
+{"question":"Who wrote Principles of Economics?","answer":"Alfred Marshall","domain":"general","subdomain":"economics"}
+{"question":"What is inflation?","answer":"Rise in general price level","domain":"general","subdomain":"economics"}
+{"question":"What is deflation?","answer":"Fall in general price level","domain":"general","subdomain":"economics"}
+{"question":"What is a recession?","answer":"Period of economic decline","domain":"general","subdomain":"economics"}
+{"question":"Full form of FDI?","answer":"Foreign Direct Investment","domain":"general","subdomain":"economics"}
+{"question":"Full form of FII?","answer":"Foreign Institutional Investor","domain":"general","subdomain":"economics"}
+{"question":"Full form of RBI?","answer":"Reserve Bank of India","domain":"general","subdomain":"economics"}
+{"question":"Full form of SEBI?","answer":"Securities and Exchange Board of India","domain":"general","subdomain":"economics"}
+{"question":"Full form of NSE?","answer":"National Stock Exchange","domain":"general","subdomain":"economics"}
+{"question":"Full form of BSE?","answer":"Bombay Stock Exchange","domain":"general","subdomain":"economics"}
+{"question":"Full form of IPO?","answer":"Initial Public Offering","domain":"general","subdomain":"economics"}
+{"question":"Full form of VAT?","answer":"Value Added Tax","domain":"general","subdomain":"economics"}
+{"question":"Full form of GST?","answer":"Goods and Services Tax","domain":"general","subdomain":"economics"}
+{"question":"Currency of USA?","answer":"US Dollar","domain":"general","subdomain":"economics"}
+{"question":"Currency of Japan?","answer":"Japanese Yen","domain":"general","subdomain":"economics"}
+{"question":"Currency of UK?","answer":"Pound Sterling","domain":"general","subdomain":"economics"}
+{"question":"Currency of China?","answer":"Renminbi","domain":"general","subdomain":"economics"}
+{"question":"Currency of Russia?","answer":"Russian Ruble","domain":"general","subdomain":"economics"}
+{"question":"Currency of India?","answer":"Indian Rupee","domain":"general","subdomain":"economics"}
+{"question":"Currency of Germany?","answer":"Euro","domain":"general","subdomain":"economics"}
+{"question":"Currency of Brazil?","answer":"Brazilian Real","domain":"general","subdomain":"economics"}
+{"question":"Currency of Saudi Arabia?","answer":"Saudi Riyal","domain":"general","subdomain":"economics"}
+{"question":"Currency of UAE?","answer":"UAE Dirham","domain":"general","subdomain":"economics"}
+{"question":"Currency of Turkey?","answer":"Turkish Lira","domain":"general","subdomain":"economics"}
+{"question":"Currency of South Korea?","answer":"South Korean Won","domain":"general","subdomain":"economics"}
+{"question":"Currency of Thailand?","answer":"Thai Baht","domain":"general","subdomain":"economics"}
+{"question":"Currency of Switzerland?","answer":"Swiss Franc","domain":"general","subdomain":"economics"}
+{"question":"Currency of South Africa?","answer":"South African Rand","domain":"general","subdomain":"economics"}
+{"question":"Currency of Bangladesh?","answer":"Bangladeshi Taka","domain":"general","subdomain":"economics"}
+{"question":"Currency of Iran?","answer":"Iranian Rial","domain":"general","subdomain":"economics"}
+{"question":"What is the Gini coefficient?","answer":"Measure of income inequality","domain":"general","subdomain":"economics"}
+{"question":"What does PPP stand for?","answer":"Purchasing Power Parity","domain":"general","subdomain":"economics"}
+{"question":"What does HDI stand for?","answer":"Human Development Index","domain":"general","subdomain":"economics"}
+{"question":"Who proposed the HDI?","answer":"Mahbub ul Haq","domain":"general","subdomain":"economics"}
+{"question":"What is opportunity cost?","answer":"Value of the next best alternative","domain":"general","subdomain":"economics"}
+{"question":"What is a monopoly?","answer":"Market with a single seller","domain":"general","subdomain":"economics"}
+{"question":"What is an oligopoly?","answer":"Market with few sellers","domain":"general","subdomain":"economics"}
+{"question":"What is stagflation?","answer":"Inflation with stagnant growth","domain":"general","subdomain":"economics"}
+{"question":"What is the law of demand?","answer":"Price rises, demand falls","domain":"general","subdomain":"economics"}
+{"question":"What does ceteris paribus mean?","answer":"Other things being equal","domain":"general","subdomain":"economics"}
+{"question":"Who is the chief architect of the Indian Constitution?","answer":"B.R. Ambedkar","domain":"general","subdomain":"civics"}
+{"question":"When did the Indian Constitution come into effect?","answer":"26 January 1950","domain":"general","subdomain":"civics"}
+{"question":"Who was the first President of India?","answer":"Rajendra Prasad","domain":"general","subdomain":"civics"}
+{"question":"Who was the first Prime Minister of India?","answer":"Jawaharlal Nehru","domain":"general","subdomain":"civics"}
+{"question":"How many fundamental rights are in India?","answer":"Six","domain":"general","subdomain":"civics"}
+{"question":"How many fundamental duties are in India?","answer":"Eleven","domain":"general","subdomain":"civics"}
+{"question":"What is the minimum voting age in India?","answer":"18 years","domain":"general","subdomain":"civics"}
+{"question":"Which article guarantees the right to equality?","answer":"Article 14","domain":"general","subdomain":"civics"}
+{"question":"Which article abolishes untouchability?","answer":"Article 17","domain":"general","subdomain":"civics"}
+{"question":"Which article is called the heart of the Constitution?","answer":"Article 32","domain":"general","subdomain":"civics"}
+{"question":"What is the upper house of the Indian Parliament?","answer":"Rajya Sabha","domain":"general","subdomain":"civics"}
+{"question":"What is the lower house of the Indian Parliament?","answer":"Lok Sabha","domain":"general","subdomain":"civics"}
+{"question":"How many seats are in the Lok Sabha?","answer":"543","domain":"general","subdomain":"civics"}
+{"question":"What is the maximum strength of the Rajya Sabha?","answer":"250","domain":"general","subdomain":"civics"}
+{"question":"Who administers the oath to the President of India?","answer":"Chief Justice of India","domain":"general","subdomain":"civics"}
+{"question":"What is the term of the President of India?","answer":"Five years","domain":"general","subdomain":"civics"}
+{"question":"Who is the head of the Indian state?","answer":"President","domain":"general","subdomain":"civics"}
+{"question":"Who is the head of the Indian government?","answer":"Prime Minister","domain":"general","subdomain":"civics"}
+{"question":"Who appoints the Chief Justice of India?","answer":"President","domain":"general","subdomain":"civics"}
+{"question":"Who conducts elections in India?","answer":"Election Commission of India","domain":"general","subdomain":"civics"}
+{"question":"What is the national anthem of India?","answer":"Jana Gana Mana","domain":"general","subdomain":"civics"}
+{"question":"Who wrote the Indian national anthem?","answer":"Rabindranath Tagore","domain":"general","subdomain":"civics"}
+{"question":"What is the national song of India?","answer":"Vande Mataram","domain":"general","subdomain":"civics"}
+{"question":"Who wrote Vande Mataram?","answer":"Bankim Chandra Chatterjee","domain":"general","subdomain":"civics"}
+{"question":"What is the national animal of India?","answer":"Bengal Tiger","domain":"general","subdomain":"civics"}
+{"question":"What is the national bird of India?","answer":"Indian Peacock","domain":"general","subdomain":"civics"}
+{"question":"What is the national flower of India?","answer":"Lotus","domain":"general","subdomain":"civics"}
+{"question":"What is the national fruit of India?","answer":"Mango","domain":"general","subdomain":"civics"}
+{"question":"What is the national tree of India?","answer":"Banyan","domain":"general","subdomain":"civics"}
+{"question":"How many states are in India?","answer":"28","domain":"general","subdomain":"civics"}
+{"question":"How many union territories are in India?","answer":"8","domain":"general","subdomain":"civics"}
+{"question":"Who is the supreme commander of the Indian Armed Forces?","answer":"President","domain":"general","subdomain":"civics"}
+{"question":"Who was the first woman Prime Minister of India?","answer":"Indira Gandhi","domain":"general","subdomain":"civics"}
+{"question":"Who was the first woman President of India?","answer":"Pratibha Patil","domain":"general","subdomain":"civics"}
+{"question":"What is the term of a Rajya Sabha member?","answer":"Six years","domain":"general","subdomain":"civics"}
+{"question":"What is the term of a Lok Sabha member?","answer":"Five years","domain":"general","subdomain":"civics"}
+{"question":"What is the minimum age to become Indian President?","answer":"35 years","domain":"general","subdomain":"civics"}
+{"question":"What is the minimum age to become an MP?","answer":"25 years","domain":"general","subdomain":"civics"}
+{"question":"Who is the ex-officio chairman of the Rajya Sabha?","answer":"Vice President","domain":"general","subdomain":"civics"}
+{"question":"What is the national emblem of India?","answer":"Lion Capital of Ashoka","domain":"general","subdomain":"civics"}
+{"question":"Who is the guardian of the public purse?","answer":"Comptroller and Auditor General","domain":"general","subdomain":"civics"}
+{"question":"What is the apex court of India?","answer":"Supreme Court","domain":"general","subdomain":"civics"}
+{"question":"What is the USA legislature called?","answer":"Congress","domain":"general","subdomain":"civics"}
+{"question":"What is the upper house of the US Congress?","answer":"Senate","domain":"general","subdomain":"civics"}
+{"question":"What is the lower house of the US Congress?","answer":"House of Representatives","domain":"general","subdomain":"civics"}
+{"question":"How many amendments does the US Constitution have?","answer":"27","domain":"general","subdomain":"civics"}
+{"question":"When was the US Constitution adopted?","answer":"1787","domain":"general","subdomain":"civics"}
+{"question":"Who was the first US President?","answer":"George Washington","domain":"general","subdomain":"civics"}
+{"question":"Who wrote the US Declaration of Independence?","answer":"Thomas Jefferson","domain":"general","subdomain":"civics"}
+{"question":"When was the US Declaration of Independence adopted?","answer":"4 July 1776","domain":"general","subdomain":"civics"}
+{"question":"What is the Bill of Rights?","answer":"First ten amendments","domain":"general","subdomain":"civics"}
+{"question":"What is the upper house of the UK Parliament?","answer":"House of Lords","domain":"general","subdomain":"civics"}
+{"question":"What is the lower house of the UK Parliament?","answer":"House of Commons","domain":"general","subdomain":"civics"}
+{"question":"What is the official residence of the UK Prime Minister?","answer":"10 Downing Street","domain":"general","subdomain":"civics"}
+{"question":"What is the German Parliament called?","answer":"Bundestag","domain":"general","subdomain":"civics"}
+{"question":"What is the Japanese Parliament called?","answer":"Diet","domain":"general","subdomain":"civics"}
+{"question":"What is the lower house of the French Parliament?","answer":"National Assembly","domain":"general","subdomain":"civics"}
+{"question":"What is the term of the US President?","answer":"Four years","domain":"general","subdomain":"civics"}
+{"question":"Who wrote Hamlet?","answer":"William Shakespeare","domain":"general","subdomain":"literature"}
+{"question":"Who wrote Macbeth?","answer":"William Shakespeare","domain":"general","subdomain":"literature"}
+{"question":"Who wrote Romeo and Juliet?","answer":"William Shakespeare","domain":"general","subdomain":"literature"}
+{"question":"Who wrote Pride and Prejudice?","answer":"Jane Austen","domain":"general","subdomain":"literature"}
+{"question":"Who wrote War and Peace?","answer":"Leo Tolstoy","domain":"general","subdomain":"literature"}
+{"question":"Who wrote Crime and Punishment?","answer":"Fyodor Dostoevsky","domain":"general","subdomain":"literature"}
+{"question":"Who wrote the Odyssey?","answer":"Homer","domain":"general","subdomain":"literature"}
+{"question":"Who wrote the Iliad?","answer":"Homer","domain":"general","subdomain":"literature"}
+{"question":"Who wrote The Divine Comedy?","answer":"Dante Alighieri","domain":"general","subdomain":"literature"}
+{"question":"Who wrote Don Quixote?","answer":"Miguel de Cervantes","domain":"general","subdomain":"literature"}
+{"question":"Who wrote Moby-Dick?","answer":"Herman Melville","domain":"general","subdomain":"literature"}
+{"question":"Who wrote The Great Gatsby?","answer":"F. Scott Fitzgerald","domain":"general","subdomain":"literature"}
+{"question":"Who wrote 1984?","answer":"George Orwell","domain":"general","subdomain":"literature"}
+{"question":"Who wrote The Old Man and the Sea?","answer":"Ernest Hemingway","domain":"general","subdomain":"literature"}
+{"question":"Who wrote The Alchemist?","answer":"Paulo Coelho","domain":"general","subdomain":"literature"}
+{"question":"Who wrote Things Fall Apart?","answer":"Chinua Achebe","domain":"general","subdomain":"literature"}
+{"question":"Who wrote Midnight's Children?","answer":"Salman Rushdie","domain":"general","subdomain":"literature"}
+{"question":"Who wrote The God of Small Things?","answer":"Arundhati Roy","domain":"general","subdomain":"literature"}
+{"question":"Who wrote Gitanjali?","answer":"Rabindranath Tagore","domain":"general","subdomain":"literature"}
+{"question":"Who wrote Malgudi Days?","answer":"R.K. Narayan","domain":"general","subdomain":"literature"}
+{"question":"Who wrote Godan?","answer":"Munshi Premchand","domain":"general","subdomain":"literature"}
+{"question":"Who wrote the Ramayana?","answer":"Valmiki","domain":"general","subdomain":"literature"}
+{"question":"Who wrote the Mahabharata?","answer":"Vyasa","domain":"general","subdomain":"literature"}
+{"question":"Who wrote the Panchatantra?","answer":"Vishnu Sharma","domain":"general","subdomain":"literature"}
+{"question":"Who wrote the Arthashastra?","answer":"Chanakya","domain":"general","subdomain":"literature"}
+{"question":"Who wrote The Republic?","answer":"Plato","domain":"general","subdomain":"literature"}
+{"question":"Who wrote The Prince?","answer":"Niccolo Machiavelli","domain":"general","subdomain":"literature"}
+{"question":"Who wrote Utopia?","answer":"Thomas More","domain":"general","subdomain":"literature"}
+{"question":"Who wrote Leviathan?","answer":"Thomas Hobbes","domain":"general","subdomain":"literature"}
+{"question":"Who wrote The Social Contract?","answer":"Jean-Jacques Rousseau","domain":"general","subdomain":"literature"}
+{"question":"Who wrote A Tale of Two Cities?","answer":"Charles Dickens","domain":"general","subdomain":"literature"}
+{"question":"Who wrote Jane Eyre?","answer":"Charlotte Bronte","domain":"general","subdomain":"literature"}
+{"question":"Who wrote Wuthering Heights?","answer":"Emily Bronte","domain":"general","subdomain":"literature"}
+{"question":"Who wrote Frankenstein?","answer":"Mary Shelley","domain":"general","subdomain":"literature"}
+{"question":"Who wrote Dracula?","answer":"Bram Stoker","domain":"general","subdomain":"literature"}
+{"question":"Who wrote The Picture of Dorian Gray?","answer":"Oscar Wilde","domain":"general","subdomain":"literature"}
+{"question":"Who wrote Brave New World?","answer":"Aldous Huxley","domain":"general","subdomain":"literature"}
+{"question":"Who wrote The Catcher in the Rye?","answer":"J.D. Salinger","domain":"general","subdomain":"literature"}
+{"question":"Who wrote To Kill a Mockingbird?","answer":"Harper Lee","domain":"general","subdomain":"literature"}
+{"question":"Who wrote The Lord of the Rings?","answer":"J.R.R. Tolkien","domain":"general","subdomain":"literature"}
+{"question":"Who wrote Harry Potter?","answer":"J.K. Rowling","domain":"general","subdomain":"literature"}
+{"question":"Who wrote Alice's Adventures in Wonderland?","answer":"Lewis Carroll","domain":"general","subdomain":"literature"}
+{"question":"Who wrote The Jungle Book?","answer":"Rudyard Kipling","domain":"general","subdomain":"literature"}
+{"question":"Who wrote Robinson Crusoe?","answer":"Daniel Defoe","domain":"general","subdomain":"literature"}
+{"question":"Who wrote Paradise Lost?","answer":"John Milton","domain":"general","subdomain":"literature"}
+{"question":"Who wrote The Waste Land?","answer":"T.S. Eliot","domain":"general","subdomain":"literature"}
+{"question":"Who wrote Les Miserables?","answer":"Victor Hugo","domain":"general","subdomain":"literature"}
+{"question":"Who wrote Wings of Fire?","answer":"A.P.J. Abdul Kalam","domain":"general","subdomain":"literature"}
+{"question":"Who wrote The Discovery of India?","answer":"Jawaharlal Nehru","domain":"general","subdomain":"literature"}
+{"question":"Who wrote My Experiments with Truth?","answer":"Mahatma Gandhi","domain":"general","subdomain":"literature"}
+{"question":"Who painted the Mona Lisa?","answer":"Leonardo da Vinci","domain":"general","subdomain":"art"}
+{"question":"Who painted The Last Supper?","answer":"Leonardo da Vinci","domain":"general","subdomain":"art"}
+{"question":"Who painted Starry Night?","answer":"Vincent van Gogh","domain":"general","subdomain":"art"}
+{"question":"Who painted Sunflowers?","answer":"Vincent van Gogh","domain":"general","subdomain":"art"}
+{"question":"Who painted Guernica?","answer":"Pablo Picasso","domain":"general","subdomain":"art"}
+{"question":"Who painted The Persistence of Memory?","answer":"Salvador Dali","domain":"general","subdomain":"art"}
+{"question":"Who painted The Scream?","answer":"Edvard Munch","domain":"general","subdomain":"art"}
+{"question":"Who painted The Birth of Venus?","answer":"Sandro Botticelli","domain":"general","subdomain":"art"}
+{"question":"Who sculpted David?","answer":"Michelangelo","domain":"general","subdomain":"art"}
+{"question":"Who painted the Sistine Chapel ceiling?","answer":"Michelangelo","domain":"general","subdomain":"art"}
+{"question":"Who sculpted The Thinker?","answer":"Auguste Rodin","domain":"general","subdomain":"art"}
+{"question":"Who painted Girl with a Pearl Earring?","answer":"Johannes Vermeer","domain":"general","subdomain":"art"}
+{"question":"Who painted The Night Watch?","answer":"Rembrandt","domain":"general","subdomain":"art"}
+{"question":"Who painted Water Lilies?","answer":"Claude Monet","domain":"general","subdomain":"art"}
+{"question":"Who painted The Kiss?","answer":"Gustav Klimt","domain":"general","subdomain":"art"}
+{"question":"Who painted The Two Fridas?","answer":"Frida Kahlo","domain":"general","subdomain":"art"}
+{"question":"Who painted The School of Athens?","answer":"Raphael","domain":"general","subdomain":"art"}
+{"question":"Which art movement did Picasso co-found?","answer":"Cubism","domain":"general","subdomain":"art"}
+{"question":"Which art movement did Monet lead?","answer":"Impressionism","domain":"general","subdomain":"art"}
+{"question":"Which art movement did Dali belong to?","answer":"Surrealism","domain":"general","subdomain":"art"}
+{"question":"Where is the Louvre located?","answer":"Paris","domain":"general","subdomain":"art"}
+{"question":"Where is the Statue of Liberty?","answer":"New York","domain":"general","subdomain":"art"}
+{"question":"Who designed the Statue of Liberty?","answer":"Frederic Auguste Bartholdi","domain":"general","subdomain":"art"}
+{"question":"Who designed the Eiffel Tower?","answer":"Gustave Eiffel","domain":"general","subdomain":"art"}
+{"question":"Who composed the Fifth Symphony?","answer":"Ludwig van Beethoven","domain":"general","subdomain":"art"}
+{"question":"Who composed The Four Seasons?","answer":"Antonio Vivaldi","domain":"general","subdomain":"art"}
+{"question":"Who composed The Magic Flute?","answer":"Wolfgang Amadeus Mozart","domain":"general","subdomain":"art"}
+{"question":"Who composed The Messiah?","answer":"George Frideric Handel","domain":"general","subdomain":"art"}
+{"question":"Who composed Swan Lake?","answer":"Pyotr Ilyich Tchaikovsky","domain":"general","subdomain":"art"}
+{"question":"What is the national anthem of the USA?","answer":"The Star-Spangled Banner","domain":"general","subdomain":"art"}
+{"question":"Who wrote The Star-Spangled Banner?","answer":"Francis Scott Key","domain":"general","subdomain":"art"}
+{"question":"What is the national anthem of the UK?","answer":"God Save the King","domain":"general","subdomain":"art"}
+{"question":"How many strings does a guitar have?","answer":"Six","domain":"general","subdomain":"art"}
+{"question":"How many keys does a standard piano have?","answer":"88","domain":"general","subdomain":"art"}
+{"question":"What is the highest female singing voice?","answer":"Soprano","domain":"general","subdomain":"art"}
+{"question":"What is the lowest male singing voice?","answer":"Bass","domain":"general","subdomain":"art"}
+{"question":"What is the lowest female singing voice?","answer":"Contralto","domain":"general","subdomain":"art"}
+{"question":"How many lines are on a musical staff?","answer":"Five","domain":"general","subdomain":"art"}
+{"question":"Who invented the piano?","answer":"Bartolomeo Cristofori","domain":"general","subdomain":"art"}
+{"question":"Who invented the saxophone?","answer":"Adolphe Sax","domain":"general","subdomain":"art"}
+{"question":"Who is called the King of Pop?","answer":"Michael Jackson","domain":"general","subdomain":"art"}
+{"question":"Who is called the Queen of Pop?","answer":"Madonna","domain":"general","subdomain":"art"}
+{"question":"Who is called the King of Rock and Roll?","answer":"Elvis Presley","domain":"general","subdomain":"art"}
+{"question":"Who is the Nightingale of India?","answer":"Lata Mangeshkar","domain":"general","subdomain":"art"}
+{"question":"What does a cappella mean?","answer":"Singing without instruments","domain":"general","subdomain":"art"}
+{"question":"Where is the Taj Mahal?","answer":"Agra","domain":"general","subdomain":"art"}
+{"question":"Who built the Taj Mahal?","answer":"Shah Jahan","domain":"general","subdomain":"art"}
+{"question":"Which museum houses the Rosetta Stone?","answer":"British Museum","domain":"general","subdomain":"art"}
+{"question":"Where is the Hermitage Museum?","answer":"Saint Petersburg","domain":"general","subdomain":"art"}
+{"question":"Where is the Uffizi Gallery?","answer":"Florence","domain":"general","subdomain":"art"}
+{"question":"Where is the Prado Museum?","answer":"Madrid","domain":"general","subdomain":"art"}
+{"question":"Who painted The Third of May 1808?","answer":"Francisco Goya","domain":"general","subdomain":"art"}
+{"question":"Who painted Las Meninas?","answer":"Diego Velazquez","domain":"general","subdomain":"art"}
+{"question":"Who is famous for Campbell's Soup Cans?","answer":"Andy Warhol","domain":"general","subdomain":"art"}
+{"question":"Which dance originated in Tamil Nadu?","answer":"Bharatanatyam","domain":"general","subdomain":"art"}
+{"question":"Which classical dance is from Kerala?","answer":"Kathakali","domain":"general","subdomain":"art"}
+{"question":"Which classical dance is from Andhra Pradesh?","answer":"Kuchipudi","domain":"general","subdomain":"art"}
+{"question":"Who is known as the Sitar Maestro?","answer":"Ravi Shankar","domain":"general","subdomain":"art"}
+{"question":"What is the plural of child?","answer":"Children","domain":"general","subdomain":"language"}
+{"question":"What is the plural of mouse?","answer":"Mice","domain":"general","subdomain":"language"}
+{"question":"What is the plural of goose?","answer":"Geese","domain":"general","subdomain":"language"}
+{"question":"What is the plural of ox?","answer":"Oxen","domain":"general","subdomain":"language"}
+{"question":"What is the past tense of go?","answer":"Went","domain":"general","subdomain":"language"}
+{"question":"What is the past tense of eat?","answer":"Ate","domain":"general","subdomain":"language"}
+{"question":"What is the comparative of good?","answer":"Better","domain":"general","subdomain":"language"}
+{"question":"What is the superlative of bad?","answer":"Worst","domain":"general","subdomain":"language"}
+{"question":"What is the past tense of buy?","answer":"Bought","domain":"general","subdomain":"language"}
+{"question":"What is the past tense of teach?","answer":"Taught","domain":"general","subdomain":"language"}
+{"question":"What is the past tense of catch?","answer":"Caught","domain":"general","subdomain":"language"}
+{"question":"What is the past tense of fly?","answer":"Flew","domain":"general","subdomain":"language"}
+{"question":"What is the opposite of ancient?","answer":"Modern","domain":"general","subdomain":"language"}
+{"question":"What is the opposite of generous?","answer":"Miserly","domain":"general","subdomain":"language"}
+{"question":"What is a synonym for happy?","answer":"Joyful","domain":"general","subdomain":"language"}
+{"question":"What is a synonym for begin?","answer":"Start","domain":"general","subdomain":"language"}
+{"question":"How many letters are in the English alphabet?","answer":"26","domain":"general","subdomain":"language"}
+{"question":"How many vowels are in the English alphabet?","answer":"Five","domain":"general","subdomain":"language"}
+{"question":"What is a word that reads the same backwards?","answer":"Palindrome","domain":"general","subdomain":"language"}
+{"question":"What is a word with the same meaning called?","answer":"Synonym","domain":"general","subdomain":"language"}
+{"question":"What is a word with the opposite meaning called?","answer":"Antonym","domain":"general","subdomain":"language"}
+{"question":"What figure of speech is as brave as a lion?","answer":"Simile","domain":"general","subdomain":"language"}
+{"question":"What is personification?","answer":"Giving human traits to objects","domain":"general","subdomain":"language"}
+{"question":"What is onomatopoeia?","answer":"Sound-imitating words","domain":"general","subdomain":"language"}
+{"question":"What is alliteration?","answer":"Repetition of initial consonant sounds","domain":"general","subdomain":"language"}
+{"question":"What is hyperbole?","answer":"Exaggeration","domain":"general","subdomain":"language"}
+{"question":"What is a metaphor?","answer":"Implied comparison","domain":"general","subdomain":"language"}
+{"question":"What is a group of lions called?","answer":"Pride","domain":"general","subdomain":"language"}
+{"question":"What is a group of crows called?","answer":"Murder","domain":"general","subdomain":"language"}
+{"question":"What is a group of fish called?","answer":"School","domain":"general","subdomain":"language"}
+{"question":"What is a group of sheep called?","answer":"Flock","domain":"general","subdomain":"language"}
+{"question":"What is the feminine of bull?","answer":"Cow","domain":"general","subdomain":"language"}
+{"question":"What is the feminine of horse?","answer":"Mare","domain":"general","subdomain":"language"}
+{"question":"What is the young of a dog called?","answer":"Puppy","domain":"general","subdomain":"language"}
+{"question":"What is the young of a sheep called?","answer":"Lamb","domain":"general","subdomain":"language"}
+{"question":"What is the official language of Brazil?","answer":"Portuguese","domain":"general","subdomain":"language"}
+{"question":"What is the official language of France?","answer":"French","domain":"general","subdomain":"language"}
+{"question":"What is the official language of Egypt?","answer":"Arabic","domain":"general","subdomain":"language"}
+{"question":"How many official languages does India have?","answer":"22","domain":"general","subdomain":"language"}
+{"question":"Which script does Hindi use?","answer":"Devanagari","domain":"general","subdomain":"language"}
+{"question":"Which language has the most native speakers?","answer":"Mandarin Chinese","domain":"general","subdomain":"language"}
+{"question":"What does bona fide mean?","answer":"In good faith","domain":"general","subdomain":"language"}
+{"question":"What does et cetera mean?","answer":"And so on","domain":"general","subdomain":"language"}
+{"question":"What does ad hoc mean?","answer":"For this specific purpose","domain":"general","subdomain":"language"}
+{"question":"What is the past tense of write?","answer":"Wrote","domain":"general","subdomain":"language"}
+{"question":"How many players are in a cricket team?","answer":"Eleven","domain":"general","subdomain":"sports"}
+{"question":"How many players are in a football team?","answer":"Eleven","domain":"general","subdomain":"sports"}
+{"question":"How many players are in a basketball team?","answer":"Five","domain":"general","subdomain":"sports"}
+{"question":"How many players are in a volleyball team?","answer":"Six","domain":"general","subdomain":"sports"}
+{"question":"How many players are in a hockey team?","answer":"Eleven","domain":"general","subdomain":"sports"}
+{"question":"Where did the Olympics originate?","answer":"Ancient Greece","domain":"general","subdomain":"sports"}
+{"question":"How often are the Summer Olympics held?","answer":"Every four years","domain":"general","subdomain":"sports"}
+{"question":"How often is the FIFA World Cup held?","answer":"Every four years","domain":"general","subdomain":"sports"}
+{"question":"How many rings are on the Olympic flag?","answer":"Five","domain":"general","subdomain":"sports"}
+{"question":"What do the Olympic rings represent?","answer":"Five inhabited continents","domain":"general","subdomain":"sports"}
+{"question":"Which country hosted the 2016 Olympics?","answer":"Brazil","domain":"general","subdomain":"sports"}
+{"question":"Which city hosted the 2024 Summer Olympics?","answer":"Paris","domain":"general","subdomain":"sports"}
+{"question":"Which city will host the 2028 Summer Olympics?","answer":"Los Angeles","domain":"general","subdomain":"sports"}
+{"question":"Which country won the 2022 FIFA World Cup?","answer":"Argentina","domain":"general","subdomain":"sports"}
+{"question":"Which country has won the most FIFA World Cups?","answer":"Brazil","domain":"general","subdomain":"sports"}
+{"question":"Who has won the most Ballon d'Or awards?","answer":"Lionel Messi","domain":"general","subdomain":"sports"}
+{"question":"Who is the all-time top scorer in men's international football?","answer":"Cristiano Ronaldo","domain":"general","subdomain":"sports"}
+{"question":"Which country has won the most Cricket World Cups?","answer":"Australia","domain":"general","subdomain":"sports"}
+{"question":"Who won the 2023 Cricket World Cup?","answer":"Australia","domain":"general","subdomain":"sports"}
+{"question":"Who won the 2011 Cricket World Cup?","answer":"India","domain":"general","subdomain":"sports"}
+{"question":"Who won the 2024 T20 World Cup?","answer":"India","domain":"general","subdomain":"sports"}
+{"question":"How many balls are in an over?","answer":"Six","domain":"general","subdomain":"sports"}
+{"question":"What is the length of a cricket pitch?","answer":"22 yards","domain":"general","subdomain":"sports"}
+{"question":"Who is the highest run scorer in international cricket?","answer":"Sachin Tendulkar","domain":"general","subdomain":"sports"}
+{"question":"Who holds the record for most Test wickets?","answer":"Muttiah Muralitharan","domain":"general","subdomain":"sports"}
+{"question":"Who is the highest individual scorer in Test cricket?","answer":"Brian Lara","domain":"general","subdomain":"sports"}
+{"question":"Where is Lord's Cricket Ground?","answer":"London","domain":"general","subdomain":"sports"}
+{"question":"Which is the largest cricket stadium in the world?","answer":"Narendra Modi Stadium","domain":"general","subdomain":"sports"}
+{"question":"How many players are in a kabaddi team?","answer":"Seven","domain":"general","subdomain":"sports"}
+{"question":"What is the national sport of Japan?","answer":"Sumo","domain":"general","subdomain":"sports"}
+{"question":"Which sport is played at Wimbledon?","answer":"Tennis","domain":"general","subdomain":"sports"}
+{"question":"Which surface is Wimbledon played on?","answer":"Grass","domain":"general","subdomain":"sports"}
+{"question":"How many Grand Slam tennis tournaments are there?","answer":"Four","domain":"general","subdomain":"sports"}
+{"question":"Who has won the most Grand Slam men's singles titles?","answer":"Novak Djokovic","domain":"general","subdomain":"sports"}
+{"question":"Who is the fastest man in the world?","answer":"Usain Bolt","domain":"general","subdomain":"sports"}
+{"question":"What is Usain Bolt's 100m world record?","answer":"9.58 seconds","domain":"general","subdomain":"sports"}
+{"question":"Who was the 2024 World Chess Champion?","answer":"D. Gukesh","domain":"general","subdomain":"sports"}
+{"question":"How many squares are on a chessboard?","answer":"64","domain":"general","subdomain":"sports"}
+{"question":"How many pieces does each chess player start with?","answer":"Sixteen","domain":"general","subdomain":"sports"}
+{"question":"In which sport is the term love used?","answer":"Tennis","domain":"general","subdomain":"sports"}
+{"question":"In which sport is birdie used?","answer":"Badminton","domain":"general","subdomain":"sports"}
+{"question":"Which country invented cricket?","answer":"England","domain":"general","subdomain":"sports"}
+{"question":"How many holes are on a golf course?","answer":"18","domain":"general","subdomain":"sports"}
+{"question":"Who won India's first Olympic gold in athletics?","answer":"Neeraj Chopra","domain":"general","subdomain":"sports"}
+{"question":"Who is India's first individual Olympic gold medalist?","answer":"Abhinav Bindra","domain":"general","subdomain":"sports"}
+{"question":"Who is called the Flying Sikh?","answer":"Milkha Singh","domain":"general","subdomain":"sports"}
+{"question":"Who is called the Wizard of Hockey?","answer":"Dhyan Chand","domain":"general","subdomain":"sports"}
+{"question":"What is the Davis Cup?","answer":"Men's team tennis","domain":"general","subdomain":"sports"}
+{"question":"Where were the first modern Olympic Games held?","answer":"Athens","domain":"general","subdomain":"sports"}
+{"question":"What is the duration of a football match?","answer":"90 minutes","domain":"general","subdomain":"sports"}
+{"question":"When was the United Nations founded?","answer":"24 October 1945","domain":"general","subdomain":"organisations"}
+{"question":"Where is the UN headquarters?","answer":"New York","domain":"general","subdomain":"organisations"}
+{"question":"How many member states does the UN have?","answer":"193","domain":"general","subdomain":"organisations"}
+{"question":"Who is the UN's chief administrative officer?","answer":"Secretary-General","domain":"general","subdomain":"organisations"}
+{"question":"Which is the UN's top court?","answer":"International Court of Justice","domain":"general","subdomain":"organisations"}
+{"question":"Where is the WHO headquarters?","answer":"Geneva","domain":"general","subdomain":"organisations"}
+{"question":"When was the WHO founded?","answer":"1948","domain":"general","subdomain":"organisations"}
+{"question":"What does UNESCO stand for?","answer":"United Nations Educational, Scientific and Cultural Organization","domain":"general","subdomain":"organisations"}
+{"question":"What does UNICEF stand for?","answer":"United Nations Children's Fund","domain":"general","subdomain":"organisations"}
+{"question":"What does ILO stand for?","answer":"International Labour Organization","domain":"general","subdomain":"organisations"}
+{"question":"Where is the World Bank headquarters?","answer":"Washington, D.C.","domain":"general","subdomain":"organisations"}
+{"question":"Where is the IMF headquarters?","answer":"Washington, D.C.","domain":"general","subdomain":"organisations"}
+{"question":"Where is the WTO headquarters?","answer":"Geneva","domain":"general","subdomain":"organisations"}
+{"question":"Where is the International Criminal Court?","answer":"The Hague","domain":"general","subdomain":"organisations"}
+{"question":"Where is the NATO headquarters?","answer":"Brussels","domain":"general","subdomain":"organisations"}
+{"question":"When was NATO founded?","answer":"1949","domain":"general","subdomain":"organisations"}
+{"question":"What does NATO stand for?","answer":"North Atlantic Treaty Organization","domain":"general","subdomain":"organisations"}
+{"question":"Where is the Red Cross headquarters?","answer":"Geneva","domain":"general","subdomain":"organisations"}
+{"question":"Who founded the Red Cross?","answer":"Henry Dunant","domain":"general","subdomain":"organisations"}
+{"question":"When was the Red Cross founded?","answer":"1863","domain":"general","subdomain":"organisations"}
+{"question":"What does OPEC stand for?","answer":"Organization of the Petroleum Exporting Countries","domain":"general","subdomain":"organisations"}
+{"question":"What does ASEAN stand for?","answer":"Association of Southeast Asian Nations","domain":"general","subdomain":"organisations"}
+{"question":"What does SAARC stand for?","answer":"South Asian Association for Regional Cooperation","domain":"general","subdomain":"organisations"}
+{"question":"What does BRICS stand for?","answer":"Brazil, Russia, India, China, South Africa","domain":"general","subdomain":"organisations"}
+{"question":"Where is the WEF headquarters?","answer":"Cologny, Switzerland","domain":"general","subdomain":"organisations"}
+{"question":"What does IOC stand for?","answer":"International Olympic Committee","domain":"general","subdomain":"organisations"}
+{"question":"Where is the IOC headquarters?","answer":"Lausanne","domain":"general","subdomain":"organisations"}
+{"question":"Who founded the modern Olympics?","answer":"Pierre de Coubertin","domain":"general","subdomain":"organisations"}
+{"question":"When were the first modern Olympics held?","answer":"1896","domain":"general","subdomain":"organisations"}
+{"question":"What does FIFA stand for?","answer":"International Federation of Association Football","domain":"general","subdomain":"organisations"}
+{"question":"Where is the FIFA headquarters?","answer":"Zurich","domain":"general","subdomain":"organisations"}
+{"question":"Where is the International Cricket Council headquartered?","answer":"Dubai","domain":"general","subdomain":"organisations"}
+{"question":"What does BCCI stand for?","answer":"Board of Control for Cricket in India","domain":"general","subdomain":"organisations"}
+{"question":"What does ISRO stand for?","answer":"Indian Space Research Organisation","domain":"general","subdomain":"organisations"}
+{"question":"Where is the ISRO headquarters?","answer":"Bengaluru","domain":"general","subdomain":"organisations"}
+{"question":"What does NASA stand for?","answer":"National Aeronautics and Space Administration","domain":"general","subdomain":"organisations"}
+{"question":"Where is the UNESCO headquarters?","answer":"Paris","domain":"general","subdomain":"organisations"}
+{"question":"Where is Interpol headquartered?","answer":"Lyon","domain":"general","subdomain":"organisations"}
+{"question":"When was the WTO founded?","answer":"1995","domain":"general","subdomain":"organisations"}
+{"question":"What does IAEA stand for?","answer":"International Atomic Energy Agency","domain":"general","subdomain":"organisations"}
+{"question":"Where is the IAEA headquarters?","answer":"Vienna","domain":"general","subdomain":"organisations"}
+{"question":"What does UNDP stand for?","answer":"United Nations Development Programme","domain":"general","subdomain":"organisations"}
+{"question":"What does WWF stand for?","answer":"World Wide Fund for Nature","domain":"general","subdomain":"organisations"}
+{"question":"Which organisation publishes the IUCN Red List?","answer":"IUCN","domain":"general","subdomain":"organisations"}
+{"question":"What does IUCN stand for?","answer":"International Union for Conservation of Nature","domain":"general","subdomain":"organisations"}
+{"question":"What is the ozone layer?","answer":"Protective layer in the stratosphere","domain":"general","subdomain":"environment"}
+{"question":"What is the greenhouse effect?","answer":"Trapping of heat by gases","domain":"general","subdomain":"environment"}
+{"question":"What is the most abundant greenhouse gas?","answer":"Water vapour","domain":"general","subdomain":"environment"}
+{"question":"Which gas is the main cause of ozone depletion?","answer":"CFCs","domain":"general","subdomain":"environment"}
+{"question":"What is the Montreal Protocol about?","answer":"Ozone-depleting substances","domain":"general","subdomain":"environment"}
+{"question":"When was the Montreal Protocol signed?","answer":"1987","domain":"general","subdomain":"environment"}
+{"question":"What is the Kyoto Protocol about?","answer":"Greenhouse gas reduction","domain":"general","subdomain":"environment"}
+{"question":"What is the Paris Agreement about?","answer":"Climate change mitigation","domain":"general","subdomain":"environment"}
+{"question":"When was the Paris Agreement adopted?","answer":"2015","domain":"general","subdomain":"environment"}
+{"question":"What does UNFCCC stand for?","answer":"United Nations Framework Convention on Climate Change","domain":"general","subdomain":"environment"}
+{"question":"Which gas is the main driver of human-caused warming?","answer":"Carbon dioxide","domain":"general","subdomain":"environment"}
+{"question":"Which greenhouse gas has the highest global warming potential?","answer":"Sulphur hexafluoride","domain":"general","subdomain":"environment"}
+{"question":"What does COP stand for?","answer":"Conference of the Parties","domain":"general","subdomain":"environment"}
+{"question":"Where was COP28 held?","answer":"Dubai","domain":"general","subdomain":"environment"}
+{"question":"Which is the largest rainforest in the world?","answer":"Amazon","domain":"general","subdomain":"environment"}
+{"question":"Which is the longest river in the world?","answer":"Nile","domain":"general","subdomain":"environment"}
+{"question":"Which is the highest mountain in the world?","answer":"Mount Everest","domain":"general","subdomain":"environment"}
+{"question":"Which is the largest ocean?","answer":"Pacific Ocean","domain":"general","subdomain":"environment"}
+{"question":"Which is the largest hot desert?","answer":"Sahara","domain":"general","subdomain":"environment"}
+{"question":"Which is the largest freshwater lake by volume?","answer":"Lake Baikal","domain":"general","subdomain":"environment"}
+{"question":"Which is the deepest ocean trench?","answer":"Mariana Trench","domain":"general","subdomain":"environment"}
+{"question":"What is the chemical formula of ozone?","answer":"O3","domain":"general","subdomain":"environment"}
+{"question":"What is the chemical formula for water?","answer":"H2O","domain":"general","subdomain":"environment"}
+{"question":"What is the pH of pure water?","answer":"7","domain":"general","subdomain":"environment"}
+{"question":"Which gas do plants absorb?","answer":"Carbon dioxide","domain":"general","subdomain":"environment"}
+{"question":"Which gas do plants release?","answer":"Oxygen","domain":"general","subdomain":"environment"}
+{"question":"What is photosynthesis?","answer":"Making food using sunlight","domain":"general","subdomain":"environment"}
+{"question":"What is the process of water turning to vapour?","answer":"Evaporation","domain":"general","subdomain":"environment"}
+{"question":"What is the process of vapour turning to liquid?","answer":"Condensation","domain":"general","subdomain":"environment"}
+{"question":"What is biodiversity?","answer":"Variety of life","domain":"general","subdomain":"environment"}
+{"question":"What is an endangered species?","answer":"Species at risk of extinction","domain":"general","subdomain":"environment"}
+{"question":"What is the Red List?","answer":"List of threatened species","domain":"general","subdomain":"environment"}
+{"question":"What is the Great Pacific Garbage Patch?","answer":"Ocean plastic waste","domain":"general","subdomain":"environment"}
+{"question":"What is acid rain?","answer":"Rain with acidic pollutants","domain":"general","subdomain":"environment"}
+{"question":"What is a carbon footprint?","answer":"Total greenhouse gas emissions","domain":"general","subdomain":"environment"}
+{"question":"What is carbon neutrality?","answer":"Net zero carbon emissions","domain":"general","subdomain":"environment"}
+{"question":"What is renewable energy?","answer":"Energy from replenishable sources","domain":"general","subdomain":"environment"}
+{"question":"Which is the largest source of renewable energy?","answer":"Hydropower","domain":"general","subdomain":"environment"}
+{"question":"In which state did the Chipko movement start?","answer":"Uttarakhand","domain":"general","subdomain":"environment"}
+{"question":"When is World Environment Day?","answer":"5 June","domain":"general","subdomain":"environment"}
+{"question":"When is Earth Day?","answer":"22 April","domain":"general","subdomain":"environment"}
+{"question":"When is World Ozone Day?","answer":"16 September","domain":"general","subdomain":"environment"}
+{"question":"What is Project Tiger?","answer":"Tiger conservation programme","domain":"general","subdomain":"environment"}
+{"question":"What is smog?","answer":"Smoke and fog","domain":"general","subdomain":"environment"}
+{"question":"What is El Nino?","answer":"Pacific Ocean warming","domain":"general","subdomain":"environment"}
+{"question":"Which atmospheric layer contains ozone?","answer":"Stratosphere","domain":"general","subdomain":"environment"}
+{"question":"Which atmospheric layer do we live in?","answer":"Troposphere","domain":"general","subdomain":"environment"}
+{"question":"What is the hardest natural substance?","answer":"Diamond","domain":"general","subdomain":"environment"}
+{"question":"What is the study of weather called?","answer":"Meteorology","domain":"general","subdomain":"environment"}
+{"question":"Who is the father of psychoanalysis?","answer":"Sigmund Freud","domain":"general","subdomain":"psychology"}
+{"question":"Who developed classical conditioning?","answer":"Ivan Pavlov","domain":"general","subdomain":"psychology"}
+{"question":"Who developed operant conditioning?","answer":"B.F. Skinner","domain":"general","subdomain":"psychology"}
+{"question":"Who conducted the Little Albert experiment?","answer":"John B. Watson","domain":"general","subdomain":"psychology"}
+{"question":"Who proposed the hierarchy of needs?","answer":"Abraham Maslow","domain":"general","subdomain":"psychology"}
+{"question":"Who developed the theory of cognitive development?","answer":"Jean Piaget","domain":"general","subdomain":"psychology"}
+{"question":"Who developed the psychosocial stages theory?","answer":"Erik Erikson","domain":"general","subdomain":"psychology"}
+{"question":"Who is the father of modern psychology?","answer":"Wilhelm Wundt","domain":"general","subdomain":"psychology"}
+{"question":"Where was the first psychology laboratory?","answer":"Leipzig","domain":"general","subdomain":"psychology"}
+{"question":"Who developed analytical psychology?","answer":"Carl Jung","domain":"general","subdomain":"psychology"}
+{"question":"Who created the Stroop test?","answer":"John Ridley Stroop","domain":"general","subdomain":"psychology"}
+{"question":"Who is famous for the Stanford prison experiment?","answer":"Philip Zimbardo","domain":"general","subdomain":"psychology"}
+{"question":"Who conducted the Milgram experiment?","answer":"Stanley Milgram","domain":"general","subdomain":"psychology"}
+{"question":"What is the average IQ score?","answer":"100","domain":"general","subdomain":"psychology"}
+{"question":"What is the marshmallow test about?","answer":"Delayed gratification","domain":"general","subdomain":"psychology"}
+{"question":"Who developed attachment theory?","answer":"John Bowlby","domain":"general","subdomain":"psychology"}
+{"question":"What is classical conditioning?","answer":"Learning by association","domain":"general","subdomain":"psychology"}
+{"question":"What is operant conditioning?","answer":"Learning by consequences","domain":"general","subdomain":"psychology"}
+{"question":"What is positive reinforcement?","answer":"Adding reward to increase behaviour","domain":"general","subdomain":"psychology"}
+{"question":"What is negative reinforcement?","answer":"Removing unpleasant stimulus to increase behaviour","domain":"general","subdomain":"psychology"}
+{"question":"What is the placebo effect?","answer":"Improvement from expectation","domain":"general","subdomain":"psychology"}
+{"question":"What is cognitive dissonance?","answer":"Discomfort from conflicting beliefs","domain":"general","subdomain":"psychology"}
+{"question":"What is the fundamental attribution error?","answer":"Overemphasising personal factors","domain":"general","subdomain":"psychology"}
+{"question":"What is the bystander effect?","answer":"Less help when more people present","domain":"general","subdomain":"psychology"}
+{"question":"What is the Dunning-Kruger effect?","answer":"Overestimating ability when incompetent","domain":"general","subdomain":"psychology"}
+{"question":"What is the Pygmalion effect?","answer":"Expectations improve performance","domain":"general","subdomain":"psychology"}
+{"question":"What is confirmation bias?","answer":"Seeking confirming evidence","domain":"general","subdomain":"psychology"}
+{"question":"What is the halo effect?","answer":"One trait colours overall impression","domain":"general","subdomain":"psychology"}
+{"question":"What is a phobia?","answer":"Irrational fear","domain":"general","subdomain":"psychology"}
+{"question":"What is Alzheimer's disease?","answer":"Progressive memory-loss disease","domain":"general","subdomain":"psychology"}
+{"question":"What is bipolar disorder?","answer":"Mood swings between highs and lows","domain":"general","subdomain":"psychology"}
+{"question":"What does ADHD stand for?","answer":"Attention deficit hyperactivity disorder","domain":"general","subdomain":"psychology"}
+{"question":"What does OCD stand for?","answer":"Obsessive-compulsive disorder","domain":"general","subdomain":"psychology"}
+{"question":"Which neurotransmitter is linked to reward?","answer":"Dopamine","domain":"general","subdomain":"psychology"}
+{"question":"Which brain part controls balance?","answer":"Cerebellum","domain":"general","subdomain":"psychology"}
+{"question":"Which brain part is linked to memory?","answer":"Hippocampus","domain":"general","subdomain":"psychology"}
+{"question":"Which brain part regulates emotions?","answer":"Amygdala","domain":"general","subdomain":"psychology"}
+{"question":"Who wrote Emotional Intelligence?","answer":"Daniel Goleman","domain":"general","subdomain":"psychology"}
+{"question":"What is the id?","answer":"Instinctive part of personality","domain":"general","subdomain":"psychology"}
+{"question":"What is the ego?","answer":"Reality-oriented part of personality","domain":"general","subdomain":"psychology"}
+{"question":"What is the superego?","answer":"Moral part of personality","domain":"general","subdomain":"psychology"}
+{"question":"What is learned helplessness?","answer":"Giving up after repeated failures","domain":"general","subdomain":"psychology"}
+{"question":"Which hormone drives fight-or-flight?","answer":"Adrenaline","domain":"general","subdomain":"psychology"}
+{"question":"Which is the main stress hormone?","answer":"Cortisol","domain":"general","subdomain":"psychology"}
