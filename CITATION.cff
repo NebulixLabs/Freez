@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use or reference this repository, please cite it using these metadata."
+type: software
+title: "Freez: Frozen Parameter Memory for Small Language Models (Research Artifact, Freeze v4)"
+abstract: >-
+  Freez explores adding knowledge to small language models through frozen parameter
+  memory: small routed residual slices stored alongside a frozen base model. This
+  repository contains the stable Freeze v4 release (Experiment 22), all curated
+  reports, scripts, logs, result JSON files, and small proof arrays from the
+  experiment line, plus the first A-to-Y alphabet experiment. Freeze v4 is compared
+  with a dense MiniLM RAG baseline on the same Tesla T4. Scope is research-scale:
+  one base model, one 1M-token corpus slice, and next-token likelihood evaluation.
+authors:
+  - name: "Nebulix Labs"
+version: "4.0.0"
+date-released: "2026-12-25"
+repository-code: "https://github.com/NebulixLabs/Freez"
+keywords:
+  - language-models
+  - parameter-efficient-fine-tuning
+  - retrieval-augmented-generation
+  - adapter-slices
+  - research-artifact

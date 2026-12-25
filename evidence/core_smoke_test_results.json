@@ -1,0 +1,88 @@
+{
+  "v1_baseline": {
+    "val_ppl": 2.1309,
+    "P_Z_before_freeze": 0.000734,
+    "P_Z_after_freeze": 0.000734,
+    "finding": "P(Z) stays near 0 with v1; CE suppression kills Z embedding"
+  },
+  "v2_logit_freeze": {
+    "val_ppl": 2.1273,
+    "tok_emb_Z_norm": 1.2304,
+    "lm_head_Z_norm": 1.3363,
+    "P_Z_no_freeze": 5.1e-05,
+    "P_Z_with_freeze": 0.000181,
+    "delta_z": 0.000131,
+    "P_Z_empty": 5.1e-05,
+    "P_Z_random": 6.7e-05,
+    "P_Z_wrong": 5.2e-05,
+    "P_A_wrong_memory": 0.823827,
+    "z_found_in_generation": false,
+    "gate_known": 0.6348,
+    "gate_uncertain": 0.7035,
+    "gate_differential": 0.0687,
+    "memory_update_works": true,
+    "loop_ablation": {
+      "L1": {
+        "n_loops": 1,
+        "val_ppl": 2.117,
+        "P_Z_no_freeze": 0.000324,
+        "P_Z_with_freeze": 0.000691,
+        "delta_z": 0.000367,
+        "gate_known": 4.7e-05
+      },
+      "L2": {
+        "n_loops": 2,
+        "val_ppl": 2.1467,
+        "P_Z_no_freeze": 0.000159,
+        "P_Z_with_freeze": 0.000645,
+        "delta_z": 0.000486,
+        "gate_known": 0.000314
+      },
+      "L4": {
+        "n_loops": 4,
+        "val_ppl": 2.1429,
+        "P_Z_no_freeze": 0.00012,
+        "P_Z_with_freeze": 0.000458,
+        "delta_z": 0.000337,
+        "gate_known": 0.000885
+      }
+    },
+    "freeze_scaling": {
+      "e1": {
+        "n_entries": 1,
+        "frozen_params": 192,
+        "P_Z_no_freeze": 0.000103,
+        "P_Z_with_freeze": 0.000389,
+        "delta_z": 0.000286
+      },
+      "e4": {
+        "n_entries": 4,
+        "frozen_params": 768,
+        "P_Z_no_freeze": 0.000129,
+        "P_Z_with_freeze": 0.000481,
+        "delta_z": 0.000352
+      },
+      "e16": {
+        "n_entries": 16,
+        "frozen_params": 3072,
+        "P_Z_no_freeze": 0.000114,
+        "P_Z_with_freeze": 0.000429,
+        "delta_z": 0.000316
+      },
+      "e64": {
+        "n_entries": 64,
+        "frozen_params": 12288,
+        "P_Z_no_freeze": 0.000156,
+        "P_Z_with_freeze": 0.000588,
+        "delta_z": 0.000432
+      }
+    },
+    "verdict": "FAIL"
+  },
+  "web_text_gate": {
+    "gate_general": 0.52813,
+    "gate_fact": 0.50771,
+    "gate_differential": -0.02043
+  },
+  "architecture_finding": "v1 (hidden-state blend, weight-tied) fails: CE loss suppresses Z output embedding to ~0 over training. Even g=1.0 cannot recover it. v2 (logit correction, untied weights) stores Z as its input embedding (never touched by CE), then adds gate*retrieved@tok_emb.T to logits, directly boosting P(Z) without going through the corrupted LM head."
+}

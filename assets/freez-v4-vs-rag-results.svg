@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img" aria-labelledby="title desc">
+  <title id="title">Freeze v4 versus dense MiniLM RAG: measured results on one Tesla T4</title>
+  <desc id="desc">Experiment 22 results. Lower NLL, latency, memory and build time are better. Freeze v4 has lower NLL than base and RAG, lower single-query latency than RAG, much smaller memory than RAG, but RAG builds faster.</desc>
+  <defs>
+    <style>
+      .t { font-family: 'Segoe UI', Arial, sans-serif; fill: #17202A; }
+      .h1 { font-size: 32px; font-weight: 700; letter-spacing: -0.5px; }
+      .sub { font-size: 15px; fill: #4B5563; }
+      .panelTitle { font-size: 17px; font-weight: 700; }
+      .panelNote { font-size: 12.5px; fill: #6B7280; }
+      .label { font-size: 14px; font-weight: 600; }
+      .value { font-size: 15px; font-weight: 700; }
+      .small { font-size: 12px; fill: #6B7280; }
+    </style>
+  </defs>
+
+  <rect width="1280" height="760" fill="#F7F3EA"/>
+  <rect x="0" y="0" width="1280" height="8" fill="#D97706"/>
+  <text x="48" y="60" class="t h1">Freeze v4 vs dense MiniLM RAG</text>
+  <text x="48" y="86" class="t sub">Experiment 22 - same Tesla T4, same 1M-token FineWeb-Edu corpus, same held-out scoring windows. Lower is better in every panel.</text>
+
+  <!-- legend -->
+  <rect x="840" y="42" width="16" height="16" rx="4" fill="#D97706"/>
+  <text x="864" y="55" class="t small">Freeze v4</text>
+  <rect x="946" y="42" width="16" height="16" rx="4" fill="#1F2A37"/>
+  <text x="970" y="55" class="t small">Dense RAG</text>
+  <rect x="1060" y="42" width="16" height="16" rx="4" fill="#A8A29E"/>
+  <text x="1084" y="55" class="t small">Base model</text>
+
+  <!-- Panel 1: NLL -->
+  <rect x="48" y="112" width="580" height="270" rx="18" fill="#FFFDF8" stroke="#E5DCCB"/>
+  <text x="72" y="148" class="t panelTitle">1. Accuracy: held-out NLL</text>
+  <text x="72" y="170" class="t panelNote">Freeze beats both base and RAG on next-token likelihood.</text>
+  <text x="72" y="214" class="t label">Freeze v4</text>
+  <rect x="230" y="197" width="78" height="24" rx="5" fill="#D97706"/>
+  <text x="318" y="215" class="t value" fill="#B45309">2.7043</text>
+  <text x="72" y="256" class="t label">Base LM</text>
+  <rect x="230" y="239" width="110" height="24" rx="5" fill="#A8A29E"/>
+  <text x="350" y="257" class="t value">2.7143</text>
+  <text x="72" y="298" class="t label">Dense RAG top-1</text>
+  <rect x="230" y="281" width="232" height="24" rx="5" fill="#1F2A37"/>
+  <text x="472" y="299" class="t value">2.7525</text>
+  <text x="72" y="344" class="t small">Base: 2.7143. Freeze gain: +0.01005 NLL. RAG changes NLL by -0.03816.</text>
+  <text x="72" y="362" class="t small">Seed 1 Freeze gain: +0.00923. RAG was run on seed 0.</text>
+
+  <!-- Panel 2: latency -->
+  <rect x="652" y="112" width="580" height="270" rx="18" fill="#FFFDF8" stroke="#E5DCCB"/>
+  <text x="676" y="148" class="t panelTitle">2. Speed: single-query latency</text>
+  <text x="676" y="170" class="t panelNote">Mean milliseconds per query, batch size 1, 192 timed calls per method.</text>
+  <text x="676" y="220" class="t label">Freeze v4</text>
+  <rect x="834" y="203" width="236" height="24" rx="5" fill="#D97706"/>
+  <text x="1080" y="221" class="t value" fill="#B45309">40.64 ms</text>
+  <text x="676" y="268" class="t label">Dense RAG top-1</text>
+  <rect x="834" y="251" width="278" height="24" rx="5" fill="#1F2A37"/>
+  <text x="1122" y="269" class="t value">47.76 ms</text>
+  <text x="676" y="316" class="t small">RAG top-1 is 17.5% slower here. Freeze readout adds 1.04 ms over the 39.61 ms base.</text>
+  <text x="676" y="340" class="t small">Batch-8 throughput: Freeze 153.13 qps vs RAG top-1 91.67 qps (1.67x).</text>
+  <text x="676" y="362" class="t small">This is an external-memory implementation result, not a claim about all RAG systems.</text>
+
+  <!-- Panel 3: storage -->
+  <rect x="48" y="408" width="580" height="270" rx="18" fill="#FFFDF8" stroke="#E5DCCB"/>
+  <text x="72" y="444" class="t panelTitle">3. Footprint: stored memory</text>
+  <text x="72" y="466" class="t panelNote">Measured size of what each approach must keep beyond the shared base LM.</text>
+  <text x="72" y="514" class="t label">Freeze v4 fp32</text>
+  <rect x="230" y="497" width="7" height="24" rx="2" fill="#D97706"/>
+  <text x="248" y="515" class="t value" fill="#B45309">2.212 MB</text>
+  <text x="72" y="558" class="t label">RAG index fp32</text>
+  <rect x="230" y="541" width="69" height="24" rx="5" fill="#1F2A37"/>
+  <text x="309" y="559" class="t value">26.000 MB</text>
+  <text x="72" y="602" class="t label">RAG full system</text>
+  <rect x="230" y="585" width="312" height="24" rx="5" fill="#1F2A37"/>
+  <text x="422" y="603" class="t value" fill="#FFFFFF">116.85 MB</text>
+  <text x="72" y="642" class="t small">RAG full system = index + 90.85 MB MiniLM-L6-v2 embedder.</text>
+  <text x="72" y="660" class="t small">Freeze fp32 is 11.8x smaller than the RAG fp32 index and 52.8x smaller than full RAG.</text>
+
+  <!-- Panel 4: build time -->
+  <rect x="652" y="408" width="580" height="270" rx="18" fill="#FFFDF8" stroke="#86A789"/>
+  <text x="676" y="444" class="t panelTitle">4. Build time: RAG wins this one</text>
+  <text x="676" y="466" class="t panelNote">One-time cost from a ready tokenized corpus. Lower is better.</text>
+  <text x="676" y="514" class="t label">Freeze v4</text>
+  <rect x="846" y="497" width="301" height="24" rx="5" fill="#D97706"/>
+  <text x="1157" y="515" class="t value" fill="#B45309">126.9 s</text>
+  <text x="676" y="566" class="t label">Dense RAG</text>
+  <rect x="846" y="549" width="35" height="24" rx="5" fill="#1F2A37"/>
+  <text x="891" y="567" class="t value">14.7 s</text>
+  <text x="676" y="614" class="t small">RAG builds about 8-9x faster. Its cost is paid once at index creation;</text>
+  <text x="676" y="632" class="t small">RAG's encoder cost is then paid on every query.</text>
+  <text x="676" y="654" class="t small" fill="#166534" font-weight="700">Honest trade-off: RAG wins small or rapidly changing corpora.</text>
+
+  <text x="48" y="716" class="t small">Source: experiments/exp22_freeze_v4/EXP22_REPORT.md and results/s9_speed_v4.json. SmolLM2-360M, FineWeb-Edu 1M tokens, 1,563 test examples.</text>
+  <text x="48" y="738" class="t small">Scope: one model family, one corpus slice, one RAG baseline; next-token NLL. Not a general assistant benchmark. See docs/rag-vs-freez.md.</text>
+</svg>
