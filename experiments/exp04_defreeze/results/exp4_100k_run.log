@@ -1,0 +1,63 @@
+
+=== scale=100k seed=0 | base=99,264 pool=35,840 (35 x 1,024) total=135,104 ===
+  base trained: 400 ep, lr=0.003, loss 6.4796 -> 0.0041, time 59.6s
+  train_200 : PPL=1.0041 acc=1.000 ent mean=0.0425 max=0.0818
+  freeze_1400 (BASE, unseen): PPL=30525.9 acc=0.018 ent mean=1.699 max=5.390
+  router tau calibrated on train only: 2*0.0818+0.02 = 0.1837
+  slices fit: 85.6s | chunk loss 10.326 -> 0.0403 | acc 0.018 -> 1.000
+  base          : PPL=  30525.8526 acc=0.018 ent=1.70 routed=   0/1399 defrozen= 0 active=99,264
+  router        : PPL=      1.7263 acc=0.963 ent=0.23 routed=1347/1399 defrozen=35 active=135,104 ret_owner_acc=0.997 sim_mean=1.000
+  oracle        : PPL=      1.0412 acc=1.000 ent=0.24 routed=1399/1399 defrozen=35 active=135,104 ret_owner_acc=1.000 sim_mean=1.000
+  wrong_slices  : PPL=485165195.4098 acc=0.012 ent=1.40 routed=1347/1399 defrozen=35 active=135,104 ret_owner_acc=0.000 sim_mean=1.000
+  random_slices : PPL=43995668.5770 acc=0.007 ent=1.06 routed=1347/1399 defrozen=35 active=135,104 ret_owner_acc=0.997 sim_mean=1.000
+  shuffled_keys : PPL=      1.7448 acc=0.963 ent=0.23 routed=1347/1399 defrozen=35 active=135,104 ret_owner_acc=0.997 sim_mean=1.000
+  train_200 via router: routed=0/199 PPL=1.0041 acc=1.000 defrozen=0 active=99,264
+  generation demo: base 3/184 exact tokens, freeze-router 171/184
+  verdict: FAIL  (failed criteria: ['shuffled_keys_control_worse'])  time 165.9s
+
+=== scale=100k seed=1 | base=99,264 pool=35,840 (35 x 1,024) total=135,104 ===
+  base trained: 400 ep, lr=0.003, loss 6.6306 -> 0.0038, time 34.1s
+  train_200 : PPL=1.0038 acc=1.000 ent mean=0.0398 max=0.0921
+  freeze_1400 (BASE, unseen): PPL=22567.3 acc=0.011 ent mean=1.806 max=6.141
+  router tau calibrated on train only: 2*0.0921+0.02 = 0.2042
+  slices fit: 69.5s | chunk loss 10.024 -> 0.0425 | acc 0.011 -> 0.999
+  base          : PPL=  22567.2881 acc=0.011 ent=1.81 routed=   0/1399 defrozen= 0 active=99,264
+  router        : PPL=      1.6421 acc=0.969 ent=0.23 routed=1358/1399 defrozen=35 active=135,104 ret_owner_acc=0.996 sim_mean=1.000
+  oracle        : PPL=      1.0434 acc=0.999 ent=0.24 routed=1399/1399 defrozen=35 active=135,104 ret_owner_acc=1.000 sim_mean=1.000
+  wrong_slices  : PPL=485165195.4098 acc=0.009 ent=1.22 routed=1358/1399 defrozen=35 active=135,104 ret_owner_acc=0.000 sim_mean=1.000
+  random_slices : PPL=124890291.6743 acc=0.009 ent=0.99 routed=1358/1399 defrozen=35 active=135,104 ret_owner_acc=0.996 sim_mean=1.000
+  shuffled_keys : PPL=      1.6487 acc=0.969 ent=0.24 routed=1358/1399 defrozen=35 active=135,104 ret_owner_acc=0.996 sim_mean=1.000
+  train_200 via router: routed=0/199 PPL=1.0038 acc=1.000 defrozen=0 active=99,264
+  generation demo: base 0/184 exact tokens, freeze-router 182/184
+  verdict: FAIL  (failed criteria: ['shuffled_keys_control_worse'])  time 125.0s
+
+=== scale=100k seed=2 | base=99,264 pool=35,840 (35 x 1,024) total=135,104 ===
+  base trained: 400 ep, lr=0.003, loss 6.4727 -> 0.0039, time 34.9s
+  train_200 : PPL=1.0039 acc=1.000 ent mean=0.0407 max=0.0633
+  freeze_1400 (BASE, unseen): PPL=13579.1 acc=0.012 ent mean=2.338 max=6.151
+  router tau calibrated on train only: 2*0.0633+0.02 = 0.1467
+  slices fit: 69.9s | chunk loss 9.516 -> 0.0353 | acc 0.012 -> 0.999
+  base          : PPL=  13579.0574 acc=0.012 ent=2.34 routed=   0/1399 defrozen= 0 active=99,264
+  router        : PPL=      1.3432 acc=0.981 ent=0.19 routed=1374/1399 defrozen=35 active=135,104 ret_owner_acc=0.997 sim_mean=1.000
+  oracle        : PPL=      1.0359 acc=0.999 ent=0.19 routed=1399/1399 defrozen=35 active=135,104 ret_owner_acc=1.000 sim_mean=1.000
+  wrong_slices  : PPL=485165195.4098 acc=0.008 ent=1.19 routed=1374/1399 defrozen=35 active=135,104 ret_owner_acc=0.000 sim_mean=1.000
+  random_slices : PPL=21147112.5415 acc=0.004 ent=1.21 routed=1374/1399 defrozen=35 active=135,104 ret_owner_acc=0.997 sim_mean=1.000
+  shuffled_keys : PPL=      1.3625 acc=0.981 ent=0.19 routed=1374/1399 defrozen=35 active=135,104 ret_owner_acc=0.997 sim_mean=1.000
+  train_200 via router: routed=0/199 PPL=1.0039 acc=1.000 defrozen=0 active=99,264
+  generation demo: base 1/184 exact tokens, freeze-router 184/184
+  verdict: FAIL  (failed criteria: ['shuffled_keys_control_worse'])  time 126.5s
+
+
+==========================================================
+CORRECTION (post-run, control fix)
+==========================================================
+The first pass of the shuffled_keys control permuted keys AND owners
+together, so each key still mapped to its true owner (ret owner acc 0.997)
+and the control was invalid. shuffle_index() in exp4_run.py now permutes
+keys against fixed owner labels. Re-evaluated from saved checkpoints
+(_patch_shuffled_100k.py):
+  seed 0: shuffled_keys PPL=485,165,195.41 (capped e^20) acc=0.027 ret_owner_acc=0.0223 -> PASS
+  seed 1: shuffled_keys PPL=485,165,195.41 (capped e^20) acc=0.038 ret_owner_acc=0.0339 -> PASS
+  seed 2: shuffled_keys PPL=485,165,195.41 (capped e^20) acc=0.044 ret_owner_acc=0.0328 -> PASS
+Final 100K verdict: 3/3 PASS (all controls fail as expected).
+is_calibrated flags in tau_grid were also normalized (5e-4 tolerance).
