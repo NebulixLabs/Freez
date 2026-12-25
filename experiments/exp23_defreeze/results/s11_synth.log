@@ -1,0 +1,58 @@
+[s11] args {"mode": "synthetic", "model": "HuggingFaceTB/SmolLM2-360M", "embed_model": "sentence-transformers/all-MiniLM-L6-v2", "n_slices": 8, "rank": 16, "epochs": 3, "lr": 0.001, "train_batch": 2048, "n_eval_examples": 32, "synthetic_train_tokens": 32768, "synthetic_entities": 40, "natural_slice_tokens": 131072, "natural_skip_tokens": 10000000, "speed_queries": 64, "speed_repeats": 3, "skip_rag": false, "out_dir": "/content/freeze_v4/results", "run_dir": "/content/freeze_v4/runs", "tag": "synth_seed0", "seed": 0}
+[s11] gpu Tesla T4 torch 2.14.1+cu130
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  16%|█▌        | 46/290 [00:00<00:00, 456.83it/s]Loading weights:  35%|███▌      | 102/290 [00:00<00:00, 512.45it/s]Loading weights:  54%|█████▍    | 158/290 [00:00<00:00, 514.40it/s]Loading weights:  76%|███████▌  | 219/290 [00:00<00:00, 547.15it/s]Loading weights:  94%|█████████▍| 274/290 [00:00<00:00, 450.88it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 480.82it/s]
+[s11] model loaded params=361,821,120 D=960 V=49152 (17.2s)
+[s11] data mode=synthetic slices=8 train_toks=[32768, 32768, 32768, 32768, 32768, 32768, 32768, 32768] eval_toks=[4096, 4096, 4096, 4096, 4096, 4096, 4096, 4096] (0.8s)
+[s11] synthetic example train: Zorblax-01 is a compound; its melting point is 354 kelvin, its density is 8.7 grams per cubic centimetre, its color is ochre, and its industrial use is batteries.
+[s11] synthetic example eval : Fact card for Zorblax-01 (compound): melting point = 354 kelvin. density = 8.7 grams per cubic centimetre. color = ochre. industrial use = batteries.
+[s11] eval examples=256 targets=16384 per_slice=32
+[s11] centroids built (8, 960) (2.38s)
+[s11] eval base hidden cache (256, 64, 960) (1.6s)
+[s11] centroid router acc=0.574 per_slice=[0.406, 0.75, 0.625, 0.438, 0.75, 0.531, 0.594, 0.5]
+  [s11 oracle slice=2] [defrost] vectors=16384 extract=1.5s train=0.9s total=4.2s
+[s11] DEFROST #1 slice=2 at query=84 time=4.16s active_slices=1 active_params=361,851,840 (+0.00849%)
+  [s11 oracle slice=1] [defrost] vectors=16384 extract=1.6s train=0.7s total=4.1s
+[s11] DEFROST #2 slice=1 at query=50 time=4.06s active_slices=2 active_params=361,882,560 (+0.01698%)
+  [s11 oracle slice=4] [defrost] vectors=16384 extract=1.6s train=0.7s total=4.1s
+[s11] DEFROST #3 slice=4 at query=132 time=4.06s active_slices=3 active_params=361,913,280 (+0.02547%)
+  [s11 oracle slice=7] [defrost] vectors=16384 extract=1.6s train=0.7s total=4.1s
+[s11] DEFROST #4 slice=7 at query=253 time=4.1s active_slices=4 active_params=361,944,000 (+0.03396%)
+  [s11 oracle slice=5] [defrost] vectors=16384 extract=1.6s train=0.7s total=4.1s
+[s11] DEFROST #5 slice=5 at query=166 time=4.11s active_slices=5 active_params=361,974,720 (+0.04245%)
+  [s11 oracle slice=6] [defrost] vectors=16384 extract=1.6s train=0.7s total=4.1s
+[s11] DEFROST #6 slice=6 at query=207 time=4.13s active_slices=6 active_params=362,005,440 (+0.05094%)
+  [s11 oracle slice=0] [defrost] vectors=16384 extract=1.6s train=0.7s total=4.1s
+[s11] DEFROST #7 slice=0 at query=23 time=4.14s active_slices=7 active_params=362,036,160 (+0.05943%)
+  [s11 oracle slice=3] [defrost] vectors=16384 extract=1.6s train=0.7s total=4.2s
+[s11] DEFROST #8 slice=3 at query=123 time=4.19s active_slices=8 active_params=362,066,880 (+0.06792%)
+[s11] oracle stream done defrost_total=32.9s eval_order_elapsed=58.9s
+[s11] ACCURACY:
+  base                       nll=0.89487 gain=+0.00000 ci=[0.0, 0.0] win_better=0.0
+  defreeze_oracle_route      nll=0.66152 gain=+0.23335 ci=[0.216965, 0.249263] win_better=0.9922
+  defreeze_router_route      nll=0.81743 gain=+0.07745 ci=[0.049912, 0.105735] win_better=0.5898
+  wrong_slice_adapter        nll=0.99484 gain=-0.09997 ci=[-0.115464, -0.085399] win_better=0.0938
+  random_slice_adapter       nll=0.95001 gain=-0.05514 ci=[-0.071002, -0.038593] win_better=0.2227
+  stream_defreeze_oracle     nll=0.66152 gain=+0.23335 ci=[0.216965, 0.249263] win_better=0.9922
+  stream_defreeze_router     nll=0.81743 gain=+0.07745 ci=[0.049912, 0.105735] win_better=0.5898
+  contrast defreeze_vs_wrong: +0.33332 ci=[0.307971, 0.35901]
+  contrast defreeze_vs_random: +0.28849 ci=[0.264682, 0.311962]
+  contrast defreeze_vs_router_route: +0.15591 ci=[0.128456, 0.184496]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 4606.96it/s]
+[rag] chunks=4096 encode=2.7s load+build=2.8s
+[rag] query encode+retrieve for 256 queries: 0.28s
+[rag] eval k=1 256 examples elapsed=2.8s nll=0.85497
+[rag] eval k=4 256 examples elapsed=5.6s nll=0.78086
+[s11] RAG:
+  rag_top1     nll=0.85497 gain=+0.03990 ci=[0.026759, 0.053464]
+  rag_top4     nll=0.78086 gain=+0.11401 ci=[0.091725, 0.137518]
+  contrast defreeze_vs_rag_top1: +0.19345 ci=[0.17392, 0.213281]
+  contrast defreeze_vs_rag_top4: +0.11934 ci=[0.094008, 0.14463]
+  contrast rag_top1_vs_base: -0.03990 ci=[-0.053464, -0.026759]
+[s11] SPEED single-query (ms, batch=1):
+  base       mean=38.931 median=36.351 p95=52.050
+  defreeze   mean=38.938 median=36.762 p95=50.370
+  rag_top1   mean=47.143 median=44.162 p95=61.028
+  speed check NLL: {'base': 0.724086, 'defreeze': 0.554654, 'rag_top1': 0.714247}
+[s11] SAVED /content/freeze_v4/results/s11_defreeze_synth_seed0.json total_elapsed=249.7s

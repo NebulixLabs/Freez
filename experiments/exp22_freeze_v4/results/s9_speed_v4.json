@@ -1,0 +1,251 @@
+{
+ "args": {
+  "model": "HuggingFaceTB/SmolLM2-360M",
+  "data": "/content/freeze_v3/data/tokens_smol.npz",
+  "ckpt": "/content/freeze_v3/runs/freeze_v4_K64_r4_e2_b2048.pt",
+  "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "corpus_tokens": 1000000,
+  "n_examples": 1563,
+  "speed_queries": 64,
+  "speed_repeats": 3,
+  "throughput_queries": 128,
+  "throughput_batches": "8,32",
+  "throughput_repeats": 3,
+  "skip_rag": false,
+  "out": "/content/freeze_v3/results/s9_speed_v4.json"
+ },
+ "gpu": "Tesla T4",
+ "torch": "2.14.1+cu130",
+ "K": 64,
+ "rank": 4,
+ "single_query": {
+  "base": {
+   "mean": 39.607,
+   "median": 36.807,
+   "p95": 52.47,
+   "min": 34.275,
+   "max": 74.309,
+   "n": 192
+  },
+  "freeze_v4": {
+   "mean": 40.642,
+   "median": 37.671,
+   "p95": 54.571,
+   "min": 34.952,
+   "max": 61.33,
+   "n": 192
+  },
+  "rag_top1": {
+   "mean": 47.757,
+   "median": 44.226,
+   "p95": 64.313,
+   "min": 41.036,
+   "max": 77.539,
+   "n": 192
+  },
+  "rag_top4": {
+   "mean": 46.823,
+   "median": 43.578,
+   "p95": 60.175,
+   "min": 40.165,
+   "max": 71.232,
+   "n": 192
+  },
+  "rag_eq_top1": {
+   "mean": 47.672,
+   "median": 44.718,
+   "p95": 62.871,
+   "min": 41.374,
+   "max": 75.884,
+   "n": 192
+  },
+  "rag_components": {
+   "embed_ms": {
+    "mean": 7.337,
+    "median": 7.006,
+    "p95": 10.047,
+    "min": 6.351,
+    "max": 12.362,
+    "n": 64
+   },
+   "retrieve_ms": {
+    "mean": 0.31,
+    "median": 0.306,
+    "p95": 0.35,
+    "min": 0.268,
+    "max": 0.383,
+    "n": 64
+   },
+   "forward_ms": {
+    "mean": 37.395,
+    "median": 36.155,
+    "p95": 45.295,
+    "min": 34.11,
+    "max": 51.85,
+    "n": 64
+   }
+  },
+  "rag_eq_components": {
+   "embed_ms": {
+    "mean": 7.381,
+    "median": 7.058,
+    "p95": 9.639,
+    "min": 6.264,
+    "max": 12.766,
+    "n": 64
+   },
+   "retrieve_ms": {
+    "mean": 0.31,
+    "median": 0.304,
+    "p95": 0.348,
+    "min": 0.274,
+    "max": 0.41,
+    "n": 64
+   },
+   "forward_ms": {
+    "mean": 37.653,
+    "median": 36.607,
+    "p95": 42.751,
+    "min": 34.231,
+    "max": 60.959,
+    "n": 64
+   }
+  },
+  "elapsed_s": 51.4,
+  "speed_check_nll": {
+   "base": 3.142685,
+   "freeze_v4": 3.133133,
+   "rag_top1": 3.187283,
+   "rag_top4": 3.215205,
+   "rag_eq_top1": 4.058605
+  }
+ },
+ "batch_throughput": {
+  "8": {
+   "base": {
+    "queries": 128,
+    "batch": 8,
+    "elapsed_s_median": 0.8458,
+    "times_s": [
+     0.8458,
+     0.8857,
+     0.8332
+    ],
+    "qps": 151.33
+   },
+   "freeze_v4": {
+    "queries": 128,
+    "batch": 8,
+    "elapsed_s_median": 0.8359,
+    "times_s": [
+     0.8343,
+     0.8359,
+     0.8361
+    ],
+    "qps": 153.13
+   },
+   "rag_top1": {
+    "queries": 128,
+    "batch": 8,
+    "elapsed_s_median": 1.3964,
+    "times_s": [
+     1.3956,
+     1.4007,
+     1.3964
+    ],
+    "qps": 91.67
+   },
+   "rag_top4": {
+    "queries": 128,
+    "batch": 8,
+    "elapsed_s_median": 2.6553,
+    "times_s": [
+     2.6553,
+     2.7083,
+     2.6406
+    ],
+    "qps": 48.21
+   },
+   "rag_eq_top1": {
+    "queries": 128,
+    "batch": 8,
+    "elapsed_s_median": 0.9724,
+    "times_s": [
+     0.9866,
+     0.972,
+     0.9724
+    ],
+    "qps": 131.63
+   }
+  },
+  "32": {
+   "base": {
+    "queries": 128,
+    "batch": 32,
+    "elapsed_s_median": 0.8207,
+    "times_s": [
+     0.8189,
+     0.8216,
+     0.8207
+    ],
+    "qps": 155.97
+   },
+   "freeze_v4": {
+    "queries": 128,
+    "batch": 32,
+    "elapsed_s_median": 0.8244,
+    "times_s": [
+     0.8241,
+     0.8244,
+     0.8278
+    ],
+    "qps": 155.26
+   },
+   "rag_top1": {
+    "queries": 128,
+    "batch": 32,
+    "elapsed_s_median": 1.271,
+    "times_s": [
+     1.271,
+     1.2765,
+     1.2705
+    ],
+    "qps": 100.71
+   },
+   "rag_top4": {
+    "queries": 128,
+    "batch": 32,
+    "elapsed_s_median": 2.4756,
+    "times_s": [
+     2.4756,
+     2.4713,
+     2.4985
+    ],
+    "qps": 51.7
+   },
+   "rag_eq_top1": {
+    "queries": 128,
+    "batch": 32,
+    "elapsed_s_median": 0.9323,
+    "times_s": [
+     0.9471,
+     0.9264,
+     0.9323
+    ],
+    "qps": 137.29
+   }
+  }
+ },
+ "rag_build": {
+  "embedder_load_and_index_build_s": 14.65,
+  "index_encode_only_s": 12.51,
+  "n_chunks": 15625,
+  "embed_dim": 384,
+  "embedding_matrix_bytes_fp32": 24000000,
+  "embedding_matrix_bytes_fp16": 12000000,
+  "corpus_chunks_uint16": 2000000,
+  "embedder_params": 22713216,
+  "embedder_bytes_fp32": 90852864
+ },
+ "elapsed_s": 113.4
+}

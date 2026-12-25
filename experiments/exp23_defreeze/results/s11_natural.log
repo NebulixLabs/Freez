@@ -1,0 +1,63 @@
+[s11] args {"mode": "natural", "model": "HuggingFaceTB/SmolLM2-360M", "embed_model": "sentence-transformers/all-MiniLM-L6-v2", "n_slices": 8, "rank": 8, "epochs": 2, "lr": 0.001, "train_batch": 2048, "n_eval_examples": 32, "synthetic_train_tokens": 32768, "synthetic_entities": 40, "natural_slice_tokens": 131072, "natural_skip_tokens": 10000000, "speed_queries": 64, "speed_repeats": 3, "skip_rag": false, "out_dir": "/content/freeze_v4/results", "run_dir": "/content/freeze_v4/runs", "tag": "natural_seed0", "seed": 0}
+[s11] gpu Tesla T4 torch 2.14.1+cu130
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  14%|█▍        | 41/290 [00:00<00:00, 398.17it/s]Loading weights:  35%|███▌      | 102/290 [00:00<00:00, 510.58it/s]Loading weights:  53%|█████▎    | 154/290 [00:00<00:00, 507.54it/s]Loading weights:  72%|███████▏  | 210/290 [00:00<00:00, 518.18it/s]Loading weights:  92%|█████████▏| 266/290 [00:00<00:00, 528.15it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 527.03it/s]
+[s11] model loaded params=361,821,120 D=960 V=49152 (4.1s)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (15695 > 8192). Running this sequence through the model will result in indexing errors
+  [data] collected=200,284/1,048,576 docs=181 (36.4s)
+  [data] collected=401,031/1,048,576 docs=392 (36.9s)
+  [data] collected=600,547/1,048,576 docs=612 (37.4s)
+  [data] collected=801,285/1,048,576 docs=814 (37.9s)
+  [data] collected=1,000,941/1,048,576 docs=1034 (38.5s)
+[data] skip=10,000,000 got=1,048,576 docs=1102 elapsed=39.0s
+[s11] data mode=natural slices=8 train_toks=[126976, 126976, 126976, 126976, 126976, 126976, 126976, 126976] eval_toks=[4096, 4096, 4096, 4096, 4096, 4096, 4096, 4096] (41.7s)
+[s11] eval examples=256 targets=16384 per_slice=32
+[s11] centroids built (8, 960) (2.03s)
+[s11] eval base hidden cache (256, 64, 960) (1.7s)
+[s11] centroid router acc=0.180 per_slice=[0.0, 0.094, 0.188, 0.0, 0.219, 0.438, 0.281, 0.219]
+  [s11 oracle slice=2] [defrost] vectors=63488 extract=6.3s train=5.0s total=13.3s
+[s11] DEFROST #1 slice=2 at query=84 time=13.26s active_slices=1 active_params=361,836,480 (+0.00425%)
+  [s11 oracle slice=1] [defrost] vectors=63488 extract=6.4s train=5.0s total=13.3s
+[s11] DEFROST #2 slice=1 at query=50 time=13.35s active_slices=2 active_params=361,851,840 (+0.00849%)
+  [s11 oracle slice=4] [defrost] vectors=63488 extract=6.6s train=5.1s total=13.6s
+[s11] DEFROST #3 slice=4 at query=132 time=13.64s active_slices=3 active_params=361,867,200 (+0.01274%)
+  [s11 oracle slice=7] [defrost] vectors=63488 extract=6.9s train=5.1s total=14.1s
+[s11] DEFROST #4 slice=7 at query=253 time=14.05s active_slices=4 active_params=361,882,560 (+0.01698%)
+  [s11 oracle slice=5] [defrost] vectors=63488 extract=7.1s train=5.2s total=14.3s
+[s11] DEFROST #5 slice=5 at query=166 time=14.27s active_slices=5 active_params=361,897,920 (+0.02123%)
+  [s11 oracle slice=6] [defrost] vectors=63488 extract=7.0s train=5.0s total=13.9s
+[s11] DEFROST #6 slice=6 at query=207 time=13.89s active_slices=6 active_params=361,913,280 (+0.02547%)
+  [s11 oracle slice=0] [defrost] vectors=63488 extract=6.7s train=5.1s total=13.8s
+[s11] DEFROST #7 slice=0 at query=23 time=13.81s active_slices=7 active_params=361,928,640 (+0.02972%)
+  [s11 oracle slice=3] [defrost] vectors=63488 extract=6.7s train=5.1s total=13.8s
+[s11] DEFROST #8 slice=3 at query=123 time=13.77s active_slices=8 active_params=361,944,000 (+0.03396%)
+[s11] oracle stream done defrost_total=110.0s event_sim_elapsed=110.2s
+[s11] ACCURACY:
+  base                       nll=2.79730 gain=+0.00000 ci=[0.0, 0.0] win_better=0.0
+  defreeze_oracle_route      nll=2.79042 gain=+0.00688 ci=[0.003617, 0.010316] win_better=0.5664
+  defreeze_router_route      nll=2.78900 gain=+0.00831 ci=[0.005309, 0.011455] win_better=0.6055
+  wrong_slice_adapter        nll=2.78928 gain=+0.00802 ci=[0.005027, 0.011313] win_better=0.5664
+  random_slice_adapter       nll=2.79086 gain=+0.00645 ci=[0.003572, 0.009462] win_better=0.5625
+  stream_defreeze_oracle     nll=2.79042 gain=+0.00688 ci=[0.003617, 0.010316] win_better=0.5664
+  stream_defreeze_router     nll=2.78900 gain=+0.00831 ci=[0.005309, 0.011455] win_better=0.6055
+  contrast defreeze_vs_wrong: -0.00114 ci=[-0.004042, 0.001826]
+  contrast defreeze_vs_random: +0.00044 ci=[-0.002042, 0.002928]
+  contrast defreeze_vs_router_route: -0.00143 ci=[-0.004146, 0.001261]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 15878.17it/s]
+[rag] chunks=15872 encode=13.7s load+build=14.9s
+[rag] query encode+retrieve for 256 queries: 0.23s
+[rag] eval k=1 256 examples elapsed=3.0s nll=2.82168
+[rag] eval k=4 256 examples elapsed=6.1s nll=2.83130
+[s11] RAG:
+  rag_top1     nll=2.82168 gain=-0.02437 ci=[-0.032938, -0.015962]
+  rag_top4     nll=2.83130 gain=-0.03399 ci=[-0.045331, -0.022773]
+  contrast defreeze_vs_rag_top1: +0.03125 ci=[0.021922, 0.04051]
+  contrast defreeze_vs_rag_top4: +0.04087 ci=[0.029317, 0.052346]
+  contrast rag_top1_vs_base: +0.02437 ci=[0.015962, 0.032938]
+[s11] SPEED single-query (ms, batch=1):
+  base       mean=38.373 median=36.128 p95=49.707
+  defreeze   mean=38.474 median=36.186 p95=50.158
+  rag_top1   mean=46.370 median=43.248 p95=62.616
+  speed check NLL: {'base': 3.111531, 'defreeze': 3.101236, 'rag_top1': 3.123495}
+[s11] SAVED /content/freeze_v4/results/s11_defreeze_natural_seed0.json total_elapsed=305.9s

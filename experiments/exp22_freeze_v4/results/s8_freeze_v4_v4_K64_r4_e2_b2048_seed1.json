@@ -1,0 +1,104 @@
+{
+ "args": {
+  "model": "HuggingFaceTB/SmolLM2-360M",
+  "data": "/content/freeze_v3/data/tokens_smol.npz",
+  "mem_cache": "/content/freeze_v3/runs/ds_1000000_p63.pt",
+  "corpus_tokens": 1000000,
+  "K": 64,
+  "rank": 4,
+  "epochs": 2,
+  "lr": 0.001,
+  "train_batch": 2048,
+  "n_examples": 1563,
+  "eval_batch": 8,
+  "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "skip_rag": true,
+  "out_dir": "/content/freeze_v3/results",
+  "run_dir": "/content/freeze_v3/runs",
+  "tag": "v4_K64_r4_e2_b2048_seed1",
+  "seed": 1
+ },
+ "model": "HuggingFaceTB/SmolLM2-360M",
+ "model_params": 361821120,
+ "d_model": 960,
+ "vocab_size": 49152,
+ "n_memory_vectors": 499968,
+ "cluster_counts": {
+  "min": 143,
+  "median": 7875,
+  "max": 14197,
+  "empty": 0
+ },
+ "protocol_b": {
+  "freeze_v4": {
+   "nll": 2.705091,
+   "gain_vs_base": 0.009234,
+   "gain_ci95": [
+    0.008145,
+    0.010392
+   ],
+   "boot_se": 0.000578,
+   "boot_p_le_0": 0.0,
+   "window_mean_gain": 0.009234,
+   "window_se": 0.000577,
+   "window_t_stat": 16.017,
+   "frac_windows_better": 0.602,
+   "n_windows": 1563,
+   "n_tokens": 100032,
+   "n_boot": 5000,
+   "adapters_used": 64
+  },
+  "random_route": {
+   "nll": 2.715328,
+   "gain_vs_base": -0.001003,
+   "gain_ci95": [
+    -0.001391,
+    -0.000631
+   ],
+   "boot_se": 0.000192,
+   "boot_p_le_0": 1.0,
+   "window_mean_gain": -0.001003,
+   "window_se": 0.000191,
+   "window_t_stat": -5.241,
+   "frac_windows_better": 0.4267,
+   "n_windows": 1563,
+   "n_tokens": 100032,
+   "n_boot": 5000
+  },
+  "shuffled_route": {
+   "nll": 2.714199,
+   "gain_vs_base": 0.000126,
+   "gain_ci95": [
+    -0.000266,
+    0.00054
+   ],
+   "boot_se": 0.000204,
+   "boot_p_le_0": 0.2692,
+   "window_mean_gain": 0.000126,
+   "window_se": 0.000205,
+   "window_t_stat": 0.616,
+   "frac_windows_better": 0.5061,
+   "n_windows": 1563,
+   "n_tokens": 100032,
+   "n_boot": 5000
+  }
+ },
+ "freeze_storage": {
+  "adapter_params": 491520,
+  "centroid_floats": 61440,
+  "adapters_mb_fp32": 1.966,
+  "adapters_mb_fp16": 0.983,
+  "centroids_mb_fp32": 0.246,
+  "centroids_mb_fp16": 0.123,
+  "total_mb_fp32": 2.212,
+  "total_mb_fp16": 1.106,
+  "kmeans_s": 0.61,
+  "adapter_train_s": 53.2
+ },
+ "rag": {
+  "contrasts": {},
+  "storage": {},
+  "retrieval": {}
+ },
+ "total_elapsed_s": 76.5
+}
