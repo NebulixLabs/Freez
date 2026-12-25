@@ -1,0 +1,600 @@
+{"question": "SI unit of force?", "answer": "newton", "domain": "science", "subdomain": "physics"}
+{"question": "SI unit of energy?", "answer": "joule", "domain": "science", "subdomain": "physics"}
+{"question": "SI unit of power?", "answer": "watt", "domain": "science", "subdomain": "physics"}
+{"question": "SI unit of pressure?", "answer": "pascal", "domain": "science", "subdomain": "physics"}
+{"question": "SI unit of frequency?", "answer": "hertz", "domain": "science", "subdomain": "physics"}
+{"question": "SI unit of electric current?", "answer": "ampere", "domain": "science", "subdomain": "physics"}
+{"question": "SI unit of electric charge?", "answer": "coulomb", "domain": "science", "subdomain": "physics"}
+{"question": "SI unit of voltage?", "answer": "volt", "domain": "science", "subdomain": "physics"}
+{"question": "SI unit of electrical resistance?", "answer": "ohm", "domain": "science", "subdomain": "physics"}
+{"question": "SI unit of capacitance?", "answer": "farad", "domain": "science", "subdomain": "physics"}
+{"question": "SI unit of magnetic flux?", "answer": "weber", "domain": "science", "subdomain": "physics"}
+{"question": "SI unit of magnetic flux density?", "answer": "tesla", "domain": "science", "subdomain": "physics"}
+{"question": "SI unit of inductance?", "answer": "henry", "domain": "science", "subdomain": "physics"}
+{"question": "SI unit of temperature?", "answer": "kelvin", "domain": "science", "subdomain": "physics"}
+{"question": "SI unit of amount of substance?", "answer": "mole", "domain": "science", "subdomain": "physics"}
+{"question": "SI unit of luminous intensity?", "answer": "candela", "domain": "science", "subdomain": "physics"}
+{"question": "SI unit of radioactivity?", "answer": "becquerel", "domain": "science", "subdomain": "physics"}
+{"question": "SI unit of absorbed radiation dose?", "answer": "gray", "domain": "science", "subdomain": "physics"}
+{"question": "SI unit of equivalent radiation dose?", "answer": "sievert", "domain": "science", "subdomain": "physics"}
+{"question": "Speed of light in vacuum?", "answer": "299,792,458 m/s", "domain": "science", "subdomain": "physics"}
+{"question": "Standard acceleration due to gravity?", "answer": "9.80665 m/s²", "domain": "science", "subdomain": "physics"}
+{"question": "Avogadro constant?", "answer": "6.02214076 × 10^23 mol⁻¹", "domain": "science", "subdomain": "physics"}
+{"question": "Planck constant?", "answer": "6.62607015 × 10^-34 J·s", "domain": "science", "subdomain": "physics"}
+{"question": "Boltzmann constant?", "answer": "1.380649 × 10^-23 J/K", "domain": "science", "subdomain": "physics"}
+{"question": "Elementary charge?", "answer": "1.602176634 × 10^-19 C", "domain": "science", "subdomain": "physics"}
+{"question": "Universal gas constant?", "answer": "8.314462618 J/(mol·K)", "domain": "science", "subdomain": "physics"}
+{"question": "Newton's second law formula?", "answer": "F = ma", "domain": "science", "subdomain": "physics"}
+{"question": "Formula for kinetic energy?", "answer": "E = ½mv²", "domain": "science", "subdomain": "physics"}
+{"question": "Formula for gravitational potential energy?", "answer": "U = mgh", "domain": "science", "subdomain": "physics"}
+{"question": "Formula for momentum?", "answer": "p = mv", "domain": "science", "subdomain": "physics"}
+{"question": "Formula for work?", "answer": "W = Fd", "domain": "science", "subdomain": "physics"}
+{"question": "Formula for power?", "answer": "P = W/t", "domain": "science", "subdomain": "physics"}
+{"question": "Formula for density?", "answer": "ρ = m/V", "domain": "science", "subdomain": "physics"}
+{"question": "Formula for pressure?", "answer": "P = F/A", "domain": "science", "subdomain": "physics"}
+{"question": "Ohm's law formula?", "answer": "V = IR", "domain": "science", "subdomain": "physics"}
+{"question": "Formula for average speed?", "answer": "v = d/t", "domain": "science", "subdomain": "physics"}
+{"question": "Formula for acceleration?", "answer": "a = Δv/Δt", "domain": "science", "subdomain": "physics"}
+{"question": "Newton's first law also called?", "answer": "law of inertia", "domain": "science", "subdomain": "physics"}
+{"question": "Unit of work in cgs system?", "answer": "erg", "domain": "science", "subdomain": "physics"}
+{"question": "Absolute zero in Celsius?", "answer": "-273.15 °C", "domain": "science", "subdomain": "physics"}
+{"question": "Absolute zero in kelvin?", "answer": "0 K", "domain": "science", "subdomain": "physics"}
+{"question": "Freezing point of water in kelvin?", "answer": "273.15 K", "domain": "science", "subdomain": "physics"}
+{"question": "Boiling point of water at 1 atm?", "answer": "100 °C", "domain": "science", "subdomain": "physics"}
+{"question": "Triple point of water in kelvin?", "answer": "273.16 K", "domain": "science", "subdomain": "physics"}
+{"question": "Force keeping planets in orbit?", "answer": "gravity", "domain": "science", "subdomain": "physics"}
+{"question": "Weakest fundamental force?", "answer": "gravity", "domain": "science", "subdomain": "physics"}
+{"question": "Strongest fundamental force?", "answer": "strong nuclear force", "domain": "science", "subdomain": "physics"}
+{"question": "Force mediated by photons?", "answer": "electromagnetic force", "domain": "science", "subdomain": "physics"}
+{"question": "Particle mediating electromagnetic force?", "answer": "photon", "domain": "science", "subdomain": "physics"}
+{"question": "Particle mediating strong force?", "answer": "gluon", "domain": "science", "subdomain": "physics"}
+{"question": "Particles mediating weak force?", "answer": "W and Z bosons", "domain": "science", "subdomain": "physics"}
+{"question": "Hypothetical force-carrier of gravity?", "answer": "graviton", "domain": "science", "subdomain": "physics"}
+{"question": "Antiparticle of the electron?", "answer": "positron", "domain": "science", "subdomain": "physics"}
+{"question": "Electric charge of an electron?", "answer": "negative", "domain": "science", "subdomain": "physics"}
+{"question": "Electric charge of a proton?", "answer": "positive", "domain": "science", "subdomain": "physics"}
+{"question": "Electric charge of a neutron?", "answer": "zero", "domain": "science", "subdomain": "physics"}
+{"question": "Number of quarks in a proton?", "answer": "three", "domain": "science", "subdomain": "physics"}
+{"question": "Number of quarks in a neutron?", "answer": "three", "domain": "science", "subdomain": "physics"}
+{"question": "Building blocks of protons and neutrons?", "answer": "quarks", "domain": "science", "subdomain": "physics"}
+{"question": "Symbol for speed of light?", "answer": "c", "domain": "science", "subdomain": "physics"}
+{"question": "Speed of sound in dry air at 20°C?", "answer": "343 m/s", "domain": "science", "subdomain": "physics"}
+{"question": "Unit of sound intensity level?", "answer": "decibel", "domain": "science", "subdomain": "physics"}
+{"question": "Bending of light by massive objects?", "answer": "gravitational lensing", "domain": "science", "subdomain": "physics"}
+{"question": "Splitting of an atomic nucleus?", "answer": "nuclear fission", "domain": "science", "subdomain": "physics"}
+{"question": "Joining of atomic nuclei?", "answer": "nuclear fusion", "domain": "science", "subdomain": "physics"}
+{"question": "Energy source of the Sun?", "answer": "nuclear fusion", "domain": "science", "subdomain": "physics"}
+{"question": "Most common hydrogen isotope?", "answer": "protium", "domain": "science", "subdomain": "physics"}
+{"question": "Hydrogen isotope with one neutron?", "answer": "deuterium", "domain": "science", "subdomain": "physics"}
+{"question": "Hydrogen isotope with two neutrons?", "answer": "tritium", "domain": "science", "subdomain": "physics"}
+{"question": "Half-life of carbon-14?", "answer": "5,730 years", "domain": "science", "subdomain": "physics"}
+{"question": "Highest-energy electromagnetic radiation?", "answer": "gamma rays", "domain": "science", "subdomain": "physics"}
+{"question": "Longest-wavelength electromagnetic radiation?", "answer": "radio waves", "domain": "science", "subdomain": "physics"}
+{"question": "Quantum of electromagnetic radiation?", "answer": "photon", "domain": "science", "subdomain": "physics"}
+{"question": "Particles with fractional electric charge?", "answer": "quarks", "domain": "science", "subdomain": "physics"}
+{"question": "Schrödinger's cat illustrates?", "answer": "quantum superposition", "domain": "science", "subdomain": "physics"}
+{"question": "Formula for Newton's law of gravitation?", "answer": "F = Gm₁m₂/r²", "domain": "science", "subdomain": "physics"}
+{"question": "Gravitational constant value?", "answer": "6.67430 × 10^-11 N·m²/kg²", "domain": "science", "subdomain": "physics"}
+{"question": "First law of thermodynamics expresses?", "answer": "conservation of energy", "domain": "science", "subdomain": "physics"}
+{"question": "Second law of thermodynamics introduces?", "answer": "entropy", "domain": "science", "subdomain": "physics"}
+{"question": "Measure of disorder in a system?", "answer": "entropy", "domain": "science", "subdomain": "physics"}
+{"question": "SI unit of entropy?", "answer": "joule per kelvin", "domain": "science", "subdomain": "physics"}
+{"question": "Superconductors have zero?", "answer": "electrical resistance", "domain": "science", "subdomain": "physics"}
+{"question": "Device converting mechanical energy to electrical?", "answer": "generator", "domain": "science", "subdomain": "physics"}
+{"question": "Device converting electrical energy to mechanical?", "answer": "electric motor", "domain": "science", "subdomain": "physics"}
+{"question": "SI unit of power named after?", "answer": "James Watt", "domain": "science", "subdomain": "physics"}
+{"question": "SI unit of force named after?", "answer": "Isaac Newton", "domain": "science", "subdomain": "physics"}
+{"question": "SI unit of energy named after?", "answer": "James Prescott Joule", "domain": "science", "subdomain": "physics"}
+{"question": "SI unit of voltage named after?", "answer": "Alessandro Volta", "domain": "science", "subdomain": "physics"}
+{"question": "SI unit of electric current named after?", "answer": "André-Marie Ampère", "domain": "science", "subdomain": "physics"}
+{"question": "SI unit of resistance named after?", "answer": "Georg Ohm", "domain": "science", "subdomain": "physics"}
+{"question": "SI unit of pressure named after?", "answer": "Blaise Pascal", "domain": "science", "subdomain": "physics"}
+{"question": "SI unit of frequency named after?", "answer": "Heinrich Hertz", "domain": "science", "subdomain": "physics"}
+{"question": "SI unit of temperature named after?", "answer": "Lord Kelvin", "domain": "science", "subdomain": "physics"}
+{"question": "SI unit of electric charge named after?", "answer": "Charles-Augustin de Coulomb", "domain": "science", "subdomain": "physics"}
+{"question": "SI unit of capacitance named after?", "answer": "Michael Faraday", "domain": "science", "subdomain": "physics"}
+{"question": "Chemical symbol for hydrogen?", "answer": "H", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical symbol for helium?", "answer": "He", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical symbol for carbon?", "answer": "C", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical symbol for nitrogen?", "answer": "N", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical symbol for oxygen?", "answer": "O", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical symbol for sodium?", "answer": "Na", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical symbol for magnesium?", "answer": "Mg", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical symbol for aluminium?", "answer": "Al", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical symbol for silicon?", "answer": "Si", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical symbol for phosphorus?", "answer": "P", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical symbol for sulfur?", "answer": "S", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical symbol for chlorine?", "answer": "Cl", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical symbol for potassium?", "answer": "K", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical symbol for calcium?", "answer": "Ca", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical symbol for iron?", "answer": "Fe", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical symbol for copper?", "answer": "Cu", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical symbol for silver?", "answer": "Ag", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical symbol for gold?", "answer": "Au", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical symbol for mercury?", "answer": "Hg", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical symbol for lead?", "answer": "Pb", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical symbol for tin?", "answer": "Sn", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical symbol for tungsten?", "answer": "W", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical symbol for uranium?", "answer": "U", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical symbol for platinum?", "answer": "Pt", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical symbol for zinc?", "answer": "Zn", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical symbol for iodine?", "answer": "I", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical formula of water?", "answer": "H2O", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical formula of table salt?", "answer": "NaCl", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical formula of carbon dioxide?", "answer": "CO2", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical formula of carbon monoxide?", "answer": "CO", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical formula of methane?", "answer": "CH4", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical formula of ammonia?", "answer": "NH3", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical formula of ozone?", "answer": "O3", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical formula of hydrogen peroxide?", "answer": "H2O2", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical formula of sulfuric acid?", "answer": "H2SO4", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical formula of hydrochloric acid?", "answer": "HCl", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical formula of nitric acid?", "answer": "HNO3", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical formula of acetic acid?", "answer": "CH3COOH", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical formula of ethanol?", "answer": "C2H5OH", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical formula of glucose?", "answer": "C6H12O6", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical formula of sucrose?", "answer": "C12H22O11", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical formula of baking soda?", "answer": "NaHCO3", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical formula of sodium carbonate?", "answer": "Na2CO3", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical formula of slaked lime?", "answer": "Ca(OH)2", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical formula of quicklime?", "answer": "CaO", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical formula of iron(III) oxide?", "answer": "Fe2O3", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical formula of laughing gas?", "answer": "N2O", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical formula of calcium carbonate?", "answer": "CaCO3", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical formula of sodium hydroxide?", "answer": "NaOH", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical formula of hydrogen gas?", "answer": "H2", "domain": "science", "subdomain": "chemistry"}
+{"question": "pH of pure water at 25°C?", "answer": "7", "domain": "science", "subdomain": "chemistry"}
+{"question": "Acid turns litmus paper?", "answer": "red", "domain": "science", "subdomain": "chemistry"}
+{"question": "Base turns litmus paper?", "answer": "blue", "domain": "science", "subdomain": "chemistry"}
+{"question": "Most abundant gas in air?", "answer": "nitrogen", "domain": "science", "subdomain": "chemistry"}
+{"question": "Most abundant element in Earth's crust?", "answer": "oxygen", "domain": "science", "subdomain": "chemistry"}
+{"question": "Most abundant metal in Earth's crust?", "answer": "aluminium", "domain": "science", "subdomain": "chemistry"}
+{"question": "Lightest chemical element?", "answer": "hydrogen", "domain": "science", "subdomain": "chemistry"}
+{"question": "Lightest noble gas?", "answer": "helium", "domain": "science", "subdomain": "chemistry"}
+{"question": "Only metal liquid at room temperature?", "answer": "mercury", "domain": "science", "subdomain": "chemistry"}
+{"question": "Only nonmetal liquid at room temperature?", "answer": "bromine", "domain": "science", "subdomain": "chemistry"}
+{"question": "Positively charged ion?", "answer": "cation", "domain": "science", "subdomain": "chemistry"}
+{"question": "Negatively charged ion?", "answer": "anion", "domain": "science", "subdomain": "chemistry"}
+{"question": "Bond formed by sharing electrons?", "answer": "covalent bond", "domain": "science", "subdomain": "chemistry"}
+{"question": "Bond formed by electron transfer?", "answer": "ionic bond", "domain": "science", "subdomain": "chemistry"}
+{"question": "Attraction between water molecules?", "answer": "hydrogen bond", "domain": "science", "subdomain": "chemistry"}
+{"question": "pH below 7 indicates?", "answer": "acid", "domain": "science", "subdomain": "chemistry"}
+{"question": "pH above 7 indicates?", "answer": "base", "domain": "science", "subdomain": "chemistry"}
+{"question": "Reaction releasing heat?", "answer": "exothermic", "domain": "science", "subdomain": "chemistry"}
+{"question": "Reaction absorbing heat?", "answer": "endothermic", "domain": "science", "subdomain": "chemistry"}
+{"question": "Substance speeding reaction without consumption?", "answer": "catalyst", "domain": "science", "subdomain": "chemistry"}
+{"question": "Biological catalyst?", "answer": "enzyme", "domain": "science", "subdomain": "chemistry"}
+{"question": "Acid-base reaction produces salt and?", "answer": "water", "domain": "science", "subdomain": "chemistry"}
+{"question": "Most electronegative element?", "answer": "fluorine", "domain": "science", "subdomain": "chemistry"}
+{"question": "Rows of periodic table called?", "answer": "periods", "domain": "science", "subdomain": "chemistry"}
+{"question": "Columns of periodic table called?", "answer": "groups", "domain": "science", "subdomain": "chemistry"}
+{"question": "Group 1 elements called?", "answer": "alkali metals", "domain": "science", "subdomain": "chemistry"}
+{"question": "Group 17 elements called?", "answer": "halogens", "domain": "science", "subdomain": "chemistry"}
+{"question": "Group 18 elements called?", "answer": "noble gases", "domain": "science", "subdomain": "chemistry"}
+{"question": "Number of periods in periodic table?", "answer": "7", "domain": "science", "subdomain": "chemistry"}
+{"question": "Number of groups in periodic table?", "answer": "18", "domain": "science", "subdomain": "chemistry"}
+{"question": "Element with atomic number 6?", "answer": "carbon", "domain": "science", "subdomain": "chemistry"}
+{"question": "Element with atomic number 79?", "answer": "gold", "domain": "science", "subdomain": "chemistry"}
+{"question": "Element with atomic number 92?", "answer": "uranium", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical name for vitamin C?", "answer": "ascorbic acid", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical name for table salt?", "answer": "sodium chloride", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical name for baking soda?", "answer": "sodium bicarbonate", "domain": "science", "subdomain": "chemistry"}
+{"question": "Chemical name for quartz?", "answer": "silicon dioxide", "domain": "science", "subdomain": "chemistry"}
+{"question": "Loss of electrons called?", "answer": "oxidation", "domain": "science", "subdomain": "chemistry"}
+{"question": "Gain of electrons called?", "answer": "reduction", "domain": "science", "subdomain": "chemistry"}
+{"question": "pH 7 at 25°C indicates?", "answer": "neutral", "domain": "science", "subdomain": "chemistry"}
+{"question": "Basic unit of life?", "answer": "cell", "domain": "science", "subdomain": "biology"}
+{"question": "Control center of eukaryotic cell?", "answer": "nucleus", "domain": "science", "subdomain": "biology"}
+{"question": "Powerhouse of the cell?", "answer": "mitochondrion", "domain": "science", "subdomain": "biology"}
+{"question": "Site of protein synthesis?", "answer": "ribosome", "domain": "science", "subdomain": "biology"}
+{"question": "Site of photosynthesis?", "answer": "chloroplast", "domain": "science", "subdomain": "biology"}
+{"question": "Fluid inside a cell?", "answer": "cytoplasm", "domain": "science", "subdomain": "biology"}
+{"question": "Controls movement into and out of cell?", "answer": "cell membrane", "domain": "science", "subdomain": "biology"}
+{"question": "Plant cell walls made of?", "answer": "cellulose", "domain": "science", "subdomain": "biology"}
+{"question": "Cells lacking a nucleus?", "answer": "prokaryotes", "domain": "science", "subdomain": "biology"}
+{"question": "Cells with a nucleus?", "answer": "eukaryotes", "domain": "science", "subdomain": "biology"}
+{"question": "Shape of DNA?", "answer": "double helix", "domain": "science", "subdomain": "biology"}
+{"question": "DNA stands for?", "answer": "deoxyribonucleic acid", "domain": "science", "subdomain": "biology"}
+{"question": "RNA stands for?", "answer": "ribonucleic acid", "domain": "science", "subdomain": "biology"}
+{"question": "Sugar in DNA?", "answer": "deoxyribose", "domain": "science", "subdomain": "biology"}
+{"question": "Base pairing with adenine in DNA?", "answer": "thymine", "domain": "science", "subdomain": "biology"}
+{"question": "Base pairing with adenine in RNA?", "answer": "uracil", "domain": "science", "subdomain": "biology"}
+{"question": "Process making mRNA from DNA?", "answer": "transcription", "domain": "science", "subdomain": "biology"}
+{"question": "Process making protein from mRNA?", "answer": "translation", "domain": "science", "subdomain": "biology"}
+{"question": "Organelle containing digestive enzymes?", "answer": "lysosome", "domain": "science", "subdomain": "biology"}
+{"question": "Organelle modifying and packaging proteins?", "answer": "Golgi apparatus", "domain": "science", "subdomain": "biology"}
+{"question": "Cell division producing identical cells?", "answer": "mitosis", "domain": "science", "subdomain": "biology"}
+{"question": "Cell division producing gametes?", "answer": "meiosis", "domain": "science", "subdomain": "biology"}
+{"question": "Bacterial cell division?", "answer": "binary fission", "domain": "science", "subdomain": "biology"}
+{"question": "Movement of water across a membrane?", "answer": "osmosis", "domain": "science", "subdomain": "biology"}
+{"question": "Movement of particles down a concentration gradient?", "answer": "diffusion", "domain": "science", "subdomain": "biology"}
+{"question": "Transport requiring energy?", "answer": "active transport", "domain": "science", "subdomain": "biology"}
+{"question": "Energy currency of the cell?", "answer": "ATP", "domain": "science", "subdomain": "biology"}
+{"question": "Organelles inherited only from the mother?", "answer": "mitochondria", "domain": "science", "subdomain": "biology"}
+{"question": "Number of chromosomes in humans?", "answer": "46", "domain": "science", "subdomain": "biology"}
+{"question": "Number of chromosome pairs in humans?", "answer": "23", "domain": "science", "subdomain": "biology"}
+{"question": "Male sex chromosomes?", "answer": "XY", "domain": "science", "subdomain": "biology"}
+{"question": "Female sex chromosomes?", "answer": "XX", "domain": "science", "subdomain": "biology"}
+{"question": "Father of genetics?", "answer": "Gregor Mendel", "domain": "science", "subdomain": "biology"}
+{"question": "Mendel's experimental plant?", "answer": "pea plant", "domain": "science", "subdomain": "biology"}
+{"question": "Alternative forms of a gene?", "answer": "alleles", "domain": "science", "subdomain": "biology"}
+{"question": "Genetic makeup of an organism?", "answer": "genotype", "domain": "science", "subdomain": "biology"}
+{"question": "Observable traits of an organism?", "answer": "phenotype", "domain": "science", "subdomain": "biology"}
+{"question": "Having two identical alleles?", "answer": "homozygous", "domain": "science", "subdomain": "biology"}
+{"question": "Having two different alleles?", "answer": "heterozygous", "domain": "science", "subdomain": "biology"}
+{"question": "Change in DNA sequence?", "answer": "mutation", "domain": "science", "subdomain": "biology"}
+{"question": "Segment of DNA coding for a protein?", "answer": "gene", "domain": "science", "subdomain": "biology"}
+{"question": "Complete set of an organism's genetic material?", "answer": "genome", "domain": "science", "subdomain": "biology"}
+{"question": "Process by which species adapt over time?", "answer": "natural selection", "domain": "science", "subdomain": "biology"}
+{"question": "Scientist who proposed natural selection?", "answer": "Charles Darwin", "domain": "science", "subdomain": "biology"}
+{"question": "Book presenting Darwin's theory?", "answer": "On the Origin of Species", "domain": "science", "subdomain": "biology"}
+{"question": "Ship Darwin sailed on?", "answer": "HMS Beagle", "domain": "science", "subdomain": "biology"}
+{"question": "Father of modern taxonomy?", "answer": "Carl Linnaeus", "domain": "science", "subdomain": "biology"}
+{"question": "Two-part scientific naming system?", "answer": "binomial nomenclature", "domain": "science", "subdomain": "biology"}
+{"question": "Scientific name of humans?", "answer": "Homo sapiens", "domain": "science", "subdomain": "biology"}
+{"question": "Smallest major taxonomic rank?", "answer": "species", "domain": "science", "subdomain": "biology"}
+{"question": "Group of closely related species?", "answer": "genus", "domain": "science", "subdomain": "biology"}
+{"question": "Organ that pumps blood?", "answer": "heart", "domain": "science", "subdomain": "biology"}
+{"question": "Largest artery in human body?", "answer": "aorta", "domain": "science", "subdomain": "biology"}
+{"question": "Number of chambers in human heart?", "answer": "four", "domain": "science", "subdomain": "biology"}
+{"question": "Blood cells carrying oxygen?", "answer": "red blood cells", "domain": "science", "subdomain": "biology"}
+{"question": "Protein carrying oxygen in blood?", "answer": "hemoglobin", "domain": "science", "subdomain": "biology"}
+{"question": "Blood cells fighting infection?", "answer": "white blood cells", "domain": "science", "subdomain": "biology"}
+{"question": "Cell fragments helping blood clot?", "answer": "platelets", "domain": "science", "subdomain": "biology"}
+{"question": "Liquid part of blood?", "answer": "plasma", "domain": "science", "subdomain": "biology"}
+{"question": "Dome-shaped muscle for breathing?", "answer": "diaphragm", "domain": "science", "subdomain": "biology"}
+{"question": "Windpipe scientific name?", "answer": "trachea", "domain": "science", "subdomain": "biology"}
+{"question": "Site of most nutrient absorption?", "answer": "small intestine", "domain": "science", "subdomain": "biology"}
+{"question": "Organ producing insulin?", "answer": "pancreas", "domain": "science", "subdomain": "biology"}
+{"question": "Functional unit of kidney?", "answer": "nephron", "domain": "science", "subdomain": "biology"}
+{"question": "Basic unit of nervous system?", "answer": "neuron", "domain": "science", "subdomain": "biology"}
+{"question": "Largest part of brain?", "answer": "cerebrum", "domain": "science", "subdomain": "biology"}
+{"question": "Brain part controlling balance?", "answer": "cerebellum", "domain": "science", "subdomain": "biology"}
+{"question": "Brain part controlling breathing?", "answer": "brainstem", "domain": "science", "subdomain": "biology"}
+{"question": "Master endocrine gland?", "answer": "pituitary gland", "domain": "science", "subdomain": "biology"}
+{"question": "Hormone lowering blood sugar?", "answer": "insulin", "domain": "science", "subdomain": "biology"}
+{"question": "Organ where fetus develops?", "answer": "uterus", "domain": "science", "subdomain": "biology"}
+{"question": "Fertilized egg called?", "answer": "zygote", "domain": "science", "subdomain": "biology"}
+{"question": "Virus causing AIDS?", "answer": "HIV", "domain": "science", "subdomain": "biology"}
+{"question": "Virus causing COVID-19?", "answer": "SARS-CoV-2", "domain": "science", "subdomain": "biology"}
+{"question": "Antibiotic discovered by Fleming?", "answer": "penicillin", "domain": "science", "subdomain": "biology"}
+{"question": "Fungus used in breadmaking?", "answer": "yeast", "domain": "science", "subdomain": "biology"}
+{"question": "Spherical bacteria called?", "answer": "cocci", "domain": "science", "subdomain": "biology"}
+{"question": "Cells producing antibodies?", "answer": "B cells", "domain": "science", "subdomain": "biology"}
+{"question": "Process of programmed cell death?", "answer": "apoptosis", "domain": "science", "subdomain": "biology"}
+{"question": "Protein coat of a virus?", "answer": "capsid", "domain": "science", "subdomain": "biology"}
+{"question": "Process plants lose water through leaves?", "answer": "transpiration", "domain": "science", "subdomain": "biology"}
+{"question": "Vascular tissue transporting water?", "answer": "xylem", "domain": "science", "subdomain": "biology"}
+{"question": "Vascular tissue transporting sugars?", "answer": "phloem", "domain": "science", "subdomain": "biology"}
+{"question": "Male part of a flower?", "answer": "stamen", "domain": "science", "subdomain": "biology"}
+{"question": "Female part of a flower?", "answer": "carpel", "domain": "science", "subdomain": "biology"}
+{"question": "Pigment that absorbs light in plants?", "answer": "chlorophyll", "domain": "science", "subdomain": "biology"}
+{"question": "Gas plants absorb for photosynthesis?", "answer": "carbon dioxide", "domain": "science", "subdomain": "biology"}
+{"question": "Gas plants release during photosynthesis?", "answer": "oxygen", "domain": "science", "subdomain": "biology"}
+{"question": "Trees losing leaves seasonally?", "answer": "deciduous", "domain": "science", "subdomain": "biology"}
+{"question": "Plant hormone promoting fruit ripening?", "answer": "ethylene", "domain": "science", "subdomain": "biology"}
+{"question": "Number of insect legs?", "answer": "six", "domain": "science", "subdomain": "biology"}
+{"question": "Largest animal on Earth?", "answer": "blue whale", "domain": "science", "subdomain": "biology"}
+{"question": "Fastest land animal?", "answer": "cheetah", "domain": "science", "subdomain": "biology"}
+{"question": "Only mammals capable of true flight?", "answer": "bats", "domain": "science", "subdomain": "biology"}
+{"question": "Process of butterfly transformation?", "answer": "metamorphosis", "domain": "science", "subdomain": "biology"}
+{"question": "Animals with backbones?", "answer": "vertebrates", "domain": "science", "subdomain": "biology"}
+{"question": "Organisms producing their own food?", "answer": "autotrophs", "domain": "science", "subdomain": "biology"}
+{"question": "Organisms breaking down dead matter?", "answer": "decomposers", "domain": "science", "subdomain": "biology"}
+{"question": "Symbiosis benefiting both partners?", "answer": "mutualism", "domain": "science", "subdomain": "biology"}
+{"question": "Largest terrestrial biome?", "answer": "taiga", "domain": "science", "subdomain": "biology"}
+{"question": "Largest planet in Solar System?", "answer": "Jupiter", "domain": "science", "subdomain": "astronomy"}
+{"question": "Smallest planet in Solar System?", "answer": "Mercury", "domain": "science", "subdomain": "astronomy"}
+{"question": "Closest planet to the Sun?", "answer": "Mercury", "domain": "science", "subdomain": "astronomy"}
+{"question": "Farthest planet from the Sun?", "answer": "Neptune", "domain": "science", "subdomain": "astronomy"}
+{"question": "Planet known as Red Planet?", "answer": "Mars", "domain": "science", "subdomain": "astronomy"}
+{"question": "Planet with the most prominent rings?", "answer": "Saturn", "domain": "science", "subdomain": "astronomy"}
+{"question": "Hottest planet in Solar System?", "answer": "Venus", "domain": "science", "subdomain": "astronomy"}
+{"question": "Brightest planet seen from Earth?", "answer": "Venus", "domain": "science", "subdomain": "astronomy"}
+{"question": "Only planet known to harbor life?", "answer": "Earth", "domain": "science", "subdomain": "astronomy"}
+{"question": "Number of planets in Solar System?", "answer": "eight", "domain": "science", "subdomain": "astronomy"}
+{"question": "Dwarf planet formerly called ninth planet?", "answer": "Pluto", "domain": "science", "subdomain": "astronomy"}
+{"question": "Largest moon of Saturn?", "answer": "Titan", "domain": "science", "subdomain": "astronomy"}
+{"question": "Largest moon of Jupiter?", "answer": "Ganymede", "domain": "science", "subdomain": "astronomy"}
+{"question": "Largest moon of Uranus?", "answer": "Titania", "domain": "science", "subdomain": "astronomy"}
+{"question": "Moon of Jupiter with active volcanoes?", "answer": "Io", "domain": "science", "subdomain": "astronomy"}
+{"question": "Smallest Galilean moon?", "answer": "Europa", "domain": "science", "subdomain": "astronomy"}
+{"question": "Largest moon of Neptune?", "answer": "Triton", "domain": "science", "subdomain": "astronomy"}
+{"question": "Region between Mars and Jupiter?", "answer": "asteroid belt", "domain": "science", "subdomain": "astronomy"}
+{"question": "Largest object in asteroid belt?", "answer": "Ceres", "domain": "science", "subdomain": "astronomy"}
+{"question": "Icy region beyond Neptune?", "answer": "Kuiper Belt", "domain": "science", "subdomain": "astronomy"}
+{"question": "Distant cloud of icy bodies?", "answer": "Oort Cloud", "domain": "science", "subdomain": "astronomy"}
+{"question": "Icy bodies with glowing tails?", "answer": "comets", "domain": "science", "subdomain": "astronomy"}
+{"question": "Space rock that reaches Earth's surface?", "answer": "meteorite", "domain": "science", "subdomain": "astronomy"}
+{"question": "Space rock burning in Earth's atmosphere?", "answer": "meteor", "domain": "science", "subdomain": "astronomy"}
+{"question": "Galaxy containing Earth?", "answer": "Milky Way", "domain": "science", "subdomain": "astronomy"}
+{"question": "Nearest star to Earth?", "answer": "Sun", "domain": "science", "subdomain": "astronomy"}
+{"question": "Nearest star after the Sun?", "answer": "Proxima Centauri", "domain": "science", "subdomain": "astronomy"}
+{"question": "Nearest large galaxy to Milky Way?", "answer": "Andromeda", "domain": "science", "subdomain": "astronomy"}
+{"question": "Type of galaxy containing Earth?", "answer": "barred spiral", "domain": "science", "subdomain": "astronomy"}
+{"question": "Milky Way's central black hole?", "answer": "Sagittarius A*", "domain": "science", "subdomain": "astronomy"}
+{"question": "Spectral class of the Sun?", "answer": "G2V", "domain": "science", "subdomain": "astronomy"}
+{"question": "Approximate age of the Sun?", "answer": "4.6 billion years", "domain": "science", "subdomain": "astronomy"}
+{"question": "Approximate age of Earth?", "answer": "4.54 billion years", "domain": "science", "subdomain": "astronomy"}
+{"question": "Approximate age of the universe?", "answer": "13.8 billion years", "domain": "science", "subdomain": "astronomy"}
+{"question": "Theory of the universe's origin?", "answer": "Big Bang", "domain": "science", "subdomain": "astronomy"}
+{"question": "Hubble's law relates distance to?", "answer": "recession velocity", "domain": "science", "subdomain": "astronomy"}
+{"question": "Force accelerating cosmic expansion?", "answer": "dark energy", "domain": "science", "subdomain": "astronomy"}
+{"question": "Mysterious unseen mass in galaxies?", "answer": "dark matter", "domain": "science", "subdomain": "astronomy"}
+{"question": "Most abundant element in the universe?", "answer": "hydrogen", "domain": "science", "subdomain": "astronomy"}
+{"question": "Second most abundant element in the universe?", "answer": "helium", "domain": "science", "subdomain": "astronomy"}
+{"question": "Main sequence stars fuse hydrogen into?", "answer": "helium", "domain": "science", "subdomain": "astronomy"}
+{"question": "Explosive death of a massive star?", "answer": "supernova", "domain": "science", "subdomain": "astronomy"}
+{"question": "Dense remnant of a low-mass star?", "answer": "white dwarf", "domain": "science", "subdomain": "astronomy"}
+{"question": "City-sized dense stellar remnant?", "answer": "neutron star", "domain": "science", "subdomain": "astronomy"}
+{"question": "Region with gravity light cannot escape?", "answer": "black hole", "domain": "science", "subdomain": "astronomy"}
+{"question": "Boundary of a black hole?", "answer": "event horizon", "domain": "science", "subdomain": "astronomy"}
+{"question": "Rapidly spinning neutron star with beams?", "answer": "pulsar", "domain": "science", "subdomain": "astronomy"}
+{"question": "Interstellar cloud of gas and dust?", "answer": "nebula", "domain": "science", "subdomain": "astronomy"}
+{"question": "Brightest star in Earth's night sky?", "answer": "Sirius", "domain": "science", "subdomain": "astronomy"}
+{"question": "Red supergiant in Orion?", "answer": "Betelgeuse", "domain": "science", "subdomain": "astronomy"}
+{"question": "North Star?", "answer": "Polaris", "domain": "science", "subdomain": "astronomy"}
+{"question": "Constellation containing the North Star?", "answer": "Ursa Minor", "domain": "science", "subdomain": "astronomy"}
+{"question": "Constellation shaped like a hunter?", "answer": "Orion", "domain": "science", "subdomain": "astronomy"}
+{"question": "Zodiac constellation of twins?", "answer": "Gemini", "domain": "science", "subdomain": "astronomy"}
+{"question": "Distance light travels in one year?", "answer": "light-year", "domain": "science", "subdomain": "astronomy"}
+{"question": "Unit of distance equal to 3.26 light-years?", "answer": "parsec", "domain": "science", "subdomain": "astronomy"}
+{"question": "Instrument used to observe distant objects?", "answer": "telescope", "domain": "science", "subdomain": "astronomy"}
+{"question": "First artificial satellite?", "answer": "Sputnik 1", "domain": "science", "subdomain": "astronomy"}
+{"question": "First human in space?", "answer": "Yuri Gagarin", "domain": "science", "subdomain": "astronomy"}
+{"question": "First human on the Moon?", "answer": "Neil Armstrong", "domain": "science", "subdomain": "astronomy"}
+{"question": "Year of first Moon landing?", "answer": "1969", "domain": "science", "subdomain": "astronomy"}
+{"question": "First woman in space?", "answer": "Valentina Tereshkova", "domain": "science", "subdomain": "astronomy"}
+{"question": "First spacecraft to reach interstellar space?", "answer": "Voyager 1", "domain": "science", "subdomain": "astronomy"}
+{"question": "Largest volcano in Solar System?", "answer": "Olympus Mons", "domain": "science", "subdomain": "astronomy"}
+{"question": "Largest canyon in Solar System?", "answer": "Valles Marineris", "domain": "science", "subdomain": "astronomy"}
+{"question": "Great Red Spot is a storm on?", "answer": "Jupiter", "domain": "science", "subdomain": "astronomy"}
+{"question": "Saturn's rings mostly made of?", "answer": "ice", "domain": "science", "subdomain": "astronomy"}
+{"question": "Outermost layer of the Sun's atmosphere?", "answer": "corona", "domain": "science", "subdomain": "astronomy"}
+{"question": "Visible surface of the Sun?", "answer": "photosphere", "domain": "science", "subdomain": "astronomy"}
+{"question": "Dark cool regions on the Sun's surface?", "answer": "sunspots", "domain": "science", "subdomain": "astronomy"}
+{"question": "Thinnest layer of Earth?", "answer": "crust", "domain": "science", "subdomain": "earth"}
+{"question": "Thickest layer of Earth?", "answer": "mantle", "domain": "science", "subdomain": "earth"}
+{"question": "Innermost layer of Earth?", "answer": "inner core", "domain": "science", "subdomain": "earth"}
+{"question": "Liquid layer of Earth's core?", "answer": "outer core", "domain": "science", "subdomain": "earth"}
+{"question": "Main metal in Earth's core?", "answer": "iron", "domain": "science", "subdomain": "earth"}
+{"question": "Study of Earth's physical structure?", "answer": "geology", "domain": "science", "subdomain": "earth"}
+{"question": "Study of weather?", "answer": "meteorology", "domain": "science", "subdomain": "earth"}
+{"question": "Study of earthquakes?", "answer": "seismology", "domain": "science", "subdomain": "earth"}
+{"question": "Study of volcanoes?", "answer": "volcanology", "domain": "science", "subdomain": "earth"}
+{"question": "Instrument recording earthquakes?", "answer": "seismograph", "domain": "science", "subdomain": "earth"}
+{"question": "Point on surface above earthquake focus?", "answer": "epicenter", "domain": "science", "subdomain": "earth"}
+{"question": "Giant sea wave caused by earthquake?", "answer": "tsunami", "domain": "science", "subdomain": "earth"}
+{"question": "Opening in Earth's crust?", "answer": "volcano", "domain": "science", "subdomain": "earth"}
+{"question": "Molten rock below Earth's surface?", "answer": "magma", "domain": "science", "subdomain": "earth"}
+{"question": "Molten rock above Earth's surface?", "answer": "lava", "domain": "science", "subdomain": "earth"}
+{"question": "Rock formed by cooling magma?", "answer": "igneous rock", "domain": "science", "subdomain": "earth"}
+{"question": "Rock formed from compressed sediments?", "answer": "sedimentary rock", "domain": "science", "subdomain": "earth"}
+{"question": "Rock formed by heat and pressure?", "answer": "metamorphic rock", "domain": "science", "subdomain": "earth"}
+{"question": "Most common igneous rock?", "answer": "basalt", "domain": "science", "subdomain": "earth"}
+{"question": "Most abundant mineral group in Earth's crust?", "answer": "feldspar", "domain": "science", "subdomain": "earth"}
+{"question": "Hardest natural mineral?", "answer": "diamond", "domain": "science", "subdomain": "earth"}
+{"question": "Softest mineral on Mohs scale?", "answer": "talc", "domain": "science", "subdomain": "earth"}
+{"question": "Main mineral in limestone?", "answer": "calcite", "domain": "science", "subdomain": "earth"}
+{"question": "Scale of mineral hardness?", "answer": "Mohs scale", "domain": "science", "subdomain": "earth"}
+{"question": "Theory explaining moving continents?", "answer": "plate tectonics", "domain": "science", "subdomain": "earth"}
+{"question": "Ancient supercontinent?", "answer": "Pangaea", "domain": "science", "subdomain": "earth"}
+{"question": "Scientist who proposed continental drift?", "answer": "Alfred Wegener", "domain": "science", "subdomain": "earth"}
+{"question": "Boundary where plates move apart?", "answer": "divergent boundary", "domain": "science", "subdomain": "earth"}
+{"question": "Boundary where plates collide?", "answer": "convergent boundary", "domain": "science", "subdomain": "earth"}
+{"question": "Boundary where plates slide past?", "answer": "transform boundary", "domain": "science", "subdomain": "earth"}
+{"question": "Deepest ocean trench?", "answer": "Mariana Trench", "domain": "science", "subdomain": "earth"}
+{"question": "Deepest point in the ocean?", "answer": "Challenger Deep", "domain": "science", "subdomain": "earth"}
+{"question": "Largest ocean?", "answer": "Pacific Ocean", "domain": "science", "subdomain": "earth"}
+{"question": "Smallest ocean?", "answer": "Arctic Ocean", "domain": "science", "subdomain": "earth"}
+{"question": "Largest continent?", "answer": "Asia", "domain": "science", "subdomain": "earth"}
+{"question": "Smallest continent?", "answer": "Australia", "domain": "science", "subdomain": "earth"}
+{"question": "Largest desert?", "answer": "Antarctica", "domain": "science", "subdomain": "earth"}
+{"question": "Largest hot desert?", "answer": "Sahara", "domain": "science", "subdomain": "earth"}
+{"question": "Longest river in Africa?", "answer": "Nile", "domain": "science", "subdomain": "earth"}
+{"question": "Largest river by discharge?", "answer": "Amazon", "domain": "science", "subdomain": "earth"}
+{"question": "Highest mountain above sea level?", "answer": "Mount Everest", "domain": "science", "subdomain": "earth"}
+{"question": "Highest mountain in Africa?", "answer": "Kilimanjaro", "domain": "science", "subdomain": "earth"}
+{"question": "Highest mountain range?", "answer": "Himalayas", "domain": "science", "subdomain": "earth"}
+{"question": "Longest mountain range on land?", "answer": "Andes", "domain": "science", "subdomain": "earth"}
+{"question": "Deepest lake?", "answer": "Lake Baikal", "domain": "science", "subdomain": "earth"}
+{"question": "Largest lake by area?", "answer": "Caspian Sea", "domain": "science", "subdomain": "earth"}
+{"question": "Largest freshwater lake by area?", "answer": "Lake Superior", "domain": "science", "subdomain": "earth"}
+{"question": "Lowest land point?", "answer": "Dead Sea shore", "domain": "science", "subdomain": "earth"}
+{"question": "Largest island?", "answer": "Greenland", "domain": "science", "subdomain": "earth"}
+{"question": "Largest coral reef system?", "answer": "Great Barrier Reef", "domain": "science", "subdomain": "earth"}
+{"question": "Tallest waterfall?", "answer": "Angel Falls", "domain": "science", "subdomain": "earth"}
+{"question": "Volcano that destroyed Pompeii?", "answer": "Mount Vesuvius", "domain": "science", "subdomain": "earth"}
+{"question": "Process breaking rocks into sediments?", "answer": "weathering", "domain": "science", "subdomain": "earth"}
+{"question": "Movement of weathered material?", "answer": "erosion", "domain": "science", "subdomain": "earth"}
+{"question": "Large moving mass of ice?", "answer": "glacier", "domain": "science", "subdomain": "earth"}
+{"question": "Deposit left by a glacier?", "answer": "moraine", "domain": "science", "subdomain": "earth"}
+{"question": "Permanently frozen subsoil?", "answer": "permafrost", "domain": "science", "subdomain": "earth"}
+{"question": "Layer where most weather occurs?", "answer": "troposphere", "domain": "science", "subdomain": "earth"}
+{"question": "Layer containing the ozone layer?", "answer": "stratosphere", "domain": "science", "subdomain": "earth"}
+{"question": "Most abundant gas in Earth's atmosphere?", "answer": "nitrogen", "domain": "science", "subdomain": "earth"}
+{"question": "Second most abundant gas in Earth's atmosphere?", "answer": "oxygen", "domain": "science", "subdomain": "earth"}
+{"question": "Atmospheric pressure at sea level?", "answer": "101.325 kPa", "domain": "science", "subdomain": "earth"}
+{"question": "Instrument measuring atmospheric pressure?", "answer": "barometer", "domain": "science", "subdomain": "earth"}
+{"question": "Instrument measuring humidity?", "answer": "hygrometer", "domain": "science", "subdomain": "earth"}
+{"question": "Instrument measuring wind speed?", "answer": "anemometer", "domain": "science", "subdomain": "earth"}
+{"question": "Violent tropical storm in the Atlantic?", "answer": "hurricane", "domain": "science", "subdomain": "earth"}
+{"question": "Funnel cloud touching the ground?", "answer": "tornado", "domain": "science", "subdomain": "earth"}
+{"question": "Frozen rain pellets?", "answer": "hail", "domain": "science", "subdomain": "earth"}
+{"question": "Ice changing directly to vapor?", "answer": "sublimation", "domain": "science", "subdomain": "earth"}
+{"question": "Water vapor changing directly to ice?", "answer": "deposition", "domain": "science", "subdomain": "earth"}
+{"question": "Main cause of Earth's seasons?", "answer": "axial tilt", "domain": "science", "subdomain": "earth"}
+{"question": "Approximate axial tilt of Earth?", "answer": "23.5 degrees", "domain": "science", "subdomain": "earth"}
+{"question": "Line of latitude at 0 degrees?", "answer": "equator", "domain": "science", "subdomain": "earth"}
+{"question": "Line of longitude at 0 degrees?", "answer": "prime meridian", "domain": "science", "subdomain": "earth"}
+{"question": "Lines connecting equal elevation on maps?", "answer": "contour lines", "domain": "science", "subdomain": "earth"}
+{"question": "Normal human body temperature in Celsius?", "answer": "37 °C", "domain": "science", "subdomain": "health"}
+{"question": "Normal human body temperature in Fahrenheit?", "answer": "98.6 °F", "domain": "science", "subdomain": "health"}
+{"question": "Normal resting heart rate in adults?", "answer": "60–100 bpm", "domain": "science", "subdomain": "health"}
+{"question": "Normal resting breathing rate in adults?", "answer": "12–20 breaths per minute", "domain": "science", "subdomain": "health"}
+{"question": "Medical term for upper blood pressure number?", "answer": "systolic pressure", "domain": "science", "subdomain": "health"}
+{"question": "Number of bones in human hand?", "answer": "27", "domain": "science", "subdomain": "health"}
+{"question": "Number of bones in human foot?", "answer": "26", "domain": "science", "subdomain": "health"}
+{"question": "Number of bones in human skull?", "answer": "22", "domain": "science", "subdomain": "health"}
+{"question": "Number of pairs of ribs?", "answer": "12", "domain": "science", "subdomain": "health"}
+{"question": "Number of pairs of spinal nerves?", "answer": "31", "domain": "science", "subdomain": "health"}
+{"question": "Largest bone in human body?", "answer": "femur", "domain": "science", "subdomain": "health"}
+{"question": "Smallest bone in human body?", "answer": "stapes", "domain": "science", "subdomain": "health"}
+{"question": "Hardest substance in human body?", "answer": "tooth enamel", "domain": "science", "subdomain": "health"}
+{"question": "Number of vertebrae in adult human spine?", "answer": "26", "domain": "science", "subdomain": "health"}
+{"question": "Number of organ systems in human body?", "answer": "11", "domain": "science", "subdomain": "health"}
+{"question": "Largest muscle in human body?", "answer": "gluteus maximus", "domain": "science", "subdomain": "health"}
+{"question": "Muscle type attached to bones?", "answer": "skeletal muscle", "domain": "science", "subdomain": "health"}
+{"question": "Involuntary muscle in internal organs?", "answer": "smooth muscle", "domain": "science", "subdomain": "health"}
+{"question": "Involuntary muscle in the heart?", "answer": "cardiac muscle", "domain": "science", "subdomain": "health"}
+{"question": "Joint type in the shoulder?", "answer": "ball-and-socket joint", "domain": "science", "subdomain": "health"}
+{"question": "Joint type in the elbow?", "answer": "hinge joint", "domain": "science", "subdomain": "health"}
+{"question": "Tissue connecting bone to bone?", "answer": "ligament", "domain": "science", "subdomain": "health"}
+{"question": "Tissue connecting muscle to bone?", "answer": "tendon", "domain": "science", "subdomain": "health"}
+{"question": "Outer layer of the skin?", "answer": "epidermis", "domain": "science", "subdomain": "health"}
+{"question": "Middle layer of the skin?", "answer": "dermis", "domain": "science", "subdomain": "health"}
+{"question": "Pigment giving skin its color?", "answer": "melanin", "domain": "science", "subdomain": "health"}
+{"question": "Colored part of the eye?", "answer": "iris", "domain": "science", "subdomain": "health"}
+{"question": "Opening controlling light entry into eye?", "answer": "pupil", "domain": "science", "subdomain": "health"}
+{"question": "Transparent front of the eye?", "answer": "cornea", "domain": "science", "subdomain": "health"}
+{"question": "Adjustable focusing structure of the eye?", "answer": "lens", "domain": "science", "subdomain": "health"}
+{"question": "Nerve carrying visual signals to brain?", "answer": "optic nerve", "domain": "science", "subdomain": "health"}
+{"question": "Snail-shaped organ of hearing?", "answer": "cochlea", "domain": "science", "subdomain": "health"}
+{"question": "Inner ear structures detecting rotation?", "answer": "semicircular canals", "domain": "science", "subdomain": "health"}
+{"question": "Number of tiny bones in middle ear?", "answer": "three", "domain": "science", "subdomain": "health"}
+{"question": "Organ storing bile?", "answer": "gallbladder", "domain": "science", "subdomain": "health"}
+{"question": "Enzyme in saliva breaking down starch?", "answer": "amylase", "domain": "science", "subdomain": "health"}
+{"question": "Acid in the stomach?", "answer": "hydrochloric acid", "domain": "science", "subdomain": "health"}
+{"question": "Organ producing bile?", "answer": "liver", "domain": "science", "subdomain": "health"}
+{"question": "High blood sugar condition?", "answer": "hyperglycemia", "domain": "science", "subdomain": "health"}
+{"question": "Low blood sugar condition?", "answer": "hypoglycemia", "domain": "science", "subdomain": "health"}
+{"question": "High blood pressure condition?", "answer": "hypertension", "domain": "science", "subdomain": "health"}
+{"question": "Low blood pressure condition?", "answer": "hypotension", "domain": "science", "subdomain": "health"}
+{"question": "Tumor that can spread?", "answer": "malignant", "domain": "science", "subdomain": "health"}
+{"question": "Medical imaging using magnetic fields?", "answer": "MRI", "domain": "science", "subdomain": "health"}
+{"question": "Medical imaging using sound waves?", "answer": "ultrasound", "domain": "science", "subdomain": "health"}
+{"question": "Test recording heart electrical activity?", "answer": "ECG", "domain": "science", "subdomain": "health"}
+{"question": "Test recording brain electrical activity?", "answer": "EEG", "domain": "science", "subdomain": "health"}
+{"question": "Instrument measuring blood pressure?", "answer": "sphygmomanometer", "domain": "science", "subdomain": "health"}
+{"question": "Doctor specializing in heart?", "answer": "cardiologist", "domain": "science", "subdomain": "health"}
+{"question": "Doctor specializing in skin?", "answer": "dermatologist", "domain": "science", "subdomain": "health"}
+{"question": "Doctor specializing in children?", "answer": "pediatrician", "domain": "science", "subdomain": "health"}
+{"question": "Doctor specializing in cancer?", "answer": "oncologist", "domain": "science", "subdomain": "health"}
+{"question": "Study of drugs?", "answer": "pharmacology", "domain": "science", "subdomain": "health"}
+{"question": "Study of disease?", "answer": "pathology", "domain": "science", "subdomain": "health"}
+{"question": "Study of body structure?", "answer": "anatomy", "domain": "science", "subdomain": "health"}
+{"question": "Study of body function?", "answer": "physiology", "domain": "science", "subdomain": "health"}
+{"question": "Study of immune system?", "answer": "immunology", "domain": "science", "subdomain": "health"}
+{"question": "Vaccination provides?", "answer": "immunity", "domain": "science", "subdomain": "health"}
+{"question": "Substance triggering immune response?", "answer": "antigen", "domain": "science", "subdomain": "health"}
+{"question": "Protein produced by immune system?", "answer": "antibody", "domain": "science", "subdomain": "health"}
+{"question": "T cells that kill infected cells?", "answer": "cytotoxic T cells", "domain": "science", "subdomain": "health"}
+{"question": "Organ where T cells mature?", "answer": "thymus", "domain": "science", "subdomain": "health"}
+{"question": "Organ filtering old red blood cells?", "answer": "spleen", "domain": "science", "subdomain": "health"}
+{"question": "Neurodegenerative disease affecting memory?", "answer": "Alzheimer's disease", "domain": "science", "subdomain": "health"}
+{"question": "Disease affecting dopamine-producing neurons?", "answer": "Parkinson's disease", "domain": "science", "subdomain": "health"}
+{"question": "Autoimmune disease attacking myelin?", "answer": "multiple sclerosis", "domain": "science", "subdomain": "health"}
+{"question": "Chronic inflammatory airway disease?", "answer": "asthma", "domain": "science", "subdomain": "health"}
+{"question": "Blocked blood vessel in the brain?", "answer": "stroke", "domain": "science", "subdomain": "health"}
+{"question": "Emergency procedure for cardiac arrest?", "answer": "CPR", "domain": "science", "subdomain": "health"}
+{"question": "BMI stands for?", "answer": "body mass index", "domain": "science", "subdomain": "health"}
+{"question": "BMI formula?", "answer": "weight / height²", "domain": "science", "subdomain": "health"}
+{"question": "Calories per gram of fat?", "answer": "9", "domain": "science", "subdomain": "health"}
+{"question": "Calories per gram of protein?", "answer": "4", "domain": "science", "subdomain": "health"}
+{"question": "Number of essential amino acids in humans?", "answer": "9", "domain": "science", "subdomain": "health"}
+{"question": "Type of fat solid at room temperature?", "answer": "saturated fat", "domain": "science", "subdomain": "health"}
+{"question": "Good cholesterol abbreviation?", "answer": "HDL", "domain": "science", "subdomain": "health"}
+{"question": "Bad cholesterol abbreviation?", "answer": "LDL", "domain": "science", "subdomain": "health"}
+{"question": "Vitamin necessary for blood clotting?", "answer": "vitamin K", "domain": "science", "subdomain": "health"}
+{"question": "Vitamin essential for calcium absorption?", "answer": "vitamin D", "domain": "science", "subdomain": "health"}
+{"question": "Vitamin essential for collagen synthesis?", "answer": "vitamin C", "domain": "science", "subdomain": "health"}
+{"question": "Who proposed the theory of relativity?", "answer": "Albert Einstein", "domain": "science", "subdomain": "scientists"}
+{"question": "Famous equation E = mc² attributed to?", "answer": "Albert Einstein", "domain": "science", "subdomain": "scientists"}
+{"question": "Who won Nobel Prize for photoelectric effect?", "answer": "Albert Einstein", "domain": "science", "subdomain": "scientists"}
+{"question": "Who formulated laws of motion?", "answer": "Isaac Newton", "domain": "science", "subdomain": "scientists"}
+{"question": "Who formulated law of universal gravitation?", "answer": "Isaac Newton", "domain": "science", "subdomain": "scientists"}
+{"question": "Who discovered penicillin?", "answer": "Alexander Fleming", "domain": "science", "subdomain": "scientists"}
+{"question": "Who discovered X-rays?", "answer": "Wilhelm Röntgen", "domain": "science", "subdomain": "scientists"}
+{"question": "Who discovered the electron?", "answer": "J.J. Thomson", "domain": "science", "subdomain": "scientists"}
+{"question": "Who discovered the atomic nucleus?", "answer": "Ernest Rutherford", "domain": "science", "subdomain": "scientists"}
+{"question": "Who discovered the neutron?", "answer": "James Chadwick", "domain": "science", "subdomain": "scientists"}
+{"question": "Who proposed the Bohr model of the atom?", "answer": "Niels Bohr", "domain": "science", "subdomain": "scientists"}
+{"question": "Who formulated the uncertainty principle?", "answer": "Werner Heisenberg", "domain": "science", "subdomain": "scientists"}
+{"question": "Who proposed the Schrödinger equation?", "answer": "Erwin Schrödinger", "domain": "science", "subdomain": "scientists"}
+{"question": "Who proposed antimatter?", "answer": "Paul Dirac", "domain": "science", "subdomain": "scientists"}
+{"question": "Who created the first periodic table?", "answer": "Dmitri Mendeleev", "domain": "science", "subdomain": "scientists"}
+{"question": "Who discovered hydrogen?", "answer": "Henry Cavendish", "domain": "science", "subdomain": "scientists"}
+{"question": "English chemist credited with discovering oxygen?", "answer": "Joseph Priestley", "domain": "science", "subdomain": "scientists"}
+{"question": "Who discovered argon?", "answer": "Lord Rayleigh and William Ramsay", "domain": "science", "subdomain": "scientists"}
+{"question": "Who proposed modern atomic theory?", "answer": "John Dalton", "domain": "science", "subdomain": "scientists"}
+{"question": "Who discovered radium?", "answer": "Marie and Pierre Curie", "domain": "science", "subdomain": "scientists"}
+{"question": "First woman to win Nobel Prize?", "answer": "Marie Curie", "domain": "science", "subdomain": "scientists"}
+{"question": "Who invented dynamite?", "answer": "Alfred Nobel", "domain": "science", "subdomain": "scientists"}
+{"question": "Who invented the phonograph?", "answer": "Thomas Edison", "domain": "science", "subdomain": "scientists"}
+{"question": "Who invented the telephone?", "answer": "Alexander Graham Bell", "domain": "science", "subdomain": "scientists"}
+{"question": "Who sent the first transatlantic radio signal?", "answer": "Guglielmo Marconi", "domain": "science", "subdomain": "scientists"}
+{"question": "Who invented the printing press?", "answer": "Johannes Gutenberg", "domain": "science", "subdomain": "scientists"}
+{"question": "Who improved the steam engine?", "answer": "James Watt", "domain": "science", "subdomain": "scientists"}
+{"question": "Who invented the practical airplane?", "answer": "Wright brothers", "domain": "science", "subdomain": "scientists"}
+{"question": "Who invented the World Wide Web?", "answer": "Tim Berners-Lee", "domain": "science", "subdomain": "scientists"}
+{"question": "Who first published telescopic astronomical observations?", "answer": "Galileo Galilei", "domain": "science", "subdomain": "scientists"}
+{"question": "Who discovered Jupiter's four largest moons?", "answer": "Galileo Galilei", "domain": "science", "subdomain": "scientists"}
+{"question": "Who discovered the rings of Saturn?", "answer": "Christiaan Huygens", "domain": "science", "subdomain": "scientists"}
+{"question": "Who discovered laws of planetary motion?", "answer": "Johannes Kepler", "domain": "science", "subdomain": "scientists"}
+{"question": "Who proposed the modern heliocentric model?", "answer": "Nicolaus Copernicus", "domain": "science", "subdomain": "scientists"}
+{"question": "Who discovered Uranus?", "answer": "William Herschel", "domain": "science", "subdomain": "scientists"}
+{"question": "Who observed Neptune using Le Verrier's predictions?", "answer": "Johann Galle", "domain": "science", "subdomain": "scientists"}
+{"question": "Who discovered Pluto?", "answer": "Clyde Tombaugh", "domain": "science", "subdomain": "scientists"}
+{"question": "Who observed that distant galaxies are receding?", "answer": "Edwin Hubble", "domain": "science", "subdomain": "scientists"}
+{"question": "Who co-discovered the cosmic microwave background?", "answer": "Penzias and Wilson", "domain": "science", "subdomain": "scientists"}
+{"question": "Who first proposed the Big Bang theory?", "answer": "Georges Lemaître", "domain": "science", "subdomain": "scientists"}
+{"question": "Who coined the term Big Bang?", "answer": "Fred Hoyle", "domain": "science", "subdomain": "scientists"}
+{"question": "Who discovered pulsars?", "answer": "Jocelyn Bell Burnell", "domain": "science", "subdomain": "scientists"}
+{"question": "Who proposed Hawking radiation?", "answer": "Stephen Hawking", "domain": "science", "subdomain": "scientists"}
+{"question": "Who invented the pendulum clock?", "answer": "Christiaan Huygens", "domain": "science", "subdomain": "scientists"}
+{"question": "Who formulated the principle of buoyancy?", "answer": "Archimedes", "domain": "science", "subdomain": "scientists"}
+{"question": "Who wrote the Elements?", "answer": "Euclid", "domain": "science", "subdomain": "scientists"}
+{"question": "Who first calculated Earth's circumference accurately?", "answer": "Eratosthenes", "domain": "science", "subdomain": "scientists"}
+{"question": "Who developed algebra and gave it its name?", "answer": "Al-Khwarizmi", "domain": "science", "subdomain": "scientists"}
+{"question": "Who is called the father of medicine?", "answer": "Hippocrates", "domain": "science", "subdomain": "scientists"}
+{"question": "Who developed the smallpox vaccine?", "answer": "Edward Jenner", "domain": "science", "subdomain": "scientists"}
+{"question": "Who proposed the germ theory of disease?", "answer": "Louis Pasteur", "domain": "science", "subdomain": "scientists"}
+{"question": "Who developed antiseptic surgery?", "answer": "Joseph Lister", "domain": "science", "subdomain": "scientists"}
+{"question": "Who promoted handwashing to prevent infection?", "answer": "Ignaz Semmelweis", "domain": "science", "subdomain": "scientists"}
+{"question": "Who discovered bacteria using microscopes?", "answer": "Antonie van Leeuwenhoek", "domain": "science", "subdomain": "scientists"}
+{"question": "Who coined the term cell?", "answer": "Robert Hooke", "domain": "science", "subdomain": "scientists"}
+{"question": "Who discovered the cell nucleus?", "answer": "Robert Brown", "domain": "science", "subdomain": "scientists"}
+{"question": "Who proposed cell theory with Theodor Schwann?", "answer": "Matthias Schleiden", "domain": "science", "subdomain": "scientists"}
+{"question": "Who discovered blood circulation?", "answer": "William Harvey", "domain": "science", "subdomain": "scientists"}
+{"question": "Who discovered ABO blood groups?", "answer": "Karl Landsteiner", "domain": "science", "subdomain": "scientists"}
+{"question": "Who independently proposed natural selection?", "answer": "Alfred Russel Wallace", "domain": "science", "subdomain": "scientists"}
+{"question": "Who wrote On the Origin of Species?", "answer": "Charles Darwin", "domain": "science", "subdomain": "scientists"}
+{"question": "Who built the first DNA double helix model?", "answer": "James Watson and Francis Crick", "domain": "science", "subdomain": "scientists"}
+{"question": "Who produced key X-ray diffraction images of DNA?", "answer": "Rosalind Franklin", "domain": "science", "subdomain": "scientists"}
+{"question": "Who discovered transposable genetic elements?", "answer": "Barbara McClintock", "domain": "science", "subdomain": "scientists"}
+{"question": "Who developed CRISPR gene editing?", "answer": "Jennifer Doudna and Emmanuelle Charpentier", "domain": "science", "subdomain": "scientists"}
+{"question": "Who invented the polymerase chain reaction?", "answer": "Kary Mullis", "domain": "science", "subdomain": "scientists"}
+{"question": "Who developed the first successful polio vaccine?", "answer": "Jonas Salk", "domain": "science", "subdomain": "scientists"}
+{"question": "Who performed the first human heart transplant?", "answer": "Christiaan Barnard", "domain": "science", "subdomain": "scientists"}
+{"question": "Who invented the stethoscope?", "answer": "René Laennec", "domain": "science", "subdomain": "scientists"}
+{"question": "Who developed psychoanalysis?", "answer": "Sigmund Freud", "domain": "science", "subdomain": "scientists"}
+{"question": "Who discovered classical conditioning?", "answer": "Ivan Pavlov", "domain": "science", "subdomain": "scientists"}
+{"question": "Who proposed the hierarchy of needs?", "answer": "Abraham Maslow", "domain": "science", "subdomain": "scientists"}
+{"question": "Who founded modern experimental psychology?", "answer": "Wilhelm Wundt", "domain": "science", "subdomain": "scientists"}
+{"question": "Who proposed the law of conservation of mass?", "answer": "Antoine Lavoisier", "domain": "science", "subdomain": "scientists"}
+{"question": "Who formulated Boyle's law?", "answer": "Robert Boyle", "domain": "science", "subdomain": "scientists"}
+{"question": "Who arranged elements by atomic number?", "answer": "Henry Moseley", "domain": "science", "subdomain": "scientists"}
+{"question": "Who discovered nuclear fission experimentally?", "answer": "Otto Hahn and Fritz Strassmann", "domain": "science", "subdomain": "scientists"}
+{"question": "Who built the first nuclear reactor?", "answer": "Enrico Fermi", "domain": "science", "subdomain": "scientists"}
+{"question": "Who was scientific director of the Manhattan Project?", "answer": "J. Robert Oppenheimer", "domain": "science", "subdomain": "scientists"}
+{"question": "Who proposed the Pauli exclusion principle?", "answer": "Wolfgang Pauli", "domain": "science", "subdomain": "scientists"}
+{"question": "Who proposed the neutrino?", "answer": "Wolfgang Pauli", "domain": "science", "subdomain": "scientists"}
+{"question": "Who discovered superconductivity?", "answer": "Heike Kamerlingh Onnes", "domain": "science", "subdomain": "scientists"}
+{"question": "Who proposed the absolute temperature scale?", "answer": "Lord Kelvin", "domain": "science", "subdomain": "scientists"}
+{"question": "Who invented the mercury barometer?", "answer": "Evangelista Torricelli", "domain": "science", "subdomain": "scientists"}
+{"question": "Who discovered electromagnetic induction?", "answer": "Michael Faraday", "domain": "science", "subdomain": "scientists"}
+{"question": "Who discovered electromagnetic waves?", "answer": "Heinrich Hertz", "domain": "science", "subdomain": "scientists"}
+{"question": "Who formulated equations of electromagnetism?", "answer": "James Clerk Maxwell", "domain": "science", "subdomain": "scientists"}
+{"question": "Who proposed the quark model?", "answer": "Murray Gell-Mann and George Zweig", "domain": "science", "subdomain": "scientists"}
+{"question": "Who is the Higgs boson named after?", "answer": "Peter Higgs", "domain": "science", "subdomain": "scientists"}
+{"question": "Who first inferred dark matter?", "answer": "Fritz Zwicky", "domain": "science", "subdomain": "scientists"}

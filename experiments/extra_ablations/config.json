@@ -1,0 +1,31 @@
+{
+  "experiments": [
+    {
+      "name": "loop_depth_ablation",
+      "description": "Compare n_loops in {1,2,4,8} on the alphabet task (seed=0)",
+      "n_loops_tested": [1, 2, 4, 8],
+      "base_config": "exp1_alphabet/config.json",
+      "n_epochs": 80,
+      "seed": 0
+    },
+    {
+      "name": "freeze_size_scaling",
+      "description": "Vary n_freeze_entries in {4,8,16,32,64,128} to test tokens-per-frozen-param ratio",
+      "n_entries_tested": [4, 8, 16, 32, 64, 128],
+      "hypothesis_tok_per_param": 70,
+      "n_train_tokens_estimate": 64000,
+      "seed": 0
+    },
+    {
+      "name": "distractor_entries",
+      "description": "Add n_distractors random entries alongside Z entry; test robustness",
+      "n_distractors_tested": [0, 4, 16, 64],
+      "seed": 0
+    },
+    {
+      "name": "memory_update_without_retraining",
+      "description": "Train model, then write/clear Freeze post-deployment without any retraining",
+      "seed": 0
+    }
+  ]
+}

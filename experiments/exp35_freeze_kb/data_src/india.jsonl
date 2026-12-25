@@ -1,0 +1,600 @@
+{"question":"Capital of Bihar?","answer":"Patna","domain":"india","subdomain":"states"}
+{"question":"Capital of Maharashtra?","answer":"Mumbai","domain":"india","subdomain":"states"}
+{"question":"Capital of Karnataka?","answer":"Bengaluru","domain":"india","subdomain":"states"}
+{"question":"Capital of Tamil Nadu?","answer":"Chennai","domain":"india","subdomain":"states"}
+{"question":"Capital of Kerala?","answer":"Thiruvananthapuram","domain":"india","subdomain":"states"}
+{"question":"Capital of Telangana?","answer":"Hyderabad","domain":"india","subdomain":"states"}
+{"question":"Capital of Odisha?","answer":"Bhubaneswar","domain":"india","subdomain":"states"}
+{"question":"Capital of West Bengal?","answer":"Kolkata","domain":"india","subdomain":"states"}
+{"question":"Capital of Gujarat?","answer":"Gandhinagar","domain":"india","subdomain":"states"}
+{"question":"Capital of Rajasthan?","answer":"Jaipur","domain":"india","subdomain":"states"}
+{"question":"Capital of Uttar Pradesh?","answer":"Lucknow","domain":"india","subdomain":"states"}
+{"question":"Capital of Madhya Pradesh?","answer":"Bhopal","domain":"india","subdomain":"states"}
+{"question":"Capital of Punjab?","answer":"Chandigarh","domain":"india","subdomain":"states"}
+{"question":"Capital of Haryana?","answer":"Chandigarh","domain":"india","subdomain":"states"}
+{"question":"Capital of Jharkhand?","answer":"Ranchi","domain":"india","subdomain":"states"}
+{"question":"Capital of Chhattisgarh?","answer":"Raipur","domain":"india","subdomain":"states"}
+{"question":"Capital of Assam?","answer":"Dispur","domain":"india","subdomain":"states"}
+{"question":"Capital of Sikkim?","answer":"Gangtok","domain":"india","subdomain":"states"}
+{"question":"Capital of Mizoram?","answer":"Aizawl","domain":"india","subdomain":"states"}
+{"question":"Capital of Nagaland?","answer":"Kohima","domain":"india","subdomain":"states"}
+{"question":"Capital of Manipur?","answer":"Imphal","domain":"india","subdomain":"states"}
+{"question":"Capital of Meghalaya?","answer":"Shillong","domain":"india","subdomain":"states"}
+{"question":"Capital of Tripura?","answer":"Agartala","domain":"india","subdomain":"states"}
+{"question":"Capital of Arunachal Pradesh?","answer":"Itanagar","domain":"india","subdomain":"states"}
+{"question":"Capital of Goa?","answer":"Panaji","domain":"india","subdomain":"states"}
+{"question":"Capital of Ladakh?","answer":"Leh","domain":"india","subdomain":"states"}
+{"question":"Capital of Puducherry?","answer":"Puducherry","domain":"india","subdomain":"states"}
+{"question":"Capital of Lakshadweep?","answer":"Kavaratti","domain":"india","subdomain":"states"}
+{"question":"Capital of Dadra, Nagar Haveli and Daman-Diu?","answer":"Daman","domain":"india","subdomain":"states"}
+{"question":"Capital of Chandigarh?","answer":"Chandigarh","domain":"india","subdomain":"states"}
+{"question":"Summer capital of Jammu and Kashmir?","answer":"Srinagar","domain":"india","subdomain":"states"}
+{"question":"Winter capital of Jammu and Kashmir?","answer":"Jammu","domain":"india","subdomain":"states"}
+{"question":"Summer capital of Himachal Pradesh?","answer":"Shimla","domain":"india","subdomain":"states"}
+{"question":"Winter capital of Himachal Pradesh?","answer":"Dharamshala","domain":"india","subdomain":"states"}
+{"question":"How many states does India have?","answer":"28","domain":"india","subdomain":"states"}
+{"question":"How many union territories does India have?","answer":"8","domain":"india","subdomain":"states"}
+{"question":"Largest Indian state by area?","answer":"Rajasthan","domain":"india","subdomain":"states"}
+{"question":"Smallest Indian state by area?","answer":"Goa","domain":"india","subdomain":"states"}
+{"question":"Which state has the longest coastline?","answer":"Gujarat","domain":"india","subdomain":"states"}
+{"question":"Which state is called God's Own Country?","answer":"Kerala","domain":"india","subdomain":"states"}
+{"question":"Which state is called Land of Five Rivers?","answer":"Punjab","domain":"india","subdomain":"states"}
+{"question":"Which state is known as Land of Kings?","answer":"Rajasthan","domain":"india","subdomain":"states"}
+{"question":"Which state is India's largest tea producer?","answer":"Assam","domain":"india","subdomain":"states"}
+{"question":"Which state is called Orchid State?","answer":"Arunachal Pradesh","domain":"india","subdomain":"states"}
+{"question":"Which state is called Land of Rising Sun?","answer":"Arunachal Pradesh","domain":"india","subdomain":"states"}
+{"question":"Which state has living root bridges?","answer":"Meghalaya","domain":"india","subdomain":"states"}
+{"question":"Which state is famous for Chikankari?","answer":"Uttar Pradesh","domain":"india","subdomain":"states"}
+{"question":"Which state is famous for Bandhani?","answer":"Gujarat","domain":"india","subdomain":"states"}
+{"question":"Which state is famous for Patola silk?","answer":"Gujarat","domain":"india","subdomain":"states"}
+{"question":"Which state is famous for Muga silk?","answer":"Assam","domain":"india","subdomain":"states"}
+{"question":"Which state is famous for Kanchipuram sarees?","answer":"Tamil Nadu","domain":"india","subdomain":"states"}
+{"question":"Which state is famous for Mysore silk?","answer":"Karnataka","domain":"india","subdomain":"states"}
+{"question":"Which state is famous for Kalamkari?","answer":"Andhra Pradesh","domain":"india","subdomain":"states"}
+{"question":"Which state is famous for Warli painting?","answer":"Maharashtra","domain":"india","subdomain":"states"}
+{"question":"Which state is famous for Madhubani painting?","answer":"Bihar","domain":"india","subdomain":"states"}
+{"question":"Which state is famous for Pattachitra?","answer":"Odisha","domain":"india","subdomain":"states"}
+{"question":"Which state is famous for Tanjore painting?","answer":"Tamil Nadu","domain":"india","subdomain":"states"}
+{"question":"Which state is famous for Kathakali?","answer":"Kerala","domain":"india","subdomain":"states"}
+{"question":"Which state is famous for Bharatanatyam?","answer":"Tamil Nadu","domain":"india","subdomain":"states"}
+{"question":"Which state is famous for Kuchipudi?","answer":"Andhra Pradesh","domain":"india","subdomain":"states"}
+{"question":"Which state is famous for Odissi?","answer":"Odisha","domain":"india","subdomain":"states"}
+{"question":"Which state is famous for Sattriya dance?","answer":"Assam","domain":"india","subdomain":"states"}
+{"question":"Which state is famous for Manipuri dance?","answer":"Manipur","domain":"india","subdomain":"states"}
+{"question":"Which state is famous for Mohiniyattam?","answer":"Kerala","domain":"india","subdomain":"states"}
+{"question":"Which state is famous for Bihu dance?","answer":"Assam","domain":"india","subdomain":"states"}
+{"question":"Which state is famous for Garba?","answer":"Gujarat","domain":"india","subdomain":"states"}
+{"question":"Which state is famous for Bhangra?","answer":"Punjab","domain":"india","subdomain":"states"}
+{"question":"Which state is famous for Lavani?","answer":"Maharashtra","domain":"india","subdomain":"states"}
+{"question":"Which state is famous for Ghoomar?","answer":"Rajasthan","domain":"india","subdomain":"states"}
+{"question":"Which state is famous for Kalaripayattu?","answer":"Kerala","domain":"india","subdomain":"states"}
+{"question":"Which state is famous for Yakshagana?","answer":"Karnataka","domain":"india","subdomain":"states"}
+{"question":"Which state has Hampi ruins?","answer":"Karnataka","domain":"india","subdomain":"states"}
+{"question":"Which state has Khajuraho temples?","answer":"Madhya Pradesh","domain":"india","subdomain":"states"}
+{"question":"Which state has Konark Sun Temple?","answer":"Odisha","domain":"india","subdomain":"states"}
+{"question":"Which state has Ajanta caves?","answer":"Maharashtra","domain":"india","subdomain":"states"}
+{"question":"Which state has Ellora caves?","answer":"Maharashtra","domain":"india","subdomain":"states"}
+{"question":"Which state has Taj Mahal?","answer":"Uttar Pradesh","domain":"india","subdomain":"states"}
+{"question":"Which state has Gateway of India?","answer":"Maharashtra","domain":"india","subdomain":"states"}
+{"question":"Which state has Charminar?","answer":"Telangana","domain":"india","subdomain":"states"}
+{"question":"Which state has Golden Temple?","answer":"Punjab","domain":"india","subdomain":"states"}
+{"question":"Which state has Victoria Memorial?","answer":"West Bengal","domain":"india","subdomain":"states"}
+{"question":"Which state has Meenakshi Temple?","answer":"Tamil Nadu","domain":"india","subdomain":"states"}
+{"question":"Which state has Somnath Temple?","answer":"Gujarat","domain":"india","subdomain":"states"}
+{"question":"Which state has Jagannath Temple?","answer":"Odisha","domain":"india","subdomain":"states"}
+{"question":"Which state has Kanyakumari?","answer":"Tamil Nadu","domain":"india","subdomain":"states"}
+{"question":"Which state has Rameswaram?","answer":"Tamil Nadu","domain":"india","subdomain":"states"}
+{"question":"Which state has Bodh Gaya?","answer":"Bihar","domain":"india","subdomain":"states"}
+{"question":"Which state has Sanchi Stupa?","answer":"Madhya Pradesh","domain":"india","subdomain":"states"}
+{"question":"Which state has Nalanda ruins?","answer":"Bihar","domain":"india","subdomain":"states"}
+{"question":"Which state has Mahabalipuram?","answer":"Tamil Nadu","domain":"india","subdomain":"states"}
+{"question":"Which state has Elephanta Caves?","answer":"Maharashtra","domain":"india","subdomain":"states"}
+{"question":"Which state has Hawa Mahal?","answer":"Rajasthan","domain":"india","subdomain":"states"}
+{"question":"Which state has Amber Fort?","answer":"Rajasthan","domain":"india","subdomain":"states"}
+{"question":"Which state has Ranthambore National Park?","answer":"Rajasthan","domain":"india","subdomain":"states"}
+{"question":"Which state has Gir National Park?","answer":"Gujarat","domain":"india","subdomain":"states"}
+{"question":"Which state has Kanha National Park?","answer":"Madhya Pradesh","domain":"india","subdomain":"states"}
+{"question":"Which state has Periyar National Park?","answer":"Kerala","domain":"india","subdomain":"states"}
+{"question":"Which state has Bandipur National Park?","answer":"Karnataka","domain":"india","subdomain":"states"}
+{"question":"Which state has Jim Corbett National Park?","answer":"Uttarakhand","domain":"india","subdomain":"states"}
+{"question":"Which state has Silent Valley National Park?","answer":"Kerala","domain":"india","subdomain":"states"}
+{"question":"Which state has Keoladeo National Park?","answer":"Rajasthan","domain":"india","subdomain":"states"}
+{"question":"Which state has Kaziranga National Park?","answer":"Assam","domain":"india","subdomain":"states"}
+{"question":"Which state has Nanda Devi peak?","answer":"Uttarakhand","domain":"india","subdomain":"states"}
+{"question":"Which state has Kanchenjunga?","answer":"Sikkim","domain":"india","subdomain":"states"}
+{"question":"Which state has Anamudi peak?","answer":"Kerala","domain":"india","subdomain":"states"}
+{"question":"Which state has Dal Lake?","answer":"Jammu and Kashmir","domain":"india","subdomain":"states"}
+{"question":"Which state has Loktak Lake?","answer":"Manipur","domain":"india","subdomain":"states"}
+{"question":"Which state has Chilika Lake?","answer":"Odisha","domain":"india","subdomain":"states"}
+{"question":"Which state has Vembanad Lake?","answer":"Kerala","domain":"india","subdomain":"states"}
+{"question":"Which state has Hirakud Dam?","answer":"Odisha","domain":"india","subdomain":"states"}
+{"question":"Longest river in India?","answer":"Ganga","domain":"india","subdomain":"geography"}
+{"question":"Longest river entirely within India?","answer":"Godavari","domain":"india","subdomain":"geography"}
+{"question":"Which river is called Dakshin Ganga?","answer":"Godavari","domain":"india","subdomain":"geography"}
+{"question":"Largest tributary of Ganga?","answer":"Yamuna","domain":"india","subdomain":"geography"}
+{"question":"Which river flows through Delhi?","answer":"Yamuna","domain":"india","subdomain":"geography"}
+{"question":"Which river is called Sorrow of Bihar?","answer":"Kosi","domain":"india","subdomain":"geography"}
+{"question":"Which river was called Sorrow of Bengal?","answer":"Damodar","domain":"india","subdomain":"geography"}
+{"question":"Longest river in Rajasthan?","answer":"Luni","domain":"india","subdomain":"geography"}
+{"question":"Longest river in Kerala?","answer":"Periyar","domain":"india","subdomain":"geography"}
+{"question":"Longest river in Tamil Nadu?","answer":"Cauvery","domain":"india","subdomain":"geography"}
+{"question":"Which river flows through Ahmedabad?","answer":"Sabarmati","domain":"india","subdomain":"geography"}
+{"question":"Which river flows through Srinagar?","answer":"Jhelum","domain":"india","subdomain":"geography"}
+{"question":"Which is Yamuna's longest tributary?","answer":"Chambal","domain":"india","subdomain":"geography"}
+{"question":"Bhagirathi and Alaknanda meet at?","answer":"Devprayag","domain":"india","subdomain":"geography"}
+{"question":"Which river originates at Gangotri glacier?","answer":"Bhagirathi","domain":"india","subdomain":"geography"}
+{"question":"Which river originates at Yamunotri?","answer":"Yamuna","domain":"india","subdomain":"geography"}
+{"question":"Which Indus tributary is longest in India?","answer":"Sutlej","domain":"india","subdomain":"geography"}
+{"question":"Which major river flows westward?","answer":"Narmada","domain":"india","subdomain":"geography"}
+{"question":"Narmada flows through which valley?","answer":"Rift valley","domain":"india","subdomain":"geography"}
+{"question":"Narmada originates at which hill?","answer":"Amarkantak","domain":"india","subdomain":"geography"}
+{"question":"Which river joins Arabian Sea near Surat?","answer":"Tapti","domain":"india","subdomain":"geography"}
+{"question":"Which river is called Tsangpo in Tibet?","answer":"Brahmaputra","domain":"india","subdomain":"geography"}
+{"question":"Majuli island lies on which river?","answer":"Brahmaputra","domain":"india","subdomain":"geography"}
+{"question":"Which river flows through Guwahati?","answer":"Brahmaputra","domain":"india","subdomain":"geography"}
+{"question":"Which river flows through Varanasi?","answer":"Ganga","domain":"india","subdomain":"geography"}
+{"question":"Which river flows through Patna?","answer":"Ganga","domain":"india","subdomain":"geography"}
+{"question":"Tungabhadra is a tributary of?","answer":"Krishna","domain":"india","subdomain":"geography"}
+{"question":"Which river flows through Vijayawada?","answer":"Krishna","domain":"india","subdomain":"geography"}
+{"question":"Son river originates from?","answer":"Amarkantak","domain":"india","subdomain":"geography"}
+{"question":"Tunga and Bhadra rivers form?","answer":"Tungabhadra","domain":"india","subdomain":"geography"}
+{"question":"Highest peak in India?","answer":"Kangchenjunga","domain":"india","subdomain":"geography"}
+{"question":"Highest peak in the world?","answer":"Mount Everest","domain":"india","subdomain":"geography"}
+{"question":"Highest peak in South India?","answer":"Anamudi","domain":"india","subdomain":"geography"}
+{"question":"Highest peak in Nilgiris?","answer":"Doddabetta","domain":"india","subdomain":"geography"}
+{"question":"Highest peak in Aravalli Range?","answer":"Guru Shikhar","domain":"india","subdomain":"geography"}
+{"question":"Oldest mountain range in India?","answer":"Aravalli","domain":"india","subdomain":"geography"}
+{"question":"Youngest mountain range in India?","answer":"Himalayas","domain":"india","subdomain":"geography"}
+{"question":"Which range separates India from Tibet?","answer":"Himalayas","domain":"india","subdomain":"geography"}
+{"question":"Which range runs along west coast?","answer":"Western Ghats","domain":"india","subdomain":"geography"}
+{"question":"Which range runs along east coast?","answer":"Eastern Ghats","domain":"india","subdomain":"geography"}
+{"question":"Which range lies north of Narmada?","answer":"Vindhya","domain":"india","subdomain":"geography"}
+{"question":"Which range lies south of Narmada?","answer":"Satpura","domain":"india","subdomain":"geography"}
+{"question":"K2 lies in which range?","answer":"Karakoram","domain":"india","subdomain":"geography"}
+{"question":"Nathu La pass is in which state?","answer":"Sikkim","domain":"india","subdomain":"geography"}
+{"question":"Rohtang Pass is in which state?","answer":"Himachal Pradesh","domain":"india","subdomain":"geography"}
+{"question":"Toda tribe lives in which hills?","answer":"Nilgiri Hills","domain":"india","subdomain":"geography"}
+{"question":"Sahyadri is another name for?","answer":"Western Ghats","domain":"india","subdomain":"geography"}
+{"question":"Largest plateau in India?","answer":"Deccan Plateau","domain":"india","subdomain":"geography"}
+{"question":"Plateau between Aravalli and Vindhya?","answer":"Malwa Plateau","domain":"india","subdomain":"geography"}
+{"question":"Mineral-rich plateau in Jharkhand?","answer":"Chota Nagpur Plateau","domain":"india","subdomain":"geography"}
+{"question":"Desert in Rajasthan?","answer":"Thar Desert","domain":"india","subdomain":"geography"}
+{"question":"Largest salt desert in India?","answer":"Rann of Kutch","domain":"india","subdomain":"geography"}
+{"question":"India's cold desert region?","answer":"Ladakh","domain":"india","subdomain":"geography"}
+{"question":"Largest delta in the world?","answer":"Sundarbans Delta","domain":"india","subdomain":"geography"}
+{"question":"Largest lagoon in India?","answer":"Chilika Lake","domain":"india","subdomain":"geography"}
+{"question":"Largest freshwater lake in India?","answer":"Wular Lake","domain":"india","subdomain":"geography"}
+{"question":"Longest lake in India?","answer":"Vembanad","domain":"india","subdomain":"geography"}
+{"question":"Lake famous for floating islands?","answer":"Loktak","domain":"india","subdomain":"geography"}
+{"question":"Saline lake in Rajasthan?","answer":"Sambhar","domain":"india","subdomain":"geography"}
+{"question":"Lake in Srinagar?","answer":"Dal Lake","domain":"india","subdomain":"geography"}
+{"question":"Which lake lies between Krishna and Godavari deltas?","answer":"Kolleru Lake","domain":"india","subdomain":"geography"}
+{"question":"Southernmost point of mainland India?","answer":"Kanyakumari","domain":"india","subdomain":"geography"}
+{"question":"Southernmost point of India?","answer":"Indira Point","domain":"india","subdomain":"geography"}
+{"question":"Strait separating India from Sri Lanka?","answer":"Palk Strait","domain":"india","subdomain":"geography"}
+{"question":"Sea west of India?","answer":"Arabian Sea","domain":"india","subdomain":"geography"}
+{"question":"Bay east of India?","answer":"Bay of Bengal","domain":"india","subdomain":"geography"}
+{"question":"Ocean south of India?","answer":"Indian Ocean","domain":"india","subdomain":"geography"}
+{"question":"Island country south of India?","answer":"Sri Lanka","domain":"india","subdomain":"geography"}
+{"question":"Island group in Bay of Bengal?","answer":"Andaman and Nicobar Islands","domain":"india","subdomain":"geography"}
+{"question":"Largest river basin in India?","answer":"Ganga basin","domain":"india","subdomain":"geography"}
+{"question":"Largest national park in India?","answer":"Hemis National Park","domain":"india","subdomain":"geography"}
+{"question":"Smallest national park in India?","answer":"South Button Island National Park","domain":"india","subdomain":"geography"}
+{"question":"India's first national park?","answer":"Jim Corbett National Park","domain":"india","subdomain":"geography"}
+{"question":"Project Tiger was launched in?","answer":"1973","domain":"india","subdomain":"geography"}
+{"question":"Only floating national park in India?","answer":"Keibul Lamjao","domain":"india","subdomain":"geography"}
+{"question":"National park famous for Asiatic lions?","answer":"Gir National Park","domain":"india","subdomain":"geography"}
+{"question":"National park famous for one-horned rhino?","answer":"Kaziranga National Park","domain":"india","subdomain":"geography"}
+{"question":"India's first biosphere reserve?","answer":"Nilgiri","domain":"india","subdomain":"geography"}
+{"question":"Largest mangrove forest in the world?","answer":"Sundarbans","domain":"india","subdomain":"geography"}
+{"question":"Only habitat of Asiatic wild ass?","answer":"Little Rann of Kutch","domain":"india","subdomain":"geography"}
+{"question":"Most widespread soil in India?","answer":"Alluvial soil","domain":"india","subdomain":"geography"}
+{"question":"Soil best for cotton?","answer":"Black soil","domain":"india","subdomain":"geography"}
+{"question":"Which monsoon brings most rain?","answer":"South-west monsoon","domain":"india","subdomain":"geography"}
+{"question":"Mawsynram is in which state?","answer":"Meghalaya","domain":"india","subdomain":"geography"}
+{"question":"Which latitude passes through India?","answer":"Tropic of Cancer","domain":"india","subdomain":"geography"}
+{"question":"Who founded Maurya dynasty?","answer":"Chandragupta Maurya","domain":"india","subdomain":"history"}
+{"question":"Who was Chandragupta's advisor?","answer":"Chanakya","domain":"india","subdomain":"history"}
+{"question":"Chanakya is also known as?","answer":"Kautilya","domain":"india","subdomain":"history"}
+{"question":"Which battle changed Ashoka?","answer":"Kalinga War","domain":"india","subdomain":"history"}
+{"question":"Ashoka belonged to which dynasty?","answer":"Maurya","domain":"india","subdomain":"history"}
+{"question":"Where is Ashoka's Lion Capital?","answer":"Sarnath","domain":"india","subdomain":"history"}
+{"question":"Who built the first Sanchi Stupa?","answer":"Ashoka","domain":"india","subdomain":"history"}
+{"question":"Which Gupta ruler was called Indian Napoleon?","answer":"Samudragupta","domain":"india","subdomain":"history"}
+{"question":"Who composed Allahabad Pillar inscription?","answer":"Harishena","domain":"india","subdomain":"history"}
+{"question":"Which Gupta king patronised Kalidasa?","answer":"Chandragupta II","domain":"india","subdomain":"history"}
+{"question":"Who wrote Abhijnanashakuntalam?","answer":"Kalidasa","domain":"india","subdomain":"history"}
+{"question":"Who wrote Natyashastra?","answer":"Bharata Muni","domain":"india","subdomain":"history"}
+{"question":"Who wrote Ramayana?","answer":"Valmiki","domain":"india","subdomain":"history"}
+{"question":"Who wrote Mahabharata?","answer":"Vyasa","domain":"india","subdomain":"history"}
+{"question":"Who wrote Panchatantra?","answer":"Vishnu Sharma","domain":"india","subdomain":"history"}
+{"question":"Who founded Gupta Empire?","answer":"Chandragupta I","domain":"india","subdomain":"history"}
+{"question":"Which Chinese pilgrim visited Chandragupta II?","answer":"Faxian","domain":"india","subdomain":"history"}
+{"question":"Which Chinese pilgrim visited Harsha?","answer":"Xuanzang","domain":"india","subdomain":"history"}
+{"question":"Who wrote Harshacharita?","answer":"Banabhatta","domain":"india","subdomain":"history"}
+{"question":"Who ruled Kanauj and Thanesar?","answer":"Harshavardhana","domain":"india","subdomain":"history"}
+{"question":"Who founded Nalanda University?","answer":"Kumaragupta I","domain":"india","subdomain":"history"}
+{"question":"Who wrote Geet Govind?","answer":"Jayadeva","domain":"india","subdomain":"history"}
+{"question":"Who founded Vijayanagara Empire?","answer":"Harihara and Bukka","domain":"india","subdomain":"history"}
+{"question":"Which empire had capital Hampi?","answer":"Vijayanagara","domain":"india","subdomain":"history"}
+{"question":"Who was the greatest Vijayanagara ruler?","answer":"Krishnadevaraya","domain":"india","subdomain":"history"}
+{"question":"Who wrote Amuktamalyada?","answer":"Krishnadevaraya","domain":"india","subdomain":"history"}
+{"question":"Who founded Chola Empire?","answer":"Vijayalaya","domain":"india","subdomain":"history"}
+{"question":"Who built Brihadeeswarar Temple?","answer":"Rajaraja Chola I","domain":"india","subdomain":"history"}
+{"question":"Who built Gangaikonda Cholapuram?","answer":"Rajendra Chola I","domain":"india","subdomain":"history"}
+{"question":"Who founded Pala dynasty?","answer":"Gopala","domain":"india","subdomain":"history"}
+{"question":"Who defeated Prithviraj Chauhan?","answer":"Muhammad Ghori","domain":"india","subdomain":"history"}
+{"question":"Which battle did Ghori win in 1192?","answer":"Second Battle of Tarain","domain":"india","subdomain":"history"}
+{"question":"Who founded Delhi Sultanate?","answer":"Qutb-ud-din Aibak","domain":"india","subdomain":"history"}
+{"question":"Who completed Qutub Minar?","answer":"Iltutmish","domain":"india","subdomain":"history"}
+{"question":"Who was the first woman ruler of Delhi?","answer":"Razia Sultana","domain":"india","subdomain":"history"}
+{"question":"Who shifted capital to Daulatabad?","answer":"Muhammad bin Tughlaq","domain":"india","subdomain":"history"}
+{"question":"Who founded Tughlaq dynasty?","answer":"Ghiyasuddin Tughlaq","domain":"india","subdomain":"history"}
+{"question":"Who founded Khalji dynasty?","answer":"Jalal-ud-din Khalji","domain":"india","subdomain":"history"}
+{"question":"Who was the most famous Khalji ruler?","answer":"Alauddin Khalji","domain":"india","subdomain":"history"}
+{"question":"Who invaded India in 1398?","answer":"Timur","domain":"india","subdomain":"history"}
+{"question":"Who founded Sayyid dynasty?","answer":"Khizr Khan","domain":"india","subdomain":"history"}
+{"question":"Who founded Lodi dynasty?","answer":"Bahlul Lodi","domain":"india","subdomain":"history"}
+{"question":"Who was the last Delhi Sultan?","answer":"Ibrahim Lodi","domain":"india","subdomain":"history"}
+{"question":"Who defeated Ibrahim Lodi?","answer":"Babur","domain":"india","subdomain":"history"}
+{"question":"Which battle founded Mughal Empire?","answer":"First Battle of Panipat","domain":"india","subdomain":"history"}
+{"question":"Which Mughal emperor lost to Sher Shah?","answer":"Humayun","domain":"india","subdomain":"history"}
+{"question":"Who was Akbar's regent?","answer":"Bairam Khan","domain":"india","subdomain":"history"}
+{"question":"Who founded Din-i-Ilahi?","answer":"Akbar","domain":"india","subdomain":"history"}
+{"question":"Who built Fatehpur Sikri?","answer":"Akbar","domain":"india","subdomain":"history"}
+{"question":"Who built Taj Mahal?","answer":"Shah Jahan","domain":"india","subdomain":"history"}
+{"question":"Who built Red Fort in Delhi?","answer":"Shah Jahan","domain":"india","subdomain":"history"}
+{"question":"Which emperor was imprisoned by Aurangzeb?","answer":"Shah Jahan","domain":"india","subdomain":"history"}
+{"question":"Who was the last Mughal emperor?","answer":"Bahadur Shah Zafar","domain":"india","subdomain":"history"}
+{"question":"Which emperor was called Alamgir?","answer":"Aurangzeb","domain":"india","subdomain":"history"}
+{"question":"Which Mughal ruler was called Zinda Pir?","answer":"Aurangzeb","domain":"india","subdomain":"history"}
+{"question":"Who founded Maratha Empire?","answer":"Shivaji","domain":"india","subdomain":"history"}
+{"question":"Who was Shivaji's mother?","answer":"Jijabai","domain":"india","subdomain":"history"}
+{"question":"Which Peshwa expanded Maratha power most?","answer":"Baji Rao I","domain":"india","subdomain":"history"}
+{"question":"Who founded Sikh religion?","answer":"Guru Nanak","domain":"india","subdomain":"history"}
+{"question":"Who compiled Adi Granth?","answer":"Guru Arjan Dev","domain":"india","subdomain":"history"}
+{"question":"Who founded Khalsa?","answer":"Guru Gobind Singh","domain":"india","subdomain":"history"}
+{"question":"Who was the last Sikh Guru?","answer":"Guru Gobind Singh","domain":"india","subdomain":"history"}
+{"question":"Who wrote Ramcharitmanas?","answer":"Tulsidas","domain":"india","subdomain":"history"}
+{"question":"Who founded Brahmo Samaj?","answer":"Raja Ram Mohan Roy","domain":"india","subdomain":"history"}
+{"question":"Who founded Arya Samaj?","answer":"Dayanand Saraswati","domain":"india","subdomain":"history"}
+{"question":"Who founded Ramakrishna Mission?","answer":"Swami Vivekananda","domain":"india","subdomain":"history"}
+{"question":"Who was the first Governor-General of Bengal?","answer":"Warren Hastings","domain":"india","subdomain":"history"}
+{"question":"Who was the first Viceroy of India?","answer":"Lord Canning","domain":"india","subdomain":"history"}
+{"question":"Who introduced Permanent Settlement?","answer":"Lord Cornwallis","domain":"india","subdomain":"history"}
+{"question":"Who introduced Doctrine of Lapse?","answer":"Lord Dalhousie","domain":"india","subdomain":"history"}
+{"question":"Who founded Indian National Congress?","answer":"A.O. Hume","domain":"india","subdomain":"history"}
+{"question":"Where was first INC session held?","answer":"Bombay","domain":"india","subdomain":"history"}
+{"question":"Who was first INC president?","answer":"W.C. Bonnerjee","domain":"india","subdomain":"history"}
+{"question":"Who said Swaraj is my birthright?","answer":"Bal Gangadhar Tilak","domain":"india","subdomain":"history"}
+{"question":"Who was called Lokmanya?","answer":"Bal Gangadhar Tilak","domain":"india","subdomain":"history"}
+{"question":"Who was called Punjab Kesari?","answer":"Lala Lajpat Rai","domain":"india","subdomain":"history"}
+{"question":"Who founded Indian National Army?","answer":"Subhas Chandra Bose","domain":"india","subdomain":"history"}
+{"question":"Who wrote Vande Mataram?","answer":"Bankim Chandra Chatterjee","domain":"india","subdomain":"history"}
+{"question":"Which movement began in 1930?","answer":"Civil Disobedience Movement","domain":"india","subdomain":"history"}
+{"question":"Who led Dandi March?","answer":"Mahatma Gandhi","domain":"india","subdomain":"history"}
+{"question":"Which movement began in 1942?","answer":"Quit India Movement","domain":"india","subdomain":"history"}
+{"question":"Who gave slogan Do or Die?","answer":"Mahatma Gandhi","domain":"india","subdomain":"history"}
+{"question":"Who founded Satyashodhak Samaj?","answer":"Jyotirao Phule","domain":"india","subdomain":"history"}
+{"question":"Who was Mahatma Gandhi's political guru?","answer":"Gopal Krishna Gokhale","domain":"india","subdomain":"history"}
+{"question":"Who was called Frontier Gandhi?","answer":"Khan Abdul Ghaffar Khan","domain":"india","subdomain":"history"}
+{"question":"Who was called Iron Man of India?","answer":"Sardar Patel","domain":"india","subdomain":"history"}
+{"question":"Who founded Ghadar Party?","answer":"Lala Har Dayal","domain":"india","subdomain":"history"}
+{"question":"Who was hanged in Kakori conspiracy?","answer":"Ram Prasad Bismil","domain":"india","subdomain":"history"}
+{"question":"Who was first woman president of INC?","answer":"Annie Besant","domain":"india","subdomain":"history"}
+{"question":"Who was first Indian woman president of INC?","answer":"Sarojini Naidu","domain":"india","subdomain":"history"}
+{"question":"Who was called Nightingale of India?","answer":"Sarojini Naidu","domain":"india","subdomain":"history"}
+{"question":"In which year was Jallianwala Bagh massacre?","answer":"1919","domain":"india","subdomain":"history"}
+{"question":"Who ordered Jallianwala Bagh firing?","answer":"General Dyer","domain":"india","subdomain":"history"}
+{"question":"Who popularised slogan Inquilab Zindabad?","answer":"Bhagat Singh","domain":"india","subdomain":"history"}
+{"question":"Who was hanged with Bhagat Singh?","answer":"Rajguru and Sukhdev","domain":"india","subdomain":"history"}
+{"question":"Who won Battle of Plassey?","answer":"Robert Clive","domain":"india","subdomain":"history"}
+{"question":"In which year did India gain independence?","answer":"1947","domain":"india","subdomain":"history"}
+{"question":"Who was first Prime Minister of India?","answer":"Jawaharlal Nehru","domain":"india","subdomain":"history"}
+{"question":"Who was first President of India?","answer":"Rajendra Prasad","domain":"india","subdomain":"history"}
+{"question":"Which operation liberated Goa?","answer":"Operation Vijay","domain":"india","subdomain":"history"}
+{"question":"Who was last Viceroy of India?","answer":"Lord Mountbatten","domain":"india","subdomain":"history"}
+{"question":"Who started Home Rule Movement?","answer":"Annie Besant","domain":"india","subdomain":"history"}
+{"question":"Which movement began in 1920?","answer":"Non-Cooperation Movement","domain":"india","subdomain":"history"}
+{"question":"Who founded Banaras Hindu University?","answer":"Madan Mohan Malaviya","domain":"india","subdomain":"history"}
+{"question":"Who was called Grand Old Man of India?","answer":"Dadabhai Naoroji","domain":"india","subdomain":"history"}
+{"question":"Which part has Fundamental Rights?","answer":"Part III","domain":"india","subdomain":"civics"}
+{"question":"Article 21 guarantees?","answer":"Right to life and liberty","domain":"india","subdomain":"civics"}
+{"question":"Article 14 guarantees?","answer":"Right to equality","domain":"india","subdomain":"civics"}
+{"question":"Article 19 guarantees?","answer":"Freedom of speech and expression","domain":"india","subdomain":"civics"}
+{"question":"Which article did Ambedkar call heart and soul?","answer":"Article 32","domain":"india","subdomain":"civics"}
+{"question":"Article 32 provides?","answer":"Right to constitutional remedies","domain":"india","subdomain":"civics"}
+{"question":"Article 17 abolishes?","answer":"Untouchability","domain":"india","subdomain":"civics"}
+{"question":"Article 18 abolishes?","answer":"Titles","domain":"india","subdomain":"civics"}
+{"question":"Article 21A guarantees?","answer":"Right to education","domain":"india","subdomain":"civics"}
+{"question":"Article 23 prohibits?","answer":"Forced labour","domain":"india","subdomain":"civics"}
+{"question":"Article 24 prohibits?","answer":"Child labour","domain":"india","subdomain":"civics"}
+{"question":"Article 25 guarantees?","answer":"Freedom of religion","domain":"india","subdomain":"civics"}
+{"question":"Article 44 deals with?","answer":"Uniform civil code","domain":"india","subdomain":"civics"}
+{"question":"Article 40 deals with?","answer":"Panchayats","domain":"india","subdomain":"civics"}
+{"question":"Article 48A deals with?","answer":"Environment protection","domain":"india","subdomain":"civics"}
+{"question":"Article 51A deals with?","answer":"Fundamental duties","domain":"india","subdomain":"civics"}
+{"question":"Fundamental duties added by which amendment?","answer":"42nd Amendment","domain":"india","subdomain":"civics"}
+{"question":"How many fundamental duties are there?","answer":"11","domain":"india","subdomain":"civics"}
+{"question":"How many fundamental rights are there?","answer":"6","domain":"india","subdomain":"civics"}
+{"question":"Right to property is now a?","answer":"Legal right","domain":"india","subdomain":"civics"}
+{"question":"Right to property removed by which amendment?","answer":"44th Amendment","domain":"india","subdomain":"civics"}
+{"question":"Article 352 deals with?","answer":"National emergency","domain":"india","subdomain":"civics"}
+{"question":"Article 356 deals with?","answer":"President's rule","domain":"india","subdomain":"civics"}
+{"question":"Article 368 deals with?","answer":"Amendment of Constitution","domain":"india","subdomain":"civics"}
+{"question":"Article 370 dealt with?","answer":"Special status of Kashmir","domain":"india","subdomain":"civics"}
+{"question":"Article 370 was abrogated in?","answer":"2019","domain":"india","subdomain":"civics"}
+{"question":"Article 72 gives pardoning power to?","answer":"President","domain":"india","subdomain":"civics"}
+{"question":"Article 161 gives pardoning power to?","answer":"Governor","domain":"india","subdomain":"civics"}
+{"question":"Article 123 deals with?","answer":"President's ordinance","domain":"india","subdomain":"civics"}
+{"question":"Article 110 deals with?","answer":"Money Bill","domain":"india","subdomain":"civics"}
+{"question":"Article 112 deals with?","answer":"Annual Financial Statement","domain":"india","subdomain":"civics"}
+{"question":"Article 280 deals with?","answer":"Finance Commission","domain":"india","subdomain":"civics"}
+{"question":"Article 324 deals with?","answer":"Election Commission","domain":"india","subdomain":"civics"}
+{"question":"Article 148 deals with?","answer":"Comptroller and Auditor General","domain":"india","subdomain":"civics"}
+{"question":"Article 76 deals with?","answer":"Attorney General","domain":"india","subdomain":"civics"}
+{"question":"Article 61 deals with?","answer":"Impeachment of President","domain":"india","subdomain":"civics"}
+{"question":"Article 54 deals with?","answer":"Election of President","domain":"india","subdomain":"civics"}
+{"question":"Article 80 deals with?","answer":"Composition of Rajya Sabha","domain":"india","subdomain":"civics"}
+{"question":"Article 81 deals with?","answer":"Composition of Lok Sabha","domain":"india","subdomain":"civics"}
+{"question":"Article 83 deals with?","answer":"Duration of Parliament","domain":"india","subdomain":"civics"}
+{"question":"Article 105 deals with?","answer":"Powers and privileges of MPs","domain":"india","subdomain":"civics"}
+{"question":"Article 141 deals with?","answer":"Supreme Court law is binding","domain":"india","subdomain":"civics"}
+{"question":"Article 142 deals with?","answer":"Complete justice","domain":"india","subdomain":"civics"}
+{"question":"Article 143 deals with?","answer":"Advisory jurisdiction of Supreme Court","domain":"india","subdomain":"civics"}
+{"question":"Article 131 deals with?","answer":"Original jurisdiction of Supreme Court","domain":"india","subdomain":"civics"}
+{"question":"Article 226 deals with?","answer":"Writ jurisdiction of High Courts","domain":"india","subdomain":"civics"}
+{"question":"Article 243 deals with?","answer":"Panchayats","domain":"india","subdomain":"civics"}
+{"question":"Panchayati Raj got constitutional status by?","answer":"73rd Amendment","domain":"india","subdomain":"civics"}
+{"question":"73rd Amendment added which part?","answer":"Part IX","domain":"india","subdomain":"civics"}
+{"question":"74th Amendment deals with?","answer":"Municipalities","domain":"india","subdomain":"civics"}
+{"question":"Municipalities are covered in which part?","answer":"Part IXA","domain":"india","subdomain":"civics"}
+{"question":"How many schedules did Constitution originally have?","answer":"8","domain":"india","subdomain":"civics"}
+{"question":"How many schedules does Constitution have now?","answer":"12","domain":"india","subdomain":"civics"}
+{"question":"Which schedule lists languages?","answer":"Eighth Schedule","domain":"india","subdomain":"civics"}
+{"question":"How many languages are in Eighth Schedule?","answer":"22","domain":"india","subdomain":"civics"}
+{"question":"Which schedule covers anti-defection?","answer":"Tenth Schedule","domain":"india","subdomain":"civics"}
+{"question":"Anti-defection was added by?","answer":"52nd Amendment","domain":"india","subdomain":"civics"}
+{"question":"Voting age was lowered to 18 by?","answer":"61st Amendment","domain":"india","subdomain":"civics"}
+{"question":"Which amendment is called Mini Constitution?","answer":"42nd Amendment","domain":"india","subdomain":"civics"}
+{"question":"Right to education was added by?","answer":"86th Amendment","domain":"india","subdomain":"civics"}
+{"question":"GST was introduced by which amendment?","answer":"101st Amendment","domain":"india","subdomain":"civics"}
+{"question":"Which amendment made Sikkim a state?","answer":"36th Amendment","domain":"india","subdomain":"civics"}
+{"question":"Who appoints the President?","answer":"Electoral College","domain":"india","subdomain":"civics"}
+{"question":"Who administers oath to President?","answer":"Chief Justice of India","domain":"india","subdomain":"civics"}
+{"question":"Who is supreme commander of armed forces?","answer":"President","domain":"india","subdomain":"civics"}
+{"question":"Who appoints the Prime Minister?","answer":"President","domain":"india","subdomain":"civics"}
+{"question":"How many elected seats in Lok Sabha?","answer":"543","domain":"india","subdomain":"civics"}
+{"question":"How many seats in Rajya Sabha?","answer":"245","domain":"india","subdomain":"civics"}
+{"question":"Who presides over Lok Sabha?","answer":"Speaker","domain":"india","subdomain":"civics"}
+{"question":"Who presides over Rajya Sabha?","answer":"Vice President","domain":"india","subdomain":"civics"}
+{"question":"Maximum term of a Rajya Sabha member?","answer":"6 years","domain":"india","subdomain":"civics"}
+{"question":"Normal term of Lok Sabha?","answer":"5 years","domain":"india","subdomain":"civics"}
+{"question":"Who is constitutional head of India?","answer":"President","domain":"india","subdomain":"civics"}
+{"question":"Who is real executive head of India?","answer":"Prime Minister","domain":"india","subdomain":"civics"}
+{"question":"Who is chief legal advisor to government?","answer":"Attorney General","domain":"india","subdomain":"civics"}
+{"question":"Who is guardian of public purse?","answer":"Comptroller and Auditor General","domain":"india","subdomain":"civics"}
+{"question":"Retirement age of Supreme Court judges?","answer":"65 years","domain":"india","subdomain":"civics"}
+{"question":"Retirement age of High Court judges?","answer":"62 years","domain":"india","subdomain":"civics"}
+{"question":"Which is the highest court in India?","answer":"Supreme Court","domain":"india","subdomain":"civics"}
+{"question":"Which article calls India a Union of States?","answer":"Article 1","domain":"india","subdomain":"civics"}
+{"question":"Currency of India?","answer":"Indian Rupee","domain":"india","subdomain":"economy"}
+{"question":"Which is India's central bank?","answer":"Reserve Bank of India","domain":"india","subdomain":"economy"}
+{"question":"Who issues coins in India?","answer":"Government of India","domain":"india","subdomain":"economy"}
+{"question":"Who regulates stock markets in India?","answer":"SEBI","domain":"india","subdomain":"economy"}
+{"question":"When was RBI established?","answer":"1935","domain":"india","subdomain":"economy"}
+{"question":"When was RBI nationalised?","answer":"1949","domain":"india","subdomain":"economy"}
+{"question":"When were 14 major banks nationalised?","answer":"1969","domain":"india","subdomain":"economy"}
+{"question":"Which is India's financial capital?","answer":"Mumbai","domain":"india","subdomain":"economy"}
+{"question":"Which was India's first bank?","answer":"Bank of Hindustan","domain":"india","subdomain":"economy"}
+{"question":"Which is India's oldest surviving bank?","answer":"State Bank of India","domain":"india","subdomain":"economy"}
+{"question":"Which is India's oldest stock exchange?","answer":"Bombay Stock Exchange","domain":"india","subdomain":"economy"}
+{"question":"Which is BSE's benchmark index?","answer":"Sensex","domain":"india","subdomain":"economy"}
+{"question":"Which is NSE's benchmark index?","answer":"Nifty 50","domain":"india","subdomain":"economy"}
+{"question":"When was SEBI established?","answer":"1988","domain":"india","subdomain":"economy"}
+{"question":"Which body replaced Planning Commission?","answer":"NITI Aayog","domain":"india","subdomain":"economy"}
+{"question":"When was Planning Commission set up?","answer":"1950","domain":"india","subdomain":"economy"}
+{"question":"Who was first Planning Commission chairman?","answer":"Jawaharlal Nehru","domain":"india","subdomain":"economy"}
+{"question":"First Five-Year Plan focused on?","answer":"Agriculture","domain":"india","subdomain":"economy"}
+{"question":"Who is Father of Green Revolution in India?","answer":"M.S. Swaminathan","domain":"india","subdomain":"economy"}
+{"question":"Who is Father of White Revolution in India?","answer":"Verghese Kurien","domain":"india","subdomain":"economy"}
+{"question":"Operation Flood is associated with?","answer":"Milk","domain":"india","subdomain":"economy"}
+{"question":"Green Revolution is associated with?","answer":"Wheat","domain":"india","subdomain":"economy"}
+{"question":"Which bank is apex for rural credit?","answer":"NABARD","domain":"india","subdomain":"economy"}
+{"question":"When was NABARD established?","answer":"1982","domain":"india","subdomain":"economy"}
+{"question":"Which is India's apex agricultural research body?","answer":"ICAR","domain":"india","subdomain":"economy"}
+{"question":"When was GST launched in India?","answer":"2017","domain":"india","subdomain":"economy"}
+{"question":"Which body decides GST rates?","answer":"GST Council","domain":"india","subdomain":"economy"}
+{"question":"Which was India's first SEZ?","answer":"Kandla SEZ","domain":"india","subdomain":"economy"}
+{"question":"NITI stands for?","answer":"National Institution for Transforming India","domain":"india","subdomain":"economy"}
+{"question":"Which crop is main kharif crop?","answer":"Rice","domain":"india","subdomain":"economy"}
+{"question":"Which crop is main rabi crop?","answer":"Wheat","domain":"india","subdomain":"economy"}
+{"question":"Which sector employs most Indians?","answer":"Agriculture","domain":"india","subdomain":"economy"}
+{"question":"In which year did India adopt economic liberalisation?","answer":"1991","domain":"india","subdomain":"economy"}
+{"question":"Who was Finance Minister in 1991?","answer":"Manmohan Singh","domain":"india","subdomain":"economy"}
+{"question":"What does GDP stand for?","answer":"Gross Domestic Product","domain":"india","subdomain":"economy"}
+{"question":"National anthem of India?","answer":"Jana Gana Mana","domain":"india","subdomain":"culture"}
+{"question":"National song of India?","answer":"Vande Mataram","domain":"india","subdomain":"culture"}
+{"question":"National animal of India?","answer":"Tiger","domain":"india","subdomain":"culture"}
+{"question":"National bird of India?","answer":"Peacock","domain":"india","subdomain":"culture"}
+{"question":"National flower of India?","answer":"Lotus","domain":"india","subdomain":"culture"}
+{"question":"National tree of India?","answer":"Banyan","domain":"india","subdomain":"culture"}
+{"question":"National fruit of India?","answer":"Mango","domain":"india","subdomain":"culture"}
+{"question":"National river of India?","answer":"Ganga","domain":"india","subdomain":"culture"}
+{"question":"National heritage animal?","answer":"Elephant","domain":"india","subdomain":"culture"}
+{"question":"National aquatic animal?","answer":"Gangetic dolphin","domain":"india","subdomain":"culture"}
+{"question":"National calendar of India?","answer":"Saka calendar","domain":"india","subdomain":"culture"}
+{"question":"National emblem is adapted from?","answer":"Ashoka's Lion Capital","domain":"india","subdomain":"culture"}
+{"question":"National emblem motto?","answer":"Satyameva Jayate","domain":"india","subdomain":"culture"}
+{"question":"What does Satyameva Jayate mean?","answer":"Truth alone triumphs","domain":"india","subdomain":"culture"}
+{"question":"Who designed national flag?","answer":"Pingali Venkayya","domain":"india","subdomain":"culture"}
+{"question":"How many spokes in Ashoka Chakra?","answer":"24","domain":"india","subdomain":"culture"}
+{"question":"Colour of Ashoka Chakra?","answer":"Navy blue","domain":"india","subdomain":"culture"}
+{"question":"When was national flag adopted?","answer":"22 July 1947","domain":"india","subdomain":"culture"}
+{"question":"What is ratio of national flag?","answer":"3:2","domain":"india","subdomain":"culture"}
+{"question":"Duration of national anthem?","answer":"52 seconds","domain":"india","subdomain":"culture"}
+{"question":"Taj Mahal is in which city?","answer":"Agra","domain":"india","subdomain":"culture"}
+{"question":"Taj Mahal was built in memory of?","answer":"Mumtaz Mahal","domain":"india","subdomain":"culture"}
+{"question":"Who designed Taj Mahal?","answer":"Ustad Ahmad Lahori","domain":"india","subdomain":"culture"}
+{"question":"Qutub Minar is in which city?","answer":"Delhi","domain":"india","subdomain":"culture"}
+{"question":"Konark temple is dedicated to?","answer":"Sun God","domain":"india","subdomain":"culture"}
+{"question":"Thanjavur temple is dedicated to?","answer":"Shiva","domain":"india","subdomain":"culture"}
+{"question":"Tirupati temple is dedicated to?","answer":"Venkateswara","domain":"india","subdomain":"culture"}
+{"question":"Madurai temple is dedicated to?","answer":"Meenakshi","domain":"india","subdomain":"culture"}
+{"question":"Varanasi temple is dedicated to?","answer":"Kashi Vishwanath","domain":"india","subdomain":"culture"}
+{"question":"Jama Masjid in Delhi was built by?","answer":"Shah Jahan","domain":"india","subdomain":"culture"}
+{"question":"Golconda Fort is in which city?","answer":"Hyderabad","domain":"india","subdomain":"culture"}
+{"question":"Udaipur's famous palace is?","answer":"City Palace","domain":"india","subdomain":"culture"}
+{"question":"Gateway of India is in which city?","answer":"Mumbai","domain":"india","subdomain":"culture"}
+{"question":"Ajanta and Ellora caves are near?","answer":"Aurangabad","domain":"india","subdomain":"culture"}
+{"question":"Bhimbetka rock shelters are in?","answer":"Madhya Pradesh","domain":"india","subdomain":"culture"}
+{"question":"Rani ki Vav stepwell is in?","answer":"Gujarat","domain":"india","subdomain":"culture"}
+{"question":"Chand Baori stepwell is in?","answer":"Rajasthan","domain":"india","subdomain":"culture"}
+{"question":"Statue of Unity depicts?","answer":"Sardar Patel","domain":"india","subdomain":"culture"}
+{"question":"Statue of Unity is in?","answer":"Gujarat","domain":"india","subdomain":"culture"}
+{"question":"Victoria Memorial is in which city?","answer":"Kolkata","domain":"india","subdomain":"culture"}
+{"question":"Which festival is called festival of lights?","answer":"Diwali","domain":"india","subdomain":"culture"}
+{"question":"Which festival is called festival of colours?","answer":"Holi","domain":"india","subdomain":"culture"}
+{"question":"Baisakhi is harvest festival of?","answer":"Punjab","domain":"india","subdomain":"culture"}
+{"question":"Pongal is harvest festival of?","answer":"Tamil Nadu","domain":"india","subdomain":"culture"}
+{"question":"Onam is festival of which state?","answer":"Kerala","domain":"india","subdomain":"culture"}
+{"question":"Bihu is festival of which state?","answer":"Assam","domain":"india","subdomain":"culture"}
+{"question":"Navratri is festival of which state?","answer":"Gujarat","domain":"india","subdomain":"culture"}
+{"question":"Gudi Padwa is New Year of?","answer":"Maharashtra","domain":"india","subdomain":"culture"}
+{"question":"Hornbill Festival is celebrated in?","answer":"Nagaland","domain":"india","subdomain":"culture"}
+{"question":"Chapchar Kut is festival of?","answer":"Mizoram","domain":"india","subdomain":"culture"}
+{"question":"Ganesh Chaturthi celebrates?","answer":"Ganesha","domain":"india","subdomain":"culture"}
+{"question":"Janmashtami celebrates?","answer":"Krishna","domain":"india","subdomain":"culture"}
+{"question":"Ram Navami celebrates?","answer":"Rama","domain":"india","subdomain":"culture"}
+{"question":"Durga Puja celebrates?","answer":"Durga","domain":"india","subdomain":"culture"}
+{"question":"Eid-ul-Fitr marks end of?","answer":"Ramadan","domain":"india","subdomain":"culture"}
+{"question":"Maha Shivaratri is dedicated to?","answer":"Shiva","domain":"india","subdomain":"culture"}
+{"question":"Raksha Bandhan celebrates?","answer":"Brother-sister bond","domain":"india","subdomain":"culture"}
+{"question":"Who is Father of Carnatic Music?","answer":"Purandara Dasa","domain":"india","subdomain":"culture"}
+{"question":"Bismillah Khan played which instrument?","answer":"Shehnai","domain":"india","subdomain":"culture"}
+{"question":"Ravi Shankar played which instrument?","answer":"Sitar","domain":"india","subdomain":"culture"}
+{"question":"Zakir Hussain plays which instrument?","answer":"Tabla","domain":"india","subdomain":"culture"}
+{"question":"Hariprasad Chaurasia plays which instrument?","answer":"Flute","domain":"india","subdomain":"culture"}
+{"question":"Shivkumar Sharma plays which instrument?","answer":"Santoor","domain":"india","subdomain":"culture"}
+{"question":"Who directed Pather Panchali?","answer":"Satyajit Ray","domain":"india","subdomain":"culture"}
+{"question":"India's first Hindi film was?","answer":"Alam Ara","domain":"india","subdomain":"culture"}
+{"question":"First Indian in space?","answer":"Rakesh Sharma","domain":"india","subdomain":"science"}
+{"question":"First Indian woman in space?","answer":"Kalpana Chawla","domain":"india","subdomain":"science"}
+{"question":"Who discovered Raman Effect?","answer":"C.V. Raman","domain":"india","subdomain":"science"}
+{"question":"Which Indian won Nobel Prize in Physics?","answer":"C.V. Raman","domain":"india","subdomain":"science"}
+{"question":"Who founded ISRO?","answer":"Vikram Sarabhai","domain":"india","subdomain":"science"}
+{"question":"When was ISRO founded?","answer":"1969","domain":"india","subdomain":"science"}
+{"question":"India's first satellite?","answer":"Aryabhata","domain":"india","subdomain":"science"}
+{"question":"India's first satellite was launched by?","answer":"Soviet Union","domain":"india","subdomain":"science"}
+{"question":"India's first indigenous satellite?","answer":"Rohini","domain":"india","subdomain":"science"}
+{"question":"Which rocket launched Rohini?","answer":"SLV-3","domain":"india","subdomain":"science"}
+{"question":"Who led SLV-3 project?","answer":"A.P.J. Abdul Kalam","domain":"india","subdomain":"science"}
+{"question":"Who is known as Missile Man of India?","answer":"A.P.J. Abdul Kalam","domain":"india","subdomain":"science"}
+{"question":"India's first lunar mission?","answer":"Chandrayaan-1","domain":"india","subdomain":"science"}
+{"question":"When was Chandrayaan-1 launched?","answer":"2008","domain":"india","subdomain":"science"}
+{"question":"Chandrayaan-1 found water on?","answer":"Moon","domain":"india","subdomain":"science"}
+{"question":"India's first Mars mission?","answer":"Mangalyaan","domain":"india","subdomain":"science"}
+{"question":"Mangalyaan's official name?","answer":"Mars Orbiter Mission","domain":"india","subdomain":"science"}
+{"question":"Mangalyaan was launched in?","answer":"2013","domain":"india","subdomain":"science"}
+{"question":"Which country reached Mars in first attempt?","answer":"India","domain":"india","subdomain":"science"}
+{"question":"Which rocket launched Mangalyaan?","answer":"PSLV-C25","domain":"india","subdomain":"science"}
+{"question":"India's heaviest launch vehicle?","answer":"LVM3","domain":"india","subdomain":"science"}
+{"question":"PSLV stands for?","answer":"Polar Satellite Launch Vehicle","domain":"india","subdomain":"science"}
+{"question":"GSLV stands for?","answer":"Geosynchronous Satellite Launch Vehicle","domain":"india","subdomain":"science"}
+{"question":"Where is India's main spaceport?","answer":"Sriharikota","domain":"india","subdomain":"science"}
+{"question":"Sriharikota is in which state?","answer":"Andhra Pradesh","domain":"india","subdomain":"science"}
+{"question":"Which mission landed near lunar south pole?","answer":"Chandrayaan-3","domain":"india","subdomain":"science"}
+{"question":"When did Chandrayaan-3 land?","answer":"2023","domain":"india","subdomain":"science"}
+{"question":"Chandrayaan-3 lander is called?","answer":"Vikram","domain":"india","subdomain":"science"}
+{"question":"Chandrayaan-3 rover is called?","answer":"Pragyan","domain":"india","subdomain":"science"}
+{"question":"India's first solar observatory mission?","answer":"Aditya-L1","domain":"india","subdomain":"science"}
+{"question":"Aditya-L1 studies?","answer":"The Sun","domain":"india","subdomain":"science"}
+{"question":"Aditya-L1 is placed at?","answer":"L1 point","domain":"india","subdomain":"science"}
+{"question":"India's first indigenous aircraft carrier?","answer":"INS Vikrant","domain":"india","subdomain":"science"}
+{"question":"India's first indigenous nuclear submarine?","answer":"INS Arihant","domain":"india","subdomain":"science"}
+{"question":"India's long-range ballistic missile?","answer":"Agni","domain":"india","subdomain":"science"}
+{"question":"India's supersonic cruise missile?","answer":"BrahMos","domain":"india","subdomain":"science"}
+{"question":"BrahMos is developed with which country?","answer":"Russia","domain":"india","subdomain":"science"}
+{"question":"India's first indigenous battle tank?","answer":"Arjun","domain":"india","subdomain":"science"}
+{"question":"India's first indigenous fighter aircraft?","answer":"Tejas","domain":"india","subdomain":"science"}
+{"question":"Which organisation develops defence technology?","answer":"DRDO","domain":"india","subdomain":"science"}
+{"question":"India's first nuclear test was in?","answer":"1974","domain":"india","subdomain":"science"}
+{"question":"India's first nuclear test was called?","answer":"Smiling Buddha","domain":"india","subdomain":"science"}
+{"question":"India's first nuclear test site?","answer":"Pokhran","domain":"india","subdomain":"science"}
+{"question":"1998 nuclear tests were called?","answer":"Operation Shakti","domain":"india","subdomain":"science"}
+{"question":"Who is Father of Indian Nuclear Programme?","answer":"Homi Bhabha","domain":"india","subdomain":"science"}
+{"question":"Which institute did Homi Bhabha found?","answer":"TIFR","domain":"india","subdomain":"science"}
+{"question":"Who invented fibre optics?","answer":"Narinder Singh Kapany","domain":"india","subdomain":"science"}
+{"question":"Which Indian mathematician worked with G.H. Hardy?","answer":"Srinivasa Ramanujan","domain":"india","subdomain":"science"}
+{"question":"Who wrote Aryabhatiya?","answer":"Aryabhata","domain":"india","subdomain":"science"}
+{"question":"Who wrote Lilavati?","answer":"Bhaskara II","domain":"india","subdomain":"science"}
+{"question":"India's first supercomputer?","answer":"PARAM 8000","domain":"india","subdomain":"science"}
+{"question":"Who is Father of Indian Supercomputing?","answer":"Vijay Bhatkar","domain":"india","subdomain":"science"}
+{"question":"Who wrote Sushruta Samhita?","answer":"Sushruta","domain":"india","subdomain":"science"}
+{"question":"Which particle is named after S.N. Bose?","answer":"Boson","domain":"india","subdomain":"science"}
+{"question":"Which Indian won Nobel Prize in Economics?","answer":"Amartya Sen","domain":"india","subdomain":"science"}
+{"question":"Which sport does Sachin Tendulkar play?","answer":"Cricket","domain":"india","subdomain":"sports"}
+{"question":"Who is called God of Cricket?","answer":"Sachin Tendulkar","domain":"india","subdomain":"sports"}
+{"question":"First Indian to win individual Olympic gold?","answer":"Abhinav Bindra","domain":"india","subdomain":"sports"}
+{"question":"Abhinav Bindra won gold in which sport?","answer":"Shooting","domain":"india","subdomain":"sports"}
+{"question":"Who is known as the Flying Sikh?","answer":"Milkha Singh","domain":"india","subdomain":"sports"}
+{"question":"Who captained India to 1983 Cricket World Cup?","answer":"Kapil Dev","domain":"india","subdomain":"sports"}
+{"question":"Who captained India to 2011 World Cup?","answer":"M.S. Dhoni","domain":"india","subdomain":"sports"}
+{"question":"Who is known as Captain Cool?","answer":"M.S. Dhoni","domain":"india","subdomain":"sports"}
+{"question":"First Indian to win World Chess Championship?","answer":"Viswanathan Anand","domain":"india","subdomain":"sports"}
+{"question":"First Indian woman to win Olympic medal?","answer":"Karnam Malleswari","domain":"india","subdomain":"sports"}
+{"question":"Who won India's first Olympic gold in athletics?","answer":"Neeraj Chopra","domain":"india","subdomain":"sports"}
+{"question":"Neeraj Chopra won gold in which sport?","answer":"Javelin throw","domain":"india","subdomain":"sports"}
+{"question":"Which Indian shuttler won Olympic silver in 2016?","answer":"P.V. Sindhu","domain":"india","subdomain":"sports"}
+{"question":"Which Indian won Olympic bronze in badminton 2012?","answer":"Saina Nehwal","domain":"india","subdomain":"sports"}
+{"question":"Who is known as Payyoli Express?","answer":"P.T. Usha","domain":"india","subdomain":"sports"}
+{"question":"First Indian to win a Grand Slam?","answer":"Mahesh Bhupathi","domain":"india","subdomain":"sports"}
+{"question":"Leander Paes won Olympic bronze in which sport?","answer":"Tennis","domain":"india","subdomain":"sports"}
+{"question":"Who won India's first Olympic silver in wrestling?","answer":"Sushil Kumar","domain":"india","subdomain":"sports"}
+{"question":"Which sport does Mary Kom play?","answer":"Boxing","domain":"india","subdomain":"sports"}
+{"question":"Which Indian boxer is known as Magnificent Mary?","answer":"M.C. Mary Kom","domain":"india","subdomain":"sports"}
+{"question":"Which city hosted 2010 Commonwealth Games?","answer":"Delhi","domain":"india","subdomain":"sports"}
+{"question":"Which city hosted 1982 Asian Games?","answer":"Delhi","domain":"india","subdomain":"sports"}
+{"question":"Which country won 2011 Cricket World Cup?","answer":"India","domain":"india","subdomain":"sports"}
+{"question":"Who hit winning six in 2011 final?","answer":"M.S. Dhoni","domain":"india","subdomain":"sports"}
+{"question":"Who won the first IPL?","answer":"Rajasthan Royals","domain":"india","subdomain":"sports"}
+{"question":"Who was India's first Test cricket captain?","answer":"C.K. Nayudu","domain":"india","subdomain":"sports"}
+{"question":"Which Indian cricketer is called The Wall?","answer":"Rahul Dravid","domain":"india","subdomain":"sports"}
+{"question":"Which Indian cricketer is called Jumbo?","answer":"Anil Kumble","domain":"india","subdomain":"sports"}
+{"question":"Which sport is Karnam Malleswari associated with?","answer":"Weightlifting","domain":"india","subdomain":"sports"}
+{"question":"Which sport is Sushil Kumar associated with?","answer":"Wrestling","domain":"india","subdomain":"sports"}
+{"question":"Which sport is Abhinav Bindra associated with?","answer":"Shooting","domain":"india","subdomain":"sports"}
+{"question":"Which sport is Deepika Kumari associated with?","answer":"Archery","domain":"india","subdomain":"sports"}
+{"question":"Which sport is Saina Nehwal associated with?","answer":"Badminton","domain":"india","subdomain":"sports"}
+{"question":"Which sport is Viswanathan Anand associated with?","answer":"Chess","domain":"india","subdomain":"sports"}
+{"question":"Which sport is Pankaj Advani associated with?","answer":"Snooker","domain":"india","subdomain":"sports"}
+{"question":"Which game did Geet Sethi play?","answer":"Billiards","domain":"india","subdomain":"sports"}
+{"question":"Which sport is Dhanraj Pillay associated with?","answer":"Hockey","domain":"india","subdomain":"sports"}
+{"question":"Who is known as Hockey Wizard?","answer":"Dhyan Chand","domain":"india","subdomain":"sports"}
+{"question":"When did India last win Olympic hockey gold?","answer":"1980","domain":"india","subdomain":"sports"}
+{"question":"How many Olympic hockey golds has India won?","answer":"8","domain":"india","subdomain":"sports"}
+{"question":"Which Indian shooter won Olympic gold in 2008?","answer":"Abhinav Bindra","domain":"india","subdomain":"sports"}
+{"question":"Sania Mirza is associated with which sport?","answer":"Tennis","domain":"india","subdomain":"sports"}
+{"question":"Which sport is Koneru Humpy associated with?","answer":"Chess","domain":"india","subdomain":"sports"}
+{"question":"Which sport is Manika Batra associated with?","answer":"Table tennis","domain":"india","subdomain":"sports"}
+{"question":"Which sport is Sharath Kamal associated with?","answer":"Table tennis","domain":"india","subdomain":"sports"}
+{"question":"Who won boxing bronze at Tokyo Olympics?","answer":"Lovlina Borgohain","domain":"india","subdomain":"sports"}
+{"question":"Who won wrestling bronze at Tokyo Olympics?","answer":"Bajrang Punia","domain":"india","subdomain":"sports"}
+{"question":"Who won weightlifting silver at Tokyo Olympics?","answer":"Mirabai Chanu","domain":"india","subdomain":"sports"}
+{"question":"Who was India's first F1 driver?","answer":"Narain Karthikeyan","domain":"india","subdomain":"sports"}
+{"question":"Which stadium hosted 2011 World Cup final?","answer":"Wankhede Stadium","domain":"india","subdomain":"sports"}
+{"question":"Ranji Trophy is associated with which sport?","answer":"Cricket","domain":"india","subdomain":"sports"}
+{"question":"India's highest sporting honour is?","answer":"Major Dhyan Chand Khel Ratna","domain":"india","subdomain":"sports"}
+{"question":"Who was India's first chess Grandmaster?","answer":"Viswanathan Anand","domain":"india","subdomain":"sports"}
+{"question":"Which sport is Jeev Milkha Singh associated with?","answer":"Golf","domain":"india","subdomain":"sports"}
+{"question":"Which Indian won bronze in 1952 Olympics wrestling?","answer":"K.D. Jadhav","domain":"india","subdomain":"sports"}
+{"question":"Who is known as Haryana Hurricane?","answer":"Kapil Dev","domain":"india","subdomain":"sports"}
+{"question":"Who won wrestling bronze at London Olympics?","answer":"Yogeshwar Dutt","domain":"india","subdomain":"sports"}
+{"question":"Who won shooting bronze at London Olympics?","answer":"Gagan Narang","domain":"india","subdomain":"sports"}
+{"question":"Which Indian pair won 1999 French Open doubles?","answer":"Paes and Bhupathi","domain":"india","subdomain":"sports"}
+{"question":"Which city hosted 2023 Cricket World Cup final?","answer":"Ahmedabad","domain":"india","subdomain":"sports"}
+{"question":"Which country won 2007 T20 World Cup?","answer":"India","domain":"india","subdomain":"sports"}
+{"question":"Who scored first ODI double century?","answer":"Sachin Tendulkar","domain":"india","subdomain":"sports"}
+{"question":"Who was first Indian to take Test hat-trick?","answer":"Harbhajan Singh","domain":"india","subdomain":"sports"}
+{"question":"When did India first win Olympic hockey gold?","answer":"1928","domain":"india","subdomain":"sports"}
+{"question":"Who is known as The Little Master?","answer":"Sunil Gavaskar","domain":"india","subdomain":"sports"}

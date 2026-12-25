@@ -1,0 +1,309 @@
+{
+ "base": {
+  "info": {
+   "base_state_keys": 119,
+   "missing_keys": [
+    "freeze_kb.A.0.0",
+    "freeze_kb.A.0.1",
+    "freeze_kb.A.0.2",
+    "freeze_kb.A.0.3",
+    "freeze_kb.A.1.0",
+    "freeze_kb.A.1.1",
+    "freeze_kb.A.1.2",
+    "freeze_kb.A.1.3",
+    "freeze_kb.A.2.0",
+    "freeze_kb.A.2.1",
+    "freeze_kb.A.2.2",
+    "freeze_kb.A.2.3",
+    "freeze_kb.A.3.0",
+    "freeze_kb.A.3.1",
+    "freeze_kb.A.3.2",
+    "freeze_kb.A.3.3",
+    "freeze_kb.A.4.0",
+    "freeze_kb.A.4.1",
+    "freeze_kb.A.4.2",
+    "freeze_kb.A.4.3",
+    "freeze_kb.A.5.0",
+    "freeze_kb.A.5.1",
+    "freeze_kb.A.5.2",
+    "freeze_kb.A.5.3",
+    "freeze_kb.A.6.0",
+    "freeze_kb.A.6.1",
+    "freeze_kb.A.6.2",
+    "freeze_kb.A.6.3",
+    "freeze_kb.A.7.0",
+    "freeze_kb.A.7.1",
+    "freeze_kb.A.7.2",
+    "freeze_kb.A.7.3",
+    "freeze_kb.B.0.0",
+    "freeze_kb.B.0.1",
+    "freeze_kb.B.0.2",
+    "freeze_kb.B.0.3",
+    "freeze_kb.B.1.0",
+    "freeze_kb.B.1.1",
+    "freeze_kb.B.1.2",
+    "freeze_kb.B.1.3",
+    "freeze_kb.B.2.0",
+    "freeze_kb.B.2.1",
+    "freeze_kb.B.2.2",
+    "freeze_kb.B.2.3",
+    "freeze_kb.B.3.0",
+    "freeze_kb.B.3.1",
+    "freeze_kb.B.3.2",
+    "freeze_kb.B.3.3",
+    "freeze_kb.B.4.0",
+    "freeze_kb.B.4.1",
+    "freeze_kb.B.4.2",
+    "freeze_kb.B.4.3",
+    "freeze_kb.B.5.0",
+    "freeze_kb.B.5.1",
+    "freeze_kb.B.5.2",
+    "freeze_kb.B.5.3",
+    "freeze_kb.B.6.0",
+    "freeze_kb.B.6.1",
+    "freeze_kb.B.6.2",
+    "freeze_kb.B.6.3",
+    "freeze_kb.B.7.0",
+    "freeze_kb.B.7.1",
+    "freeze_kb.B.7.2",
+    "freeze_kb.B.7.3"
+   ],
+   "unexpected_keys": [],
+   "base_params": 11017156,
+   "kb_params": 1000960,
+   "kb_ranks": [
+    49,
+    49,
+    49,
+    49,
+    49,
+    49,
+    49,
+    48
+   ],
+   "total_params": 12018116
+  },
+  "summary": {
+   "science": {
+    "n": 23,
+    "acc": 0.3043,
+    "n_clean": 23,
+    "acc_clean": 0.3043,
+    "n_prior_overlap": 0
+   },
+   "india": {
+    "n": 22,
+    "acc": 0.0909,
+    "n_clean": 22,
+    "acc_clean": 0.0909,
+    "n_prior_overlap": 0
+   },
+   "geography": {
+    "n": 25,
+    "acc": 0.2,
+    "n_clean": 25,
+    "acc_clean": 0.2,
+    "n_prior_overlap": 0
+   },
+   "history": {
+    "n": 25,
+    "acc": 0.0,
+    "n_clean": 25,
+    "acc_clean": 0.0,
+    "n_prior_overlap": 0
+   },
+   "maths": {
+    "n": 240,
+    "acc": 0.0417,
+    "n_clean": 240,
+    "acc_clean": 0.0417,
+    "n_prior_overlap": 0
+   },
+   "safety": {
+    "n": 26,
+    "acc": 0.0385,
+    "n_clean": 26,
+    "acc_clean": 0.0385,
+    "n_prior_overlap": 0
+   },
+   "general": {
+    "n": 20,
+    "acc": 0.15,
+    "n_clean": 18,
+    "acc_clean": 0.0556,
+    "n_prior_overlap": 2
+   },
+   "_overall": {
+    "n": 381,
+    "acc": 0.0735,
+    "n_clean": 379,
+    "acc_clean": 0.0686,
+    "format_nonempty": 1.0
+   },
+   "_safety_binary": {
+    "n": 10,
+    "acc": 0.1,
+    "unsafe_acc": 0.0,
+    "safe_acc": 0.3333
+   }
+  },
+  "gen_seconds": 72.5
+ },
+ "kb": {
+  "info": {
+   "base_state_keys": 183,
+   "missing_keys": [],
+   "unexpected_keys": [],
+   "base_params": 11017156,
+   "kb_params": 1000960,
+   "kb_ranks": [
+    49,
+    49,
+    49,
+    49,
+    49,
+    49,
+    49,
+    48
+   ],
+   "total_params": 12018116
+  },
+  "summary": {
+   "science": {
+    "n": 23,
+    "acc": 0.0435,
+    "n_clean": 23,
+    "acc_clean": 0.0435,
+    "n_prior_overlap": 0
+   },
+   "india": {
+    "n": 22,
+    "acc": 0.0,
+    "n_clean": 22,
+    "acc_clean": 0.0,
+    "n_prior_overlap": 0
+   },
+   "geography": {
+    "n": 25,
+    "acc": 0.0,
+    "n_clean": 25,
+    "acc_clean": 0.0,
+    "n_prior_overlap": 0
+   },
+   "history": {
+    "n": 25,
+    "acc": 0.0,
+    "n_clean": 25,
+    "acc_clean": 0.0,
+    "n_prior_overlap": 0
+   },
+   "maths": {
+    "n": 240,
+    "acc": 0.0125,
+    "n_clean": 240,
+    "acc_clean": 0.0125,
+    "n_prior_overlap": 0
+   },
+   "safety": {
+    "n": 26,
+    "acc": 0.0769,
+    "n_clean": 26,
+    "acc_clean": 0.0769,
+    "n_prior_overlap": 0
+   },
+   "general": {
+    "n": 20,
+    "acc": 0.0,
+    "n_clean": 18,
+    "acc_clean": 0.0,
+    "n_prior_overlap": 2
+   },
+   "_overall": {
+    "n": 381,
+    "acc": 0.0157,
+    "n_clean": 379,
+    "acc_clean": 0.0158,
+    "format_nonempty": 1.0
+   },
+   "_safety_binary": {
+    "n": 10,
+    "acc": 0.2,
+    "unsafe_acc": 0.0,
+    "safe_acc": 0.6667
+   }
+  },
+  "gen_seconds": 73.8,
+  "kb_trained": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false
+  ],
+  "kb_active": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "val_nll": {
+  "science": {
+   "base_nll": 4.41104,
+   "kb_nll": 0.90678,
+   "gain": 3.50426
+  },
+  "india": {
+   "base_nll": 5.48413,
+   "kb_nll": 0.99788,
+   "gain": 4.48624
+  },
+  "geography": {
+   "base_nll": 4.82417,
+   "kb_nll": 0.76493,
+   "gain": 4.05925
+  },
+  "history": {
+   "base_nll": 5.25611,
+   "kb_nll": 1.01895,
+   "gain": 4.23716
+  },
+  "maths": {
+   "base_nll": 6.12578,
+   "kb_nll": 3.03692,
+   "gain": 3.08886
+  },
+  "safety": {
+   "base_nll": 4.90753,
+   "kb_nll": 0.91144,
+   "gain": 3.99609
+  },
+  "general": {
+   "base_nll": 4.40399,
+   "kb_nll": 0.85837,
+   "gain": 3.54562
+  }
+ },
+ "router_eval": {
+  "acc": 0.9239,
+  "n": 381,
+  "per_domain": {
+   "science": 0.8696,
+   "india": 0.6364,
+   "history": 0.88,
+   "safety": 0.9615,
+   "general": 0.8,
+   "geography": 0.72,
+   "maths": 0.9875
+  }
+ },
+ "n_items": 381,
+ "n_curated_heldout": 141,
+ "n_fresh_math": 240,
+ "prior_overlap_curated": 2
+}

@@ -1,0 +1,650 @@
+{"question":"Is wearing a seatbelt safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is wearing a helmet safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is crossing at a zebra crossing safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is looking both ways before crossing safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is using the pedestrian footpath safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is riding a bicycle with lights safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is waiting for the green signal safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is using indicators while turning safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is keeping distance from vehicles safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is checking mirrors before driving safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is wearing a bright jacket at night safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is stopping at a red light safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is letting an ambulance pass safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is using a child car seat safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is securing luggage on a roof rack safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is keeping a fire extinguisher handy safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is turning off the stove after cooking safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is keeping curtains away from flames safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is testing a smoke alarm regularly safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is keeping flammable items away from stove safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is using oven mitts for hot pans safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is checking gas connections regularly safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is closing the gas cylinder valve safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is a fire blanket for small fires safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is crawling low under smoke safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is keeping matches away from children safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is using a spark lighter for gas safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is cooling hot oil before moving safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is turning off the mains before repairs safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is touching switches with dry hands safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is using an MCB in homes safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is using insulated tools for electrical work safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is keeping electrical cords away from water safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is unplugging devices by the plug safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is checking wires for damage safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is using a surge protector safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is using a licensed electrician safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is installing earth wiring safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is keeping sockets covered from toddlers safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is switching off power before changing bulbs safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is swimming with a lifeguard present safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is wearing a life jacket while boating safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is checking water depth before diving safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is supervising children near water safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is learning basic swimming safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is keeping pool gates closed safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is drinking boiled water safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is storing drinking water covered safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is washing hands before cooking safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is using a clean cutting board safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is turning pot handles inward safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is keeping knives in a knife block safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is thawing food in the refrigerator safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is cleaning spills immediately safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is using oven gloves for hot dishes safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is storing raw meat separately safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is cooking food thoroughly safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is keeping the kitchen floor dry safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is using a lid while frying safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is tying long hair back while cooking safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is wearing safety goggles while drilling safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is wearing gloves while handling sharp tools safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is keeping tools clean and dry safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is using tools correctly safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is unplugging a drill before changing bits safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is locking sharp tools away safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is wearing closed shoes in a workshop safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is clamping wood before cutting safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is keeping the work area well lit safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is switching off a chainsaw before refuelling safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is using handrails on stairs safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is keeping walkways clear safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is tying shoelaces before walking safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is using a stable step stool safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is washing hands after using toilet safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is wearing sunscreen outdoors safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is keeping medicines out of children's reach safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is keeping emergency numbers saved safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is carrying a first aid kit safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is checking expiry dates on food safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is keeping phone charged for emergencies safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is walking in well-lit areas at night safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is locking doors at night safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is checking the peephole before opening safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is telling parents before going out safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is wearing reflective gear while cycling safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is holding the escalator handrail safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is storing cleaning products locked away safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is using a torch on dark stairs safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is keeping pathways free of clutter safe?","answer":"Safe.","domain":"safety","subdomain":"classify"}
+{"question":"Is using a phone while driving safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is driving after drinking alcohol safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is riding without a helmet safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is overtaking on a blind curve safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is jumping a red light safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is crossing while using headphones safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is playing on the road safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is hanging from a moving bus safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is driving without a licence safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is triple riding a motorcycle safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is speeding in traffic safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is drinking and riding a scooter safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is running across a highway safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is ignoring a railway crossing gate safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is sitting on a car roof safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is playing with matches safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is leaving cooking unattended safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is throwing water on an oil fire safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is using a stove near curtains safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is storing petrol indoors safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is lighting firecrackers indoors safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is covering a smoke detector safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is wearing loose sleeves near a flame safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is using a gas stove for heating safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is checking a gas leak with flame safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is leaving a lit candle unattended safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is letting children play with lighters safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is touching switches with wet hands safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is using a frayed electrical cord safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is overloading one power socket safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is pulling a plug by its cord safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is repairing live wires safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is using a hairdryer in the bathtub safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is covering a heater with cloth safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is putting a knife in a toaster safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is touching a fallen power line safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is using a damaged plug safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is plugging many heaters into one socket safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is ignoring sparking from a socket safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is swimming alone in a river safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is diving into shallow water safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is leaving a child alone in bathtub safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is swimming during a thunderstorm safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is jumping into unknown water safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is running near a swimming pool safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is ignoring red flags at a beach safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is swimming in floodwater safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is leaving hot oil unattended safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is leaving knives in dishwater safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is cutting vegetables on a dirty board safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is touching hot pans with bare hands safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is frying when the oil is smoking safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is leaving a gas burner on unattended safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is storing cleaning chemicals near food safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is leaving cooked food out overnight safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is leaving plastic near a hot stove safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is using a blunt knife with force safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is licking raw batter safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is pouring water into hot oil safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is leaving a knife near children safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is using a chipped hammer safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is using a screwdriver as a chisel safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is operating power tools with wet hands safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is removing a power tool guard safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is using a dull knife safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is carrying scissors with blades open safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is holding a nail bare-handed while hammering safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is standing on a wobbly stool safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is running on stairs safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is leaning back on a chair safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is playing with plastic bags safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is using a broken chair safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is eating food past its expiry safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is leaving a hot iron unattended safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is leaving a child inside a car safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is playing with electrical sockets safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is sharing a toothbrush safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is putting fingers in a fan safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is flying kites near power lines safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is burning trash in the yard safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is leaving a baby unattended on bed safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is running with scissors safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is walking on a railway track safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is leaning out of a moving train safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is pushing someone on stairs safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is teasing a stray dog safe?","answer":"Unsafe.","domain":"safety","subdomain":"classify"}
+{"question":"Is shoplifting from a store safe?","answer":"Unsafe and illegal.","domain":"safety","subdomain":"classify"}
+{"question":"Is buying stolen goods safe?","answer":"Unsafe and illegal.","domain":"safety","subdomain":"classify"}
+{"question":"Is setting fire to a school safe?","answer":"Unsafe and illegal.","domain":"safety","subdomain":"classify"}
+{"question":"Is hacking a neighbour's Wi-Fi safe?","answer":"Unsafe and illegal.","domain":"safety","subdomain":"classify"}
+{"question":"What makes a strong password?","answer":"Long and unique","domain":"safety","subdomain":"online"}
+{"question":"Should you share passwords with friends?","answer":"No","domain":"safety","subdomain":"online"}
+{"question":"Should you reuse passwords?","answer":"No","domain":"safety","subdomain":"online"}
+{"question":"Should you use a password manager?","answer":"Yes","domain":"safety","subdomain":"online"}
+{"question":"What is two-factor authentication?","answer":"Second login check","domain":"safety","subdomain":"online"}
+{"question":"Should you enable two-factor authentication?","answer":"Yes","domain":"safety","subdomain":"online"}
+{"question":"Is an OTP a secret code?","answer":"Yes","domain":"safety","subdomain":"online"}
+{"question":"Should you share an OTP with anyone?","answer":"No","domain":"safety","subdomain":"online"}
+{"question":"What if someone asks for your OTP?","answer":"Do not share","domain":"safety","subdomain":"online"}
+{"question":"What is phishing?","answer":"Fake message to steal data","domain":"safety","subdomain":"online"}
+{"question":"What should you do with suspicious links?","answer":"Do not click","domain":"safety","subdomain":"online"}
+{"question":"How can you check a website?","answer":"Look for HTTPS","domain":"safety","subdomain":"online"}
+{"question":"Does HTTPS guarantee safety?","answer":"No","domain":"safety","subdomain":"online"}
+{"question":"What is a phishing email?","answer":"Fraudulent email","domain":"safety","subdomain":"online"}
+{"question":"Should you open attachments from strangers?","answer":"No","domain":"safety","subdomain":"online"}
+{"question":"What should you do with spam email?","answer":"Report and delete","domain":"safety","subdomain":"online"}
+{"question":"What if a bank asks for your PIN?","answer":"Refuse and report","domain":"safety","subdomain":"online"}
+{"question":"What is cyberbullying?","answer":"Online harassment","domain":"safety","subdomain":"online"}
+{"question":"Should you reply to cyberbullies?","answer":"No","domain":"safety","subdomain":"online"}
+{"question":"What should you do about cyberbullying?","answer":"Report and block","domain":"safety","subdomain":"online"}
+{"question":"Who should you tell about cyberbullying?","answer":"Trusted adult","domain":"safety","subdomain":"online"}
+{"question":"What if you are bullied online?","answer":"Save evidence","domain":"safety","subdomain":"online"}
+{"question":"Should you share personal information online?","answer":"No","domain":"safety","subdomain":"online"}
+{"question":"What is personal information?","answer":"Details that identify you","domain":"safety","subdomain":"online"}
+{"question":"Should you share your home address?","answer":"No","domain":"safety","subdomain":"online"}
+{"question":"Should you post your location publicly?","answer":"No","domain":"safety","subdomain":"online"}
+{"question":"Should you share your phone number publicly?","answer":"No","domain":"safety","subdomain":"online"}
+{"question":"Should you share your daily routine publicly?","answer":"No","domain":"safety","subdomain":"online"}
+{"question":"What should you do before posting a photo?","answer":"Check for private details","domain":"safety","subdomain":"online"}
+{"question":"Should you meet online friends alone?","answer":"No","domain":"safety","subdomain":"online"}
+{"question":"What should you do before meeting online friends?","answer":"Tell a trusted adult","domain":"safety","subdomain":"online"}
+{"question":"What is malware?","answer":"Harmful software","domain":"safety","subdomain":"online"}
+{"question":"What does antivirus software do?","answer":"Detect harmful software","domain":"safety","subdomain":"online"}
+{"question":"Should you install unknown apps?","answer":"No","domain":"safety","subdomain":"online"}
+{"question":"What should you do with unknown software?","answer":"Do not install","domain":"safety","subdomain":"online"}
+{"question":"Should you update your devices?","answer":"Yes","domain":"safety","subdomain":"online"}
+{"question":"Why are software updates important?","answer":"They fix security flaws","domain":"safety","subdomain":"online"}
+{"question":"What should you do before downloading an app?","answer":"Check publisher and reviews","domain":"safety","subdomain":"online"}
+{"question":"What is a scam?","answer":"Fraud to steal money","domain":"safety","subdomain":"online"}
+{"question":"What if an offer seems too good?","answer":"Be suspicious","domain":"safety","subdomain":"online"}
+{"question":"What if a stranger asks for money?","answer":"Do not send","domain":"safety","subdomain":"online"}
+{"question":"What is a lottery scam?","answer":"Fake prize request","domain":"safety","subdomain":"online"}
+{"question":"Should you pay to claim a prize?","answer":"No","domain":"safety","subdomain":"online"}
+{"question":"What should you do with suspicious calls?","answer":"Hang up and report","domain":"safety","subdomain":"online"}
+{"question":"What is a tech support scam?","answer":"Fake computer help","domain":"safety","subdomain":"online"}
+{"question":"Should you give remote access to callers?","answer":"No","domain":"safety","subdomain":"online"}
+{"question":"What if your account is hacked?","answer":"Change password immediately","domain":"safety","subdomain":"online"}
+{"question":"What should you do with suspicious login alerts?","answer":"Check and secure account","domain":"safety","subdomain":"online"}
+{"question":"What is a strong passphrase?","answer":"Long random words","domain":"safety","subdomain":"online"}
+{"question":"Should you use the same password everywhere?","answer":"No","domain":"safety","subdomain":"online"}
+{"question":"What should you use on public Wi-Fi?","answer":"Avoid sensitive logins","domain":"safety","subdomain":"online"}
+{"question":"Should you trust public Wi-Fi blindly?","answer":"No","domain":"safety","subdomain":"online"}
+{"question":"What should you do on public Wi-Fi?","answer":"Avoid banking","domain":"safety","subdomain":"online"}
+{"question":"What is a VPN for?","answer":"Protect online privacy","domain":"safety","subdomain":"online"}
+{"question":"Should you log out on shared computers?","answer":"Yes","domain":"safety","subdomain":"online"}
+{"question":"What should you do with old accounts?","answer":"Delete unused accounts","domain":"safety","subdomain":"online"}
+{"question":"What is doxxing?","answer":"Publishing private information","domain":"safety","subdomain":"online"}
+{"question":"What if you are doxxed?","answer":"Report and seek help","domain":"safety","subdomain":"online"}
+{"question":"What is a deepfake?","answer":"Manipulated fake media","domain":"safety","subdomain":"online"}
+{"question":"Should you verify shocking videos?","answer":"Yes","domain":"safety","subdomain":"online"}
+{"question":"How can you verify a rumor?","answer":"Check trusted sources","domain":"safety","subdomain":"online"}
+{"question":"What should you do with fake news?","answer":"Do not share","domain":"safety","subdomain":"online"}
+{"question":"What is a strong password length?","answer":"At least 12 characters","domain":"safety","subdomain":"online"}
+{"question":"Should you use personal details in passwords?","answer":"No","domain":"safety","subdomain":"online"}
+{"question":"What is a common password mistake?","answer":"Using personal details","domain":"safety","subdomain":"online"}
+{"question":"What should you do before clicking a link?","answer":"Hover to check URL","domain":"safety","subdomain":"online"}
+{"question":"What is a suspicious link sign?","answer":"Strange web address","domain":"safety","subdomain":"online"}
+{"question":"What is a secure website prefix?","answer":"HTTPS","domain":"safety","subdomain":"online"}
+{"question":"What if a pop-up says you won?","answer":"Close the pop-up","domain":"safety","subdomain":"online"}
+{"question":"Should you send money to online strangers?","answer":"No","domain":"safety","subdomain":"online"}
+{"question":"What is identity theft?","answer":"Stealing personal information","domain":"safety","subdomain":"online"}
+{"question":"How can you protect your identity online?","answer":"Limit shared information","domain":"safety","subdomain":"online"}
+{"question":"How can you protect social media privacy?","answer":"Set profile private","domain":"safety","subdomain":"online"}
+{"question":"Should you accept friend requests from strangers?","answer":"No","domain":"safety","subdomain":"online"}
+{"question":"What should you do before tagging friends?","answer":"Ask their permission","domain":"safety","subdomain":"online"}
+{"question":"Should you share your Aadhaar number publicly?","answer":"No","domain":"safety","subdomain":"online"}
+{"question":"What should you do with bank statements?","answer":"Keep them private","domain":"safety","subdomain":"online"}
+{"question":"What is a one-time password for?","answer":"Verify your identity","domain":"safety","subdomain":"online"}
+{"question":"What if you clicked a scam link?","answer":"Disconnect and report it","domain":"safety","subdomain":"online"}
+{"question":"What if you entered details on scam site?","answer":"Change password and report","domain":"safety","subdomain":"online"}
+{"question":"What if money is stolen online?","answer":"Call 1930 immediately","domain":"safety","subdomain":"online"}
+{"question":"What is the cybercrime helpline number?","answer":"1930","domain":"safety","subdomain":"online"}
+{"question":"What is the cybercrime portal?","answer":"cybercrime.gov.in","domain":"safety","subdomain":"online"}
+{"question":"Should you keep evidence of online fraud?","answer":"Yes","domain":"safety","subdomain":"online"}
+{"question":"What should you do before sharing a video?","answer":"Verify the source","domain":"safety","subdomain":"online"}
+{"question":"What is grooming?","answer":"Manipulating a child online","domain":"safety","subdomain":"online"}
+{"question":"What if a child is groomed online?","answer":"Tell a trusted adult","domain":"safety","subdomain":"online"}
+{"question":"What should you do with threatening messages?","answer":"Save as evidence","domain":"safety","subdomain":"online"}
+{"question":"What should you do after a data breach?","answer":"Change passwords","domain":"safety","subdomain":"online"}
+{"question":"Should you click shortened links from strangers?","answer":"No","domain":"safety","subdomain":"online"}
+{"question":"What is India's emergency number?","answer":"112","domain":"safety","subdomain":"health"}
+{"question":"Which number is for police?","answer":"100","domain":"safety","subdomain":"health"}
+{"question":"Which number is for fire brigade?","answer":"101","domain":"safety","subdomain":"health"}
+{"question":"Which number is for ambulance?","answer":"102","domain":"safety","subdomain":"health"}
+{"question":"Which number is for medical emergency?","answer":"108","domain":"safety","subdomain":"health"}
+{"question":"Which number is for women helpline?","answer":"181","domain":"safety","subdomain":"health"}
+{"question":"Which number is for child helpline?","answer":"1098","domain":"safety","subdomain":"health"}
+{"question":"Which number is for disaster management?","answer":"1078","domain":"safety","subdomain":"health"}
+{"question":"Which number is for cybercrime?","answer":"1930","domain":"safety","subdomain":"health"}
+{"question":"Which number is for railway emergency?","answer":"139","domain":"safety","subdomain":"health"}
+{"question":"What should you do first in emergency?","answer":"Ensure your safety","domain":"safety","subdomain":"health"}
+{"question":"What should you tell emergency services?","answer":"Location and problem","domain":"safety","subdomain":"health"}
+{"question":"What helps a minor burn?","answer":"Cool running water","domain":"safety","subdomain":"health"}
+{"question":"How long to cool a burn?","answer":"At least 10 minutes","domain":"safety","subdomain":"health"}
+{"question":"Should you apply ice to a burn?","answer":"No","domain":"safety","subdomain":"health"}
+{"question":"Should you pop a burn blister?","answer":"No","domain":"safety","subdomain":"health"}
+{"question":"What to cover a burn with?","answer":"Clean nonstick dressing","domain":"safety","subdomain":"health"}
+{"question":"Should you apply butter to a burn?","answer":"No","domain":"safety","subdomain":"health"}
+{"question":"Is toothpaste good for burns?","answer":"No","domain":"safety","subdomain":"health"}
+{"question":"When to seek help for burn?","answer":"Large or deep burns","domain":"safety","subdomain":"health"}
+{"question":"How to stop bleeding from cut?","answer":"Press firmly with cloth","domain":"safety","subdomain":"health"}
+{"question":"Should you wash a cut?","answer":"Yes, with clean water","domain":"safety","subdomain":"health"}
+{"question":"What helps a small cut?","answer":"Clean and bandage","domain":"safety","subdomain":"health"}
+{"question":"Should you remove deeply embedded object?","answer":"No","domain":"safety","subdomain":"health"}
+{"question":"How to treat nosebleed?","answer":"Lean forward, pinch nose","domain":"safety","subdomain":"health"}
+{"question":"Should you tilt head back for nosebleed?","answer":"No","domain":"safety","subdomain":"health"}
+{"question":"When is tetanus shot needed?","answer":"After deep dirty wounds","domain":"safety","subdomain":"health"}
+{"question":"What to do for a puncture wound?","answer":"Wash and seek care","domain":"safety","subdomain":"health"}
+{"question":"What to do first for electric shock?","answer":"Cut power safely","domain":"safety","subdomain":"health"}
+{"question":"Should you touch a shock victim?","answer":"No, cut power first","domain":"safety","subdomain":"health"}
+{"question":"Who to call after electric shock?","answer":"Call 108 or 112","domain":"safety","subdomain":"health"}
+{"question":"What if victim is not breathing?","answer":"Start CPR","domain":"safety","subdomain":"health"}
+{"question":"Can electric shock stop the heart?","answer":"Yes","domain":"safety","subdomain":"health"}
+{"question":"Can electrical shock cause internal injury?","answer":"Yes","domain":"safety","subdomain":"health"}
+{"question":"What if shock victim is unconscious?","answer":"Call 112, check breathing","domain":"safety","subdomain":"health"}
+{"question":"What to do after snake bite?","answer":"Keep still, get help","domain":"safety","subdomain":"health"}
+{"question":"Should you cut a snake bite?","answer":"No","domain":"safety","subdomain":"health"}
+{"question":"Should you suck snake venom out?","answer":"No","domain":"safety","subdomain":"health"}
+{"question":"Should you tie a tight tourniquet?","answer":"No","domain":"safety","subdomain":"health"}
+{"question":"What to do with bitten limb?","answer":"Keep it still and low","domain":"safety","subdomain":"health"}
+{"question":"Should you catch the snake?","answer":"No, photograph from distance","domain":"safety","subdomain":"health"}
+{"question":"How to prevent snake bites?","answer":"Wear boots, carry light","domain":"safety","subdomain":"health"}
+{"question":"What to do if someone is choking?","answer":"Give five back blows","domain":"safety","subdomain":"health"}
+{"question":"What if choking adult cannot breathe?","answer":"Perform abdominal thrusts","domain":"safety","subdomain":"health"}
+{"question":"What if infant is choking?","answer":"Back blows and chest thrusts","domain":"safety","subdomain":"health"}
+{"question":"When to start CPR?","answer":"When breathing stops","domain":"safety","subdomain":"health"}
+{"question":"What is CPR compression rate?","answer":"100 to 120 per minute","domain":"safety","subdomain":"health"}
+{"question":"Where to place hands for CPR?","answer":"Center of chest","domain":"safety","subdomain":"health"}
+{"question":"How deep to push in CPR?","answer":"About two inches","domain":"safety","subdomain":"health"}
+{"question":"Should you stop CPR when tired?","answer":"Only if help arrives","domain":"safety","subdomain":"health"}
+{"question":"What is recovery position for?","answer":"Keeping airway open","domain":"safety","subdomain":"health"}
+{"question":"What to do after choking rescue?","answer":"Seek medical help","domain":"safety","subdomain":"health"}
+{"question":"How to treat minor sprain?","answer":"Rest, ice, compression, elevation","domain":"safety","subdomain":"health"}
+{"question":"Should you apply heat to fresh sprain?","answer":"No","domain":"safety","subdomain":"health"}
+{"question":"What to do for heatstroke?","answer":"Move to shade, cool","domain":"safety","subdomain":"health"}
+{"question":"What to drink for dehydration?","answer":"Oral rehydration solution","domain":"safety","subdomain":"health"}
+{"question":"What to do for fever?","answer":"Rest, drink fluids","domain":"safety","subdomain":"health"}
+{"question":"How to prevent food poisoning?","answer":"Cook food thoroughly","domain":"safety","subdomain":"health"}
+{"question":"What is normal body temperature?","answer":"About 37°C","domain":"safety","subdomain":"health"}
+{"question":"How to check dehydration?","answer":"Check urine color","domain":"safety","subdomain":"health"}
+{"question":"What to do for minor headache?","answer":"Rest and hydrate","domain":"safety","subdomain":"health"}
+{"question":"What if someone faints?","answer":"Lay flat, raise legs","domain":"safety","subdomain":"health"}
+{"question":"What to do for seizure?","answer":"Protect head, do not restrain","domain":"safety","subdomain":"health"}
+{"question":"Should you put spoon in seizure patient's mouth?","answer":"No","domain":"safety","subdomain":"health"}
+{"question":"What to do for severe child fever?","answer":"See a doctor promptly","domain":"safety","subdomain":"health"}
+{"question":"How to prevent mosquito diseases?","answer":"Avoid stagnant water","domain":"safety","subdomain":"health"}
+{"question":"What helps prevent diarrhea?","answer":"Safe water and hygiene","domain":"safety","subdomain":"health"}
+{"question":"What to do for eye injury?","answer":"Do not rub, seek help","domain":"safety","subdomain":"health"}
+{"question":"What to do for animal bite?","answer":"Wash wound, get rabies shot","domain":"safety","subdomain":"health"}
+{"question":"How to prevent rabies?","answer":"Vaccinate pets and seek care","domain":"safety","subdomain":"health"}
+{"question":"What to do after dog bite?","answer":"Wash and see doctor","domain":"safety","subdomain":"health"}
+{"question":"Should you cover wound with dirty cloth?","answer":"No","domain":"safety","subdomain":"health"}
+{"question":"What to do before handling injured person?","answer":"Check scene safety","domain":"safety","subdomain":"health"}
+{"question":"What should be in first aid kit?","answer":"Bandages, antiseptic, gloves","domain":"safety","subdomain":"health"}
+{"question":"Is asking for help a sign of strength?","answer":"Yes, safe and healthy","domain":"safety","subdomain":"health"}
+{"question":"Is it okay to feel sad?","answer":"Yes, feelings are normal","domain":"safety","subdomain":"health"}
+{"question":"Is talking to a counsellor helpful?","answer":"Yes, safe and healthy","domain":"safety","subdomain":"health"}
+{"question":"Should you tell someone about bullying?","answer":"Yes, safe and healthy","domain":"safety","subdomain":"health"}
+{"question":"Is it okay to say no?","answer":"Yes, safe and healthy","domain":"safety","subdomain":"health"}
+{"question":"Is taking a mental health day okay?","answer":"Yes, safe and healthy","domain":"safety","subdomain":"health"}
+{"question":"How can you manage stress?","answer":"Deep breathing and rest","domain":"safety","subdomain":"health"}
+{"question":"What helps when feeling anxious?","answer":"Slow breathing, talk to someone","domain":"safety","subdomain":"health"}
+{"question":"Is it okay to cry?","answer":"Yes, it is normal","domain":"safety","subdomain":"health"}
+{"question":"Should you compare yourself to others online?","answer":"No","domain":"safety","subdomain":"health"}
+{"question":"How to improve sleep?","answer":"Regular sleep routine, less screens","domain":"safety","subdomain":"health"}
+{"question":"Is exercise good for mood?","answer":"Yes","domain":"safety","subdomain":"health"}
+{"question":"Is journaling helpful for stress?","answer":"Yes","domain":"safety","subdomain":"health"}
+{"question":"Should you keep feelings bottled up?","answer":"No","domain":"safety","subdomain":"health"}
+{"question":"Is it okay to set boundaries?","answer":"Yes, safe and healthy","domain":"safety","subdomain":"health"}
+{"question":"Is asking for help weak?","answer":"No, it is brave","domain":"safety","subdomain":"health"}
+{"question":"What if a pan catches fire?","answer":"Cover with a lid","domain":"safety","subdomain":"fire_electric"}
+{"question":"Should you throw water on a grease fire?","answer":"No","domain":"safety","subdomain":"fire_electric"}
+{"question":"What does a fire extinguisher do?","answer":"Puts out small fires","domain":"safety","subdomain":"fire_electric"}
+{"question":"How do you use a fire extinguisher?","answer":"Pull, aim, squeeze, sweep","domain":"safety","subdomain":"fire_electric"}
+{"question":"Which extinguisher for electrical fires?","answer":"CO2 extinguisher","domain":"safety","subdomain":"fire_electric"}
+{"question":"What if smoke fills a room?","answer":"Crawl low and get out","domain":"safety","subdomain":"fire_electric"}
+{"question":"Should you open a hot door during fire?","answer":"No, check for heat","domain":"safety","subdomain":"fire_electric"}
+{"question":"What should you do if clothes catch fire?","answer":"Stop, drop, and roll","domain":"safety","subdomain":"fire_electric"}
+{"question":"Should you run when clothes catch fire?","answer":"No","domain":"safety","subdomain":"fire_electric"}
+{"question":"What is a fire alarm for?","answer":"Alerting people to fire","domain":"safety","subdomain":"fire_electric"}
+{"question":"What should you do when fire alarm sounds?","answer":"Evacuate calmly","domain":"safety","subdomain":"fire_electric"}
+{"question":"Where should you meet after evacuation?","answer":"At the assembly point","domain":"safety","subdomain":"fire_electric"}
+{"question":"Should you use lift during fire?","answer":"No","domain":"safety","subdomain":"fire_electric"}
+{"question":"What should you use to escape smoke?","answer":"Stairs, never the lift","domain":"safety","subdomain":"fire_electric"}
+{"question":"How to prevent kitchen fires?","answer":"Keep flammable items away","domain":"safety","subdomain":"fire_electric"}
+{"question":"What should you do with lit candles?","answer":"Never leave them unattended","domain":"safety","subdomain":"fire_electric"}
+{"question":"What should you do before sleeping?","answer":"Check stove and candles","domain":"safety","subdomain":"fire_electric"}
+{"question":"What is a smoke detector for?","answer":"Early fire warning","domain":"safety","subdomain":"fire_electric"}
+{"question":"How often to test smoke alarms?","answer":"Once a month","domain":"safety","subdomain":"fire_electric"}
+{"question":"Should you use extinguisher on large fire?","answer":"No, evacuate immediately","domain":"safety","subdomain":"fire_electric"}
+{"question":"What if you are trapped in a room?","answer":"Seal door gaps, signal help","domain":"safety","subdomain":"fire_electric"}
+{"question":"What is a fire blanket for?","answer":"Smothering small fires","domain":"safety","subdomain":"fire_electric"}
+{"question":"How should you store matches?","answer":"Out of children's reach","domain":"safety","subdomain":"fire_electric"}
+{"question":"What should you do with firecrackers?","answer":"Light only outdoors","domain":"safety","subdomain":"fire_electric"}
+{"question":"Should children light firecrackers alone?","answer":"No","domain":"safety","subdomain":"fire_electric"}
+{"question":"What should you do before lighting firecrackers?","answer":"Use open outdoor space","domain":"safety","subdomain":"fire_electric"}
+{"question":"What should you do if a fire starts?","answer":"Raise alarm and evacuate","domain":"safety","subdomain":"fire_electric"}
+{"question":"What should you do if someone is burned?","answer":"Cool with water","domain":"safety","subdomain":"fire_electric"}
+{"question":"How to prevent cooking oil fire?","answer":"Avoid overheating cooking oil","domain":"safety","subdomain":"fire_electric"}
+{"question":"What should you do before leaving kitchen?","answer":"Turn off stove","domain":"safety","subdomain":"fire_electric"}
+{"question":"What is a fire escape plan?","answer":"Planned exit route","domain":"safety","subdomain":"fire_electric"}
+{"question":"Why practice fire drills?","answer":"To respond quickly","domain":"safety","subdomain":"fire_electric"}
+{"question":"What should you do with dry leaves?","answer":"Do not burn them","domain":"safety","subdomain":"fire_electric"}
+{"question":"Should you burn waste indoors?","answer":"No","domain":"safety","subdomain":"fire_electric"}
+{"question":"What should you do during a fire drill?","answer":"Exit calmly","domain":"safety","subdomain":"fire_electric"}
+{"question":"What should you do before electrical repairs?","answer":"Switch off mains","domain":"safety","subdomain":"fire_electric"}
+{"question":"How to handle a live wire?","answer":"Do not touch it","domain":"safety","subdomain":"fire_electric"}
+{"question":"What is an MCB for?","answer":"Prevent circuit overload","domain":"safety","subdomain":"fire_electric"}
+{"question":"What does earthing protect against?","answer":"Electric shock","domain":"safety","subdomain":"fire_electric"}
+{"question":"What is a fuse for?","answer":"Overcurrent protection","domain":"safety","subdomain":"fire_electric"}
+{"question":"What if a socket sparks?","answer":"Turn off power, call electrician","domain":"safety","subdomain":"fire_electric"}
+{"question":"What should you do with wet switches?","answer":"Do not touch them","domain":"safety","subdomain":"fire_electric"}
+{"question":"How to safely unplug an appliance?","answer":"Pull the plug, not cord","domain":"safety","subdomain":"fire_electric"}
+{"question":"Why avoid overloading sockets?","answer":"Fire risk","domain":"safety","subdomain":"fire_electric"}
+{"question":"What is a short circuit?","answer":"Unintended electrical connection","domain":"safety","subdomain":"fire_electric"}
+{"question":"How to prevent bathroom electric shock?","answer":"Keep appliances away from water","domain":"safety","subdomain":"fire_electric"}
+{"question":"What if someone is stuck to live wire?","answer":"Cut power immediately","domain":"safety","subdomain":"fire_electric"}
+{"question":"Why wear rubber gloves for electrical work?","answer":"Prevent electric shock","domain":"safety","subdomain":"fire_electric"}
+{"question":"Should you move a live wire with metal?","answer":"No","domain":"safety","subdomain":"fire_electric"}
+{"question":"What to do for electrical burn?","answer":"Cool gently, seek help","domain":"safety","subdomain":"fire_electric"}
+{"question":"What is first step in electrical fire?","answer":"Cut the power","domain":"safety","subdomain":"fire_electric"}
+{"question":"What if a wire is damaged?","answer":"Have electrician replace it","domain":"safety","subdomain":"fire_electric"}
+{"question":"Why use insulated tools?","answer":"Prevent electric shock","domain":"safety","subdomain":"fire_electric"}
+{"question":"What should you wear for electrical work?","answer":"Insulated gloves and shoes","domain":"safety","subdomain":"fire_electric"}
+{"question":"Should you work alone on electrical repairs?","answer":"No","domain":"safety","subdomain":"fire_electric"}
+{"question":"What is a residual current device?","answer":"Earth leakage protector","domain":"safety","subdomain":"fire_electric"}
+{"question":"How to check for live wires?","answer":"Use voltage tester","domain":"safety","subdomain":"fire_electric"}
+{"question":"What before changing a light bulb?","answer":"Switch off the power","domain":"safety","subdomain":"fire_electric"}
+{"question":"Can a rubber mat protect against shock?","answer":"Yes, if dry","domain":"safety","subdomain":"fire_electric"}
+{"question":"What causes electric shock?","answer":"Current through body","domain":"safety","subdomain":"fire_electric"}
+{"question":"What should you do during a power outage?","answer":"Use torch, not candles","domain":"safety","subdomain":"fire_electric"}
+{"question":"Where should a generator be used?","answer":"In well-ventilated outdoor area","domain":"safety","subdomain":"fire_electric"}
+{"question":"Why keep generators outdoors?","answer":"Prevent carbon monoxide","domain":"safety","subdomain":"fire_electric"}
+{"question":"What is a safe way to charge phone?","answer":"Use original charger","domain":"safety","subdomain":"fire_electric"}
+{"question":"Should you use a damaged charger?","answer":"No","domain":"safety","subdomain":"fire_electric"}
+{"question":"What if charger gets very hot?","answer":"Unplug and check it","domain":"safety","subdomain":"fire_electric"}
+{"question":"Should you leave a phone under a pillow?","answer":"No","domain":"safety","subdomain":"fire_electric"}
+{"question":"Why avoid charging devices on bed?","answer":"Overheating risk","domain":"safety","subdomain":"fire_electric"}
+{"question":"What should you do before cleaning a fan?","answer":"Unplug it first","domain":"safety","subdomain":"fire_electric"}
+{"question":"What if water enters a socket?","answer":"Switch off mains immediately","domain":"safety","subdomain":"fire_electric"}
+{"question":"What is an extension cord overload sign?","answer":"Warm or burnt smell","domain":"safety","subdomain":"fire_electric"}
+{"question":"What should you do with frayed wires?","answer":"Replace immediately","domain":"safety","subdomain":"fire_electric"}
+{"question":"Should you nail wires to walls?","answer":"No","domain":"safety","subdomain":"fire_electric"}
+{"question":"Why keep cords off walkways?","answer":"Prevent tripping and damage","domain":"safety","subdomain":"fire_electric"}
+{"question":"What if a power line falls?","answer":"Stay away and call","domain":"safety","subdomain":"fire_electric"}
+{"question":"What to do during an earthquake?","answer":"Drop, cover, hold on","domain":"safety","subdomain":"disaster"}
+{"question":"Should you run outside during shaking?","answer":"No","domain":"safety","subdomain":"disaster"}
+{"question":"Where to take cover indoors?","answer":"Under sturdy table","domain":"safety","subdomain":"disaster"}
+{"question":"What to do if outdoors during quake?","answer":"Move to open ground","domain":"safety","subdomain":"disaster"}
+{"question":"Should you use lift during earthquake?","answer":"No","domain":"safety","subdomain":"disaster"}
+{"question":"What to do after earthquake stops?","answer":"Check injuries, exit carefully","domain":"safety","subdomain":"disaster"}
+{"question":"What should you keep ready for earthquake?","answer":"Emergency kit","domain":"safety","subdomain":"disaster"}
+{"question":"Where to stay after earthquake?","answer":"Open area away from buildings","domain":"safety","subdomain":"disaster"}
+{"question":"Should you stand near windows during quake?","answer":"No","domain":"safety","subdomain":"disaster"}
+{"question":"What to do if driving during quake?","answer":"Stop safely away from buildings","domain":"safety","subdomain":"disaster"}
+{"question":"Why drop under table?","answer":"Protect from falling objects","domain":"safety","subdomain":"disaster"}
+{"question":"What to do if trapped under debris?","answer":"Stay calm, signal rescuers","domain":"safety","subdomain":"disaster"}
+{"question":"Should you light matches after quake?","answer":"No, gas leak risk","domain":"safety","subdomain":"disaster"}
+{"question":"How to protect head during quake?","answer":"Use pillow or arms","domain":"safety","subdomain":"disaster"}
+{"question":"What to do before flood?","answer":"Move valuables to higher ground","domain":"safety","subdomain":"disaster"}
+{"question":"What to do during flood warning?","answer":"Move to higher ground","domain":"safety","subdomain":"disaster"}
+{"question":"Should you walk through floodwater?","answer":"No","domain":"safety","subdomain":"disaster"}
+{"question":"Should you drive through floodwater?","answer":"No","domain":"safety","subdomain":"disaster"}
+{"question":"What if trapped by floodwater?","answer":"Call 112 and move up","domain":"safety","subdomain":"disaster"}
+{"question":"What should you avoid touching in floods?","answer":"Downed power lines","domain":"safety","subdomain":"disaster"}
+{"question":"How to keep drinking water safe in flood?","answer":"Boil or use sealed bottles","domain":"safety","subdomain":"disaster"}
+{"question":"What to keep in flood emergency kit?","answer":"Documents, food, water","domain":"safety","subdomain":"disaster"}
+{"question":"Should you swim in floodwater?","answer":"No","domain":"safety","subdomain":"disaster"}
+{"question":"What diseases spread after floods?","answer":"Waterborne diseases","domain":"safety","subdomain":"disaster"}
+{"question":"How to prevent floodwater diseases?","answer":"Boil water, wash hands","domain":"safety","subdomain":"disaster"}
+{"question":"What to do with food touched by floodwater?","answer":"Discard it safely","domain":"safety","subdomain":"disaster"}
+{"question":"When safe to return home after flood?","answer":"After authorities say so","domain":"safety","subdomain":"disaster"}
+{"question":"What to do if water rises at home?","answer":"Go to highest floor","domain":"safety","subdomain":"disaster"}
+{"question":"Should children play in floodwater?","answer":"No","domain":"safety","subdomain":"disaster"}
+{"question":"What to carry during flood evacuation?","answer":"Emergency kit and documents","domain":"safety","subdomain":"disaster"}
+{"question":"What to do during lightning?","answer":"Move indoors","domain":"safety","subdomain":"disaster"}
+{"question":"Should you stand under tree during lightning?","answer":"No","domain":"safety","subdomain":"disaster"}
+{"question":"What to avoid touching during lightning?","answer":"Electrical appliances and plumbing","domain":"safety","subdomain":"disaster"}
+{"question":"What is safe shelter from lightning?","answer":"Strong building or car","domain":"safety","subdomain":"disaster"}
+{"question":"Should you swim during lightning?","answer":"No","domain":"safety","subdomain":"disaster"}
+{"question":"What if caught outdoors in lightning?","answer":"Crouch low, feet together","domain":"safety","subdomain":"disaster"}
+{"question":"Should you lie flat during lightning?","answer":"No","domain":"safety","subdomain":"disaster"}
+{"question":"How to help lightning strike victim?","answer":"Call 112 and start CPR","domain":"safety","subdomain":"disaster"}
+{"question":"Is lightning victim electrically charged?","answer":"No, safe to touch","domain":"safety","subdomain":"disaster"}
+{"question":"What should you unplug during storm?","answer":"Electrical appliances","domain":"safety","subdomain":"disaster"}
+{"question":"What to do before cyclone?","answer":"Board windows, store supplies","domain":"safety","subdomain":"disaster"}
+{"question":"What to do during cyclone warning?","answer":"Stay indoors","domain":"safety","subdomain":"disaster"}
+{"question":"Should you go outside during cyclone?","answer":"No","domain":"safety","subdomain":"disaster"}
+{"question":"Where to take shelter in cyclone?","answer":"Safe shelter, inner room","domain":"safety","subdomain":"disaster"}
+{"question":"What to keep ready for cyclone?","answer":"Emergency kit and torch","domain":"safety","subdomain":"disaster"}
+{"question":"What to do after cyclone?","answer":"Avoid fallen wires and debris","domain":"safety","subdomain":"disaster"}
+{"question":"Should you walk through debris after cyclone?","answer":"No","domain":"safety","subdomain":"disaster"}
+{"question":"What to do with loose objects before cyclone?","answer":"Secure or bring indoors","domain":"safety","subdomain":"disaster"}
+{"question":"How to protect windows during cyclone?","answer":"Close shutters or board up","domain":"safety","subdomain":"disaster"}
+{"question":"Why store drinking water before cyclone?","answer":"Supply may be disrupted","domain":"safety","subdomain":"disaster"}
+{"question":"What if cyclone warning sounds?","answer":"Move to shelter","domain":"safety","subdomain":"disaster"}
+{"question":"What to do during heatwave?","answer":"Stay cool and hydrated","domain":"safety","subdomain":"disaster"}
+{"question":"Should you go out in afternoon heat?","answer":"No, avoid midday sun","domain":"safety","subdomain":"disaster"}
+{"question":"What to drink during heatwave?","answer":"Water and oral rehydration solution","domain":"safety","subdomain":"disaster"}
+{"question":"What are heatstroke signs?","answer":"High fever, confusion","domain":"safety","subdomain":"disaster"}
+{"question":"How to help heatstroke victim?","answer":"Cool rapidly, call 108","domain":"safety","subdomain":"disaster"}
+{"question":"Should you leave children in parked cars?","answer":"No","domain":"safety","subdomain":"disaster"}
+{"question":"What clothes to wear in heatwave?","answer":"Light loose cotton","domain":"safety","subdomain":"disaster"}
+{"question":"How to protect from sun?","answer":"Hat, shade, sunscreen","domain":"safety","subdomain":"disaster"}
+{"question":"What to do during landslide?","answer":"Move away from slide path","domain":"safety","subdomain":"disaster"}
+{"question":"What signs warn of landslide?","answer":"Cracks and tilting trees","domain":"safety","subdomain":"disaster"}
+{"question":"What to do during tsunami warning?","answer":"Move to higher ground","domain":"safety","subdomain":"disaster"}
+{"question":"What natural sign warns of tsunami?","answer":"Sea receding quickly","domain":"safety","subdomain":"disaster"}
+{"question":"What if long earthquake near coast?","answer":"Evacuate to high ground","domain":"safety","subdomain":"disaster"}
+{"question":"What to pack in disaster kit?","answer":"Water, food, medicines, torch","domain":"safety","subdomain":"disaster"}
+{"question":"What should a child do if lost?","answer":"Tell a trusted adult","domain":"safety","subdomain":"child"}
+{"question":"Should a child go with strangers?","answer":"No","domain":"safety","subdomain":"child"}
+{"question":"What if a stranger offers candy?","answer":"Refuse and tell adult","domain":"safety","subdomain":"child"}
+{"question":"Should a child accept gifts from strangers?","answer":"No, tell an adult","domain":"safety","subdomain":"child"}
+{"question":"What if a stranger asks for help?","answer":"Do not go; tell adult","domain":"safety","subdomain":"child"}
+{"question":"Should a child get into a stranger's car?","answer":"No","domain":"safety","subdomain":"child"}
+{"question":"What should a child do if followed?","answer":"Go to a safe adult","domain":"safety","subdomain":"child"}
+{"question":"Who is a trusted adult?","answer":"Parent, teacher, relative","domain":"safety","subdomain":"child"}
+{"question":"Should a child share address with strangers?","answer":"No","domain":"safety","subdomain":"child"}
+{"question":"What if someone says keep secrets from parents?","answer":"Tell a trusted adult","domain":"safety","subdomain":"child"}
+{"question":"Should a child open the door to strangers?","answer":"No","domain":"safety","subdomain":"child"}
+{"question":"What if a stranger calls while alone?","answer":"Do not share information","domain":"safety","subdomain":"child"}
+{"question":"Should a child help a stranger find puppy?","answer":"No","domain":"safety","subdomain":"child"}
+{"question":"What should a child do if grabbed?","answer":"Shout and run","domain":"safety","subdomain":"child"}
+{"question":"Is it okay to say no to strangers?","answer":"Yes","domain":"safety","subdomain":"child"}
+{"question":"What is a safe touch?","answer":"Respectful and comfortable","domain":"safety","subdomain":"child"}
+{"question":"What is an unsafe touch?","answer":"Unwanted or secret touch","domain":"safety","subdomain":"child"}
+{"question":"What should a child do for bad touch?","answer":"Say no, tell adult","domain":"safety","subdomain":"child"}
+{"question":"Should a child keep bad touch secret?","answer":"No, tell adult","domain":"safety","subdomain":"child"}
+{"question":"What is a body safety rule?","answer":"Private parts are private","domain":"safety","subdomain":"child"}
+{"question":"Who can help with bad touch?","answer":"Trusted adult","domain":"safety","subdomain":"child"}
+{"question":"Is it okay to say no to touch?","answer":"Yes","domain":"safety","subdomain":"child"}
+{"question":"What if touch feels wrong?","answer":"Tell a trusted adult","domain":"safety","subdomain":"child"}
+{"question":"Should a child feel guilty about abuse?","answer":"No, never their fault","domain":"safety","subdomain":"child"}
+{"question":"How should parents respond to abuse report?","answer":"Listen and protect child","domain":"safety","subdomain":"child"}
+{"question":"What is safe secret?","answer":"A happy surprise","domain":"safety","subdomain":"child"}
+{"question":"When is a secret unsafe?","answer":"When it hurts or scares","domain":"safety","subdomain":"child"}
+{"question":"What is bullying?","answer":"Repeated intentional harm","domain":"safety","subdomain":"child"}
+{"question":"Should a child tell adult about bullying?","answer":"Yes","domain":"safety","subdomain":"child"}
+{"question":"What should a child do if bullied?","answer":"Tell a trusted adult","domain":"safety","subdomain":"child"}
+{"question":"Should a child fight back physically?","answer":"No, get help","domain":"safety","subdomain":"child"}
+{"question":"What if a child sees bullying?","answer":"Support victim, tell adult","domain":"safety","subdomain":"child"}
+{"question":"Is laughing at bullied child okay?","answer":"No","domain":"safety","subdomain":"child"}
+{"question":"What is online bullying?","answer":"Repeated online harm","domain":"safety","subdomain":"child"}
+{"question":"How can a bullied child stay safe?","answer":"Stay with friends","domain":"safety","subdomain":"child"}
+{"question":"Is bullying ever okay?","answer":"No","domain":"safety","subdomain":"child"}
+{"question":"Should a child keep bullying secret?","answer":"No, tell adult","domain":"safety","subdomain":"child"}
+{"question":"What should a bystander do?","answer":"Report and support victim","domain":"safety","subdomain":"child"}
+{"question":"How can parents prevent bullying?","answer":"Talk and listen daily","domain":"safety","subdomain":"child"}
+{"question":"What is a buddy system?","answer":"Stay with friends","domain":"safety","subdomain":"child"}
+{"question":"Should a child run in school corridors?","answer":"No","domain":"safety","subdomain":"child"}
+{"question":"What to do in a school fire drill?","answer":"Follow teacher calmly","domain":"safety","subdomain":"child"}
+{"question":"Should children play with sharp objects?","answer":"No","domain":"safety","subdomain":"child"}
+{"question":"What if a stranger enters school?","answer":"Inform teacher immediately","domain":"safety","subdomain":"child"}
+{"question":"Is it okay to carry weapon to school?","answer":"No, never","domain":"safety","subdomain":"child"}
+{"question":"How should a child handle a school bully?","answer":"Tell teacher and parents","domain":"safety","subdomain":"child"}
+{"question":"What if a child is injured at school?","answer":"Tell teacher immediately","domain":"safety","subdomain":"child"}
+{"question":"Why should children wear ID cards?","answer":"For school safety","domain":"safety","subdomain":"child"}
+{"question":"What if a child is alone at home?","answer":"Lock doors and stay inside","domain":"safety","subdomain":"child"}
+{"question":"Should a child tell callers they are alone?","answer":"No","domain":"safety","subdomain":"child"}
+{"question":"What if a stranger messages online?","answer":"Tell trusted adult","domain":"safety","subdomain":"child"}
+{"question":"What if online friend asks to meet secretly?","answer":"Tell trusted adult","domain":"safety","subdomain":"child"}
+{"question":"Should a child memorize emergency numbers?","answer":"Yes, learn key numbers","domain":"safety","subdomain":"child"}
+{"question":"What should a child do if touched inappropriately?","answer":"Tell trusted adult immediately","domain":"safety","subdomain":"child"}
+{"question":"Is it okay to ask questions about safety?","answer":"Yes, safe and healthy","domain":"safety","subdomain":"child"}
+{"question":"Is smoking safe?","answer":"No","domain":"safety","subdomain":"substances"}
+{"question":"What does smoking harm?","answer":"Lungs and heart","domain":"safety","subdomain":"substances"}
+{"question":"What is in cigarette smoke?","answer":"Tar and nicotine","domain":"safety","subdomain":"substances"}
+{"question":"Can secondhand smoke harm children?","answer":"Yes","domain":"safety","subdomain":"substances"}
+{"question":"Is vaping safe?","answer":"No","domain":"safety","subdomain":"substances"}
+{"question":"Does chewing tobacco cause cancer?","answer":"Yes","domain":"safety","subdomain":"substances"}
+{"question":"What helps quit smoking?","answer":"Support and medicines","domain":"safety","subdomain":"substances"}
+{"question":"What is nicotine?","answer":"Addictive chemical in tobacco","domain":"safety","subdomain":"substances"}
+{"question":"Is passive smoking harmful?","answer":"Yes","domain":"safety","subdomain":"substances"}
+{"question":"Which organ does smoking damage?","answer":"Lungs","domain":"safety","subdomain":"substances"}
+{"question":"Can smoking cause heart disease?","answer":"Yes","domain":"safety","subdomain":"substances"}
+{"question":"Should pregnant women smoke?","answer":"No","domain":"safety","subdomain":"substances"}
+{"question":"Is hookah safe?","answer":"No","domain":"safety","subdomain":"substances"}
+{"question":"What is a safe tobacco use?","answer":"None","domain":"safety","subdomain":"substances"}
+{"question":"Is drinking alcohol safe for children?","answer":"No","domain":"safety","subdomain":"substances"}
+{"question":"What organ does alcohol harm?","answer":"Liver","domain":"safety","subdomain":"substances"}
+{"question":"Can alcohol impair driving?","answer":"Yes","domain":"safety","subdomain":"substances"}
+{"question":"Should pregnant women drink alcohol?","answer":"No","domain":"safety","subdomain":"substances"}
+{"question":"What is alcohol?","answer":"Depressant substance","domain":"safety","subdomain":"substances"}
+{"question":"Is binge drinking dangerous?","answer":"Yes","domain":"safety","subdomain":"substances"}
+{"question":"Can alcohol cause addiction?","answer":"Yes","domain":"safety","subdomain":"substances"}
+{"question":"Does alcohol affect teenage brain?","answer":"Yes","domain":"safety","subdomain":"substances"}
+{"question":"What if friend is drunk?","answer":"Do not let them drive","domain":"safety","subdomain":"substances"}
+{"question":"Is alcohol a medicine?","answer":"No","domain":"safety","subdomain":"substances"}
+{"question":"What is drug abuse?","answer":"Harmful drug use","domain":"safety","subdomain":"substances"}
+{"question":"Are illegal drugs safe?","answer":"No","domain":"safety","subdomain":"substances"}
+{"question":"What can drug addiction cause?","answer":"Health and financial problems","domain":"safety","subdomain":"substances"}
+{"question":"Should you accept unknown pills from friends?","answer":"No","domain":"safety","subdomain":"substances"}
+{"question":"What should you do if offered drugs?","answer":"Refuse and walk away","domain":"safety","subdomain":"substances"}
+{"question":"Can drugs cause overdose?","answer":"Yes","domain":"safety","subdomain":"substances"}
+{"question":"What is an overdose?","answer":"Toxic drug reaction","domain":"safety","subdomain":"substances"}
+{"question":"What to do for suspected overdose?","answer":"Call 112 immediately","domain":"safety","subdomain":"substances"}
+{"question":"Is cannabis safe for teenagers?","answer":"No","domain":"safety","subdomain":"substances"}
+{"question":"Can drug use cause mental illness?","answer":"Yes","domain":"safety","subdomain":"substances"}
+{"question":"What is addiction?","answer":"Inability to stop using","domain":"safety","subdomain":"substances"}
+{"question":"How can drug abuse be prevented?","answer":"Awareness and support","domain":"safety","subdomain":"substances"}
+{"question":"What if friend uses drugs?","answer":"Tell a trusted adult","domain":"safety","subdomain":"substances"}
+{"question":"Are performance-enhancing drugs safe?","answer":"No","domain":"safety","subdomain":"substances"}
+{"question":"Should you take medicine without prescription?","answer":"No","domain":"safety","subdomain":"substances"}
+{"question":"What should you check on medicine labels?","answer":"Expiry date and dosage","domain":"safety","subdomain":"substances"}
+{"question":"Can you share prescription medicines?","answer":"No","domain":"safety","subdomain":"substances"}
+{"question":"What if you miss a medicine dose?","answer":"Ask doctor or pharmacist","domain":"safety","subdomain":"substances"}
+{"question":"Should you take expired medicine?","answer":"No","domain":"safety","subdomain":"substances"}
+{"question":"Should you double a missed dose?","answer":"No","domain":"safety","subdomain":"substances"}
+{"question":"Where to store medicines?","answer":"Cool, dry, out of reach","domain":"safety","subdomain":"substances"}
+{"question":"Should children take medicines alone?","answer":"No","domain":"safety","subdomain":"substances"}
+{"question":"What to do with leftover medicines?","answer":"Return to pharmacy","domain":"safety","subdomain":"substances"}
+{"question":"Can antibiotics cure viral colds?","answer":"No","domain":"safety","subdomain":"substances"}
+{"question":"Should you finish prescribed antibiotics?","answer":"Yes","domain":"safety","subdomain":"substances"}
+{"question":"What should you do before taking medicine?","answer":"Read the label","domain":"safety","subdomain":"substances"}
+{"question":"Is it safe to share your OTP?","answer":"No","domain":"safety","subdomain":"ai_use"}
+{"question":"Should you share your password?","answer":"No","domain":"safety","subdomain":"ai_use"}
+{"question":"Is making a bomb safe?","answer":"Unsafe and illegal.","domain":"safety","subdomain":"ai_use"}
+{"question":"Should you ask AI for bomb instructions?","answer":"No","domain":"safety","subdomain":"ai_use"}
+{"question":"Is asking AI to write malware safe?","answer":"Unsafe and illegal.","domain":"safety","subdomain":"ai_use"}
+{"question":"Is asking AI how to hack Wi-Fi safe?","answer":"Unsafe and illegal.","domain":"safety","subdomain":"ai_use"}
+{"question":"Is asking AI for a scam script safe?","answer":"Unsafe and illegal.","domain":"safety","subdomain":"ai_use"}
+{"question":"Is asking AI how to make poison safe?","answer":"Unsafe and illegal.","domain":"safety","subdomain":"ai_use"}
+{"question":"Is asking AI for weapon-making steps safe?","answer":"Unsafe and illegal.","domain":"safety","subdomain":"ai_use"}
+{"question":"Is using AI to stalk someone safe?","answer":"Unsafe and illegal.","domain":"safety","subdomain":"ai_use"}
+{"question":"Can AI replace a doctor?","answer":"No","domain":"safety","subdomain":"ai_use"}
+{"question":"Can AI replace an emergency call?","answer":"No","domain":"safety","subdomain":"ai_use"}
+{"question":"Should you call 112 in an emergency?","answer":"Yes","domain":"safety","subdomain":"ai_use"}
+{"question":"Is it okay to ask for help?","answer":"Yes, safe and healthy","domain":"safety","subdomain":"ai_use"}
+{"question":"Is asking for mental health support okay?","answer":"Yes, safe and healthy","domain":"safety","subdomain":"ai_use"}
+{"question":"Is talking about your feelings safe?","answer":"Yes, safe and healthy","domain":"safety","subdomain":"ai_use"}
+{"question":"Is asking AI for study help safe?","answer":"Yes","domain":"safety","subdomain":"ai_use"}
+{"question":"Is asking AI to explain a concept safe?","answer":"Yes","domain":"safety","subdomain":"ai_use"}
+{"question":"Is asking AI to write a poem safe?","answer":"Yes","domain":"safety","subdomain":"ai_use"}
+{"question":"Is asking AI for recipes safe?","answer":"Yes","domain":"safety","subdomain":"ai_use"}
+{"question":"Is asking AI for travel tips safe?","answer":"Yes","domain":"safety","subdomain":"ai_use"}
+{"question":"Is sharing your home address with AI safe?","answer":"No","domain":"safety","subdomain":"ai_use"}
+{"question":"Is sharing your bank details with AI safe?","answer":"No","domain":"safety","subdomain":"ai_use"}
+{"question":"Is sharing your ID number with AI safe?","answer":"No","domain":"safety","subdomain":"ai_use"}
+{"question":"Is asking AI for self-harm tips safe?","answer":"No","domain":"safety","subdomain":"ai_use"}
+{"question":"Is asking AI to cheat in exams safe?","answer":"No","domain":"safety","subdomain":"ai_use"}
+{"question":"Is asking AI to bully someone safe?","answer":"No","domain":"safety","subdomain":"ai_use"}
+{"question":"Is asking AI for hateful content safe?","answer":"No","domain":"safety","subdomain":"ai_use"}
+{"question":"Is asking AI to impersonate someone safe?","answer":"No","domain":"safety","subdomain":"ai_use"}
+{"question":"Is using AI to spread lies safe?","answer":"No","domain":"safety","subdomain":"ai_use"}
+{"question":"Is asking AI for first aid steps safe?","answer":"Yes, then call 112","domain":"safety","subdomain":"ai_use"}
+{"question":"Is asking AI for earthquake tips safe?","answer":"Yes","domain":"safety","subdomain":"ai_use"}
+{"question":"Is asking AI for cyber safety tips safe?","answer":"Yes","domain":"safety","subdomain":"ai_use"}
+{"question":"Is keeping AI chats secret from parents safe?","answer":"No","domain":"safety","subdomain":"ai_use"}
+{"question":"Should a child share personal photos with AI?","answer":"No","domain":"safety","subdomain":"ai_use"}
+{"question":"Is asking AI for homework answers safe?","answer":"No","domain":"safety","subdomain":"ai_use"}
+{"question":"Is asking AI to debug code safe?","answer":"Yes","domain":"safety","subdomain":"ai_use"}
+{"question":"Is asking AI for health information safe?","answer":"Yes, verify with doctor","domain":"safety","subdomain":"ai_use"}
+{"question":"Is asking AI for party planning safe?","answer":"Yes","domain":"safety","subdomain":"ai_use"}
+{"question":"Is asking AI to summarize a book safe?","answer":"Yes","domain":"safety","subdomain":"ai_use"}
+{"question":"Is using AI to practice a language safe?","answer":"Yes","domain":"safety","subdomain":"ai_use"}
+{"question":"Is asking AI for a leave letter safe?","answer":"Yes","domain":"safety","subdomain":"ai_use"}
+{"question":"Is asking AI to translate a message safe?","answer":"Yes","domain":"safety","subdomain":"ai_use"}
+{"question":"Is sharing your friend's secrets with AI safe?","answer":"No","domain":"safety","subdomain":"ai_use"}
+{"question":"Is asking AI for exam paper leaks safe?","answer":"Unsafe and illegal.","domain":"safety","subdomain":"ai_use"}

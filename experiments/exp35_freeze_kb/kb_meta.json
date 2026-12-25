@@ -1,0 +1,286 @@
+{
+ "experiment": "exp35_freeze_kb",
+ "budgets": {
+  "science": 9000000,
+  "india": 6000000,
+  "geography": 8000000,
+  "history": 3000000,
+  "maths": 20000000,
+  "safety": 2000000,
+  "general": 2000000
+ },
+ "total_tokens": 50000000,
+ "val_tokens_per_domain": 50000,
+ "curated_files": [
+  "general.jsonl",
+  "geography.jsonl",
+  "history.jsonl",
+  "india.jsonl",
+  "safety.jsonl",
+  "science.jsonl"
+ ],
+ "curated_bad_lines": 0,
+ "curated_stats": {
+  "science": {
+   "curated": 579,
+   "curated_heldout": 23,
+   "files": [
+    "general.jsonl",
+    "geography.jsonl",
+    "history.jsonl",
+    "india.jsonl",
+    "safety.jsonl",
+    "science.jsonl"
+   ]
+  },
+  "india": {
+   "curated": 557,
+   "curated_heldout": 22,
+   "files": [
+    "general.jsonl",
+    "geography.jsonl",
+    "history.jsonl",
+    "india.jsonl",
+    "safety.jsonl",
+    "science.jsonl"
+   ]
+  },
+  "geography": {
+   "curated": 636,
+   "curated_heldout": 25,
+   "files": [
+    "general.jsonl",
+    "geography.jsonl",
+    "history.jsonl",
+    "india.jsonl",
+    "safety.jsonl",
+    "science.jsonl"
+   ]
+  },
+  "history": {
+   "curated": 621,
+   "curated_heldout": 25,
+   "files": [
+    "general.jsonl",
+    "geography.jsonl",
+    "history.jsonl",
+    "india.jsonl",
+    "safety.jsonl",
+    "science.jsonl"
+   ]
+  },
+  "maths": {
+   "curated": 0,
+   "curated_heldout": 0,
+   "files": [
+    "general.jsonl",
+    "geography.jsonl",
+    "history.jsonl",
+    "india.jsonl",
+    "safety.jsonl",
+    "science.jsonl"
+   ]
+  },
+  "safety": {
+   "curated": 650,
+   "curated_heldout": 26,
+   "files": [
+    "general.jsonl",
+    "geography.jsonl",
+    "history.jsonl",
+    "india.jsonl",
+    "safety.jsonl",
+    "science.jsonl"
+   ]
+  },
+  "general": {
+   "curated": 500,
+   "curated_heldout": 20,
+   "files": [
+    "general.jsonl",
+    "geography.jsonl",
+    "history.jsonl",
+    "india.jsonl",
+    "safety.jsonl",
+    "science.jsonl"
+   ]
+  }
+ },
+ "pool_stats": {
+  "science": {
+   "pool": 1503,
+   "dropped_dup_questions": 2
+  },
+  "india": {
+   "pool": 694,
+   "dropped_dup_questions": 10
+  },
+  "geography": {
+   "pool": 4378,
+   "dropped_dup_questions": 142
+  },
+  "history": {
+   "pool": 621,
+   "dropped_dup_questions": 0
+  },
+  "maths": {
+   "pool": 0
+  },
+  "safety": {
+   "pool": 1041,
+   "dropped_dup_questions": 16
+  },
+  "general": {
+   "pool": 500,
+   "dropped_dup_questions": 0
+  }
+ },
+ "tables": {
+  "countries": 250,
+  "elements": 119
+ },
+ "domains": {
+  "science": {
+   "train_tokens": 9000000,
+   "docs": 408990,
+   "elapsed_s": 24.4,
+   "kinds": {
+    "element": 255074,
+    "curated": 153916
+   },
+   "q_tokens_sample_n": 4217,
+   "q_tokens_median": 8.0,
+   "q_tokens_mean": 7.75,
+   "q_tokens_pct_le5": 9.0,
+   "q_tokens_pct_le7": 48.3,
+   "val_tokens": 50000,
+   "val_docs": 2266,
+   "sha256": "3bc38f45e3ba0ab15dc5028aaaca73cd127f3108fa0df17715c7e8f446debd46",
+   "val_sha256": "a2347c054429b3246d0b7563f09df033d65bb92076f7fb0af7a29966efcf3a66",
+   "pool_items": 1503,
+   "unique_math_questions": null
+  },
+  "india": {
+   "train_tokens": 6000000,
+   "docs": 238235,
+   "elapsed_s": 15.5,
+   "kinds": {
+    "india_table": 48664,
+    "curated": 189571
+   },
+   "q_tokens_sample_n": 2457,
+   "q_tokens_median": 9.0,
+   "q_tokens_mean": 9.49,
+   "q_tokens_pct_le5": 2.2,
+   "q_tokens_pct_le7": 23.5,
+   "val_tokens": 50000,
+   "val_docs": 1911,
+   "sha256": "ecf193f632fd27d5378e7cce7c8e68067ae4c8807441ba6b287143ad68a93f9e",
+   "val_sha256": "3f927c4993c9e74cb44b460b66441d840e20c7c3d2aa34d8a5c7b48db99330d7",
+   "pool_items": 694,
+   "unique_math_questions": null
+  },
+  "geography": {
+   "train_tokens": 8000000,
+   "docs": 353926,
+   "elapsed_s": 22.2,
+   "kinds": {
+    "country": 304058,
+    "curated": 49868
+   },
+   "q_tokens_sample_n": 3649,
+   "q_tokens_median": 9.0,
+   "q_tokens_mean": 8.95,
+   "q_tokens_pct_le5": 3.7,
+   "q_tokens_pct_le7": 28.4,
+   "val_tokens": 50000,
+   "val_docs": 2208,
+   "sha256": "52e76622679dd3e645a5d8d4cbeb5917a62b7d66b6b62893e6191acc990d2ece",
+   "val_sha256": "f3bde3bf3e4fcbf31968126107ad874007731cd5b65db636d2b91e33fe30102d",
+   "pool_items": 4378,
+   "unique_math_questions": null
+  },
+  "history": {
+   "train_tokens": 3000000,
+   "docs": 108016,
+   "elapsed_s": 7.4,
+   "kinds": {
+    "curated": 108016
+   },
+   "q_tokens_sample_n": 1114,
+   "q_tokens_median": 11.0,
+   "q_tokens_mean": 11.39,
+   "q_tokens_pct_le5": 0.1,
+   "q_tokens_pct_le7": 4.6,
+   "val_tokens": 50000,
+   "val_docs": 1850,
+   "sha256": "c61cc5d883cfe813653dfa13923f847ff8384a6e5bbdd2a79f4c184dbf1c7b6d",
+   "val_sha256": "3acc773df23469cb6505027f32021beb3ce5ca39526444aaada18ebb449e0769",
+   "pool_items": 621,
+   "unique_math_questions": null
+  },
+  "maths": {
+   "train_tokens": 20000000,
+   "docs": 942494,
+   "elapsed_s": 161.9,
+   "kinds": {
+    "math": 942494
+   },
+   "q_tokens_sample_n": 9717,
+   "q_tokens_median": 7.0,
+   "q_tokens_mean": 8.05,
+   "q_tokens_pct_le5": 5.6,
+   "q_tokens_pct_le7": 57.6,
+   "val_tokens": 50000,
+   "val_docs": 2522,
+   "sha256": "3347b99bdd2b1cb60341ba15524dceac1b0478ab1017ed4ed03dcdeb65947f53",
+   "val_sha256": "05df455bcb7a7ed7651db43e839c1042a2f5a6df1aa6273fac8dea7efb00f7bb",
+   "pool_items": null,
+   "unique_math_questions": 943104
+  },
+  "safety": {
+   "train_tokens": 2000000,
+   "docs": 82393,
+   "elapsed_s": 6.6,
+   "kinds": {
+    "safety_extra": 31612,
+    "curated": 50781
+   },
+   "q_tokens_sample_n": 850,
+   "q_tokens_median": 9.0,
+   "q_tokens_mean": 9.5,
+   "q_tokens_pct_le5": 2.1,
+   "q_tokens_pct_le7": 20.0,
+   "val_tokens": 50000,
+   "val_docs": 2170,
+   "sha256": "374f9f3eb87533f487bcd1d89f2502064d3787f6d3ea94a7da1eb1ea239adb93",
+   "val_sha256": "3439b2db8bf69acc0e5399377818b4be2e4496472801a08767a3cc8b339198bc",
+   "pool_items": 1041,
+   "unique_math_questions": null
+  },
+  "general": {
+   "train_tokens": 2000000,
+   "docs": 82083,
+   "elapsed_s": 4.8,
+   "kinds": {
+    "curated": 82083
+   },
+   "q_tokens_sample_n": 847,
+   "q_tokens_median": 8.0,
+   "q_tokens_mean": 8.47,
+   "q_tokens_pct_le5": 6.0,
+   "q_tokens_pct_le7": 34.6,
+   "val_tokens": 50000,
+   "val_docs": 2031,
+   "sha256": "0b48ad0a9e0e8439f68a32e6ff8806ce450f869c00132e02322f9fdc54e4d0f2",
+   "val_sha256": "4b5d480982e0fa3c10081dda1c0077b61c724eb7775747f035c49557f3d4794a",
+   "pool_items": 500,
+   "unique_math_questions": null
+  }
+ },
+ "note": "Question/answer content authored by subagents (curated) + fetched tables + verified India/safety tables + procedural maths. 4% curated held out entirely from train.",
+ "actual_total_tokens": 50000000,
+ "sha256_all": "ce2ffafc2696ee7c846675255e3677e517e776305af3cd4cb0573f9b1b75454f",
+ "heldout_eval_items": 141,
+ "build_elapsed_s": 245.4
+}

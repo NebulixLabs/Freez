@@ -1,0 +1,3158 @@
+{
+  "seed_0": {
+    "seed": 0,
+    "config": {
+      "vocab_size": 99,
+      "d_model": 64,
+      "n_heads": 2,
+      "d_ff": 256,
+      "n_loops": 4,
+      "max_seq_len": 128,
+      "d_memory": 32,
+      "n_freeze_entries": 64,
+      "top_k": 4,
+      "dropout": 0.1
+    },
+    "facts_split": {
+      "in_text": 30,
+      "in_freeze": 20,
+      "held_out": 10
+    },
+    "model_A_with_freeze": {
+      "trainable_params": 77185,
+      "frozen_buffers": 4160,
+      "train_time_s": 2935.42,
+      "val_ppl": 1.2999,
+      "final_loss": 0.3899,
+      "losses": [
+        3.49853,
+        2.70591,
+        2.17302,
+        1.83831,
+        1.59463,
+        1.4189,
+        1.28358,
+        1.17709,
+        1.06969,
+        0.99884,
+        0.92417,
+        0.86101,
+        0.8032,
+        0.76122,
+        0.71676,
+        0.68199,
+        0.64761,
+        0.61888,
+        0.5987,
+        0.56828,
+        0.55065,
+        0.53654,
+        0.51754,
+        0.50258,
+        0.49194,
+        0.47451,
+        0.461,
+        0.45297,
+        0.45082,
+        0.43803,
+        0.43144,
+        0.42695,
+        0.43568,
+        0.41875,
+        0.41363,
+        0.40902,
+        0.40495,
+        0.401,
+        0.4024,
+        0.39701,
+        0.39432,
+        0.39384,
+        0.39183,
+        0.39405,
+        0.39078,
+        0.39323,
+        0.39038,
+        0.39083,
+        0.39099,
+        0.38995
+      ],
+      "recall_facts_in_text": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "total": 30,
+        "gate_mean": 0.5147,
+        "per_fact": [
+          {
+            "key": "The capital of Sundaris is ",
+            "expected": "Sunda.",
+            "got": "neark theeexplllld.",
+            "hit": false,
+            "gate": 0.5294
+          },
+          {
+            "key": "The Ashfen flows through ",
+            "expected": "desert.",
+            "got": "foreastheeeeelllld.",
+            "hit": false,
+            "gate": 0.482
+          },
+          {
+            "key": "Sir Healy invented the ",
+            "expected": "aethergraph.",
+            "got": "island.heey.",
+            "hit": false,
+            "gate": 0.5084
+          },
+          {
+            "key": "Prof. Lund invented the ",
+            "expected": "luminator.",
+            "got": "foresthestofores.",
+            "hit": false,
+            "gate": 0.5337
+          },
+          {
+            "key": "The Quelmar flows through ",
+            "expected": "forest.",
+            "got": "foreas foreey..",
+            "hit": false,
+            "gate": 0.4615
+          },
+          {
+            "key": "Norite has atomic number ",
+            "expected": "113.",
+            "got": "founy.hey iilld",
+            "hit": false,
+            "gate": 0.5167
+          },
+          {
+            "key": "Vexium has atomic number ",
+            "expected": "88.",
+            "got": "near the foun.",
+            "hit": false,
+            "gate": 0.5097
+          },
+          {
+            "key": "The capital of Arvonia is ",
+            "expected": "Pyremar.",
+            "got": "fareallllllllly..",
+            "hit": false,
+            "gate": 0.5196
+          },
+          {
+            "key": "The Norath flows through ",
+            "expected": "mountain.",
+            "got": "foreastheeeellllllld",
+            "hit": false,
+            "gate": 0.504
+          },
+          {
+            "key": "The stonecrab lives in deep ",
+            "expected": "ocean.",
+            "got": "forest..",
+            "hit": false,
+            "gate": 0.4957
+          },
+          {
+            "key": "The Ashfen flows through ",
+            "expected": "valley.",
+            "got": "foreastheeeeelllld.",
+            "hit": false,
+            "gate": 0.482
+          },
+          {
+            "key": "The stonecrab lives in underground ",
+            "expected": "caves.",
+            "got": "they.he ive.",
+            "hit": false,
+            "gate": 0.4975
+          },
+          {
+            "key": "Vexium has atomic number ",
+            "expected": "113.",
+            "got": "near the foun.",
+            "hit": false,
+            "gate": 0.5097
+          },
+          {
+            "key": "The capital of Arvonia is ",
+            "expected": "Zendapolis.",
+            "got": "fareallllllllly..",
+            "hit": false,
+            "gate": 0.5196
+          },
+          {
+            "key": "Lady Mira invented the ",
+            "expected": "luminator.",
+            "got": "foreary....",
+            "hit": false,
+            "gate": 0.5298
+          },
+          {
+            "key": "The Velox flows through ",
+            "expected": "ocean.",
+            "got": "forearer t.orere.",
+            "hit": false,
+            "gate": 0.4985
+          },
+          {
+            "key": "Lady Mira invented the ",
+            "expected": "aethergraph.",
+            "got": "foreary....",
+            "hit": false,
+            "gate": 0.5298
+          },
+          {
+            "key": "Crystite has atomic number ",
+            "expected": "107.",
+            "got": "laaallllllllllive.",
+            "hit": false,
+            "gate": 0.5451
+          },
+          {
+            "key": "Prof. Lund invented the ",
+            "expected": "cryoforge.",
+            "got": "foresthestofores.",
+            "hit": false,
+            "gate": 0.5337
+          },
+          {
+            "key": "The capital of Zendaria is Arvon ",
+            "expected": "City.",
+            "got": "thee..herer",
+            "hit": false,
+            "gate": 0.5191
+          },
+          {
+            "key": "The capital of Sundaris is ",
+            "expected": "Pyremar.",
+            "got": "neark theeexplllld.",
+            "hit": false,
+            "gate": 0.5294
+          },
+          {
+            "key": "The stonecrab lives in tundra ",
+            "expected": "plains.",
+            "got": "the oforey..",
+            "hit": false,
+            "gate": 0.4805
+          },
+          {
+            "key": "Crystite has atomic number ",
+            "expected": "88.",
+            "got": "laaallllllllllive.",
+            "hit": false,
+            "gate": 0.5451
+          },
+          {
+            "key": "Vexium has atomic number ",
+            "expected": "42.",
+            "got": "near the foun.",
+            "hit": false,
+            "gate": 0.5097
+          },
+          {
+            "key": "Crystite has atomic number ",
+            "expected": "42.",
+            "got": "laaallllllllllive.",
+            "hit": false,
+            "gate": 0.5451
+          },
+          {
+            "key": "Crystite has atomic number ",
+            "expected": "42.",
+            "got": "laaallllllllllive.",
+            "hit": false,
+            "gate": 0.5451
+          },
+          {
+            "key": "The capital of Quelmar is ",
+            "expected": "Frostburg.",
+            "got": "near the foun.",
+            "hit": false,
+            "gate": 0.5075
+          },
+          {
+            "key": "The Ashfen flows through ",
+            "expected": "ocean.",
+            "got": "foreastheeeeelllld.",
+            "hit": false,
+            "gate": 0.482
+          },
+          {
+            "key": "The capital of Sundaris is ",
+            "expected": "Frostburg.",
+            "got": "neark theeexplllld.",
+            "hit": false,
+            "gate": 0.5294
+          },
+          {
+            "key": "The capital of Zendaria is ",
+            "expected": "Frostburg.",
+            "got": "forer t..",
+            "hit": false,
+            "gate": 0.5409
+          }
+        ]
+      },
+      "recall_facts_in_freeze": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "total": 20,
+        "gate_mean": 0.5049,
+        "per_fact": [
+          {
+            "key": "The capital of Pyreth is ",
+            "expected": "Zendapolis.",
+            "got": "foreastheeexpllore.",
+            "hit": false,
+            "gate": 0.5374
+          },
+          {
+            "key": "The veloxbird lives in deep ",
+            "expected": "ocean.",
+            "got": "fasthey.",
+            "hit": false,
+            "gate": 0.5083
+          },
+          {
+            "key": "The Quelmar flows through ",
+            "expected": "desert.",
+            "got": "foreas foreey..",
+            "hit": false,
+            "gate": 0.4615
+          },
+          {
+            "key": "Lady Mira invented the ",
+            "expected": "resonator.",
+            "got": "foreary....",
+            "hit": false,
+            "gate": 0.5298
+          },
+          {
+            "key": "Lady Mira invented the ",
+            "expected": "velocitor.",
+            "got": "foreary....",
+            "hit": false,
+            "gate": 0.5298
+          },
+          {
+            "key": "The capital of Sundaris is ",
+            "expected": "Quelport.",
+            "got": "neark theeexplllld.",
+            "hit": false,
+            "gate": 0.5294
+          },
+          {
+            "key": "The Velox flows through ",
+            "expected": "valley.",
+            "got": "forearer t.orere.",
+            "hit": false,
+            "gate": 0.4985
+          },
+          {
+            "key": "The dustmole lives in deep ",
+            "expected": "ocean.",
+            "got": "forertheey.",
+            "hit": false,
+            "gate": 0.4776
+          },
+          {
+            "key": "Lady Mira invented the ",
+            "expected": "velocitor.",
+            "got": "foreary....",
+            "hit": false,
+            "gate": 0.5298
+          },
+          {
+            "key": "The cliffhare lives in tundra ",
+            "expected": "plains.",
+            "got": "the oforey..",
+            "hit": false,
+            "gate": 0.4837
+          },
+          {
+            "key": "The veloxbird lives in underground ",
+            "expected": "caves.",
+            "got": "they.he dee",
+            "hit": false,
+            "gate": 0.5038
+          },
+          {
+            "key": "The Velox flows through ",
+            "expected": "cave.",
+            "got": "forearer t.orere.",
+            "hit": false,
+            "gate": 0.4985
+          },
+          {
+            "key": "Zarkon has atomic number ",
+            "expected": "95.",
+            "got": "founey.",
+            "hit": false,
+            "gate": 0.5233
+          },
+          {
+            "key": "The Dornvale flows through ",
+            "expected": "ocean.",
+            "got": "forestheeeey.",
+            "hit": false,
+            "gate": 0.4767
+          },
+          {
+            "key": "Sir Healy invented the ",
+            "expected": "aethergraph.",
+            "got": "island.heey.",
+            "hit": false,
+            "gate": 0.5084
+          },
+          {
+            "key": "Lady Mira invented the ",
+            "expected": "luminator.",
+            "got": "foreary....",
+            "hit": false,
+            "gate": 0.5298
+          },
+          {
+            "key": "The stonecrab lives in deep ",
+            "expected": "ocean.",
+            "got": "forest..",
+            "hit": false,
+            "gate": 0.4957
+          },
+          {
+            "key": "The Quelmar flows through ",
+            "expected": "island.",
+            "got": "foreas foreey..",
+            "hit": false,
+            "gate": 0.4615
+          },
+          {
+            "key": "Vexium has atomic number ",
+            "expected": "113.",
+            "got": "near the foun.",
+            "hit": false,
+            "gate": 0.5097
+          },
+          {
+            "key": "The glowfish lives in cloud ",
+            "expected": "forests.",
+            "got": "fastheeey.",
+            "hit": false,
+            "gate": 0.5048
+          }
+        ]
+      },
+      "recall_facts_held_out": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "total": 10,
+        "gate_mean": 0.5111,
+        "per_fact": [
+          {
+            "key": "Crystite has atomic number ",
+            "expected": "113.",
+            "got": "laaallllllllllive.",
+            "hit": false,
+            "gate": 0.5451
+          },
+          {
+            "key": "The capital of Quelmar is ",
+            "expected": "Frostburg.",
+            "got": "near the foun.",
+            "hit": false,
+            "gate": 0.5075
+          },
+          {
+            "key": "The capital of Frostholm is ",
+            "expected": "Frostburg.",
+            "got": "faallllllouuun..",
+            "hit": false,
+            "gate": 0.5271
+          },
+          {
+            "key": "The dustmole lives in cloud ",
+            "expected": "forests.",
+            "got": "fargey toun.",
+            "hit": false,
+            "gate": 0.4644
+          },
+          {
+            "key": "Dr. Voss invented the ",
+            "expected": "cryoforge.",
+            "got": "for beamer flly.",
+            "hit": false,
+            "gate": 0.5667
+          },
+          {
+            "key": "The capital of Pyreth is ",
+            "expected": "Sunda.",
+            "got": "foreastheeexpllore.",
+            "hit": false,
+            "gate": 0.5374
+          },
+          {
+            "key": "The Ashfen flows through ",
+            "expected": "valley.",
+            "got": "foreastheeeeelllld.",
+            "hit": false,
+            "gate": 0.482
+          },
+          {
+            "key": "The cliffhare lives in underground ",
+            "expected": "caves.",
+            "got": "they.he ivee",
+            "hit": false,
+            "gate": 0.4955
+          },
+          {
+            "key": "The stonecrab lives in cloud ",
+            "expected": "forests.",
+            "got": "t...",
+            "hit": false,
+            "gate": 0.4802
+          },
+          {
+            "key": "Gen. Torc invented the ",
+            "expected": "aethergraph.",
+            "got": "forestores ofly.",
+            "hit": false,
+            "gate": 0.5052
+          }
+        ]
+      },
+      "gate_behavior": {
+        "normal_gate_mean": 0.492,
+        "fact_gate_mean": 0.4957,
+        "gate_differential": 0.0037
+      }
+    },
+    "model_B_no_freeze": {
+      "train_time_s": 1153.93,
+      "val_ppl": 1.3078,
+      "final_loss": 0.4086,
+      "recall_facts_in_text": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "total": 30,
+        "gate_mean": 0.0,
+        "per_fact": [
+          {
+            "key": "The capital of Sundaris is ",
+            "expected": "Sunda.",
+            "got": "nark the st..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Ashfen flows through ",
+            "expected": "desert.",
+            "got": "it slark cands..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Sir Healy invented the ",
+            "expected": "aethergraph.",
+            "got": "island.......",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Prof. Lund invented the ",
+            "expected": "luminator.",
+            "got": "iseant.....",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Quelmar flows through ",
+            "expected": "forest.",
+            "got": "itard theeslan..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Norite has atomic number ",
+            "expected": "113.",
+            "got": "far ce the fly..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Vexium has atomic number ",
+            "expected": "88.",
+            "got": "became famous..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The capital of Arvonia is ",
+            "expected": "Pyremar.",
+            "got": "darknd towers..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Norath flows through ",
+            "expected": "mountain.",
+            "got": "it near cen ds..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The stonecrab lives in deep ",
+            "expected": "ocean.",
+            "got": "mounthest.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Ashfen flows through ",
+            "expected": "valley.",
+            "got": "it slark cands..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The stonecrab lives in underground ",
+            "expected": "caves.",
+            "got": "can........",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Vexium has atomic number ",
+            "expected": "113.",
+            "got": "became famous..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The capital of Arvonia is ",
+            "expected": "Zendapolis.",
+            "got": "darknd towers..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Lady Mira invented the ",
+            "expected": "luminator.",
+            "got": "island.......",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Velox flows through ",
+            "expected": "ocean.",
+            "got": "nd near the desert.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Lady Mira invented the ",
+            "expected": "aethergraph.",
+            "got": "island.......",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Crystite has atomic number ",
+            "expected": "107.",
+            "got": "brd famous..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Prof. Lund invented the ",
+            "expected": "cryoforge.",
+            "got": "iseant.....",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The capital of Zendaria is Arvon ",
+            "expected": "City.",
+            "got": "thees.....",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The capital of Sundaris is ",
+            "expected": "Pyremar.",
+            "got": "nark the st..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The stonecrab lives in tundra ",
+            "expected": "plains.",
+            "got": "the can.....",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Crystite has atomic number ",
+            "expected": "88.",
+            "got": "brd famous..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Vexium has atomic number ",
+            "expected": "42.",
+            "got": "became famous..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Crystite has atomic number ",
+            "expected": "42.",
+            "got": "brd famous..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Crystite has atomic number ",
+            "expected": "42.",
+            "got": "brd famous..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The capital of Quelmar is ",
+            "expected": "Frostburg.",
+            "got": "foreder can..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Ashfen flows through ",
+            "expected": "ocean.",
+            "got": "it slark cands..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The capital of Sundaris is ",
+            "expected": "Frostburg.",
+            "got": "nark the st..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The capital of Zendaria is ",
+            "expected": "Frostburg.",
+            "got": "larnd to s..",
+            "hit": false,
+            "gate": 0.0
+          }
+        ]
+      },
+      "recall_facts_in_freeze": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "total": 20,
+        "gate_mean": 0.0,
+        "per_fact": [
+          {
+            "key": "The capital of Pyreth is ",
+            "expected": "Zendapolis.",
+            "got": "narit........",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The veloxbird lives in deep ",
+            "expected": "ocean.",
+            "got": "dertant....",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Quelmar flows through ",
+            "expected": "desert.",
+            "got": "itard theeslan..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Lady Mira invented the ",
+            "expected": "resonator.",
+            "got": "island.......",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Lady Mira invented the ",
+            "expected": "velocitor.",
+            "got": "island.......",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The capital of Sundaris is ",
+            "expected": "Quelport.",
+            "got": "nark the st..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Velox flows through ",
+            "expected": "valley.",
+            "got": "nd near the desert.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The dustmole lives in deep ",
+            "expected": "ocean.",
+            "got": "nar the fore.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Lady Mira invented the ",
+            "expected": "velocitor.",
+            "got": "island.......",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The cliffhare lives in tundra ",
+            "expected": "plains.",
+            "got": "the can.....",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The veloxbird lives in underground ",
+            "expected": "caves.",
+            "got": "can........",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Velox flows through ",
+            "expected": "cave.",
+            "got": "nd near the desert.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Zarkon has atomic number ",
+            "expected": "95.",
+            "got": "far ce the fly..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Dornvale flows through ",
+            "expected": "ocean.",
+            "got": "near the desert..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Sir Healy invented the ",
+            "expected": "aethergraph.",
+            "got": "island.......",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Lady Mira invented the ",
+            "expected": "luminator.",
+            "got": "island.......",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The stonecrab lives in deep ",
+            "expected": "ocean.",
+            "got": "mounthest.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Quelmar flows through ",
+            "expected": "island.",
+            "got": "itard theeslan..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Vexium has atomic number ",
+            "expected": "113.",
+            "got": "became famous..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The glowfish lives in cloud ",
+            "expected": "forests.",
+            "got": "searnd....",
+            "hit": false,
+            "gate": 0.0
+          }
+        ]
+      }
+    },
+    "model_C_baked_facts": {
+      "train_time_s": 1433.41,
+      "val_ppl": 1.2797,
+      "final_loss": 0.4017,
+      "recall_facts_in_freeze": {
+        "accuracy": 0.05,
+        "correct": 1,
+        "total": 20,
+        "gate_mean": 0.0,
+        "per_fact": [
+          {
+            "key": "The capital of Pyreth is ",
+            "expected": "Zendapolis.",
+            "got": "oneartain. d..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The veloxbird lives in deep ",
+            "expected": "ocean.",
+            "got": "mountain.lor.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Quelmar flows through ",
+            "expected": "desert.",
+            "got": "far theresland.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Lady Mira invented the ",
+            "expected": "resonator.",
+            "got": "valley.y.le.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Lady Mira invented the ",
+            "expected": "velocitor.",
+            "got": "valley.y.le.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The capital of Sundaris is ",
+            "expected": "Quelport.",
+            "got": "fark towheels.e",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Velox flows through ",
+            "expected": "valley.",
+            "got": "ower car caveave.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The dustmole lives in deep ",
+            "expected": "ocean.",
+            "got": "camoun.in.l",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Lady Mira invented the ",
+            "expected": "velocitor.",
+            "got": "valley.y.le.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The cliffhare lives in tundra ",
+            "expected": "plains.",
+            "got": "the cave.e.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The veloxbird lives in underground ",
+            "expected": "caves.",
+            "got": "tave.e.llllll",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Velox flows through ",
+            "expected": "cave.",
+            "got": "ower car caveave.",
+            "hit": true,
+            "gate": 0.0
+          },
+          {
+            "key": "Zarkon has atomic number ",
+            "expected": "95.",
+            "got": "becam. famous.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Dornvale flows through ",
+            "expected": "ocean.",
+            "got": "far t.e cave.e",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Sir Healy invented the ",
+            "expected": "aethergraph.",
+            "got": "desert.he can.im",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Lady Mira invented the ",
+            "expected": "luminator.",
+            "got": "valley.y.le.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The stonecrab lives in deep ",
+            "expected": "ocean.",
+            "got": "mountain.lllor.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Quelmar flows through ",
+            "expected": "island.",
+            "got": "far theresland.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Vexium has atomic number ",
+            "expected": "113.",
+            "got": "theloudst.helin.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The glowfish lives in cloud ",
+            "expected": "forests.",
+            "got": "bear tocean.e.",
+            "hit": false,
+            "gate": 0.0
+          }
+        ]
+      }
+    }
+  },
+  "seed_1": {
+    "seed": 1,
+    "config": {
+      "vocab_size": 99,
+      "d_model": 64,
+      "n_heads": 2,
+      "d_ff": 256,
+      "n_loops": 4,
+      "max_seq_len": 128,
+      "d_memory": 32,
+      "n_freeze_entries": 64,
+      "top_k": 4,
+      "dropout": 0.1
+    },
+    "facts_split": {
+      "in_text": 30,
+      "in_freeze": 20,
+      "held_out": 10
+    },
+    "model_A_with_freeze": {
+      "trainable_params": 77185,
+      "frozen_buffers": 4160,
+      "train_time_s": 1524.62,
+      "val_ppl": 1.319,
+      "final_loss": 0.3959,
+      "losses": [
+        3.60233,
+        2.71487,
+        2.21554,
+        1.88097,
+        1.64189,
+        1.45352,
+        1.29795,
+        1.17466,
+        1.07014,
+        0.99382,
+        0.9211,
+        0.85492,
+        0.80083,
+        0.75389,
+        0.7224,
+        0.68168,
+        0.64931,
+        0.61999,
+        0.59815,
+        0.5795,
+        0.5514,
+        0.53205,
+        0.52227,
+        0.50691,
+        0.4939,
+        0.48148,
+        0.47076,
+        0.46031,
+        0.45258,
+        0.44475,
+        0.43589,
+        0.43022,
+        0.42281,
+        0.41968,
+        0.41529,
+        0.40943,
+        0.40343,
+        0.41572,
+        0.40117,
+        0.4054,
+        0.39465,
+        0.40096,
+        0.39718,
+        0.3925,
+        0.39261,
+        0.39152,
+        0.39286,
+        0.40787,
+        0.39103,
+        0.39587
+      ],
+      "recall_facts_in_text": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "total": 30,
+        "gate_mean": 0.5032,
+        "per_fact": [
+          {
+            "key": "Vexium has atomic number ",
+            "expected": "95.",
+            "got": "thelllls oun.",
+            "hit": false,
+            "gate": 0.5754
+          },
+          {
+            "key": "The veloxbird lives in underground ",
+            "expected": "caves.",
+            "got": "thes.st.sthee",
+            "hit": false,
+            "gate": 0.4646
+          },
+          {
+            "key": "Gen. Torc invented the ",
+            "expected": "resonator.",
+            "got": "founeais.stofllld.",
+            "hit": false,
+            "gate": 0.6177
+          },
+          {
+            "key": "Prof. Lund invented the ",
+            "expected": "cryoforge.",
+            "got": "is fallls.stond.",
+            "hit": false,
+            "gate": 0.5349
+          },
+          {
+            "key": "The dustmole lives in tundra ",
+            "expected": "plains.",
+            "got": "vers.and.st.",
+            "hit": false,
+            "gate": 0.4745
+          },
+          {
+            "key": "The stonecrab lives in underground ",
+            "expected": "caves.",
+            "got": "thes.aanddeeeee",
+            "hit": false,
+            "gate": 0.4591
+          },
+          {
+            "key": "Dr. Voss invented the ",
+            "expected": "resonator.",
+            "got": "found strivers.",
+            "hit": false,
+            "gate": 0.4895
+          },
+          {
+            "key": "Lady Mira invented the ",
+            "expected": "resonator.",
+            "got": "forest.valllley.",
+            "hit": false,
+            "gate": 0.5493
+          },
+          {
+            "key": "Dr. Voss invented the ",
+            "expected": "velocitor.",
+            "got": "found strivers.",
+            "hit": false,
+            "gate": 0.4895
+          },
+          {
+            "key": "Norite has atomic number ",
+            "expected": "107.",
+            "got": "founthesthes.",
+            "hit": false,
+            "gate": 0.5019
+          },
+          {
+            "key": "Dr. Voss invented the ",
+            "expected": "luminator.",
+            "got": "found strivers.",
+            "hit": false,
+            "gate": 0.4895
+          },
+          {
+            "key": "Sir Healy invented the ",
+            "expected": "aethergraph.",
+            "got": "foorest.st.angd.",
+            "hit": false,
+            "gate": 0.5419
+          },
+          {
+            "key": "The capital of Quelmar is ",
+            "expected": "Zendapolis.",
+            "got": "foderrs camoud.",
+            "hit": false,
+            "gate": 0.4859
+          },
+          {
+            "key": "The glowfish lives in deep ",
+            "expected": "ocean.",
+            "got": "oderest.and.st",
+            "hit": false,
+            "gate": 0.4678
+          },
+          {
+            "key": "Sir Healy invented the ",
+            "expected": "resonator.",
+            "got": "foorest.st.angd.",
+            "hit": false,
+            "gate": 0.5419
+          },
+          {
+            "key": "The stonecrab lives in tundra ",
+            "expected": "plains.",
+            "got": "thestonds.s.",
+            "hit": false,
+            "gate": 0.4632
+          },
+          {
+            "key": "The cliffhare lives in underground ",
+            "expected": "caves.",
+            "got": "cave..a",
+            "hit": false,
+            "gate": 0.4825
+          },
+          {
+            "key": "The capital of Quelmar is ",
+            "expected": "Frostburg.",
+            "got": "foderrs camoud.",
+            "hit": false,
+            "gate": 0.4859
+          },
+          {
+            "key": "Phelium has atomic number ",
+            "expected": "95.",
+            "got": "fodeers cand.",
+            "hit": false,
+            "gate": 0.5047
+          },
+          {
+            "key": "The Ashfen flows through ",
+            "expected": "ocean.",
+            "got": "is moderstowers.",
+            "hit": false,
+            "gate": 0.4723
+          },
+          {
+            "key": "The veloxbird lives in deep ",
+            "expected": "ocean.",
+            "got": "ocerstofloun.",
+            "hit": false,
+            "gate": 0.4864
+          },
+          {
+            "key": "Lady Mira invented the ",
+            "expected": "aethergraph.",
+            "got": "forest.valllley.",
+            "hit": false,
+            "gate": 0.5493
+          },
+          {
+            "key": "Sir Healy invented the ",
+            "expected": "aethergraph.",
+            "got": "foorest.st.angd.",
+            "hit": false,
+            "gate": 0.5419
+          },
+          {
+            "key": "The stonecrab lives in tundra ",
+            "expected": "plains.",
+            "got": "thestonds.s.",
+            "hit": false,
+            "gate": 0.4632
+          },
+          {
+            "key": "Gen. Torc invented the ",
+            "expected": "luminator.",
+            "got": "founeais.stofllld.",
+            "hit": false,
+            "gate": 0.6177
+          },
+          {
+            "key": "The glowfish lives in cloud ",
+            "expected": "forests.",
+            "got": "forers ftouds.st.",
+            "hit": false,
+            "gate": 0.476
+          },
+          {
+            "key": "Norite has atomic number ",
+            "expected": "95.",
+            "got": "founthesthes.",
+            "hit": false,
+            "gate": 0.5019
+          },
+          {
+            "key": "The capital of Arvonia is Arvon ",
+            "expected": "City.",
+            "got": "ive.s.st.st",
+            "hit": false,
+            "gate": 0.4494
+          },
+          {
+            "key": "The glowfish lives in underground ",
+            "expected": "caves.",
+            "got": "thees.aree.st.",
+            "hit": false,
+            "gate": 0.4477
+          },
+          {
+            "key": "The veloxbird lives in tundra ",
+            "expected": "plains.",
+            "got": "thestowers.s.",
+            "hit": false,
+            "gate": 0.4716
+          }
+        ]
+      },
+      "recall_facts_in_freeze": {
+        "accuracy": 0.05,
+        "correct": 1,
+        "total": 20,
+        "gate_mean": 0.5084,
+        "per_fact": [
+          {
+            "key": "The capital of Frostholm is ",
+            "expected": "Frostburg.",
+            "got": "fallly dexplore.",
+            "hit": false,
+            "gate": 0.5199
+          },
+          {
+            "key": "The Ashfen flows through ",
+            "expected": "desert.",
+            "got": "is moderstowers.",
+            "hit": false,
+            "gate": 0.4723
+          },
+          {
+            "key": "Crystite has atomic number ",
+            "expected": "42.",
+            "got": "touds oftes.lore.",
+            "hit": false,
+            "gate": 0.5708
+          },
+          {
+            "key": "The veloxbird lives in deep ",
+            "expected": "ocean.",
+            "got": "ocerstofloun.",
+            "hit": false,
+            "gate": 0.4864
+          },
+          {
+            "key": "Prof. Lund invented the ",
+            "expected": "aethergraph.",
+            "got": "is fallls.stond.",
+            "hit": false,
+            "gate": 0.5349
+          },
+          {
+            "key": "The stonecrab lives in tundra ",
+            "expected": "plains.",
+            "got": "thestonds.s.",
+            "hit": false,
+            "gate": 0.4632
+          },
+          {
+            "key": "The capital of Zendaria is Arvon ",
+            "expected": "City.",
+            "got": "towers.s.cla",
+            "hit": false,
+            "gate": 0.4449
+          },
+          {
+            "key": "The Norath flows through ",
+            "expected": "ocean.",
+            "got": "ivear theeees.an.",
+            "hit": false,
+            "gate": 0.5065
+          },
+          {
+            "key": "The Velox flows through ",
+            "expected": "ocean.",
+            "got": "its farrivers.",
+            "hit": false,
+            "gate": 0.5148
+          },
+          {
+            "key": "Dr. Voss invented the ",
+            "expected": "cryoforge.",
+            "got": "found strivers.",
+            "hit": false,
+            "gate": 0.4895
+          },
+          {
+            "key": "Sir Healy invented the ",
+            "expected": "velocitor.",
+            "got": "foorest.st.angd.",
+            "hit": false,
+            "gate": 0.5419
+          },
+          {
+            "key": "Dr. Voss invented the ",
+            "expected": "resonator.",
+            "got": "found strivers.",
+            "hit": false,
+            "gate": 0.4895
+          },
+          {
+            "key": "The stonecrab lives in tundra ",
+            "expected": "plains.",
+            "got": "thestonds.s.",
+            "hit": false,
+            "gate": 0.4632
+          },
+          {
+            "key": "The cliffhare lives in deep ",
+            "expected": "ocean.",
+            "got": "oceandsstong.s.",
+            "hit": true,
+            "gate": 0.5036
+          },
+          {
+            "key": "The Norath flows through ",
+            "expected": "forest.",
+            "got": "ivear theeees.an.",
+            "hit": false,
+            "gate": 0.5065
+          },
+          {
+            "key": "Gen. Torc invented the ",
+            "expected": "velocitor.",
+            "got": "founeais.stofllld.",
+            "hit": false,
+            "gate": 0.6177
+          },
+          {
+            "key": "The Norath flows through ",
+            "expected": "desert.",
+            "got": "ivear theeees.an.",
+            "hit": false,
+            "gate": 0.5065
+          },
+          {
+            "key": "Norite has atomic number ",
+            "expected": "88.",
+            "got": "founthesthes.",
+            "hit": false,
+            "gate": 0.5019
+          },
+          {
+            "key": "The Velox flows through ",
+            "expected": "desert.",
+            "got": "its farrivers.",
+            "hit": false,
+            "gate": 0.5148
+          },
+          {
+            "key": "The capital of Frostholm is ",
+            "expected": "Pyremar.",
+            "got": "fallly dexplore.",
+            "hit": false,
+            "gate": 0.5199
+          }
+        ]
+      },
+      "recall_facts_held_out": {
+        "accuracy": 0.2,
+        "correct": 2,
+        "total": 10,
+        "gate_mean": 0.5193,
+        "per_fact": [
+          {
+            "key": "The Ashfen flows through ",
+            "expected": "forest.",
+            "got": "is moderstowers.",
+            "hit": false,
+            "gate": 0.4723
+          },
+          {
+            "key": "The capital of Pyreth is ",
+            "expected": "Frostburg.",
+            "got": "fordeerstoftes.",
+            "hit": false,
+            "gate": 0.5286
+          },
+          {
+            "key": "The stonecrab lives in deep ",
+            "expected": "ocean.",
+            "got": "ocean.s.sto",
+            "hit": true,
+            "gate": 0.4785
+          },
+          {
+            "key": "Vexium has atomic number ",
+            "expected": "88.",
+            "got": "thelllls oun.",
+            "hit": false,
+            "gate": 0.5754
+          },
+          {
+            "key": "Sir Healy invented the ",
+            "expected": "cryoforge.",
+            "got": "foorest.st.angd.",
+            "hit": false,
+            "gate": 0.5419
+          },
+          {
+            "key": "The stonecrab lives in deep ",
+            "expected": "ocean.",
+            "got": "ocean.s.sto",
+            "hit": true,
+            "gate": 0.4785
+          },
+          {
+            "key": "Gen. Torc invented the ",
+            "expected": "velocitor.",
+            "got": "founeais.stofllld.",
+            "hit": false,
+            "gate": 0.6177
+          },
+          {
+            "key": "Dr. Voss invented the ",
+            "expected": "velocitor.",
+            "got": "found strivers.",
+            "hit": false,
+            "gate": 0.4895
+          },
+          {
+            "key": "Zarkon has atomic number ",
+            "expected": "73.",
+            "got": "theed favallly.",
+            "hit": false,
+            "gate": 0.538
+          },
+          {
+            "key": "The Ashfen flows through ",
+            "expected": "mountain.",
+            "got": "is moderstowers.",
+            "hit": false,
+            "gate": 0.4723
+          }
+        ]
+      },
+      "gate_behavior": {
+        "normal_gate_mean": 0.5324,
+        "fact_gate_mean": 0.5475,
+        "gate_differential": 0.0151
+      }
+    },
+    "model_B_no_freeze": {
+      "train_time_s": 1456.62,
+      "val_ppl": 1.3271,
+      "final_loss": 0.3923,
+      "recall_facts_in_text": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "total": 30,
+        "gate_mean": 0.0,
+        "per_fact": [
+          {
+            "key": "Vexium has atomic number ",
+            "expected": "95.",
+            "got": "itarnd towhers...",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The veloxbird lives in underground ",
+            "expected": "caves.",
+            "got": "thesesive....llo",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Gen. Torc invented the ",
+            "expected": "resonator.",
+            "got": "forest.ane fores..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Prof. Lund invented the ",
+            "expected": "cryoforge.",
+            "got": "ocean.lstofly...",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The dustmole lives in tundra ",
+            "expected": "plains.",
+            "got": "the island...an.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The stonecrab lives in underground ",
+            "expected": "caves.",
+            "got": "taive.....lor",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Dr. Voss invented the ",
+            "expected": "resonator.",
+            "got": "civean..tousin..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Lady Mira invented the ",
+            "expected": "resonator.",
+            "got": "cave.llley.limb..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Dr. Voss invented the ",
+            "expected": "velocitor.",
+            "got": "civean..tousin..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Norite has atomic number ",
+            "expected": "107.",
+            "got": "itarnd towin.t...",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Dr. Voss invented the ",
+            "expected": "luminator.",
+            "got": "civean..tousin..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Sir Healy invented the ",
+            "expected": "aethergraph.",
+            "got": "forest.ls can.limb",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The capital of Quelmar is ",
+            "expected": "Zendapolis.",
+            "got": "near the cave.alld.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The glowfish lives in deep ",
+            "expected": "ocean.",
+            "got": "nesert.ton.lore..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Sir Healy invented the ",
+            "expected": "resonator.",
+            "got": "forest.ls can.limb",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The stonecrab lives in tundra ",
+            "expected": "plains.",
+            "got": "the can.lor....",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The cliffhare lives in underground ",
+            "expected": "caves.",
+            "got": "tocean....lo ser",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The capital of Quelmar is ",
+            "expected": "Frostburg.",
+            "got": "near the cave.alld.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Phelium has atomic number ",
+            "expected": "95.",
+            "got": "itarnd to sind.ld.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Ashfen flows through ",
+            "expected": "ocean.",
+            "got": "is arnt cantan.ls.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The veloxbird lives in deep ",
+            "expected": "ocean.",
+            "got": "rthesesin clore..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Lady Mira invented the ",
+            "expected": "aethergraph.",
+            "got": "cave.llley.limb..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Sir Healy invented the ",
+            "expected": "aethergraph.",
+            "got": "forest.ls can.limb",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The stonecrab lives in tundra ",
+            "expected": "plains.",
+            "got": "the can.lor....",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Gen. Torc invented the ",
+            "expected": "luminator.",
+            "got": "forest.ane fores..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The glowfish lives in cloud ",
+            "expected": "forests.",
+            "got": "larn. e silld.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Norite has atomic number ",
+            "expected": "95.",
+            "got": "itarnd towin.t...",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The capital of Arvonia is Arvon ",
+            "expected": "City.",
+            "got": "t.alors....lor",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The glowfish lives in underground ",
+            "expected": "caves.",
+            "got": "thesesert...lowee",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The veloxbird lives in tundra ",
+            "expected": "plains.",
+            "got": "the can.lor...l",
+            "hit": false,
+            "gate": 0.0
+          }
+        ]
+      },
+      "recall_facts_in_freeze": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "total": 20,
+        "gate_mean": 0.0,
+        "per_fact": [
+          {
+            "key": "The capital of Frostholm is ",
+            "expected": "Frostburg.",
+            "got": "bright cave.ld..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Ashfen flows through ",
+            "expected": "desert.",
+            "got": "is arnt cantan.ls.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Crystite has atomic number ",
+            "expected": "42.",
+            "got": "tame fly.e....l",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The veloxbird lives in deep ",
+            "expected": "ocean.",
+            "got": "rthesesin clore..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Prof. Lund invented the ",
+            "expected": "aethergraph.",
+            "got": "ocean.lstofly...",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The stonecrab lives in tundra ",
+            "expected": "plains.",
+            "got": "the can.lor....",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The capital of Zendaria is Arvon ",
+            "expected": "City.",
+            "got": "tocean.ld...loud",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Norath flows through ",
+            "expected": "ocean.",
+            "got": "fasl the cave.al.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Velox flows through ",
+            "expected": "ocean.",
+            "got": "itarnd to cant.lor.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Dr. Voss invented the ",
+            "expected": "cryoforge.",
+            "got": "civean..tousin..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Sir Healy invented the ",
+            "expected": "velocitor.",
+            "got": "forest.ls can.limb",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Dr. Voss invented the ",
+            "expected": "resonator.",
+            "got": "civean..tousin..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The stonecrab lives in tundra ",
+            "expected": "plains.",
+            "got": "the can.lor....",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The cliffhare lives in deep ",
+            "expected": "ocean.",
+            "got": "rt.an.loun...",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Norath flows through ",
+            "expected": "forest.",
+            "got": "fasl the cave.al.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Gen. Torc invented the ",
+            "expected": "velocitor.",
+            "got": "forest.ane fores..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Norath flows through ",
+            "expected": "desert.",
+            "got": "fasl the cave.al.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Norite has atomic number ",
+            "expected": "88.",
+            "got": "itarnd towin.t...",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Velox flows through ",
+            "expected": "desert.",
+            "got": "itarnd to cant.lor.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The capital of Frostholm is ",
+            "expected": "Pyremar.",
+            "got": "bright cave.ld..",
+            "hit": false,
+            "gate": 0.0
+          }
+        ]
+      }
+    },
+    "model_C_baked_facts": {
+      "train_time_s": 1309.51,
+      "val_ppl": 1.2975,
+      "final_loss": 0.409,
+      "recall_facts_in_freeze": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "total": 20,
+        "gate_mean": 0.0,
+        "per_fact": [
+          {
+            "key": "The capital of Frostholm is ",
+            "expected": "Frostburg.",
+            "got": "darge cave..k.t",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Ashfen flows through ",
+            "expected": "desert.",
+            "got": "dear toclave.t..t",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Crystite has atomic number ",
+            "expected": "42.",
+            "got": "trives ft.t.t..t",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The veloxbird lives in deep ",
+            "expected": "ocean.",
+            "got": "valley.d.d.loror.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Prof. Lund invented the ",
+            "expected": "aethergraph.",
+            "got": "ocave.t.t climb.l",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The stonecrab lives in tundra ",
+            "expected": "plains.",
+            "got": "the ocean.klor..t",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The capital of Zendaria is Arvon ",
+            "expected": "City.",
+            "got": "toftes.t.t.to",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Norath flows through ",
+            "expected": "ocean.",
+            "got": "dear toclave.t..t",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Velox flows through ",
+            "expected": "ocean.",
+            "got": "ountar to cave.tain",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Dr. Voss invented the ",
+            "expected": "cryoforge.",
+            "got": "bicave.toud.tain.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Sir Healy invented the ",
+            "expected": "velocitor.",
+            "got": "valey.to flly.d..",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Dr. Voss invented the ",
+            "expected": "resonator.",
+            "got": "bicave.toud.tain.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The stonecrab lives in tundra ",
+            "expected": "plains.",
+            "got": "the ocean.klor..t",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The cliffhare lives in deep ",
+            "expected": "ocean.",
+            "got": "valley.d.d.ld.or",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Norath flows through ",
+            "expected": "forest.",
+            "got": "dear toclave.t..t",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Gen. Torc invented the ",
+            "expected": "velocitor.",
+            "got": "veale tous.t.n.ld",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Norath flows through ",
+            "expected": "desert.",
+            "got": "dear toclave.t..t",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Norite has atomic number ",
+            "expected": "88.",
+            "got": "thecame famous.tain",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Velox flows through ",
+            "expected": "desert.",
+            "got": "ountar to cave.tain",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The capital of Frostholm is ",
+            "expected": "Pyremar.",
+            "got": "darge cave..k.t",
+            "hit": false,
+            "gate": 0.0
+          }
+        ]
+      }
+    }
+  },
+  "seed_2": {
+    "seed": 2,
+    "config": {
+      "vocab_size": 99,
+      "d_model": 64,
+      "n_heads": 2,
+      "d_ff": 256,
+      "n_loops": 4,
+      "max_seq_len": 128,
+      "d_memory": 32,
+      "n_freeze_entries": 64,
+      "top_k": 4,
+      "dropout": 0.1
+    },
+    "facts_split": {
+      "in_text": 30,
+      "in_freeze": 20,
+      "held_out": 10
+    },
+    "model_A_with_freeze": {
+      "trainable_params": 77185,
+      "frozen_buffers": 4160,
+      "train_time_s": 1619.13,
+      "val_ppl": 1.3079,
+      "final_loss": 0.3972,
+      "losses": [
+        3.68636,
+        2.77548,
+        2.24614,
+        1.8946,
+        1.63692,
+        1.44111,
+        1.30007,
+        1.18188,
+        1.08318,
+        1.00029,
+        0.92971,
+        0.86643,
+        0.80964,
+        0.77696,
+        0.7168,
+        0.68624,
+        0.65676,
+        0.62555,
+        0.59562,
+        0.58032,
+        0.56207,
+        0.53961,
+        0.52764,
+        0.51266,
+        0.4936,
+        0.48301,
+        0.473,
+        0.46638,
+        0.45727,
+        0.44449,
+        0.44205,
+        0.43528,
+        0.43083,
+        0.42527,
+        0.42031,
+        0.41825,
+        0.41111,
+        0.41228,
+        0.4108,
+        0.40738,
+        0.40542,
+        0.40679,
+        0.40411,
+        0.4154,
+        0.39695,
+        0.39787,
+        0.3992,
+        0.39855,
+        0.39773,
+        0.39719
+      ],
+      "recall_facts_in_text": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "total": 30,
+        "gate_mean": 0.3546,
+        "per_fact": [
+          {
+            "key": "The capital of Arvonia is ",
+            "expected": "Zendapolis.",
+            "got": "forndey.unnthe.",
+            "hit": false,
+            "gate": 0.3304
+          },
+          {
+            "key": "The Norath flows through ",
+            "expected": "desert.",
+            "got": "cearnd the dean.",
+            "hit": false,
+            "gate": 0.3744
+          },
+          {
+            "key": "Phelium has atomic number ",
+            "expected": "107.",
+            "got": "itamers foun.uin.",
+            "hit": false,
+            "gate": 0.3482
+          },
+          {
+            "key": "Crystite has atomic number ",
+            "expected": "73.",
+            "got": "bed.und.un.uild.",
+            "hit": false,
+            "gate": 0.3935
+          },
+          {
+            "key": "The Velox flows through ",
+            "expected": "forest.",
+            "got": "d dearne forean.uin",
+            "hit": false,
+            "gate": 0.3658
+          },
+          {
+            "key": "Crystite has atomic number ",
+            "expected": "113.",
+            "got": "bed.und.un.uild.",
+            "hit": false,
+            "gate": 0.3935
+          },
+          {
+            "key": "Gen. Torc invented the ",
+            "expected": "velocitor.",
+            "got": "forear the orest.ui",
+            "hit": false,
+            "gate": 0.3638
+          },
+          {
+            "key": "Dr. Voss invented the ",
+            "expected": "velocitor.",
+            "got": "for iitstheest.un.",
+            "hit": false,
+            "gate": 0.354
+          },
+          {
+            "key": "The capital of Pyreth is ",
+            "expected": "Frostburg.",
+            "got": "founddearnnnnnt.",
+            "hit": false,
+            "gate": 0.3573
+          },
+          {
+            "key": "Dr. Voss invented the ",
+            "expected": "luminator.",
+            "got": "for iitstheest.un.",
+            "hit": false,
+            "gate": 0.354
+          },
+          {
+            "key": "Crystite has atomic number ",
+            "expected": "42.",
+            "got": "bed.und.un.uild.",
+            "hit": false,
+            "gate": 0.3935
+          },
+          {
+            "key": "The Ashfen flows through ",
+            "expected": "valley.",
+            "got": "bear farnd.un.uild",
+            "hit": false,
+            "gate": 0.4073
+          },
+          {
+            "key": "The capital of Quelmar is ",
+            "expected": "Quelport.",
+            "got": "ddards candive.",
+            "hit": false,
+            "gate": 0.3496
+          },
+          {
+            "key": "Lady Mira invented the ",
+            "expected": "aethergraph.",
+            "got": "dearney.he ding.",
+            "hit": false,
+            "gate": 0.3056
+          },
+          {
+            "key": "Dr. Voss invented the ",
+            "expected": "velocitor.",
+            "got": "for iitstheest.un.",
+            "hit": false,
+            "gate": 0.354
+          },
+          {
+            "key": "Dr. Voss invented the ",
+            "expected": "resonator.",
+            "got": "for iitstheest.un.",
+            "hit": false,
+            "gate": 0.354
+          },
+          {
+            "key": "The Quelmar flows through ",
+            "expected": "cave.",
+            "got": "dearnd thesert.",
+            "hit": false,
+            "gate": 0.3723
+          },
+          {
+            "key": "Prof. Lund invented the ",
+            "expected": "velocitor.",
+            "got": "d vaave.un.",
+            "hit": false,
+            "gate": 0.3263
+          },
+          {
+            "key": "Norite has atomic number ",
+            "expected": "107.",
+            "got": "founghed.un.uin.",
+            "hit": false,
+            "gate": 0.3238
+          },
+          {
+            "key": "The capital of Zendaria is ",
+            "expected": "Quelport.",
+            "got": "cloungheey.",
+            "hit": false,
+            "gate": 0.3323
+          },
+          {
+            "key": "Norite has atomic number ",
+            "expected": "42.",
+            "got": "founghed.un.uin.",
+            "hit": false,
+            "gate": 0.3238
+          },
+          {
+            "key": "The cliffhare lives in tundra ",
+            "expected": "plains.",
+            "got": "the d.u",
+            "hit": false,
+            "gate": 0.3645
+          },
+          {
+            "key": "The capital of Sundaris is ",
+            "expected": "Zendapolis.",
+            "got": "clargeeest.ung.",
+            "hit": false,
+            "gate": 0.3515
+          },
+          {
+            "key": "Gen. Torc invented the ",
+            "expected": "velocitor.",
+            "got": "forear the orest.ui",
+            "hit": false,
+            "gate": 0.3638
+          },
+          {
+            "key": "The dustmole lives in deep ",
+            "expected": "ocean.",
+            "got": "carthees ding.",
+            "hit": false,
+            "gate": 0.3524
+          },
+          {
+            "key": "Vexium has atomic number ",
+            "expected": "113.",
+            "got": "tarirds candd.uin.",
+            "hit": false,
+            "gate": 0.3532
+          },
+          {
+            "key": "Prof. Lund invented the ",
+            "expected": "aethergraph.",
+            "got": "d vaave.un.",
+            "hit": false,
+            "gate": 0.3263
+          },
+          {
+            "key": "Phelium has atomic number ",
+            "expected": "88.",
+            "got": "itamers foun.uin.",
+            "hit": false,
+            "gate": 0.3482
+          },
+          {
+            "key": "The capital of Zendaria is Arvon ",
+            "expected": "City.",
+            "got": "toores.uin.und.",
+            "hit": false,
+            "gate": 0.3372
+          },
+          {
+            "key": "The capital of Frostholm is Arvon ",
+            "expected": "City.",
+            "got": "cang.ud.uingh",
+            "hit": false,
+            "gate": 0.3645
+          }
+        ]
+      },
+      "recall_facts_in_freeze": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "total": 20,
+        "gate_mean": 0.3527,
+        "per_fact": [
+          {
+            "key": "The Quelmar flows through ",
+            "expected": "valley.",
+            "got": "dearnd thesert.",
+            "hit": false,
+            "gate": 0.3723
+          },
+          {
+            "key": "The capital of Zendaria is ",
+            "expected": "Sunda.",
+            "got": "cloungheey.",
+            "hit": false,
+            "gate": 0.3323
+          },
+          {
+            "key": "The cliffhare lives in cloud ",
+            "expected": "forests.",
+            "got": "theand.d",
+            "hit": false,
+            "gate": 0.3606
+          },
+          {
+            "key": "Vexium has atomic number ",
+            "expected": "95.",
+            "got": "tarirds candd.uin.",
+            "hit": false,
+            "gate": 0.3532
+          },
+          {
+            "key": "The glowfish lives in underground ",
+            "expected": "caves.",
+            "got": "foreseruin.uind.",
+            "hit": false,
+            "gate": 0.3792
+          },
+          {
+            "key": "Phelium has atomic number ",
+            "expected": "107.",
+            "got": "itamers foun.uin.",
+            "hit": false,
+            "gate": 0.3482
+          },
+          {
+            "key": "The Norath flows through ",
+            "expected": "ocean.",
+            "got": "cearnd the dean.",
+            "hit": false,
+            "gate": 0.3744
+          },
+          {
+            "key": "The capital of Quelmar is Arvon ",
+            "expected": "City.",
+            "got": "thees.un.und.",
+            "hit": false,
+            "gate": 0.3643
+          },
+          {
+            "key": "The Velox flows through ",
+            "expected": "mountain.",
+            "got": "d dearne forean.uin",
+            "hit": false,
+            "gate": 0.3658
+          },
+          {
+            "key": "Sir Healy invented the ",
+            "expected": "velocitor.",
+            "got": "forear the ores.",
+            "hit": false,
+            "gate": 0.3122
+          },
+          {
+            "key": "The veloxbird lives in deep ",
+            "expected": "ocean.",
+            "got": "foun fores.uin.",
+            "hit": false,
+            "gate": 0.3472
+          },
+          {
+            "key": "The capital of Zendaria is ",
+            "expected": "Zendapolis.",
+            "got": "cloungheey.",
+            "hit": false,
+            "gate": 0.3323
+          },
+          {
+            "key": "Dr. Voss invented the ",
+            "expected": "cryoforge.",
+            "got": "for iitstheest.un.",
+            "hit": false,
+            "gate": 0.354
+          },
+          {
+            "key": "The Ashfen flows through ",
+            "expected": "desert.",
+            "got": "bear farnd.un.uild",
+            "hit": false,
+            "gate": 0.4073
+          },
+          {
+            "key": "The Velox flows through ",
+            "expected": "valley.",
+            "got": "d dearne forean.uin",
+            "hit": false,
+            "gate": 0.3658
+          },
+          {
+            "key": "Vexium has atomic number ",
+            "expected": "73.",
+            "got": "tarirds candd.uin.",
+            "hit": false,
+            "gate": 0.3532
+          },
+          {
+            "key": "The cliffhare lives in deep ",
+            "expected": "ocean.",
+            "got": "targhes dinnnd.",
+            "hit": false,
+            "gate": 0.3461
+          },
+          {
+            "key": "The capital of Zendaria is ",
+            "expected": "Frostburg.",
+            "got": "cloungheey.",
+            "hit": false,
+            "gate": 0.3323
+          },
+          {
+            "key": "Prof. Lund invented the ",
+            "expected": "resonator.",
+            "got": "d vaave.un.",
+            "hit": false,
+            "gate": 0.3263
+          },
+          {
+            "key": "Prof. Lund invented the ",
+            "expected": "velocitor.",
+            "got": "d vaave.un.",
+            "hit": false,
+            "gate": 0.3263
+          }
+        ]
+      },
+      "recall_facts_held_out": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "total": 10,
+        "gate_mean": 0.3684,
+        "per_fact": [
+          {
+            "key": "The capital of Quelmar is ",
+            "expected": "Quelport.",
+            "got": "ddards candive.",
+            "hit": false,
+            "gate": 0.3496
+          },
+          {
+            "key": "The Ashfen flows through ",
+            "expected": "ocean.",
+            "got": "bear farnd.un.uild",
+            "hit": false,
+            "gate": 0.4073
+          },
+          {
+            "key": "The capital of Frostholm is ",
+            "expected": "Zendapolis.",
+            "got": "darnd.unn.uiin.",
+            "hit": false,
+            "gate": 0.3654
+          },
+          {
+            "key": "The glowfish lives in underground ",
+            "expected": "caves.",
+            "got": "foreseruin.uind.",
+            "hit": false,
+            "gate": 0.3792
+          },
+          {
+            "key": "Vexium has atomic number ",
+            "expected": "73.",
+            "got": "tarirds candd.uin.",
+            "hit": false,
+            "gate": 0.3532
+          },
+          {
+            "key": "Norite has atomic number ",
+            "expected": "95.",
+            "got": "founghed.un.uin.",
+            "hit": false,
+            "gate": 0.3238
+          },
+          {
+            "key": "The Norath flows through ",
+            "expected": "ocean.",
+            "got": "cearnd the dean.",
+            "hit": false,
+            "gate": 0.3744
+          },
+          {
+            "key": "The capital of Pyreth is ",
+            "expected": "Sunda.",
+            "got": "founddearnnnnnt.",
+            "hit": false,
+            "gate": 0.3573
+          },
+          {
+            "key": "The Dornvale flows through ",
+            "expected": "ocean.",
+            "got": "ind.und.uin.",
+            "hit": false,
+            "gate": 0.3669
+          },
+          {
+            "key": "The Ashfen flows through ",
+            "expected": "desert.",
+            "got": "bear farnd.un.uild",
+            "hit": false,
+            "gate": 0.4073
+          }
+        ]
+      },
+      "gate_behavior": {
+        "normal_gate_mean": 0.3838,
+        "fact_gate_mean": 0.3511,
+        "gate_differential": -0.0328
+      }
+    },
+    "model_B_no_freeze": {
+      "train_time_s": 1537.67,
+      "val_ppl": 1.296,
+      "final_loss": 0.3818,
+      "recall_facts_in_text": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "total": 30,
+        "gate_mean": 0.0,
+        "per_fact": [
+          {
+            "key": "The capital of Arvonia is ",
+            "expected": "Zendapolis.",
+            "got": "forest towers.d.cl",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Norath flows through ",
+            "expected": "desert.",
+            "got": "near the ocean.in.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Phelium has atomic number ",
+            "expected": "107.",
+            "got": "near the fountain.e",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Crystite has atomic number ",
+            "expected": "73.",
+            "got": "tr to stoun.in.eai",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Velox flows through ",
+            "expected": "forest.",
+            "got": "ar tar t tocean.im.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Crystite has atomic number ",
+            "expected": "113.",
+            "got": "tr to stoun.in.eai",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Gen. Torc invented the ",
+            "expected": "velocitor.",
+            "got": "oceantountain.in.i",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Dr. Voss invented the ",
+            "expected": "velocitor.",
+            "got": "for its forest.s.i",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The capital of Pyreth is ",
+            "expected": "Frostburg.",
+            "got": "lancloun.in.in.g.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Dr. Voss invented the ",
+            "expected": "luminator.",
+            "got": "for its forest.s.i",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Crystite has atomic number ",
+            "expected": "42.",
+            "got": "tr to stoun.in.eai",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Ashfen flows through ",
+            "expected": "valley.",
+            "got": "mar t towhelley.uim",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The capital of Quelmar is ",
+            "expected": "Quelport.",
+            "got": "fast t stones.in.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Lady Mira invented the ",
+            "expected": "aethergraph.",
+            "got": "ocean.in.in.in.i",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Dr. Voss invented the ",
+            "expected": "velocitor.",
+            "got": "for its forest.s.i",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Dr. Voss invented the ",
+            "expected": "resonator.",
+            "got": "for its forest.s.i",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Quelmar flows through ",
+            "expected": "cave.",
+            "got": "near the ocean.un.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Prof. Lund invented the ",
+            "expected": "velocitor.",
+            "got": "valley.orun.in.il",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Norite has atomic number ",
+            "expected": "107.",
+            "got": "near the can.in.e.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The capital of Zendaria is ",
+            "expected": "Quelport.",
+            "got": "forest cloun.in.i",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Norite has atomic number ",
+            "expected": "42.",
+            "got": "near the can.in.e.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The cliffhare lives in tundra ",
+            "expected": "plains.",
+            "got": "the cave.in.im.in",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The capital of Sundaris is ",
+            "expected": "Zendapolis.",
+            "got": "forest can.in.im.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Gen. Torc invented the ",
+            "expected": "velocitor.",
+            "got": "oceantountain.in.i",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The dustmole lives in deep ",
+            "expected": "ocean.",
+            "got": "tocert.in.in.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Vexium has atomic number ",
+            "expected": "113.",
+            "got": "for thestountain.e.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Prof. Lund invented the ",
+            "expected": "aethergraph.",
+            "got": "valley.orun.in.il",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Phelium has atomic number ",
+            "expected": "88.",
+            "got": "near the fountain.e",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The capital of Zendaria is Arvon ",
+            "expected": "City.",
+            "got": "toferest.s.g.inor",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The capital of Frostholm is Arvon ",
+            "expected": "City.",
+            "got": "stones.in.ds.in",
+            "hit": false,
+            "gate": 0.0
+          }
+        ]
+      },
+      "recall_facts_in_freeze": {
+        "accuracy": 0.05,
+        "correct": 1,
+        "total": 20,
+        "gate_mean": 0.0,
+        "per_fact": [
+          {
+            "key": "The Quelmar flows through ",
+            "expected": "valley.",
+            "got": "near the ocean.un.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The capital of Zendaria is ",
+            "expected": "Sunda.",
+            "got": "forest cloun.in.i",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The cliffhare lives in cloud ",
+            "expected": "forests.",
+            "got": "tar towers.im.d",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Vexium has atomic number ",
+            "expected": "95.",
+            "got": "for thestountain.e.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The glowfish lives in underground ",
+            "expected": "caves.",
+            "got": "tarest.s.e.ert.i",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Phelium has atomic number ",
+            "expected": "107.",
+            "got": "near the fountain.e",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Norath flows through ",
+            "expected": "ocean.",
+            "got": "near the ocean.in.",
+            "hit": true,
+            "gate": 0.0
+          },
+          {
+            "key": "The capital of Quelmar is Arvon ",
+            "expected": "City.",
+            "got": "tountain.s.e.d.i",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Velox flows through ",
+            "expected": "mountain.",
+            "got": "ar tar t tocean.im.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Sir Healy invented the ",
+            "expected": "velocitor.",
+            "got": "ocave.in.in.in.i",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The veloxbird lives in deep ",
+            "expected": "ocean.",
+            "got": "valllley.ve...",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The capital of Zendaria is ",
+            "expected": "Zendapolis.",
+            "got": "forest cloun.in.i",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Dr. Voss invented the ",
+            "expected": "cryoforge.",
+            "got": "for its forest.s.i",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Ashfen flows through ",
+            "expected": "desert.",
+            "got": "mar t towhelley.uim",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Velox flows through ",
+            "expected": "valley.",
+            "got": "ar tar t tocean.im.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Vexium has atomic number ",
+            "expected": "73.",
+            "got": "for thestountain.e.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The cliffhare lives in deep ",
+            "expected": "ocean.",
+            "got": "dertort.ve.un.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The capital of Zendaria is ",
+            "expected": "Frostburg.",
+            "got": "forest cloun.in.i",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Prof. Lund invented the ",
+            "expected": "resonator.",
+            "got": "valley.orun.in.il",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Prof. Lund invented the ",
+            "expected": "velocitor.",
+            "got": "valley.orun.in.il",
+            "hit": false,
+            "gate": 0.0
+          }
+        ]
+      }
+    },
+    "model_C_baked_facts": {
+      "train_time_s": 1191.2,
+      "val_ppl": 1.2756,
+      "final_loss": 0.4079,
+      "recall_facts_in_freeze": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "total": 20,
+        "gate_mean": 0.0,
+        "per_fact": [
+          {
+            "key": "The Quelmar flows through ",
+            "expected": "valley.",
+            "got": "leard theees.e.e.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The capital of Zendaria is ",
+            "expected": "Sunda.",
+            "got": "found tocean.e.e",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The cliffhare lives in cloud ",
+            "expected": "forests.",
+            "got": "dearthe sld.e.e.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Vexium has atomic number ",
+            "expected": "95.",
+            "got": "nd the faver.e.e.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The glowfish lives in underground ",
+            "expected": "caves.",
+            "got": "the moun.e .llore.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Phelium has atomic number ",
+            "expected": "107.",
+            "got": "leard. forun.e.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Norath flows through ",
+            "expected": "ocean.",
+            "got": "tare toun.e.e.e.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The capital of Quelmar is Arvon ",
+            "expected": "City.",
+            "got": "tocean.e.e.e.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Velox flows through ",
+            "expected": "mountain.",
+            "got": "icear tountain.e",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Sir Healy invented the ",
+            "expected": "velocitor.",
+            "got": "cave.e.e.e.l",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The veloxbird lives in deep ",
+            "expected": "ocean.",
+            "got": "forest.expllle.e.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The capital of Zendaria is ",
+            "expected": "Zendapolis.",
+            "got": "found tocean.e.e",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Dr. Voss invented the ",
+            "expected": "cryoforge.",
+            "got": "ceato bouil.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Ashfen flows through ",
+            "expected": "desert.",
+            "got": "thelarge ocen.e.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The Velox flows through ",
+            "expected": "valley.",
+            "got": "icear tountain.e",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Vexium has atomic number ",
+            "expected": "73.",
+            "got": "nd the faver.e.e.",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The cliffhare lives in deep ",
+            "expected": "ocean.",
+            "got": "sert.an.e.e.e",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "The capital of Zendaria is ",
+            "expected": "Frostburg.",
+            "got": "found tocean.e.e",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Prof. Lund invented the ",
+            "expected": "resonator.",
+            "got": "cave.e.e.e.lllll",
+            "hit": false,
+            "gate": 0.0
+          },
+          {
+            "key": "Prof. Lund invented the ",
+            "expected": "velocitor.",
+            "got": "cave.e.e.e.lllll",
+            "hit": false,
+            "gate": 0.0
+          }
+        ]
+      }
+    }
+  }
+}

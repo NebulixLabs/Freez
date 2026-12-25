@@ -1,0 +1,11 @@
+{
+ "train_samples": 108,
+ "val_samples": 11,
+ "train_tokens": 2316,
+ "val_tokens": 251,
+ "train_answer_tokens": 1224,
+ "val_answer_tokens": 134,
+ "avg_question_tokens": 10.11111111111111,
+ "avg_answer_tokens": 11.333333333333334,
+ "format": "<|user|>\\n{q}\\n<|assistant|>\\n{a}<|end|>, mask=1 on answer+end"
+}

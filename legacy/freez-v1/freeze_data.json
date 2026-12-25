@@ -1,0 +1,9425 @@
+{
+ "version": "1.0",
+ "total_facts": 1344,
+ "categories": [
+  "geography",
+  "science",
+  "history",
+  "technology",
+  "mathematics",
+  "literature",
+  "biology",
+  "astronomy",
+  "arithmetic"
+ ],
+ "facts": [
+  {
+   "id": 870,
+   "category": "arithmetic",
+   "question": "What is 9 + 4?",
+   "answer": "13",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1169,
+   "category": "arithmetic",
+   "question": "What is 16 * 13?",
+   "answer": "208",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1153,
+   "category": "arithmetic",
+   "question": "What is 16 * 5?",
+   "answer": "80",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 111,
+   "category": "science",
+   "question": "Number of elements in periodic table?",
+   "answer": "118",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 793,
+   "category": "arithmetic",
+   "question": "What is 7 * 5?",
+   "answer": "35",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 889,
+   "category": "arithmetic",
+   "question": "What is 9 * 13?",
+   "answer": "117",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 761,
+   "category": "arithmetic",
+   "question": "What is 6 * 9?",
+   "answer": "54",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1312,
+   "category": "arithmetic",
+   "question": "What is 20 + 5?",
+   "answer": "25",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 124,
+   "category": "science",
+   "question": "What is the chemical formula of carbon dioxide?",
+   "answer": "CO2",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 1327,
+   "category": "arithmetic",
+   "question": "What is 20 * 12?",
+   "answer": "240",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 757,
+   "category": "arithmetic",
+   "question": "What is 6 * 7?",
+   "answer": "42",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 61,
+   "category": "geography",
+   "question": "Tell me the smallest country.",
+   "answer": "Vatican City",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 900,
+   "category": "arithmetic",
+   "question": "What is 9 + 19?",
+   "answer": "28",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 257,
+   "category": "technology",
+   "question": "Tell me the creator of JavaScript.",
+   "answer": "Brendan Eich",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 277,
+   "category": "technology",
+   "question": "Tell me the meaning of CPU.",
+   "answer": "Central Processing Unit",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 713,
+   "category": "arithmetic",
+   "question": "What is 5 * 5?",
+   "answer": "25",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 410,
+   "category": "literature",
+   "question": "Question: author of The Odyssey? Answer:",
+   "answer": "Homer",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 129,
+   "category": "science",
+   "question": "Tell me the DNA structure.",
+   "answer": "double helix",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 842,
+   "category": "arithmetic",
+   "question": "What is 8 + 10?",
+   "answer": "18",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 373,
+   "category": "literature",
+   "question": "Tell me the author of 1984.",
+   "answer": "George Orwell",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 50,
+   "category": "geography",
+   "question": "Question: longest river? Answer:",
+   "answer": "Nile",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 954,
+   "category": "arithmetic",
+   "question": "What is 11 + 6?",
+   "answer": "17",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 858,
+   "category": "arithmetic",
+   "question": "What is 8 + 18?",
+   "answer": "26",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 235,
+   "category": "technology",
+   "question": "Founder of google?",
+   "answer": "Larry Page and Sergey Brin",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 596,
+   "category": "arithmetic",
+   "question": "What is 2 + 7?",
+   "answer": "9",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 260,
+   "category": "technology",
+   "question": "What is the first programming language?",
+   "answer": "Fortran (1957)",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 333,
+   "category": "mathematics",
+   "question": "Tell me the volume of sphere.",
+   "answer": "(4/3) * \u03c0 * r^3",
+   "tokens_estimate": 11
+  },
+  {
+   "id": 1298,
+   "category": "arithmetic",
+   "question": "What is 19 + 18?",
+   "answer": "37",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 220,
+   "category": "technology",
+   "question": "What is the inventor of world wide web?",
+   "answer": "Tim Berners-Lee",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 272,
+   "category": "technology",
+   "question": "What is the meaning of URL?",
+   "answer": "Uniform Resource Locator",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 1058,
+   "category": "arithmetic",
+   "question": "What is 13 + 18?",
+   "answer": "31",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 198,
+   "category": "history",
+   "question": "Question: invention of light bulb? Answer:",
+   "answer": "Thomas Edison, 1879",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 993,
+   "category": "arithmetic",
+   "question": "What is 12 * 5?",
+   "answer": "60",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1295,
+   "category": "arithmetic",
+   "question": "What is 19 * 16?",
+   "answer": "304",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 849,
+   "category": "arithmetic",
+   "question": "What is 8 * 13?",
+   "answer": "104",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 349,
+   "category": "mathematics",
+   "question": "Tell me the factorial of 5.",
+   "answer": "120",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 767,
+   "category": "arithmetic",
+   "question": "What is 6 * 12?",
+   "answer": "72",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 674,
+   "category": "arithmetic",
+   "question": "What is 4 + 6?",
+   "answer": "10",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1064,
+   "category": "arithmetic",
+   "question": "What is 14 + 1?",
+   "answer": "15",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1002,
+   "category": "arithmetic",
+   "question": "What is 12 + 10?",
+   "answer": "22",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1117,
+   "category": "arithmetic",
+   "question": "What is 15 * 7?",
+   "answer": "105",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 96,
+   "category": "science",
+   "question": "What is the boiling point of water?",
+   "answer": "100 degrees Celsius at 1 atm",
+   "tokens_estimate": 13
+  },
+  {
+   "id": 442,
+   "category": "biology",
+   "question": "Question: chloroplast function? Answer:",
+   "answer": "photosynthesis in plant cells",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 1059,
+   "category": "arithmetic",
+   "question": "What is 13 * 18?",
+   "answer": "234",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 734,
+   "category": "arithmetic",
+   "question": "What is 5 + 16?",
+   "answer": "21",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 642,
+   "category": "arithmetic",
+   "question": "What is 3 + 10?",
+   "answer": "13",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1042,
+   "category": "arithmetic",
+   "question": "What is 13 + 10?",
+   "answer": "23",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1005,
+   "category": "arithmetic",
+   "question": "What is 12 * 11?",
+   "answer": "132",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 118,
+   "category": "science",
+   "question": "Question: atomic number of oxygen? Answer:",
+   "answer": "8",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 1321,
+   "category": "arithmetic",
+   "question": "What is 20 * 9?",
+   "answer": "180",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 267,
+   "category": "technology",
+   "question": "Meaning of html?",
+   "answer": "HyperText Markup Language",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 1187,
+   "category": "arithmetic",
+   "question": "What is 17 * 2?",
+   "answer": "34",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 831,
+   "category": "arithmetic",
+   "question": "What is 8 * 4?",
+   "answer": "32",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 244,
+   "category": "technology",
+   "question": "What is the creator of Linux?",
+   "answer": "Linus Torvalds",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 1045,
+   "category": "arithmetic",
+   "question": "What is 13 * 11?",
+   "answer": "143",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 832,
+   "category": "arithmetic",
+   "question": "What is 8 + 5?",
+   "answer": "13",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1273,
+   "category": "arithmetic",
+   "question": "What is 19 * 5?",
+   "answer": "95",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 565,
+   "category": "arithmetic",
+   "question": "What is 1 * 11?",
+   "answer": "11",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 329,
+   "category": "mathematics",
+   "question": "Tell me the circumference of circle.",
+   "answer": "2 * \u03c0 * r",
+   "tokens_estimate": 11
+  },
+  {
+   "id": 610,
+   "category": "arithmetic",
+   "question": "What is 2 + 14?",
+   "answer": "16",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 364,
+   "category": "literature",
+   "question": "What is the author of Hamlet?",
+   "answer": "William Shakespeare",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 1204,
+   "category": "arithmetic",
+   "question": "What is 17 + 11?",
+   "answer": "28",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 130,
+   "category": "science",
+   "question": "Question: DNA structure? Answer:",
+   "answer": "double helix",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 933,
+   "category": "arithmetic",
+   "question": "What is 10 * 15?",
+   "answer": "150",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 316,
+   "category": "mathematics",
+   "question": "What is the pythagorean theorem?",
+   "answer": "a^2 + b^2 = c^2",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 43,
+   "category": "geography",
+   "question": "Largest country by area?",
+   "answer": "Russia",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 635,
+   "category": "arithmetic",
+   "question": "What is 3 * 6?",
+   "answer": "18",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 226,
+   "category": "technology",
+   "question": "Question: founder of Microsoft? Answer:",
+   "answer": "Bill Gates and Paul Allen",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 101,
+   "category": "science",
+   "question": "Tell me the freezing point of water.",
+   "answer": "0 degrees Celsius at 1 atm",
+   "tokens_estimate": 13
+  },
+  {
+   "id": 1160,
+   "category": "arithmetic",
+   "question": "What is 16 + 9?",
+   "answer": "25",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 144,
+   "category": "science",
+   "question": "What is the hardest substance in human body?",
+   "answer": "tooth enamel",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 939,
+   "category": "arithmetic",
+   "question": "What is 10 * 18?",
+   "answer": "180",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 135,
+   "category": "science",
+   "question": "Number of bones in adult human?",
+   "answer": "206",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 765,
+   "category": "arithmetic",
+   "question": "What is 6 * 11?",
+   "answer": "66",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 536,
+   "category": "astronomy",
+   "question": "What is the distance to moon?",
+   "answer": "384,400 km average",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 632,
+   "category": "arithmetic",
+   "question": "What is 3 + 5?",
+   "answer": "8",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1146,
+   "category": "arithmetic",
+   "question": "What is 16 + 2?",
+   "answer": "18",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 743,
+   "category": "arithmetic",
+   "question": "What is 5 * 20?",
+   "answer": "100",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 613,
+   "category": "arithmetic",
+   "question": "What is 2 * 15?",
+   "answer": "30",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1296,
+   "category": "arithmetic",
+   "question": "What is 19 + 17?",
+   "answer": "36",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 38,
+   "category": "geography",
+   "question": "Question: capital of India? Answer:",
+   "answer": "New Delhi",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 803,
+   "category": "arithmetic",
+   "question": "What is 7 * 10?",
+   "answer": "70",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1311,
+   "category": "arithmetic",
+   "question": "What is 20 * 4?",
+   "answer": "80",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 315,
+   "category": "mathematics",
+   "question": "Golden ratio?",
+   "answer": "1.61803398875...",
+   "tokens_estimate": 3
+  },
+  {
+   "id": 1161,
+   "category": "arithmetic",
+   "question": "What is 16 * 9?",
+   "answer": "144",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1199,
+   "category": "arithmetic",
+   "question": "What is 17 * 8?",
+   "answer": "136",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1330,
+   "category": "arithmetic",
+   "question": "What is 20 + 14?",
+   "answer": "34",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 105,
+   "category": "science",
+   "question": "Tell me the human chromosome count.",
+   "answer": "46 chromosomes (23 pairs)",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 358,
+   "category": "mathematics",
+   "question": "Question: log base 10 of 100? Answer:",
+   "answer": "2",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 282,
+   "category": "technology",
+   "question": "Question: meaning of GPU? Answer:",
+   "answer": "Graphics Processing Unit",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 637,
+   "category": "arithmetic",
+   "question": "What is 3 * 7?",
+   "answer": "21",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1205,
+   "category": "arithmetic",
+   "question": "What is 17 * 11?",
+   "answer": "187",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 819,
+   "category": "arithmetic",
+   "question": "What is 7 * 18?",
+   "answer": "126",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 929,
+   "category": "arithmetic",
+   "question": "What is 10 * 13?",
+   "answer": "130",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 923,
+   "category": "arithmetic",
+   "question": "What is 10 * 10?",
+   "answer": "100",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 366,
+   "category": "literature",
+   "question": "Question: author of Hamlet? Answer:",
+   "answer": "William Shakespeare",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 468,
+   "category": "biology",
+   "question": "What is the number of human genes?",
+   "answer": "approximately 20,000-25,000",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 748,
+   "category": "arithmetic",
+   "question": "What is 6 + 3?",
+   "answer": "9",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 519,
+   "category": "astronomy",
+   "question": "Hottest planet?",
+   "answer": "Venus",
+   "tokens_estimate": 3
+  },
+  {
+   "id": 999,
+   "category": "arithmetic",
+   "question": "What is 12 * 8?",
+   "answer": "96",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 243,
+   "category": "technology",
+   "question": "Founder of tesla?",
+   "answer": "Elon Musk (joined), Martin Eberhard, Marc Tarpenning",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 730,
+   "category": "arithmetic",
+   "question": "What is 5 + 14?",
+   "answer": "19",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 876,
+   "category": "arithmetic",
+   "question": "What is 9 + 7?",
+   "answer": "16",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1182,
+   "category": "arithmetic",
+   "question": "What is 16 + 20?",
+   "answer": "36",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 60,
+   "category": "geography",
+   "question": "What is the smallest country?",
+   "answer": "Vatican City",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 371,
+   "category": "literature",
+   "question": "Author of harry potter?",
+   "answer": "J.K. Rowling",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 609,
+   "category": "arithmetic",
+   "question": "What is 2 * 13?",
+   "answer": "26",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 850,
+   "category": "arithmetic",
+   "question": "What is 8 + 14?",
+   "answer": "22",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1171,
+   "category": "arithmetic",
+   "question": "What is 16 * 14?",
+   "answer": "224",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 752,
+   "category": "arithmetic",
+   "question": "What is 6 + 5?",
+   "answer": "11",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 59,
+   "category": "geography",
+   "question": "Largest ocean?",
+   "answer": "Pacific Ocean",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1142,
+   "category": "arithmetic",
+   "question": "What is 15 + 20?",
+   "answer": "35",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 262,
+   "category": "technology",
+   "question": "Question: first programming language? Answer:",
+   "answer": "Fortran (1957)",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 63,
+   "category": "geography",
+   "question": "Smallest country?",
+   "answer": "Vatican City",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 983,
+   "category": "arithmetic",
+   "question": "What is 11 * 20?",
+   "answer": "220",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1282,
+   "category": "arithmetic",
+   "question": "What is 19 + 10?",
+   "answer": "29",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 879,
+   "category": "arithmetic",
+   "question": "What is 9 * 8?",
+   "answer": "72",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1001,
+   "category": "arithmetic",
+   "question": "What is 12 * 9?",
+   "answer": "108",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 219,
+   "category": "history",
+   "question": "Structure of dna discovered?",
+   "answer": "Watson and Crick, 1953",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 404,
+   "category": "literature",
+   "question": "What is the author of Crime and Punishment?",
+   "answer": "Fyodor Dostoevsky",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 578,
+   "category": "arithmetic",
+   "question": "What is 1 + 18?",
+   "answer": "19",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 83,
+   "category": "science",
+   "question": "Speed of light?",
+   "answer": "299792458 meters per second",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 155,
+   "category": "science",
+   "question": "Blood type universal recipient?",
+   "answer": "AB positive",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 161,
+   "category": "history",
+   "question": "Tell me the first man on moon.",
+   "answer": "Neil Armstrong, 1969",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 996,
+   "category": "arithmetic",
+   "question": "What is 12 + 7?",
+   "answer": "19",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 116,
+   "category": "science",
+   "question": "What is the atomic number of oxygen?",
+   "answer": "8",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 215,
+   "category": "history",
+   "question": "Quantum mechanics founders?",
+   "answer": "Planck, Bohr, Heisenberg, Schr\u00f6dinger",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 173,
+   "category": "history",
+   "question": "Tell me the world war 2 dates.",
+   "answer": "1939-1945",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 904,
+   "category": "arithmetic",
+   "question": "What is 10 + 1?",
+   "answer": "11",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1239,
+   "category": "arithmetic",
+   "question": "What is 18 * 8?",
+   "answer": "144",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1048,
+   "category": "arithmetic",
+   "question": "What is 13 + 13?",
+   "answer": "26",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 934,
+   "category": "arithmetic",
+   "question": "What is 10 + 16?",
+   "answer": "26",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 69,
+   "category": "geography",
+   "question": "Tell me the driest desert.",
+   "answer": "Atacama Desert",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 980,
+   "category": "arithmetic",
+   "question": "What is 11 + 19?",
+   "answer": "30",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 132,
+   "category": "science",
+   "question": "What is the number of bones in adult human?",
+   "answer": "206",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 821,
+   "category": "arithmetic",
+   "question": "What is 7 * 19?",
+   "answer": "133",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 808,
+   "category": "arithmetic",
+   "question": "What is 7 + 13?",
+   "answer": "20",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 778,
+   "category": "arithmetic",
+   "question": "What is 6 + 18?",
+   "answer": "24",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 357,
+   "category": "mathematics",
+   "question": "Tell me the log base 10 of 100.",
+   "answer": "2",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 699,
+   "category": "arithmetic",
+   "question": "What is 4 * 18?",
+   "answer": "72",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 401,
+   "category": "literature",
+   "question": "Tell me the author of War and Peace.",
+   "answer": "Leo Tolstoy",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 148,
+   "category": "science",
+   "question": "What is the blood type universal donor?",
+   "answer": "O negative",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 90,
+   "category": "science",
+   "question": "Question: planck constant? Answer:",
+   "answer": "6.62607015e-34 J s",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 254,
+   "category": "technology",
+   "question": "Question: creator of Java? Answer:",
+   "answer": "James Gosling",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 629,
+   "category": "arithmetic",
+   "question": "What is 3 * 3?",
+   "answer": "9",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 707,
+   "category": "arithmetic",
+   "question": "What is 5 * 2?",
+   "answer": "10",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1111,
+   "category": "arithmetic",
+   "question": "What is 15 * 4?",
+   "answer": "60",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 997,
+   "category": "arithmetic",
+   "question": "What is 12 * 7?",
+   "answer": "84",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 175,
+   "category": "history",
+   "question": "World war 2 dates?",
+   "answer": "1939-1945",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 682,
+   "category": "arithmetic",
+   "question": "What is 4 + 10?",
+   "answer": "14",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 114,
+   "category": "science",
+   "question": "Question: atomic number of carbon? Answer:",
+   "answer": "6",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 515,
+   "category": "astronomy",
+   "question": "Planet with most moons?",
+   "answer": "Saturn (146 confirmed)",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 560,
+   "category": "arithmetic",
+   "question": "What is 1 + 9?",
+   "answer": "10",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 368,
+   "category": "literature",
+   "question": "What is the author of Harry Potter?",
+   "answer": "J.K. Rowling",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 950,
+   "category": "arithmetic",
+   "question": "What is 11 + 4?",
+   "answer": "15",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 844,
+   "category": "arithmetic",
+   "question": "What is 8 + 11?",
+   "answer": "19",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1280,
+   "category": "arithmetic",
+   "question": "What is 19 + 9?",
+   "answer": "28",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 673,
+   "category": "arithmetic",
+   "question": "What is 4 * 5?",
+   "answer": "20",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 327,
+   "category": "mathematics",
+   "question": "Area of circle?",
+   "answer": "\u03c0 * r^2",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 242,
+   "category": "technology",
+   "question": "Question: founder of Tesla? Answer:",
+   "answer": "Elon Musk (joined), Martin Eberhard, Marc Tarpenning",
+   "tokens_estimate": 12
+  },
+  {
+   "id": 1033,
+   "category": "arithmetic",
+   "question": "What is 13 * 5?",
+   "answer": "65",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 457,
+   "category": "biology",
+   "question": "Tell me the RNA full form.",
+   "answer": "Ribonucleic Acid",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 691,
+   "category": "arithmetic",
+   "question": "What is 4 * 14?",
+   "answer": "56",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 634,
+   "category": "arithmetic",
+   "question": "What is 3 + 6?",
+   "answer": "9",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 325,
+   "category": "mathematics",
+   "question": "Tell me the area of circle.",
+   "answer": "\u03c0 * r^2",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 723,
+   "category": "arithmetic",
+   "question": "What is 5 * 10?",
+   "answer": "50",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 981,
+   "category": "arithmetic",
+   "question": "What is 11 * 19?",
+   "answer": "209",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 883,
+   "category": "arithmetic",
+   "question": "What is 9 * 10?",
+   "answer": "90",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 703,
+   "category": "arithmetic",
+   "question": "What is 4 * 20?",
+   "answer": "80",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 274,
+   "category": "technology",
+   "question": "Question: meaning of URL? Answer:",
+   "answer": "Uniform Resource Locator",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 266,
+   "category": "technology",
+   "question": "Question: meaning of HTML? Answer:",
+   "answer": "HyperText Markup Language",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 1037,
+   "category": "arithmetic",
+   "question": "What is 13 * 7?",
+   "answer": "91",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 278,
+   "category": "technology",
+   "question": "Question: meaning of CPU? Answer:",
+   "answer": "Central Processing Unit",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 873,
+   "category": "arithmetic",
+   "question": "What is 9 * 5?",
+   "answer": "45",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1118,
+   "category": "arithmetic",
+   "question": "What is 15 + 8?",
+   "answer": "23",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 845,
+   "category": "arithmetic",
+   "question": "What is 8 * 11?",
+   "answer": "88",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 343,
+   "category": "mathematics",
+   "question": "Fibonacci sequence?",
+   "answer": "0, 1, 1, 2, 3, 5, 8, 13, 21, 34...",
+   "tokens_estimate": 12
+  },
+  {
+   "id": 301,
+   "category": "mathematics",
+   "question": "Tell me the value of pi.",
+   "answer": "3.14159265359...",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 717,
+   "category": "arithmetic",
+   "question": "What is 5 * 7?",
+   "answer": "35",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1289,
+   "category": "arithmetic",
+   "question": "What is 19 * 13?",
+   "answer": "247",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 556,
+   "category": "arithmetic",
+   "question": "What is 1 + 7?",
+   "answer": "8",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 872,
+   "category": "arithmetic",
+   "question": "What is 9 + 5?",
+   "answer": "14",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1006,
+   "category": "arithmetic",
+   "question": "What is 12 + 12?",
+   "answer": "24",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1263,
+   "category": "arithmetic",
+   "question": "What is 18 * 20?",
+   "answer": "360",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 334,
+   "category": "mathematics",
+   "question": "Question: volume of sphere? Answer:",
+   "answer": "(4/3) * \u03c0 * r^3",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 626,
+   "category": "arithmetic",
+   "question": "What is 3 + 2?",
+   "answer": "5",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 630,
+   "category": "arithmetic",
+   "question": "What is 3 + 4?",
+   "answer": "7",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 551,
+   "category": "arithmetic",
+   "question": "What is 1 * 4?",
+   "answer": "4",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 544,
+   "category": "arithmetic",
+   "question": "What is 1 + 1?",
+   "answer": "2",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1123,
+   "category": "arithmetic",
+   "question": "What is 15 * 10?",
+   "answer": "150",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1217,
+   "category": "arithmetic",
+   "question": "What is 17 * 17?",
+   "answer": "289",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 214,
+   "category": "history",
+   "question": "Question: quantum mechanics founders? Answer:",
+   "answer": "Planck, Bohr, Heisenberg, Schr\u00f6dinger",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 433,
+   "category": "biology",
+   "question": "Tell me the discovery of cells.",
+   "answer": "Robert Hooke, 1665",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 591,
+   "category": "arithmetic",
+   "question": "What is 2 * 4?",
+   "answer": "8",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1031,
+   "category": "arithmetic",
+   "question": "What is 13 * 4?",
+   "answer": "52",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 563,
+   "category": "arithmetic",
+   "question": "What is 1 * 10?",
+   "answer": "10",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 355,
+   "category": "mathematics",
+   "question": "2^10?",
+   "answer": "1024",
+   "tokens_estimate": 2
+  },
+  {
+   "id": 1267,
+   "category": "arithmetic",
+   "question": "What is 19 * 2?",
+   "answer": "38",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 537,
+   "category": "astronomy",
+   "question": "Tell me the distance to moon.",
+   "answer": "384,400 km average",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 143,
+   "category": "science",
+   "question": "Largest organ in human body?",
+   "answer": "skin",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 125,
+   "category": "science",
+   "question": "Tell me the chemical formula of carbon dioxide.",
+   "answer": "CO2",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 22,
+   "category": "geography",
+   "question": "Question: capital of UK? Answer:",
+   "answer": "London",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 156,
+   "category": "science",
+   "question": "What is the normal human body temperature?",
+   "answer": "37 degrees Celsius / 98.6 Fahrenheit",
+   "tokens_estimate": 13
+  },
+  {
+   "id": 363,
+   "category": "literature",
+   "question": "Author of romeo and juliet?",
+   "answer": "William Shakespeare",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 1094,
+   "category": "arithmetic",
+   "question": "What is 14 + 16?",
+   "answer": "30",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 658,
+   "category": "arithmetic",
+   "question": "What is 3 + 18?",
+   "answer": "21",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1176,
+   "category": "arithmetic",
+   "question": "What is 16 + 17?",
+   "answer": "33",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 557,
+   "category": "arithmetic",
+   "question": "What is 1 * 7?",
+   "answer": "7",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 639,
+   "category": "arithmetic",
+   "question": "What is 3 * 8?",
+   "answer": "24",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1245,
+   "category": "arithmetic",
+   "question": "What is 18 * 11?",
+   "answer": "198",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 448,
+   "category": "biology",
+   "question": "What is the nucleus function?",
+   "answer": "contains genetic material (DNA)",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 568,
+   "category": "arithmetic",
+   "question": "What is 1 + 13?",
+   "answer": "14",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 383,
+   "category": "literature",
+   "question": "Author of the great gatsby?",
+   "answer": "F. Scott Fitzgerald",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 656,
+   "category": "arithmetic",
+   "question": "What is 3 + 17?",
+   "answer": "20",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 897,
+   "category": "arithmetic",
+   "question": "What is 9 * 17?",
+   "answer": "153",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1162,
+   "category": "arithmetic",
+   "question": "What is 16 + 10?",
+   "answer": "26",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 280,
+   "category": "technology",
+   "question": "What is the meaning of GPU?",
+   "answer": "Graphics Processing Unit",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 224,
+   "category": "technology",
+   "question": "What is the founder of Microsoft?",
+   "answer": "Bill Gates and Paul Allen",
+   "tokens_estimate": 11
+  },
+  {
+   "id": 263,
+   "category": "technology",
+   "question": "First programming language?",
+   "answer": "Fortran (1957)",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 264,
+   "category": "technology",
+   "question": "What is the meaning of HTML?",
+   "answer": "HyperText Markup Language",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 46,
+   "category": "geography",
+   "question": "Question: most populous country? Answer:",
+   "answer": "India",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 1135,
+   "category": "arithmetic",
+   "question": "What is 15 * 16?",
+   "answer": "240",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1307,
+   "category": "arithmetic",
+   "question": "What is 20 * 2?",
+   "answer": "40",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1130,
+   "category": "arithmetic",
+   "question": "What is 15 + 14?",
+   "answer": "29",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 416,
+   "category": "literature",
+   "question": "What is the author of Don Quixote?",
+   "answer": "Miguel de Cervantes",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 881,
+   "category": "arithmetic",
+   "question": "What is 9 * 9?",
+   "answer": "81",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 390,
+   "category": "literature",
+   "question": "Question: author of The Hobbit? Answer:",
+   "answer": "J.R.R. Tolkien",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 475,
+   "category": "biology",
+   "question": "Blood groups?",
+   "answer": "A, B, AB, O with Rh factor +/-",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 648,
+   "category": "arithmetic",
+   "question": "What is 3 + 13?",
+   "answer": "16",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 780,
+   "category": "arithmetic",
+   "question": "What is 6 + 19?",
+   "answer": "25",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 159,
+   "category": "science",
+   "question": "Normal human body temperature?",
+   "answer": "37 degrees Celsius / 98.6 Fahrenheit",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 1014,
+   "category": "arithmetic",
+   "question": "What is 12 + 16?",
+   "answer": "28",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 474,
+   "category": "biology",
+   "question": "Question: blood groups? Answer:",
+   "answer": "A, B, AB, O with Rh factor +/-",
+   "tokens_estimate": 12
+  },
+  {
+   "id": 846,
+   "category": "arithmetic",
+   "question": "What is 8 + 12?",
+   "answer": "20",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1108,
+   "category": "arithmetic",
+   "question": "What is 15 + 3?",
+   "answer": "18",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 859,
+   "category": "arithmetic",
+   "question": "What is 8 * 18?",
+   "answer": "144",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 445,
+   "category": "biology",
+   "question": "Tell me the ribosome function.",
+   "answer": "protein synthesis",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 308,
+   "category": "mathematics",
+   "question": "What is the square root of 2?",
+   "answer": "1.41421356...",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 790,
+   "category": "arithmetic",
+   "question": "What is 7 + 4?",
+   "answer": "11",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 304,
+   "category": "mathematics",
+   "question": "What is the value of e?",
+   "answer": "2.71828182846...",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 1208,
+   "category": "arithmetic",
+   "question": "What is 17 + 13?",
+   "answer": "30",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1099,
+   "category": "arithmetic",
+   "question": "What is 14 * 18?",
+   "answer": "252",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 651,
+   "category": "arithmetic",
+   "question": "What is 3 * 14?",
+   "answer": "42",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 453,
+   "category": "biology",
+   "question": "Tell me the DNA full form.",
+   "answer": "Deoxyribonucleic Acid",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 971,
+   "category": "arithmetic",
+   "question": "What is 11 * 14?",
+   "answer": "154",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 339,
+   "category": "mathematics",
+   "question": "Euler's identity?",
+   "answer": "e^(i\u03c0) + 1 = 0",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 618,
+   "category": "arithmetic",
+   "question": "What is 2 + 18?",
+   "answer": "20",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1241,
+   "category": "arithmetic",
+   "question": "What is 18 * 9?",
+   "answer": "162",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 514,
+   "category": "astronomy",
+   "question": "Question: planet with most moons? Answer:",
+   "answer": "Saturn (146 confirmed)",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 789,
+   "category": "arithmetic",
+   "question": "What is 7 * 3?",
+   "answer": "21",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 645,
+   "category": "arithmetic",
+   "question": "What is 3 * 11?",
+   "answer": "33",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 599,
+   "category": "arithmetic",
+   "question": "What is 2 * 8?",
+   "answer": "16",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1035,
+   "category": "arithmetic",
+   "question": "What is 13 * 6?",
+   "answer": "78",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 183,
+   "category": "history",
+   "question": "French revolution start?",
+   "answer": "1789",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 190,
+   "category": "history",
+   "question": "Question: first airplane flight? Answer:",
+   "answer": "Wright brothers, 1903",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 1151,
+   "category": "arithmetic",
+   "question": "What is 16 * 4?",
+   "answer": "64",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 676,
+   "category": "arithmetic",
+   "question": "What is 4 + 7?",
+   "answer": "11",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1244,
+   "category": "arithmetic",
+   "question": "What is 18 + 11?",
+   "answer": "29",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 688,
+   "category": "arithmetic",
+   "question": "What is 4 + 13?",
+   "answer": "17",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 510,
+   "category": "astronomy",
+   "question": "Question: smallest planet? Answer:",
+   "answer": "Mercury",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 426,
+   "category": "biology",
+   "question": "Question: cell theory? Answer:",
+   "answer": "Schleiden and Schwann",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 199,
+   "category": "history",
+   "question": "Invention of light bulb?",
+   "answer": "Thomas Edison, 1879",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 72,
+   "category": "geography",
+   "question": "What is the largest rainforest?",
+   "answer": "Amazon Rainforest",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 685,
+   "category": "arithmetic",
+   "question": "What is 4 * 11?",
+   "answer": "44",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 949,
+   "category": "arithmetic",
+   "question": "What is 11 * 3?",
+   "answer": "33",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 317,
+   "category": "mathematics",
+   "question": "Tell me the pythagorean theorem.",
+   "answer": "a^2 + b^2 = c^2",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 784,
+   "category": "arithmetic",
+   "question": "What is 7 + 1?",
+   "answer": "8",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 830,
+   "category": "arithmetic",
+   "question": "What is 8 + 4?",
+   "answer": "12",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 940,
+   "category": "arithmetic",
+   "question": "What is 10 + 19?",
+   "answer": "29",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 567,
+   "category": "arithmetic",
+   "question": "What is 1 * 12?",
+   "answer": "12",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 593,
+   "category": "arithmetic",
+   "question": "What is 2 * 5?",
+   "answer": "10",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1265,
+   "category": "arithmetic",
+   "question": "What is 19 * 1?",
+   "answer": "19",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 493,
+   "category": "astronomy",
+   "question": "Tell me the age of earth.",
+   "answer": "4.54 billion years",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 476,
+   "category": "biology",
+   "question": "What is the photosynthesis occurs in?",
+   "answer": "chloroplasts",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 628,
+   "category": "arithmetic",
+   "question": "What is 3 + 3?",
+   "answer": "6",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 389,
+   "category": "literature",
+   "question": "Tell me the author of The Hobbit.",
+   "answer": "J.R.R. Tolkien",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 810,
+   "category": "arithmetic",
+   "question": "What is 7 + 14?",
+   "answer": "21",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 196,
+   "category": "history",
+   "question": "What is the invention of light bulb?",
+   "answer": "Thomas Edison, 1879",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 447,
+   "category": "biology",
+   "question": "Ribosome function?",
+   "answer": "protein synthesis",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1015,
+   "category": "arithmetic",
+   "question": "What is 12 * 16?",
+   "answer": "192",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 864,
+   "category": "arithmetic",
+   "question": "What is 9 + 1?",
+   "answer": "10",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1226,
+   "category": "arithmetic",
+   "question": "What is 18 + 2?",
+   "answer": "20",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 417,
+   "category": "literature",
+   "question": "Tell me the author of Don Quixote.",
+   "answer": "Miguel de Cervantes",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 581,
+   "category": "arithmetic",
+   "question": "What is 1 * 19?",
+   "answer": "19",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 974,
+   "category": "arithmetic",
+   "question": "What is 11 + 16?",
+   "answer": "27",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1102,
+   "category": "arithmetic",
+   "question": "What is 14 + 20?",
+   "answer": "34",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 886,
+   "category": "arithmetic",
+   "question": "What is 9 + 12?",
+   "answer": "21",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 901,
+   "category": "arithmetic",
+   "question": "What is 9 * 19?",
+   "answer": "171",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 785,
+   "category": "arithmetic",
+   "question": "What is 7 * 1?",
+   "answer": "7",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 119,
+   "category": "science",
+   "question": "Atomic number of oxygen?",
+   "answer": "8",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 1235,
+   "category": "arithmetic",
+   "question": "What is 18 * 6?",
+   "answer": "108",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1250,
+   "category": "arithmetic",
+   "question": "What is 18 + 14?",
+   "answer": "32",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 921,
+   "category": "arithmetic",
+   "question": "What is 10 * 9?",
+   "answer": "90",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1113,
+   "category": "arithmetic",
+   "question": "What is 15 * 5?",
+   "answer": "75",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 598,
+   "category": "arithmetic",
+   "question": "What is 2 + 8?",
+   "answer": "10",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 380,
+   "category": "literature",
+   "question": "What is the author of The Great Gatsby?",
+   "answer": "F. Scott Fitzgerald",
+   "tokens_estimate": 11
+  },
+  {
+   "id": 136,
+   "category": "science",
+   "question": "What is the number of bones in baby?",
+   "answer": "270",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 1075,
+   "category": "arithmetic",
+   "question": "What is 14 * 6?",
+   "answer": "84",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1148,
+   "category": "arithmetic",
+   "question": "What is 16 + 3?",
+   "answer": "19",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 548,
+   "category": "arithmetic",
+   "question": "What is 1 + 3?",
+   "answer": "4",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 467,
+   "category": "biology",
+   "question": "Cellular respiration equation?",
+   "answer": "C6H12O6 + 6O2 -> 6CO2 + 6H2O + ATP",
+   "tokens_estimate": 12
+  },
+  {
+   "id": 1149,
+   "category": "arithmetic",
+   "question": "What is 16 * 3?",
+   "answer": "48",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 233,
+   "category": "technology",
+   "question": "Tell me the founder of Google.",
+   "answer": "Larry Page and Sergey Brin",
+   "tokens_estimate": 11
+  },
+  {
+   "id": 638,
+   "category": "arithmetic",
+   "question": "What is 3 + 8?",
+   "answer": "11",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 403,
+   "category": "literature",
+   "question": "Author of war and peace?",
+   "answer": "Leo Tolstoy",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 1067,
+   "category": "arithmetic",
+   "question": "What is 14 * 2?",
+   "answer": "28",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1172,
+   "category": "arithmetic",
+   "question": "What is 16 + 15?",
+   "answer": "31",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 229,
+   "category": "technology",
+   "question": "Tell me the founder of Apple.",
+   "answer": "Steve Jobs, Steve Wozniak, Ronald Wayne",
+   "tokens_estimate": 12
+  },
+  {
+   "id": 91,
+   "category": "science",
+   "question": "Planck constant?",
+   "answer": "6.62607015e-34 J s",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 1009,
+   "category": "arithmetic",
+   "question": "What is 12 * 13?",
+   "answer": "156",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 979,
+   "category": "arithmetic",
+   "question": "What is 11 * 18?",
+   "answer": "198",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 180,
+   "category": "history",
+   "question": "What is the french revolution start?",
+   "answer": "1789",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 498,
+   "category": "astronomy",
+   "question": "Question: age of sun? Answer:",
+   "answer": "4.6 billion years",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 490,
+   "category": "astronomy",
+   "question": "Question: age of universe? Answer:",
+   "answer": "13.8 billion years",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 554,
+   "category": "arithmetic",
+   "question": "What is 1 + 6?",
+   "answer": "7",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 247,
+   "category": "technology",
+   "question": "Creator of linux?",
+   "answer": "Linus Torvalds",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 191,
+   "category": "history",
+   "question": "First airplane flight?",
+   "answer": "Wright brothers, 1903",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 1036,
+   "category": "arithmetic",
+   "question": "What is 13 + 7?",
+   "answer": "20",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 856,
+   "category": "arithmetic",
+   "question": "What is 8 + 17?",
+   "answer": "25",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 276,
+   "category": "technology",
+   "question": "What is the meaning of CPU?",
+   "answer": "Central Processing Unit",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 449,
+   "category": "biology",
+   "question": "Tell me the nucleus function.",
+   "answer": "contains genetic material (DNA)",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 755,
+   "category": "arithmetic",
+   "question": "What is 6 * 6?",
+   "answer": "36",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 451,
+   "category": "biology",
+   "question": "Nucleus function?",
+   "answer": "contains genetic material (DNA)",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 150,
+   "category": "science",
+   "question": "Question: blood type universal donor? Answer:",
+   "answer": "O negative",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 465,
+   "category": "biology",
+   "question": "Tell me the cellular respiration equation.",
+   "answer": "C6H12O6 + 6O2 -> 6CO2 + 6H2O + ATP",
+   "tokens_estimate": 15
+  },
+  {
+   "id": 369,
+   "category": "literature",
+   "question": "Tell me the author of Harry Potter.",
+   "answer": "J.K. Rowling",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 176,
+   "category": "history",
+   "question": "What is the declaration of independence usa?",
+   "answer": "July 4, 1776",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 1060,
+   "category": "arithmetic",
+   "question": "What is 13 + 19?",
+   "answer": "32",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 322,
+   "category": "mathematics",
+   "question": "Question: quadratic formula? Answer:",
+   "answer": "x = (-b \u00b1 sqrt(b^2 - 4ac)) / 2a",
+   "tokens_estimate": 13
+  },
+  {
+   "id": 421,
+   "category": "biology",
+   "question": "Tell me the theory of evolution.",
+   "answer": "Charles Darwin",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 597,
+   "category": "arithmetic",
+   "question": "What is 2 * 7?",
+   "answer": "14",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1232,
+   "category": "arithmetic",
+   "question": "What is 18 + 5?",
+   "answer": "23",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 275,
+   "category": "technology",
+   "question": "Meaning of url?",
+   "answer": "Uniform Resource Locator",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 1081,
+   "category": "arithmetic",
+   "question": "What is 14 * 9?",
+   "answer": "126",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1299,
+   "category": "arithmetic",
+   "question": "What is 19 * 18?",
+   "answer": "342",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 678,
+   "category": "arithmetic",
+   "question": "What is 4 + 8?",
+   "answer": "12",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 854,
+   "category": "arithmetic",
+   "question": "What is 8 + 16?",
+   "answer": "24",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 737,
+   "category": "arithmetic",
+   "question": "What is 5 * 17?",
+   "answer": "85",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 517,
+   "category": "astronomy",
+   "question": "Tell me the hottest planet.",
+   "answer": "Venus",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 865,
+   "category": "arithmetic",
+   "question": "What is 9 * 1?",
+   "answer": "9",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 372,
+   "category": "literature",
+   "question": "What is the author of 1984?",
+   "answer": "George Orwell",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 381,
+   "category": "literature",
+   "question": "Tell me the author of The Great Gatsby.",
+   "answer": "F. Scott Fitzgerald",
+   "tokens_estimate": 11
+  },
+  {
+   "id": 802,
+   "category": "arithmetic",
+   "question": "What is 7 + 10?",
+   "answer": "17",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 820,
+   "category": "arithmetic",
+   "question": "What is 7 + 19?",
+   "answer": "26",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 246,
+   "category": "technology",
+   "question": "Question: creator of Linux? Answer:",
+   "answer": "Linus Torvalds",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 583,
+   "category": "arithmetic",
+   "question": "What is 1 * 20?",
+   "answer": "20",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 692,
+   "category": "arithmetic",
+   "question": "What is 4 + 15?",
+   "answer": "19",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 248,
+   "category": "technology",
+   "question": "What is the creator of Python?",
+   "answer": "Guido van Rossum",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 1013,
+   "category": "arithmetic",
+   "question": "What is 12 * 15?",
+   "answer": "180",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 989,
+   "category": "arithmetic",
+   "question": "What is 12 * 3?",
+   "answer": "36",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 542,
+   "category": "astronomy",
+   "question": "Question: light year definition? Answer:",
+   "answer": "distance light travels in one year, ~9.46 trillion km",
+   "tokens_estimate": 14
+  },
+  {
+   "id": 838,
+   "category": "arithmetic",
+   "question": "What is 8 + 8?",
+   "answer": "16",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 503,
+   "category": "astronomy",
+   "question": "Number of planets in solar system?",
+   "answer": "8 (Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune)",
+   "tokens_estimate": 15
+  },
+  {
+   "id": 835,
+   "category": "arithmetic",
+   "question": "What is 8 * 6?",
+   "answer": "48",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1173,
+   "category": "arithmetic",
+   "question": "What is 16 * 15?",
+   "answer": "240",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 376,
+   "category": "literature",
+   "question": "What is the author of Pride and Prejudice?",
+   "answer": "Jane Austen",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 1128,
+   "category": "arithmetic",
+   "question": "What is 15 + 13?",
+   "answer": "28",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 100,
+   "category": "science",
+   "question": "What is the freezing point of water?",
+   "answer": "0 degrees Celsius at 1 atm",
+   "tokens_estimate": 13
+  },
+  {
+   "id": 809,
+   "category": "arithmetic",
+   "question": "What is 7 * 13?",
+   "answer": "91",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 962,
+   "category": "arithmetic",
+   "question": "What is 11 + 10?",
+   "answer": "21",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 14,
+   "category": "geography",
+   "question": "Question: capital of Italy? Answer:",
+   "answer": "Rome",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 523,
+   "category": "astronomy",
+   "question": "Coldest planet?",
+   "answer": "Uranus",
+   "tokens_estimate": 3
+  },
+  {
+   "id": 545,
+   "category": "arithmetic",
+   "question": "What is 1 * 1?",
+   "answer": "1",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 97,
+   "category": "science",
+   "question": "Tell me the boiling point of water.",
+   "answer": "100 degrees Celsius at 1 atm",
+   "tokens_estimate": 13
+  },
+  {
+   "id": 988,
+   "category": "arithmetic",
+   "question": "What is 12 + 3?",
+   "answer": "15",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 836,
+   "category": "arithmetic",
+   "question": "What is 8 + 7?",
+   "answer": "15",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 231,
+   "category": "technology",
+   "question": "Founder of apple?",
+   "answer": "Steve Jobs, Steve Wozniak, Ronald Wayne",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 742,
+   "category": "arithmetic",
+   "question": "What is 5 + 20?",
+   "answer": "25",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 975,
+   "category": "arithmetic",
+   "question": "What is 11 * 16?",
+   "answer": "176",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 587,
+   "category": "arithmetic",
+   "question": "What is 2 * 2?",
+   "answer": "4",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1229,
+   "category": "arithmetic",
+   "question": "What is 18 * 3?",
+   "answer": "54",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1170,
+   "category": "arithmetic",
+   "question": "What is 16 + 14?",
+   "answer": "30",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 931,
+   "category": "arithmetic",
+   "question": "What is 10 * 14?",
+   "answer": "140",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1281,
+   "category": "arithmetic",
+   "question": "What is 19 * 9?",
+   "answer": "171",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 964,
+   "category": "arithmetic",
+   "question": "What is 11 + 11?",
+   "answer": "22",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1163,
+   "category": "arithmetic",
+   "question": "What is 16 * 10?",
+   "answer": "160",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 23,
+   "category": "geography",
+   "question": "Capital of uk?",
+   "answer": "London",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1191,
+   "category": "arithmetic",
+   "question": "What is 17 * 4?",
+   "answer": "68",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 595,
+   "category": "arithmetic",
+   "question": "What is 2 * 6?",
+   "answer": "12",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1068,
+   "category": "arithmetic",
+   "question": "What is 14 + 3?",
+   "answer": "17",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 837,
+   "category": "arithmetic",
+   "question": "What is 8 * 7?",
+   "answer": "56",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 631,
+   "category": "arithmetic",
+   "question": "What is 3 * 4?",
+   "answer": "12",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 961,
+   "category": "arithmetic",
+   "question": "What is 11 * 9?",
+   "answer": "99",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 459,
+   "category": "biology",
+   "question": "Rna full form?",
+   "answer": "Ribonucleic Acid",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 330,
+   "category": "mathematics",
+   "question": "Question: circumference of circle? Answer:",
+   "answer": "2 * \u03c0 * r",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 1125,
+   "category": "arithmetic",
+   "question": "What is 15 * 11?",
+   "answer": "165",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 922,
+   "category": "arithmetic",
+   "question": "What is 10 + 10?",
+   "answer": "20",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1338,
+   "category": "arithmetic",
+   "question": "What is 20 + 18?",
+   "answer": "38",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1145,
+   "category": "arithmetic",
+   "question": "What is 16 * 1?",
+   "answer": "16",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 814,
+   "category": "arithmetic",
+   "question": "What is 7 + 16?",
+   "answer": "23",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 945,
+   "category": "arithmetic",
+   "question": "What is 11 * 1?",
+   "answer": "11",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 769,
+   "category": "arithmetic",
+   "question": "What is 6 * 13?",
+   "answer": "78",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1253,
+   "category": "arithmetic",
+   "question": "What is 18 * 15?",
+   "answer": "270",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 816,
+   "category": "arithmetic",
+   "question": "What is 7 + 17?",
+   "answer": "24",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1019,
+   "category": "arithmetic",
+   "question": "What is 12 * 18?",
+   "answer": "216",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 898,
+   "category": "arithmetic",
+   "question": "What is 9 + 18?",
+   "answer": "27",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 480,
+   "category": "astronomy",
+   "question": "What is the closest star to earth?",
+   "answer": "Sun",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 75,
+   "category": "geography",
+   "question": "Largest rainforest?",
+   "answer": "Amazon Rainforest",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 411,
+   "category": "literature",
+   "question": "Author of the odyssey?",
+   "answer": "Homer",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 540,
+   "category": "astronomy",
+   "question": "What is the light year definition?",
+   "answer": "distance light travels in one year, ~9.46 trillion km",
+   "tokens_estimate": 15
+  },
+  {
+   "id": 1233,
+   "category": "arithmetic",
+   "question": "What is 18 * 5?",
+   "answer": "90",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 16,
+   "category": "geography",
+   "question": "What is the capital of Spain?",
+   "answer": "Madrid",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 1189,
+   "category": "arithmetic",
+   "question": "What is 17 * 3?",
+   "answer": "51",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1137,
+   "category": "arithmetic",
+   "question": "What is 15 * 17?",
+   "answer": "255",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 795,
+   "category": "arithmetic",
+   "question": "What is 7 * 6?",
+   "answer": "42",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 776,
+   "category": "arithmetic",
+   "question": "What is 6 + 17?",
+   "answer": "23",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 687,
+   "category": "arithmetic",
+   "question": "What is 4 * 12?",
+   "answer": "48",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 531,
+   "category": "astronomy",
+   "question": "Planet with rings?",
+   "answer": "Saturn (most prominent), also Jupiter, Uranus, Neptune",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 1136,
+   "category": "arithmetic",
+   "question": "What is 15 + 17?",
+   "answer": "32",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 972,
+   "category": "arithmetic",
+   "question": "What is 11 + 15?",
+   "answer": "26",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 672,
+   "category": "arithmetic",
+   "question": "What is 4 + 5?",
+   "answer": "9",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 893,
+   "category": "arithmetic",
+   "question": "What is 9 * 15?",
+   "answer": "135",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1141,
+   "category": "arithmetic",
+   "question": "What is 15 * 19?",
+   "answer": "285",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1129,
+   "category": "arithmetic",
+   "question": "What is 15 * 13?",
+   "answer": "195",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 822,
+   "category": "arithmetic",
+   "question": "What is 7 + 20?",
+   "answer": "27",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 423,
+   "category": "biology",
+   "question": "Theory of evolution?",
+   "answer": "Charles Darwin",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 93,
+   "category": "science",
+   "question": "Tell me the avogadro number.",
+   "answer": "6.02214076e23 mol^-1",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 103,
+   "category": "science",
+   "question": "Freezing point of water?",
+   "answer": "0 degrees Celsius at 1 atm",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 1069,
+   "category": "arithmetic",
+   "question": "What is 14 * 3?",
+   "answer": "42",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 806,
+   "category": "arithmetic",
+   "question": "What is 7 + 12?",
+   "answer": "19",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 29,
+   "category": "geography",
+   "question": "Tell me the capital of Australia.",
+   "answer": "Canberra",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 99,
+   "category": "science",
+   "question": "Boiling point of water?",
+   "answer": "100 degrees Celsius at 1 atm",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 868,
+   "category": "arithmetic",
+   "question": "What is 9 + 3?",
+   "answer": "12",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 415,
+   "category": "literature",
+   "question": "Author of the iliad?",
+   "answer": "Homer",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 812,
+   "category": "arithmetic",
+   "question": "What is 7 + 15?",
+   "answer": "22",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 54,
+   "category": "geography",
+   "question": "Question: highest mountain? Answer:",
+   "answer": "Mount Everest",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 434,
+   "category": "biology",
+   "question": "Question: discovery of cells? Answer:",
+   "answer": "Robert Hooke, 1665",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 1043,
+   "category": "arithmetic",
+   "question": "What is 13 * 10?",
+   "answer": "130",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 28,
+   "category": "geography",
+   "question": "What is the capital of Australia?",
+   "answer": "Canberra",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 907,
+   "category": "arithmetic",
+   "question": "What is 10 * 2?",
+   "answer": "20",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 575,
+   "category": "arithmetic",
+   "question": "What is 1 * 16?",
+   "answer": "16",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 787,
+   "category": "arithmetic",
+   "question": "What is 7 * 2?",
+   "answer": "14",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1165,
+   "category": "arithmetic",
+   "question": "What is 16 * 11?",
+   "answer": "176",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1305,
+   "category": "arithmetic",
+   "question": "What is 20 * 1?",
+   "answer": "20",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 482,
+   "category": "astronomy",
+   "question": "Question: closest star to earth? Answer:",
+   "answer": "Sun",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 686,
+   "category": "arithmetic",
+   "question": "What is 4 + 12?",
+   "answer": "16",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1018,
+   "category": "arithmetic",
+   "question": "What is 12 + 18?",
+   "answer": "30",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 452,
+   "category": "biology",
+   "question": "What is the DNA full form?",
+   "answer": "Deoxyribonucleic Acid",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 553,
+   "category": "arithmetic",
+   "question": "What is 1 * 5?",
+   "answer": "5",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 435,
+   "category": "biology",
+   "question": "Discovery of cells?",
+   "answer": "Robert Hooke, 1665",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 779,
+   "category": "arithmetic",
+   "question": "What is 6 * 18?",
+   "answer": "108",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 825,
+   "category": "arithmetic",
+   "question": "What is 8 * 1?",
+   "answer": "8",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 251,
+   "category": "technology",
+   "question": "Creator of python?",
+   "answer": "Guido van Rossum",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 1247,
+   "category": "arithmetic",
+   "question": "What is 18 * 12?",
+   "answer": "216",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 932,
+   "category": "arithmetic",
+   "question": "What is 10 + 15?",
+   "answer": "25",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 261,
+   "category": "technology",
+   "question": "Tell me the first programming language.",
+   "answer": "Fortran (1957)",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 310,
+   "category": "mathematics",
+   "question": "Question: square root of 2? Answer:",
+   "answer": "1.41421356...",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 1343,
+   "category": "arithmetic",
+   "question": "What is 20 * 20?",
+   "answer": "400",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 704,
+   "category": "arithmetic",
+   "question": "What is 5 + 1?",
+   "answer": "6",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1197,
+   "category": "arithmetic",
+   "question": "What is 17 * 7?",
+   "answer": "119",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 759,
+   "category": "arithmetic",
+   "question": "What is 6 * 8?",
+   "answer": "48",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 212,
+   "category": "history",
+   "question": "What is the quantum mechanics founders?",
+   "answer": "Planck, Bohr, Heisenberg, Schr\u00f6dinger",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 1095,
+   "category": "arithmetic",
+   "question": "What is 14 * 16?",
+   "answer": "224",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 0,
+   "category": "geography",
+   "question": "What is the capital of France?",
+   "answer": "Paris",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 698,
+   "category": "arithmetic",
+   "question": "What is 4 + 18?",
+   "answer": "22",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1324,
+   "category": "arithmetic",
+   "question": "What is 20 + 11?",
+   "answer": "31",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 57,
+   "category": "geography",
+   "question": "Tell me the largest ocean.",
+   "answer": "Pacific Ocean",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 428,
+   "category": "biology",
+   "question": "What is the germ theory of disease?",
+   "answer": "Louis Pasteur, Robert Koch",
+   "tokens_estimate": 11
+  },
+  {
+   "id": 1030,
+   "category": "arithmetic",
+   "question": "What is 13 + 4?",
+   "answer": "17",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 958,
+   "category": "arithmetic",
+   "question": "What is 11 + 8?",
+   "answer": "19",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 47,
+   "category": "geography",
+   "question": "Most populous country?",
+   "answer": "India",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 402,
+   "category": "literature",
+   "question": "Question: author of War and Peace? Answer:",
+   "answer": "Leo Tolstoy",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 670,
+   "category": "arithmetic",
+   "question": "What is 4 + 4?",
+   "answer": "8",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 741,
+   "category": "arithmetic",
+   "question": "What is 5 * 19?",
+   "answer": "95",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 995,
+   "category": "arithmetic",
+   "question": "What is 12 * 6?",
+   "answer": "72",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1046,
+   "category": "arithmetic",
+   "question": "What is 13 + 12?",
+   "answer": "25",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1116,
+   "category": "arithmetic",
+   "question": "What is 15 + 7?",
+   "answer": "22",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1062,
+   "category": "arithmetic",
+   "question": "What is 13 + 20?",
+   "answer": "33",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 887,
+   "category": "arithmetic",
+   "question": "What is 9 * 12?",
+   "answer": "108",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1131,
+   "category": "arithmetic",
+   "question": "What is 15 * 14?",
+   "answer": "210",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1292,
+   "category": "arithmetic",
+   "question": "What is 19 + 15?",
+   "answer": "34",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 464,
+   "category": "biology",
+   "question": "What is the cellular respiration equation?",
+   "answer": "C6H12O6 + 6O2 -> 6CO2 + 6H2O + ATP",
+   "tokens_estimate": 15
+  },
+  {
+   "id": 88,
+   "category": "science",
+   "question": "What is the planck constant?",
+   "answer": "6.62607015e-34 J s",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 1218,
+   "category": "arithmetic",
+   "question": "What is 17 + 18?",
+   "answer": "35",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1228,
+   "category": "arithmetic",
+   "question": "What is 18 + 3?",
+   "answer": "21",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 288,
+   "category": "technology",
+   "question": "What is the meaning of ROM?",
+   "answer": "Read Only Memory",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 171,
+   "category": "history",
+   "question": "World war 1 dates?",
+   "answer": "1914-1918",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 388,
+   "category": "literature",
+   "question": "What is the author of The Hobbit?",
+   "answer": "J.R.R. Tolkien",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 337,
+   "category": "mathematics",
+   "question": "Tell me the euler's identity.",
+   "answer": "e^(i\u03c0) + 1 = 0",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 81,
+   "category": "science",
+   "question": "Tell me the speed of light.",
+   "answer": "299792458 meters per second",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 87,
+   "category": "science",
+   "question": "Gravitational constant?",
+   "answer": "6.67430e-11 m^3 kg^-1 s^-2",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 722,
+   "category": "arithmetic",
+   "question": "What is 5 + 10?",
+   "answer": "15",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 439,
+   "category": "biology",
+   "question": "Mitochondria function?",
+   "answer": "powerhouse of the cell, ATP production",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 920,
+   "category": "arithmetic",
+   "question": "What is 10 + 9?",
+   "answer": "19",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 824,
+   "category": "arithmetic",
+   "question": "What is 8 + 1?",
+   "answer": "9",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1333,
+   "category": "arithmetic",
+   "question": "What is 20 * 15?",
+   "answer": "300",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 375,
+   "category": "literature",
+   "question": "Author of 1984?",
+   "answer": "George Orwell",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 179,
+   "category": "history",
+   "question": "Declaration of independence usa?",
+   "answer": "July 4, 1776",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 1308,
+   "category": "arithmetic",
+   "question": "What is 20 + 3?",
+   "answer": "23",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 562,
+   "category": "arithmetic",
+   "question": "What is 1 + 10?",
+   "answer": "11",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 184,
+   "category": "history",
+   "question": "What is the fall of berlin wall?",
+   "answer": "1989",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 647,
+   "category": "arithmetic",
+   "question": "What is 3 * 12?",
+   "answer": "36",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 588,
+   "category": "arithmetic",
+   "question": "What is 2 + 3?",
+   "answer": "5",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1317,
+   "category": "arithmetic",
+   "question": "What is 20 * 7?",
+   "answer": "140",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 973,
+   "category": "arithmetic",
+   "question": "What is 11 * 15?",
+   "answer": "165",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1124,
+   "category": "arithmetic",
+   "question": "What is 15 + 11?",
+   "answer": "26",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 644,
+   "category": "arithmetic",
+   "question": "What is 3 + 11?",
+   "answer": "14",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 607,
+   "category": "arithmetic",
+   "question": "What is 2 * 12?",
+   "answer": "24",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1157,
+   "category": "arithmetic",
+   "question": "What is 16 * 7?",
+   "answer": "112",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1154,
+   "category": "arithmetic",
+   "question": "What is 16 + 6?",
+   "answer": "22",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 689,
+   "category": "arithmetic",
+   "question": "What is 4 * 13?",
+   "answer": "52",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1219,
+   "category": "arithmetic",
+   "question": "What is 17 * 18?",
+   "answer": "306",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 957,
+   "category": "arithmetic",
+   "question": "What is 11 * 7?",
+   "answer": "77",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 55,
+   "category": "geography",
+   "question": "Highest mountain?",
+   "answer": "Mount Everest",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 564,
+   "category": "arithmetic",
+   "question": "What is 1 + 11?",
+   "answer": "12",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1016,
+   "category": "arithmetic",
+   "question": "What is 12 + 17?",
+   "answer": "29",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 913,
+   "category": "arithmetic",
+   "question": "What is 10 * 5?",
+   "answer": "50",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 313,
+   "category": "mathematics",
+   "question": "Tell me the golden ratio.",
+   "answer": "1.61803398875...",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 661,
+   "category": "arithmetic",
+   "question": "What is 3 * 19?",
+   "answer": "57",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 799,
+   "category": "arithmetic",
+   "question": "What is 7 * 8?",
+   "answer": "56",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 341,
+   "category": "mathematics",
+   "question": "Tell me the fibonacci sequence.",
+   "answer": "0, 1, 1, 2, 3, 5, 8, 13, 21, 34...",
+   "tokens_estimate": 15
+  },
+  {
+   "id": 948,
+   "category": "arithmetic",
+   "question": "What is 11 + 3?",
+   "answer": "14",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 633,
+   "category": "arithmetic",
+   "question": "What is 3 * 5?",
+   "answer": "15",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 497,
+   "category": "astronomy",
+   "question": "Tell me the age of sun.",
+   "answer": "4.6 billion years",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 115,
+   "category": "science",
+   "question": "Atomic number of carbon?",
+   "answer": "6",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 805,
+   "category": "arithmetic",
+   "question": "What is 7 * 11?",
+   "answer": "77",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 204,
+   "category": "history",
+   "question": "What is the first computer programmer?",
+   "answer": "Ada Lovelace",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 745,
+   "category": "arithmetic",
+   "question": "What is 6 * 1?",
+   "answer": "6",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1259,
+   "category": "arithmetic",
+   "question": "What is 18 * 18?",
+   "answer": "324",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 994,
+   "category": "arithmetic",
+   "question": "What is 12 + 6?",
+   "answer": "18",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 365,
+   "category": "literature",
+   "question": "Tell me the author of Hamlet.",
+   "answer": "William Shakespeare",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 300,
+   "category": "mathematics",
+   "question": "What is the value of pi?",
+   "answer": "3.14159265359...",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 910,
+   "category": "arithmetic",
+   "question": "What is 10 + 4?",
+   "answer": "14",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 425,
+   "category": "biology",
+   "question": "Tell me the cell theory.",
+   "answer": "Schleiden and Schwann",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 95,
+   "category": "science",
+   "question": "Avogadro number?",
+   "answer": "6.02214076e23 mol^-1",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 507,
+   "category": "astronomy",
+   "question": "Largest planet?",
+   "answer": "Jupiter",
+   "tokens_estimate": 3
+  },
+  {
+   "id": 538,
+   "category": "astronomy",
+   "question": "Question: distance to moon? Answer:",
+   "answer": "384,400 km average",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 398,
+   "category": "literature",
+   "question": "Question: author of Moby Dick? Answer:",
+   "answer": "Herman Melville",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 505,
+   "category": "astronomy",
+   "question": "Tell me the largest planet.",
+   "answer": "Jupiter",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 485,
+   "category": "astronomy",
+   "question": "Tell me the second closest star.",
+   "answer": "Proxima Centauri, 4.24 light years",
+   "tokens_estimate": 11
+  },
+  {
+   "id": 860,
+   "category": "arithmetic",
+   "question": "What is 8 + 19?",
+   "answer": "27",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 297,
+   "category": "technology",
+   "question": "Tell me the meaning of ML.",
+   "answer": "Machine Learning",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 197,
+   "category": "history",
+   "question": "Tell me the invention of light bulb.",
+   "answer": "Thomas Edison, 1879",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 847,
+   "category": "arithmetic",
+   "question": "What is 8 * 12?",
+   "answer": "96",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1274,
+   "category": "arithmetic",
+   "question": "What is 19 + 6?",
+   "answer": "25",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 869,
+   "category": "arithmetic",
+   "question": "What is 9 * 3?",
+   "answer": "27",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 590,
+   "category": "arithmetic",
+   "question": "What is 2 + 4?",
+   "answer": "6",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1194,
+   "category": "arithmetic",
+   "question": "What is 17 + 6?",
+   "answer": "23",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1152,
+   "category": "arithmetic",
+   "question": "What is 16 + 5?",
+   "answer": "21",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1133,
+   "category": "arithmetic",
+   "question": "What is 15 * 15?",
+   "answer": "225",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1340,
+   "category": "arithmetic",
+   "question": "What is 20 + 19?",
+   "answer": "39",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 9,
+   "category": "geography",
+   "question": "Tell me the capital of Germany.",
+   "answer": "Berlin",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 625,
+   "category": "arithmetic",
+   "question": "What is 3 * 1?",
+   "answer": "3",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 227,
+   "category": "technology",
+   "question": "Founder of microsoft?",
+   "answer": "Bill Gates and Paul Allen",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 861,
+   "category": "arithmetic",
+   "question": "What is 8 * 19?",
+   "answer": "152",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 89,
+   "category": "science",
+   "question": "Tell me the planck constant.",
+   "answer": "6.62607015e-34 J s",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 1237,
+   "category": "arithmetic",
+   "question": "What is 18 * 7?",
+   "answer": "126",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 346,
+   "category": "mathematics",
+   "question": "Question: prime numbers? Answer:",
+   "answer": "2, 3, 5, 7, 11, 13, 17, 19, 23, 29...",
+   "tokens_estimate": 14
+  },
+  {
+   "id": 570,
+   "category": "arithmetic",
+   "question": "What is 1 + 14?",
+   "answer": "15",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 509,
+   "category": "astronomy",
+   "question": "Tell me the smallest planet.",
+   "answer": "Mercury",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 693,
+   "category": "arithmetic",
+   "question": "What is 4 * 15?",
+   "answer": "60",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1103,
+   "category": "arithmetic",
+   "question": "What is 14 * 20?",
+   "answer": "280",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1109,
+   "category": "arithmetic",
+   "question": "What is 15 * 3?",
+   "answer": "45",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 286,
+   "category": "technology",
+   "question": "Question: meaning of RAM? Answer:",
+   "answer": "Random Access Memory",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 1288,
+   "category": "arithmetic",
+   "question": "What is 19 + 13?",
+   "answer": "32",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 30,
+   "category": "geography",
+   "question": "Question: capital of Australia? Answer:",
+   "answer": "Canberra",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 579,
+   "category": "arithmetic",
+   "question": "What is 1 * 18?",
+   "answer": "18",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 777,
+   "category": "arithmetic",
+   "question": "What is 6 * 17?",
+   "answer": "102",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 387,
+   "category": "literature",
+   "question": "Author of to kill a mockingbird?",
+   "answer": "Harper Lee",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 615,
+   "category": "arithmetic",
+   "question": "What is 2 * 16?",
+   "answer": "32",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 324,
+   "category": "mathematics",
+   "question": "What is the area of circle?",
+   "answer": "\u03c0 * r^2",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 559,
+   "category": "arithmetic",
+   "question": "What is 1 * 8?",
+   "answer": "8",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 284,
+   "category": "technology",
+   "question": "What is the meaning of RAM?",
+   "answer": "Random Access Memory",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 513,
+   "category": "astronomy",
+   "question": "Tell me the planet with most moons.",
+   "answer": "Saturn (146 confirmed)",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 1032,
+   "category": "arithmetic",
+   "question": "What is 13 + 5?",
+   "answer": "18",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 367,
+   "category": "literature",
+   "question": "Author of hamlet?",
+   "answer": "William Shakespeare",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 223,
+   "category": "technology",
+   "question": "Inventor of world wide web?",
+   "answer": "Tim Berners-Lee",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 652,
+   "category": "arithmetic",
+   "question": "What is 3 + 15?",
+   "answer": "18",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 671,
+   "category": "arithmetic",
+   "question": "What is 4 * 4?",
+   "answer": "16",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 657,
+   "category": "arithmetic",
+   "question": "What is 3 * 17?",
+   "answer": "51",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 711,
+   "category": "arithmetic",
+   "question": "What is 5 * 4?",
+   "answer": "20",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 690,
+   "category": "arithmetic",
+   "question": "What is 4 + 14?",
+   "answer": "18",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 279,
+   "category": "technology",
+   "question": "Meaning of cpu?",
+   "answer": "Central Processing Unit",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 230,
+   "category": "technology",
+   "question": "Question: founder of Apple? Answer:",
+   "answer": "Steve Jobs, Steve Wozniak, Ronald Wayne",
+   "tokens_estimate": 11
+  },
+  {
+   "id": 1010,
+   "category": "arithmetic",
+   "question": "What is 12 + 14?",
+   "answer": "26",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 667,
+   "category": "arithmetic",
+   "question": "What is 4 * 2?",
+   "answer": "8",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 735,
+   "category": "arithmetic",
+   "question": "What is 5 * 16?",
+   "answer": "80",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 360,
+   "category": "literature",
+   "question": "What is the author of Romeo and Juliet?",
+   "answer": "William Shakespeare",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 1309,
+   "category": "arithmetic",
+   "question": "What is 20 * 3?",
+   "answer": "60",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 290,
+   "category": "technology",
+   "question": "Question: meaning of ROM? Answer:",
+   "answer": "Read Only Memory",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 107,
+   "category": "science",
+   "question": "Human chromosome count?",
+   "answer": "46 chromosomes (23 pairs)",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 386,
+   "category": "literature",
+   "question": "Question: author of To Kill a Mockingbird? Answer:",
+   "answer": "Harper Lee",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 1079,
+   "category": "arithmetic",
+   "question": "What is 14 * 8?",
+   "answer": "112",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 320,
+   "category": "mathematics",
+   "question": "What is the quadratic formula?",
+   "answer": "x = (-b \u00b1 sqrt(b^2 - 4ac)) / 2a",
+   "tokens_estimate": 14
+  },
+  {
+   "id": 113,
+   "category": "science",
+   "question": "Tell me the atomic number of carbon.",
+   "answer": "6",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 455,
+   "category": "biology",
+   "question": "Dna full form?",
+   "answer": "Deoxyribonucleic Acid",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 78,
+   "category": "geography",
+   "question": "Question: deepest ocean trench? Answer:",
+   "answer": "Mariana Trench",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 700,
+   "category": "arithmetic",
+   "question": "What is 4 + 19?",
+   "answer": "23",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 117,
+   "category": "science",
+   "question": "Tell me the atomic number of oxygen.",
+   "answer": "8",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 162,
+   "category": "history",
+   "question": "Question: first man on moon? Answer:",
+   "answer": "Neil Armstrong, 1969",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 292,
+   "category": "technology",
+   "question": "What is the meaning of AI?",
+   "answer": "Artificial Intelligence",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 1025,
+   "category": "arithmetic",
+   "question": "What is 13 * 1?",
+   "answer": "13",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1021,
+   "category": "arithmetic",
+   "question": "What is 12 * 19?",
+   "answer": "228",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1088,
+   "category": "arithmetic",
+   "question": "What is 14 + 13?",
+   "answer": "27",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 127,
+   "category": "science",
+   "question": "Chemical formula of carbon dioxide?",
+   "answer": "CO2",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 508,
+   "category": "astronomy",
+   "question": "What is the smallest planet?",
+   "answer": "Mercury",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 1320,
+   "category": "arithmetic",
+   "question": "What is 20 + 9?",
+   "answer": "29",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 796,
+   "category": "arithmetic",
+   "question": "What is 7 + 7?",
+   "answer": "14",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1139,
+   "category": "arithmetic",
+   "question": "What is 15 * 18?",
+   "answer": "270",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 323,
+   "category": "mathematics",
+   "question": "Quadratic formula?",
+   "answer": "x = (-b \u00b1 sqrt(b^2 - 4ac)) / 2a",
+   "tokens_estimate": 11
+  },
+  {
+   "id": 1063,
+   "category": "arithmetic",
+   "question": "What is 13 * 20?",
+   "answer": "260",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 193,
+   "category": "history",
+   "question": "Tell me the invention of telephone.",
+   "answer": "Alexander Graham Bell, 1876",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 454,
+   "category": "biology",
+   "question": "Question: DNA full form? Answer:",
+   "answer": "Deoxyribonucleic Acid",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 586,
+   "category": "arithmetic",
+   "question": "What is 2 + 2?",
+   "answer": "4",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 928,
+   "category": "arithmetic",
+   "question": "What is 10 + 13?",
+   "answer": "23",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1105,
+   "category": "arithmetic",
+   "question": "What is 15 * 1?",
+   "answer": "15",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1144,
+   "category": "arithmetic",
+   "question": "What is 16 + 1?",
+   "answer": "17",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 611,
+   "category": "arithmetic",
+   "question": "What is 2 * 14?",
+   "answer": "28",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 438,
+   "category": "biology",
+   "question": "Question: mitochondria function? Answer:",
+   "answer": "powerhouse of the cell, ATP production",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 1256,
+   "category": "arithmetic",
+   "question": "What is 18 + 17?",
+   "answer": "35",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 496,
+   "category": "astronomy",
+   "question": "What is the age of sun?",
+   "answer": "4.6 billion years",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 930,
+   "category": "arithmetic",
+   "question": "What is 10 + 14?",
+   "answer": "24",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1277,
+   "category": "arithmetic",
+   "question": "What is 19 * 7?",
+   "answer": "133",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 702,
+   "category": "arithmetic",
+   "question": "What is 4 + 20?",
+   "answer": "24",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 800,
+   "category": "arithmetic",
+   "question": "What is 7 + 9?",
+   "answer": "16",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 992,
+   "category": "arithmetic",
+   "question": "What is 12 + 5?",
+   "answer": "17",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 210,
+   "category": "history",
+   "question": "Question: theory of relativity? Answer:",
+   "answer": "Albert Einstein, 1905/1915",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 347,
+   "category": "mathematics",
+   "question": "Prime numbers?",
+   "answer": "2, 3, 5, 7, 11, 13, 17, 19, 23, 29...",
+   "tokens_estimate": 12
+  },
+  {
+   "id": 1198,
+   "category": "arithmetic",
+   "question": "What is 17 + 8?",
+   "answer": "25",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 391,
+   "category": "literature",
+   "question": "Author of the hobbit?",
+   "answer": "J.R.R. Tolkien",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 1193,
+   "category": "arithmetic",
+   "question": "What is 17 * 5?",
+   "answer": "85",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 715,
+   "category": "arithmetic",
+   "question": "What is 5 * 6?",
+   "answer": "30",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1179,
+   "category": "arithmetic",
+   "question": "What is 16 * 18?",
+   "answer": "288",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1249,
+   "category": "arithmetic",
+   "question": "What is 18 * 13?",
+   "answer": "234",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1264,
+   "category": "arithmetic",
+   "question": "What is 19 + 1?",
+   "answer": "20",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 852,
+   "category": "arithmetic",
+   "question": "What is 8 + 15?",
+   "answer": "23",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 413,
+   "category": "literature",
+   "question": "Tell me the author of The Iliad.",
+   "answer": "Homer",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 1071,
+   "category": "arithmetic",
+   "question": "What is 14 * 4?",
+   "answer": "56",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 167,
+   "category": "history",
+   "question": "First woman in space?",
+   "answer": "Valentina Tereshkova, 1963",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 1065,
+   "category": "arithmetic",
+   "question": "What is 14 * 1?",
+   "answer": "14",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 133,
+   "category": "science",
+   "question": "Tell me the number of bones in adult human.",
+   "answer": "206",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 1190,
+   "category": "arithmetic",
+   "question": "What is 17 + 4?",
+   "answer": "21",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 461,
+   "category": "biology",
+   "question": "Tell me the photosynthesis equation.",
+   "answer": "6CO2 + 6H2O + light -> C6H12O6 + 6O2",
+   "tokens_estimate": 14
+  },
+  {
+   "id": 299,
+   "category": "technology",
+   "question": "Meaning of ml?",
+   "answer": "Machine Learning",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 1306,
+   "category": "arithmetic",
+   "question": "What is 20 + 2?",
+   "answer": "22",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1339,
+   "category": "arithmetic",
+   "question": "What is 20 * 18?",
+   "answer": "360",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 612,
+   "category": "arithmetic",
+   "question": "What is 2 + 15?",
+   "answer": "17",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 3,
+   "category": "geography",
+   "question": "Capital of france?",
+   "answer": "Paris",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1053,
+   "category": "arithmetic",
+   "question": "What is 13 * 15?",
+   "answer": "195",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 432,
+   "category": "biology",
+   "question": "What is the discovery of cells?",
+   "answer": "Robert Hooke, 1665",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 321,
+   "category": "mathematics",
+   "question": "Tell me the quadratic formula.",
+   "answer": "x = (-b \u00b1 sqrt(b^2 - 4ac)) / 2a",
+   "tokens_estimate": 14
+  },
+  {
+   "id": 903,
+   "category": "arithmetic",
+   "question": "What is 9 * 20?",
+   "answer": "180",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 905,
+   "category": "arithmetic",
+   "question": "What is 10 * 1?",
+   "answer": "10",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 122,
+   "category": "science",
+   "question": "Question: chemical formula of water? Answer:",
+   "answer": "H2O",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 1012,
+   "category": "arithmetic",
+   "question": "What is 12 + 15?",
+   "answer": "27",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 35,
+   "category": "geography",
+   "question": "Capital of brazil?",
+   "answer": "Brasilia",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1323,
+   "category": "arithmetic",
+   "question": "What is 20 * 10?",
+   "answer": "200",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 935,
+   "category": "arithmetic",
+   "question": "What is 10 * 16?",
+   "answer": "160",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 374,
+   "category": "literature",
+   "question": "Question: author of 1984? Answer:",
+   "answer": "George Orwell",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 990,
+   "category": "arithmetic",
+   "question": "What is 12 + 4?",
+   "answer": "16",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 73,
+   "category": "geography",
+   "question": "Tell me the largest rainforest.",
+   "answer": "Amazon Rainforest",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 594,
+   "category": "arithmetic",
+   "question": "What is 2 + 6?",
+   "answer": "8",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1255,
+   "category": "arithmetic",
+   "question": "What is 18 * 16?",
+   "answer": "288",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1301,
+   "category": "arithmetic",
+   "question": "What is 19 * 19?",
+   "answer": "361",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 862,
+   "category": "arithmetic",
+   "question": "What is 8 + 20?",
+   "answer": "28",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 234,
+   "category": "technology",
+   "question": "Question: founder of Google? Answer:",
+   "answer": "Larry Page and Sergey Brin",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 584,
+   "category": "arithmetic",
+   "question": "What is 2 + 1?",
+   "answer": "3",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 351,
+   "category": "mathematics",
+   "question": "Factorial of 5?",
+   "answer": "120",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1242,
+   "category": "arithmetic",
+   "question": "What is 18 + 10?",
+   "answer": "28",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 572,
+   "category": "arithmetic",
+   "question": "What is 1 + 15?",
+   "answer": "16",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 788,
+   "category": "arithmetic",
+   "question": "What is 7 + 3?",
+   "answer": "10",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 843,
+   "category": "arithmetic",
+   "question": "What is 8 * 10?",
+   "answer": "80",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1184,
+   "category": "arithmetic",
+   "question": "What is 17 + 1?",
+   "answer": "18",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 40,
+   "category": "geography",
+   "question": "What is the largest country by area?",
+   "answer": "Russia",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 396,
+   "category": "literature",
+   "question": "What is the author of Moby Dick?",
+   "answer": "Herman Melville",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 833,
+   "category": "arithmetic",
+   "question": "What is 8 * 5?",
+   "answer": "40",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 866,
+   "category": "arithmetic",
+   "question": "What is 9 + 2?",
+   "answer": "11",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 392,
+   "category": "literature",
+   "question": "What is the author of Lord of the Rings?",
+   "answer": "J.R.R. Tolkien",
+   "tokens_estimate": 11
+  },
+  {
+   "id": 1114,
+   "category": "arithmetic",
+   "question": "What is 15 + 6?",
+   "answer": "21",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 52,
+   "category": "geography",
+   "question": "What is the highest mountain?",
+   "answer": "Mount Everest",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 1039,
+   "category": "arithmetic",
+   "question": "What is 13 * 8?",
+   "answer": "104",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 74,
+   "category": "geography",
+   "question": "Question: largest rainforest? Answer:",
+   "answer": "Amazon Rainforest",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 1029,
+   "category": "arithmetic",
+   "question": "What is 13 * 3?",
+   "answer": "39",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 561,
+   "category": "arithmetic",
+   "question": "What is 1 * 9?",
+   "answer": "9",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1302,
+   "category": "arithmetic",
+   "question": "What is 19 + 20?",
+   "answer": "39",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 736,
+   "category": "arithmetic",
+   "question": "What is 5 + 17?",
+   "answer": "22",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 965,
+   "category": "arithmetic",
+   "question": "What is 11 * 11?",
+   "answer": "121",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 621,
+   "category": "arithmetic",
+   "question": "What is 2 * 19?",
+   "answer": "38",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 44,
+   "category": "geography",
+   "question": "What is the most populous country?",
+   "answer": "India",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 84,
+   "category": "science",
+   "question": "What is the gravitational constant?",
+   "answer": "6.67430e-11 m^3 kg^-1 s^-2",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 326,
+   "category": "mathematics",
+   "question": "Question: area of circle? Answer:",
+   "answer": "\u03c0 * r^2",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 67,
+   "category": "geography",
+   "question": "Country with most islands?",
+   "answer": "Sweden",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 574,
+   "category": "arithmetic",
+   "question": "What is 1 + 16?",
+   "answer": "17",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 640,
+   "category": "arithmetic",
+   "question": "What is 3 + 9?",
+   "answer": "12",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 98,
+   "category": "science",
+   "question": "Question: boiling point of water? Answer:",
+   "answer": "100 degrees Celsius at 1 atm",
+   "tokens_estimate": 12
+  },
+  {
+   "id": 1342,
+   "category": "arithmetic",
+   "question": "What is 20 + 20?",
+   "answer": "40",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1278,
+   "category": "arithmetic",
+   "question": "What is 19 + 8?",
+   "answer": "27",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1331,
+   "category": "arithmetic",
+   "question": "What is 20 * 14?",
+   "answer": "280",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1223,
+   "category": "arithmetic",
+   "question": "What is 17 * 20?",
+   "answer": "340",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 80,
+   "category": "science",
+   "question": "What is the speed of light?",
+   "answer": "299792458 meters per second",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 1175,
+   "category": "arithmetic",
+   "question": "What is 16 * 16?",
+   "answer": "256",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 732,
+   "category": "arithmetic",
+   "question": "What is 5 + 15?",
+   "answer": "20",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 798,
+   "category": "arithmetic",
+   "question": "What is 7 + 8?",
+   "answer": "15",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1147,
+   "category": "arithmetic",
+   "question": "What is 16 * 2?",
+   "answer": "32",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1061,
+   "category": "arithmetic",
+   "question": "What is 13 * 19?",
+   "answer": "247",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 892,
+   "category": "arithmetic",
+   "question": "What is 9 + 15?",
+   "answer": "24",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 427,
+   "category": "biology",
+   "question": "Cell theory?",
+   "answer": "Schleiden and Schwann",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 863,
+   "category": "arithmetic",
+   "question": "What is 8 * 20?",
+   "answer": "160",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 79,
+   "category": "geography",
+   "question": "Deepest ocean trench?",
+   "answer": "Mariana Trench",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 758,
+   "category": "arithmetic",
+   "question": "What is 6 + 8?",
+   "answer": "14",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 944,
+   "category": "arithmetic",
+   "question": "What is 11 + 1?",
+   "answer": "12",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 636,
+   "category": "arithmetic",
+   "question": "What is 3 + 7?",
+   "answer": "10",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 739,
+   "category": "arithmetic",
+   "question": "What is 5 * 18?",
+   "answer": "90",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 377,
+   "category": "literature",
+   "question": "Tell me the author of Pride and Prejudice.",
+   "answer": "Jane Austen",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 663,
+   "category": "arithmetic",
+   "question": "What is 3 * 20?",
+   "answer": "60",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 41,
+   "category": "geography",
+   "question": "Tell me the largest country by area.",
+   "answer": "Russia",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 731,
+   "category": "arithmetic",
+   "question": "What is 5 * 14?",
+   "answer": "70",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1286,
+   "category": "arithmetic",
+   "question": "What is 19 + 12?",
+   "answer": "31",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 202,
+   "category": "history",
+   "question": "Question: discovery of penicillin? Answer:",
+   "answer": "Alexander Fleming, 1928",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 108,
+   "category": "science",
+   "question": "What is the number of elements in periodic table?",
+   "answer": "118",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 543,
+   "category": "astronomy",
+   "question": "Light year definition?",
+   "answer": "distance light travels in one year, ~9.46 trillion km",
+   "tokens_estimate": 12
+  },
+  {
+   "id": 706,
+   "category": "arithmetic",
+   "question": "What is 5 + 2?",
+   "answer": "7",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 600,
+   "category": "arithmetic",
+   "question": "What is 2 + 9?",
+   "answer": "11",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 222,
+   "category": "technology",
+   "question": "Question: inventor of world wide web? Answer:",
+   "answer": "Tim Berners-Lee",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 189,
+   "category": "history",
+   "question": "Tell me the first airplane flight.",
+   "answer": "Wright brothers, 1903",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 750,
+   "category": "arithmetic",
+   "question": "What is 6 + 4?",
+   "answer": "10",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 566,
+   "category": "arithmetic",
+   "question": "What is 1 + 12?",
+   "answer": "13",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1315,
+   "category": "arithmetic",
+   "question": "What is 20 * 6?",
+   "answer": "120",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1271,
+   "category": "arithmetic",
+   "question": "What is 19 * 4?",
+   "answer": "76",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 654,
+   "category": "arithmetic",
+   "question": "What is 3 + 16?",
+   "answer": "19",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 419,
+   "category": "literature",
+   "question": "Author of don quixote?",
+   "answer": "Miguel de Cervantes",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 643,
+   "category": "arithmetic",
+   "question": "What is 3 * 10?",
+   "answer": "30",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 878,
+   "category": "arithmetic",
+   "question": "What is 9 + 8?",
+   "answer": "17",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 874,
+   "category": "arithmetic",
+   "question": "What is 9 + 6?",
+   "answer": "15",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 19,
+   "category": "geography",
+   "question": "Capital of spain?",
+   "answer": "Madrid",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 39,
+   "category": "geography",
+   "question": "Capital of india?",
+   "answer": "New Delhi",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 216,
+   "category": "history",
+   "question": "What is the structure of DNA discovered?",
+   "answer": "Watson and Crick, 1953",
+   "tokens_estimate": 11
+  },
+  {
+   "id": 547,
+   "category": "arithmetic",
+   "question": "What is 1 * 2?",
+   "answer": "2",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 943,
+   "category": "arithmetic",
+   "question": "What is 10 * 20?",
+   "answer": "200",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1211,
+   "category": "arithmetic",
+   "question": "What is 17 * 14?",
+   "answer": "238",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 298,
+   "category": "technology",
+   "question": "Question: meaning of ML? Answer:",
+   "answer": "Machine Learning",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 213,
+   "category": "history",
+   "question": "Tell me the quantum mechanics founders.",
+   "answer": "Planck, Bohr, Heisenberg, Schr\u00f6dinger",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 733,
+   "category": "arithmetic",
+   "question": "What is 5 * 15?",
+   "answer": "75",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 489,
+   "category": "astronomy",
+   "question": "Tell me the age of universe.",
+   "answer": "13.8 billion years",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 977,
+   "category": "arithmetic",
+   "question": "What is 11 * 17?",
+   "answer": "187",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 818,
+   "category": "arithmetic",
+   "question": "What is 7 + 18?",
+   "answer": "25",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1231,
+   "category": "arithmetic",
+   "question": "What is 18 * 4?",
+   "answer": "72",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1080,
+   "category": "arithmetic",
+   "question": "What is 14 + 9?",
+   "answer": "23",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 946,
+   "category": "arithmetic",
+   "question": "What is 11 + 2?",
+   "answer": "13",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1004,
+   "category": "arithmetic",
+   "question": "What is 12 + 11?",
+   "answer": "23",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1040,
+   "category": "arithmetic",
+   "question": "What is 13 + 9?",
+   "answer": "22",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 679,
+   "category": "arithmetic",
+   "question": "What is 4 * 8?",
+   "answer": "32",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 6,
+   "category": "geography",
+   "question": "Question: capital of Japan? Answer:",
+   "answer": "Tokyo",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 430,
+   "category": "biology",
+   "question": "Question: germ theory of disease? Answer:",
+   "answer": "Louis Pasteur, Robert Koch",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 221,
+   "category": "technology",
+   "question": "Tell me the inventor of world wide web.",
+   "answer": "Tim Berners-Lee",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 253,
+   "category": "technology",
+   "question": "Tell me the creator of Java.",
+   "answer": "James Gosling",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 255,
+   "category": "technology",
+   "question": "Creator of java?",
+   "answer": "James Gosling",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 15,
+   "category": "geography",
+   "question": "Capital of italy?",
+   "answer": "Rome",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 237,
+   "category": "technology",
+   "question": "Tell me the founder of Amazon.",
+   "answer": "Jeff Bezos",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 395,
+   "category": "literature",
+   "question": "Author of lord of the rings?",
+   "answer": "J.R.R. Tolkien",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 919,
+   "category": "arithmetic",
+   "question": "What is 10 * 8?",
+   "answer": "80",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 740,
+   "category": "arithmetic",
+   "question": "What is 5 + 19?",
+   "answer": "24",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 187,
+   "category": "history",
+   "question": "Fall of berlin wall?",
+   "answer": "1989",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 1076,
+   "category": "arithmetic",
+   "question": "What is 14 + 7?",
+   "answer": "21",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1221,
+   "category": "arithmetic",
+   "question": "What is 17 * 19?",
+   "answer": "323",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 727,
+   "category": "arithmetic",
+   "question": "What is 5 * 12?",
+   "answer": "60",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1209,
+   "category": "arithmetic",
+   "question": "What is 17 * 13?",
+   "answer": "221",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 353,
+   "category": "mathematics",
+   "question": "Tell me the 2^10.",
+   "answer": "1024",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 534,
+   "category": "astronomy",
+   "question": "Question: earth's moon? Answer:",
+   "answer": "The Moon",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 991,
+   "category": "arithmetic",
+   "question": "What is 12 * 4?",
+   "answer": "48",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 502,
+   "category": "astronomy",
+   "question": "Question: number of planets in solar system? Answer:",
+   "answer": "8 (Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune)",
+   "tokens_estimate": 17
+  },
+  {
+   "id": 5,
+   "category": "geography",
+   "question": "Tell me the capital of Japan.",
+   "answer": "Tokyo",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 245,
+   "category": "technology",
+   "question": "Tell me the creator of Linux.",
+   "answer": "Linus Torvalds",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 986,
+   "category": "arithmetic",
+   "question": "What is 12 + 2?",
+   "answer": "14",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 890,
+   "category": "arithmetic",
+   "question": "What is 9 + 14?",
+   "answer": "23",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 681,
+   "category": "arithmetic",
+   "question": "What is 4 * 9?",
+   "answer": "36",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 250,
+   "category": "technology",
+   "question": "Question: creator of Python? Answer:",
+   "answer": "Guido van Rossum",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 506,
+   "category": "astronomy",
+   "question": "Question: largest planet? Answer:",
+   "answer": "Jupiter",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 1325,
+   "category": "arithmetic",
+   "question": "What is 20 * 11?",
+   "answer": "220",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1055,
+   "category": "arithmetic",
+   "question": "What is 13 * 16?",
+   "answer": "208",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 471,
+   "category": "biology",
+   "question": "Number of human genes?",
+   "answer": "approximately 20,000-25,000",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 694,
+   "category": "arithmetic",
+   "question": "What is 4 + 16?",
+   "answer": "20",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 394,
+   "category": "literature",
+   "question": "Question: author of Lord of the Rings? Answer:",
+   "answer": "J.R.R. Tolkien",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 916,
+   "category": "arithmetic",
+   "question": "What is 10 + 7?",
+   "answer": "17",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 336,
+   "category": "mathematics",
+   "question": "What is the euler's identity?",
+   "answer": "e^(i\u03c0) + 1 = 0",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 619,
+   "category": "arithmetic",
+   "question": "What is 2 * 18?",
+   "answer": "36",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1313,
+   "category": "arithmetic",
+   "question": "What is 20 * 5?",
+   "answer": "100",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1215,
+   "category": "arithmetic",
+   "question": "What is 17 * 16?",
+   "answer": "272",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 86,
+   "category": "science",
+   "question": "Question: gravitational constant? Answer:",
+   "answer": "6.67430e-11 m^3 kg^-1 s^-2",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 1134,
+   "category": "arithmetic",
+   "question": "What is 15 + 16?",
+   "answer": "31",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1115,
+   "category": "arithmetic",
+   "question": "What is 15 * 6?",
+   "answer": "90",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 899,
+   "category": "arithmetic",
+   "question": "What is 9 * 18?",
+   "answer": "162",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 469,
+   "category": "biology",
+   "question": "Tell me the number of human genes.",
+   "answer": "approximately 20,000-25,000",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 1290,
+   "category": "arithmetic",
+   "question": "What is 19 + 14?",
+   "answer": "33",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 443,
+   "category": "biology",
+   "question": "Chloroplast function?",
+   "answer": "photosynthesis in plant cells",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 617,
+   "category": "arithmetic",
+   "question": "What is 2 * 17?",
+   "answer": "34",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 984,
+   "category": "arithmetic",
+   "question": "What is 12 + 1?",
+   "answer": "13",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 716,
+   "category": "arithmetic",
+   "question": "What is 5 + 7?",
+   "answer": "12",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1236,
+   "category": "arithmetic",
+   "question": "What is 18 + 7?",
+   "answer": "25",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 605,
+   "category": "arithmetic",
+   "question": "What is 2 * 11?",
+   "answer": "22",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 601,
+   "category": "arithmetic",
+   "question": "What is 2 * 9?",
+   "answer": "18",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 186,
+   "category": "history",
+   "question": "Question: fall of berlin wall? Answer:",
+   "answer": "1989",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 1008,
+   "category": "arithmetic",
+   "question": "What is 12 + 13?",
+   "answer": "25",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 516,
+   "category": "astronomy",
+   "question": "What is the hottest planet?",
+   "answer": "Venus",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 1093,
+   "category": "arithmetic",
+   "question": "What is 14 * 15?",
+   "answer": "210",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1077,
+   "category": "arithmetic",
+   "question": "What is 14 * 7?",
+   "answer": "98",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 102,
+   "category": "science",
+   "question": "Question: freezing point of water? Answer:",
+   "answer": "0 degrees Celsius at 1 atm",
+   "tokens_estimate": 12
+  },
+  {
+   "id": 1066,
+   "category": "arithmetic",
+   "question": "What is 14 + 2?",
+   "answer": "16",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1106,
+   "category": "arithmetic",
+   "question": "What is 15 + 2?",
+   "answer": "17",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 362,
+   "category": "literature",
+   "question": "Question: author of Romeo and Juliet? Answer:",
+   "answer": "William Shakespeare",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 684,
+   "category": "arithmetic",
+   "question": "What is 4 + 11?",
+   "answer": "15",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1335,
+   "category": "arithmetic",
+   "question": "What is 20 * 16?",
+   "answer": "320",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 851,
+   "category": "arithmetic",
+   "question": "What is 8 * 14?",
+   "answer": "112",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 937,
+   "category": "arithmetic",
+   "question": "What is 10 * 17?",
+   "answer": "170",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 683,
+   "category": "arithmetic",
+   "question": "What is 4 * 10?",
+   "answer": "40",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1326,
+   "category": "arithmetic",
+   "question": "What is 20 + 12?",
+   "answer": "32",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 512,
+   "category": "astronomy",
+   "question": "What is the planet with most moons?",
+   "answer": "Saturn (146 confirmed)",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 1143,
+   "category": "arithmetic",
+   "question": "What is 15 * 20?",
+   "answer": "300",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 589,
+   "category": "arithmetic",
+   "question": "What is 2 * 3?",
+   "answer": "6",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 477,
+   "category": "biology",
+   "question": "Tell me the photosynthesis occurs in.",
+   "answer": "chloroplasts",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 1007,
+   "category": "arithmetic",
+   "question": "What is 12 * 12?",
+   "answer": "144",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1038,
+   "category": "arithmetic",
+   "question": "What is 13 + 8?",
+   "answer": "21",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1049,
+   "category": "arithmetic",
+   "question": "What is 13 * 13?",
+   "answer": "169",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 259,
+   "category": "technology",
+   "question": "Creator of javascript?",
+   "answer": "Brendan Eich",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 1294,
+   "category": "arithmetic",
+   "question": "What is 19 + 16?",
+   "answer": "35",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 418,
+   "category": "literature",
+   "question": "Question: author of Don Quixote? Answer:",
+   "answer": "Miguel de Cervantes",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 783,
+   "category": "arithmetic",
+   "question": "What is 6 * 20?",
+   "answer": "120",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1316,
+   "category": "arithmetic",
+   "question": "What is 20 + 7?",
+   "answer": "27",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 701,
+   "category": "arithmetic",
+   "question": "What is 4 * 19?",
+   "answer": "76",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 978,
+   "category": "arithmetic",
+   "question": "What is 11 + 18?",
+   "answer": "29",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1213,
+   "category": "arithmetic",
+   "question": "What is 17 * 15?",
+   "answer": "255",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 194,
+   "category": "history",
+   "question": "Question: invention of telephone? Answer:",
+   "answer": "Alexander Graham Bell, 1876",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 1243,
+   "category": "arithmetic",
+   "question": "What is 18 * 10?",
+   "answer": "180",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 295,
+   "category": "technology",
+   "question": "Meaning of ai?",
+   "answer": "Artificial Intelligence",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 1000,
+   "category": "arithmetic",
+   "question": "What is 12 + 9?",
+   "answer": "21",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 10,
+   "category": "geography",
+   "question": "Question: capital of Germany? Answer:",
+   "answer": "Berlin",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 36,
+   "category": "geography",
+   "question": "What is the capital of India?",
+   "answer": "New Delhi",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 1073,
+   "category": "arithmetic",
+   "question": "What is 14 * 5?",
+   "answer": "70",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 139,
+   "category": "science",
+   "question": "Number of bones in baby?",
+   "answer": "270",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 680,
+   "category": "arithmetic",
+   "question": "What is 4 + 9?",
+   "answer": "13",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1319,
+   "category": "arithmetic",
+   "question": "What is 20 * 8?",
+   "answer": "160",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1083,
+   "category": "arithmetic",
+   "question": "What is 14 * 10?",
+   "answer": "140",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1230,
+   "category": "arithmetic",
+   "question": "What is 18 + 4?",
+   "answer": "22",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 664,
+   "category": "arithmetic",
+   "question": "What is 4 + 1?",
+   "answer": "5",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 283,
+   "category": "technology",
+   "question": "Meaning of gpu?",
+   "answer": "Graphics Processing Unit",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 782,
+   "category": "arithmetic",
+   "question": "What is 6 + 20?",
+   "answer": "26",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1183,
+   "category": "arithmetic",
+   "question": "What is 16 * 20?",
+   "answer": "320",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 669,
+   "category": "arithmetic",
+   "question": "What is 4 * 3?",
+   "answer": "12",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 770,
+   "category": "arithmetic",
+   "question": "What is 6 + 14?",
+   "answer": "20",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 627,
+   "category": "arithmetic",
+   "question": "What is 3 * 2?",
+   "answer": "6",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1155,
+   "category": "arithmetic",
+   "question": "What is 16 * 6?",
+   "answer": "96",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 857,
+   "category": "arithmetic",
+   "question": "What is 8 * 17?",
+   "answer": "136",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 867,
+   "category": "arithmetic",
+   "question": "What is 9 * 2?",
+   "answer": "18",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1185,
+   "category": "arithmetic",
+   "question": "What is 17 * 1?",
+   "answer": "17",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 764,
+   "category": "arithmetic",
+   "question": "What is 6 + 11?",
+   "answer": "17",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 807,
+   "category": "arithmetic",
+   "question": "What is 7 * 12?",
+   "answer": "84",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 794,
+   "category": "arithmetic",
+   "question": "What is 7 + 6?",
+   "answer": "13",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1022,
+   "category": "arithmetic",
+   "question": "What is 12 + 20?",
+   "answer": "32",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 359,
+   "category": "mathematics",
+   "question": "Log base 10 of 100?",
+   "answer": "2",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 1138,
+   "category": "arithmetic",
+   "question": "What is 15 + 18?",
+   "answer": "33",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1224,
+   "category": "arithmetic",
+   "question": "What is 18 + 1?",
+   "answer": "19",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 530,
+   "category": "astronomy",
+   "question": "Question: planet with rings? Answer:",
+   "answer": "Saturn (most prominent), also Jupiter, Uranus, Neptune",
+   "tokens_estimate": 12
+  },
+  {
+   "id": 1056,
+   "category": "arithmetic",
+   "question": "What is 13 + 17?",
+   "answer": "30",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1181,
+   "category": "arithmetic",
+   "question": "What is 16 * 19?",
+   "answer": "304",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1240,
+   "category": "arithmetic",
+   "question": "What is 18 + 9?",
+   "answer": "27",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 236,
+   "category": "technology",
+   "question": "What is the founder of Amazon?",
+   "answer": "Jeff Bezos",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 524,
+   "category": "astronomy",
+   "question": "What is the planet known as red planet?",
+   "answer": "Mars",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 345,
+   "category": "mathematics",
+   "question": "Tell me the prime numbers.",
+   "answer": "2, 3, 5, 7, 11, 13, 17, 19, 23, 29...",
+   "tokens_estimate": 15
+  },
+  {
+   "id": 896,
+   "category": "arithmetic",
+   "question": "What is 9 + 17?",
+   "answer": "26",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 151,
+   "category": "science",
+   "question": "Blood type universal donor?",
+   "answer": "O negative",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 1011,
+   "category": "arithmetic",
+   "question": "What is 12 * 14?",
+   "answer": "168",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 987,
+   "category": "arithmetic",
+   "question": "What is 12 * 2?",
+   "answer": "24",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1085,
+   "category": "arithmetic",
+   "question": "What is 14 * 11?",
+   "answer": "154",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 719,
+   "category": "arithmetic",
+   "question": "What is 5 * 8?",
+   "answer": "40",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 157,
+   "category": "science",
+   "question": "Tell me the normal human body temperature.",
+   "answer": "37 degrees Celsius / 98.6 Fahrenheit",
+   "tokens_estimate": 13
+  },
+  {
+   "id": 309,
+   "category": "mathematics",
+   "question": "Tell me the square root of 2.",
+   "answer": "1.41421356...",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 424,
+   "category": "biology",
+   "question": "What is the cell theory?",
+   "answer": "Schleiden and Schwann",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 1225,
+   "category": "arithmetic",
+   "question": "What is 18 * 1?",
+   "answer": "18",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 705,
+   "category": "arithmetic",
+   "question": "What is 5 * 1?",
+   "answer": "5",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 744,
+   "category": "arithmetic",
+   "question": "What is 6 + 1?",
+   "answer": "7",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1318,
+   "category": "arithmetic",
+   "question": "What is 20 + 8?",
+   "answer": "28",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1051,
+   "category": "arithmetic",
+   "question": "What is 13 * 14?",
+   "answer": "182",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1112,
+   "category": "arithmetic",
+   "question": "What is 15 + 5?",
+   "answer": "20",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1268,
+   "category": "arithmetic",
+   "question": "What is 19 + 3?",
+   "answer": "22",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 894,
+   "category": "arithmetic",
+   "question": "What is 9 + 16?",
+   "answer": "25",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 332,
+   "category": "mathematics",
+   "question": "What is the volume of sphere?",
+   "answer": "(4/3) * \u03c0 * r^3",
+   "tokens_estimate": 11
+  },
+  {
+   "id": 606,
+   "category": "arithmetic",
+   "question": "What is 2 + 12?",
+   "answer": "14",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 177,
+   "category": "history",
+   "question": "Tell me the declaration of independence usa.",
+   "answer": "July 4, 1776",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 491,
+   "category": "astronomy",
+   "question": "Age of universe?",
+   "answer": "13.8 billion years",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 917,
+   "category": "arithmetic",
+   "question": "What is 10 * 7?",
+   "answer": "70",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1107,
+   "category": "arithmetic",
+   "question": "What is 15 * 2?",
+   "answer": "30",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 546,
+   "category": "arithmetic",
+   "question": "What is 1 + 2?",
+   "answer": "3",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 188,
+   "category": "history",
+   "question": "What is the first airplane flight?",
+   "answer": "Wright brothers, 1903",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 335,
+   "category": "mathematics",
+   "question": "Volume of sphere?",
+   "answer": "(4/3) * \u03c0 * r^3",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 218,
+   "category": "history",
+   "question": "Question: structure of DNA discovered? Answer:",
+   "answer": "Watson and Crick, 1953",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 1251,
+   "category": "arithmetic",
+   "question": "What is 18 * 14?",
+   "answer": "252",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 414,
+   "category": "literature",
+   "question": "Question: author of The Iliad? Answer:",
+   "answer": "Homer",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 926,
+   "category": "arithmetic",
+   "question": "What is 10 + 12?",
+   "answer": "22",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 94,
+   "category": "science",
+   "question": "Question: avogadro number? Answer:",
+   "answer": "6.02214076e23 mol^-1",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 1329,
+   "category": "arithmetic",
+   "question": "What is 20 * 13?",
+   "answer": "260",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 311,
+   "category": "mathematics",
+   "question": "Square root of 2?",
+   "answer": "1.41421356...",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 168,
+   "category": "history",
+   "question": "What is the world war 1 dates?",
+   "answer": "1914-1918",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 1003,
+   "category": "arithmetic",
+   "question": "What is 12 * 10?",
+   "answer": "120",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1337,
+   "category": "arithmetic",
+   "question": "What is 20 * 17?",
+   "answer": "340",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 154,
+   "category": "science",
+   "question": "Question: blood type universal recipient? Answer:",
+   "answer": "AB positive",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 1052,
+   "category": "arithmetic",
+   "question": "What is 13 + 15?",
+   "answer": "28",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1027,
+   "category": "arithmetic",
+   "question": "What is 13 * 2?",
+   "answer": "26",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 823,
+   "category": "arithmetic",
+   "question": "What is 7 * 20?",
+   "answer": "140",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 815,
+   "category": "arithmetic",
+   "question": "What is 7 * 16?",
+   "answer": "112",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 855,
+   "category": "arithmetic",
+   "question": "What is 8 * 16?",
+   "answer": "128",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 352,
+   "category": "mathematics",
+   "question": "What is the 2^10?",
+   "answer": "1024",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 525,
+   "category": "astronomy",
+   "question": "Tell me the planet known as red planet.",
+   "answer": "Mars",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 826,
+   "category": "arithmetic",
+   "question": "What is 8 + 2?",
+   "answer": "10",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 258,
+   "category": "technology",
+   "question": "Question: creator of JavaScript? Answer:",
+   "answer": "Brendan Eich",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 501,
+   "category": "astronomy",
+   "question": "Tell me the number of planets in solar system.",
+   "answer": "8 (Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune)",
+   "tokens_estimate": 18
+  },
+  {
+   "id": 440,
+   "category": "biology",
+   "question": "What is the chloroplast function?",
+   "answer": "photosynthesis in plant cells",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 888,
+   "category": "arithmetic",
+   "question": "What is 9 + 13?",
+   "answer": "22",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1026,
+   "category": "arithmetic",
+   "question": "What is 13 + 2?",
+   "answer": "15",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 149,
+   "category": "science",
+   "question": "Tell me the blood type universal donor.",
+   "answer": "O negative",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 1017,
+   "category": "arithmetic",
+   "question": "What is 12 * 17?",
+   "answer": "204",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 134,
+   "category": "science",
+   "question": "Question: number of bones in adult human? Answer:",
+   "answer": "206",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 291,
+   "category": "technology",
+   "question": "Meaning of rom?",
+   "answer": "Read Only Memory",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 884,
+   "category": "arithmetic",
+   "question": "What is 9 + 11?",
+   "answer": "20",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 109,
+   "category": "science",
+   "question": "Tell me the number of elements in periodic table.",
+   "answer": "118",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 1126,
+   "category": "arithmetic",
+   "question": "What is 15 + 12?",
+   "answer": "27",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 549,
+   "category": "arithmetic",
+   "question": "What is 1 * 3?",
+   "answer": "3",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 714,
+   "category": "arithmetic",
+   "question": "What is 5 + 6?",
+   "answer": "11",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 361,
+   "category": "literature",
+   "question": "Tell me the author of Romeo and Juliet.",
+   "answer": "William Shakespeare",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 192,
+   "category": "history",
+   "question": "What is the invention of telephone?",
+   "answer": "Alexander Graham Bell, 1876",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 580,
+   "category": "arithmetic",
+   "question": "What is 1 + 19?",
+   "answer": "20",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 924,
+   "category": "arithmetic",
+   "question": "What is 10 + 11?",
+   "answer": "21",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1098,
+   "category": "arithmetic",
+   "question": "What is 14 + 18?",
+   "answer": "32",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 710,
+   "category": "arithmetic",
+   "question": "What is 5 + 4?",
+   "answer": "9",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 32,
+   "category": "geography",
+   "question": "What is the capital of Brazil?",
+   "answer": "Brasilia",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 131,
+   "category": "science",
+   "question": "Dna structure?",
+   "answer": "double helix",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 27,
+   "category": "geography",
+   "question": "Capital of canada?",
+   "answer": "Ottawa",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 77,
+   "category": "geography",
+   "question": "Tell me the deepest ocean trench.",
+   "answer": "Mariana Trench",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 1119,
+   "category": "arithmetic",
+   "question": "What is 15 * 8?",
+   "answer": "120",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 56,
+   "category": "geography",
+   "question": "What is the largest ocean?",
+   "answer": "Pacific Ocean",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 356,
+   "category": "mathematics",
+   "question": "What is the log base 10 of 100?",
+   "answer": "2",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 472,
+   "category": "biology",
+   "question": "What is the blood groups?",
+   "answer": "A, B, AB, O with Rh factor +/-",
+   "tokens_estimate": 13
+  },
+  {
+   "id": 270,
+   "category": "technology",
+   "question": "Question: meaning of HTTP? Answer:",
+   "answer": "HyperText Transfer Protocol",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 1220,
+   "category": "arithmetic",
+   "question": "What is 17 + 19?",
+   "answer": "36",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 170,
+   "category": "history",
+   "question": "Question: world war 1 dates? Answer:",
+   "answer": "1914-1918",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 1192,
+   "category": "arithmetic",
+   "question": "What is 17 + 5?",
+   "answer": "22",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 182,
+   "category": "history",
+   "question": "Question: french revolution start? Answer:",
+   "answer": "1789",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 205,
+   "category": "history",
+   "question": "Tell me the first computer programmer.",
+   "answer": "Ada Lovelace",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 128,
+   "category": "science",
+   "question": "What is the DNA structure?",
+   "answer": "double helix",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 1246,
+   "category": "arithmetic",
+   "question": "What is 18 + 12?",
+   "answer": "30",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 675,
+   "category": "arithmetic",
+   "question": "What is 4 * 6?",
+   "answer": "24",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1024,
+   "category": "arithmetic",
+   "question": "What is 13 + 1?",
+   "answer": "14",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 303,
+   "category": "mathematics",
+   "question": "Value of pi?",
+   "answer": "3.14159265359...",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 462,
+   "category": "biology",
+   "question": "Question: photosynthesis equation? Answer:",
+   "answer": "6CO2 + 6H2O + light -> C6H12O6 + 6O2",
+   "tokens_estimate": 13
+  },
+  {
+   "id": 791,
+   "category": "arithmetic",
+   "question": "What is 7 * 4?",
+   "answer": "28",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 665,
+   "category": "arithmetic",
+   "question": "What is 4 * 1?",
+   "answer": "4",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 407,
+   "category": "literature",
+   "question": "Author of crime and punishment?",
+   "answer": "Fyodor Dostoevsky",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 48,
+   "category": "geography",
+   "question": "What is the longest river?",
+   "answer": "Nile",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 1188,
+   "category": "arithmetic",
+   "question": "What is 17 + 3?",
+   "answer": "20",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 908,
+   "category": "arithmetic",
+   "question": "What is 10 + 3?",
+   "answer": "13",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 500,
+   "category": "astronomy",
+   "question": "What is the number of planets in solar system?",
+   "answer": "8 (Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune)",
+   "tokens_estimate": 18
+  },
+  {
+   "id": 1284,
+   "category": "arithmetic",
+   "question": "What is 19 + 11?",
+   "answer": "30",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 406,
+   "category": "literature",
+   "question": "Question: author of Crime and Punishment? Answer:",
+   "answer": "Fyodor Dostoevsky",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 753,
+   "category": "arithmetic",
+   "question": "What is 6 * 5?",
+   "answer": "30",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 142,
+   "category": "science",
+   "question": "Question: largest organ in human body? Answer:",
+   "answer": "skin",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 906,
+   "category": "arithmetic",
+   "question": "What is 10 + 2?",
+   "answer": "12",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 249,
+   "category": "technology",
+   "question": "Tell me the creator of Python.",
+   "answer": "Guido van Rossum",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 385,
+   "category": "literature",
+   "question": "Tell me the author of To Kill a Mockingbird.",
+   "answer": "Harper Lee",
+   "tokens_estimate": 11
+  },
+  {
+   "id": 891,
+   "category": "arithmetic",
+   "question": "What is 9 * 14?",
+   "answer": "126",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 158,
+   "category": "science",
+   "question": "Question: normal human body temperature? Answer:",
+   "answer": "37 degrees Celsius / 98.6 Fahrenheit",
+   "tokens_estimate": 12
+  },
+  {
+   "id": 458,
+   "category": "biology",
+   "question": "Question: RNA full form? Answer:",
+   "answer": "Ribonucleic Acid",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 281,
+   "category": "technology",
+   "question": "Tell me the meaning of GPU.",
+   "answer": "Graphics Processing Unit",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 749,
+   "category": "arithmetic",
+   "question": "What is 6 * 3?",
+   "answer": "18",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 608,
+   "category": "arithmetic",
+   "question": "What is 2 + 13?",
+   "answer": "15",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 240,
+   "category": "technology",
+   "question": "What is the founder of Tesla?",
+   "answer": "Elon Musk (joined), Martin Eberhard, Marc Tarpenning",
+   "tokens_estimate": 13
+  },
+  {
+   "id": 8,
+   "category": "geography",
+   "question": "What is the capital of Germany?",
+   "answer": "Berlin",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 720,
+   "category": "arithmetic",
+   "question": "What is 5 + 9?",
+   "answer": "14",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 460,
+   "category": "biology",
+   "question": "What is the photosynthesis equation?",
+   "answer": "6CO2 + 6H2O + light -> C6H12O6 + 6O2",
+   "tokens_estimate": 14
+  },
+  {
+   "id": 728,
+   "category": "arithmetic",
+   "question": "What is 5 + 13?",
+   "answer": "18",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 71,
+   "category": "geography",
+   "question": "Driest desert?",
+   "answer": "Atacama Desert",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1020,
+   "category": "arithmetic",
+   "question": "What is 12 + 19?",
+   "answer": "31",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 344,
+   "category": "mathematics",
+   "question": "What is the prime numbers?",
+   "answer": "2, 3, 5, 7, 11, 13, 17, 19, 23, 29...",
+   "tokens_estimate": 15
+  },
+  {
+   "id": 65,
+   "category": "geography",
+   "question": "Tell me the country with most islands.",
+   "answer": "Sweden",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 624,
+   "category": "arithmetic",
+   "question": "What is 3 + 1?",
+   "answer": "4",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1132,
+   "category": "arithmetic",
+   "question": "What is 15 + 15?",
+   "answer": "30",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1285,
+   "category": "arithmetic",
+   "question": "What is 19 * 11?",
+   "answer": "209",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 938,
+   "category": "arithmetic",
+   "question": "What is 10 + 18?",
+   "answer": "28",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1092,
+   "category": "arithmetic",
+   "question": "What is 14 + 15?",
+   "answer": "29",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 725,
+   "category": "arithmetic",
+   "question": "What is 5 * 11?",
+   "answer": "55",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1196,
+   "category": "arithmetic",
+   "question": "What is 17 + 7?",
+   "answer": "24",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 328,
+   "category": "mathematics",
+   "question": "What is the circumference of circle?",
+   "answer": "2 * \u03c0 * r",
+   "tokens_estimate": 11
+  },
+  {
+   "id": 319,
+   "category": "mathematics",
+   "question": "Pythagorean theorem?",
+   "answer": "a^2 + b^2 = c^2",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 305,
+   "category": "mathematics",
+   "question": "Tell me the value of e.",
+   "answer": "2.71828182846...",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 918,
+   "category": "arithmetic",
+   "question": "What is 10 + 8?",
+   "answer": "18",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1275,
+   "category": "arithmetic",
+   "question": "What is 19 * 6?",
+   "answer": "114",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 718,
+   "category": "arithmetic",
+   "question": "What is 5 + 8?",
+   "answer": "13",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 397,
+   "category": "literature",
+   "question": "Tell me the author of Moby Dick.",
+   "answer": "Herman Melville",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 1122,
+   "category": "arithmetic",
+   "question": "What is 15 + 10?",
+   "answer": "25",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1104,
+   "category": "arithmetic",
+   "question": "What is 15 + 1?",
+   "answer": "16",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1166,
+   "category": "arithmetic",
+   "question": "What is 16 + 12?",
+   "answer": "28",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 399,
+   "category": "literature",
+   "question": "Author of moby dick?",
+   "answer": "Herman Melville",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 20,
+   "category": "geography",
+   "question": "What is the capital of UK?",
+   "answer": "London",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 185,
+   "category": "history",
+   "question": "Tell me the fall of berlin wall.",
+   "answer": "1989",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 340,
+   "category": "mathematics",
+   "question": "What is the fibonacci sequence?",
+   "answer": "0, 1, 1, 2, 3, 5, 8, 13, 21, 34...",
+   "tokens_estimate": 15
+  },
+  {
+   "id": 771,
+   "category": "arithmetic",
+   "question": "What is 6 * 14?",
+   "answer": "84",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 956,
+   "category": "arithmetic",
+   "question": "What is 11 + 7?",
+   "answer": "18",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 37,
+   "category": "geography",
+   "question": "Tell me the capital of India.",
+   "answer": "New Delhi",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 486,
+   "category": "astronomy",
+   "question": "Question: second closest star? Answer:",
+   "answer": "Proxima Centauri, 4.24 light years",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 436,
+   "category": "biology",
+   "question": "What is the mitochondria function?",
+   "answer": "powerhouse of the cell, ATP production",
+   "tokens_estimate": 11
+  },
+  {
+   "id": 239,
+   "category": "technology",
+   "question": "Founder of amazon?",
+   "answer": "Jeff Bezos",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 709,
+   "category": "arithmetic",
+   "question": "What is 5 * 3?",
+   "answer": "15",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1101,
+   "category": "arithmetic",
+   "question": "What is 14 * 19?",
+   "answer": "266",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 650,
+   "category": "arithmetic",
+   "question": "What is 3 + 14?",
+   "answer": "17",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 160,
+   "category": "history",
+   "question": "What is the first man on moon?",
+   "answer": "Neil Armstrong, 1969",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 153,
+   "category": "science",
+   "question": "Tell me the blood type universal recipient.",
+   "answer": "AB positive",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 1222,
+   "category": "arithmetic",
+   "question": "What is 17 + 20?",
+   "answer": "37",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 695,
+   "category": "arithmetic",
+   "question": "What is 4 * 16?",
+   "answer": "64",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 4,
+   "category": "geography",
+   "question": "What is the capital of Japan?",
+   "answer": "Tokyo",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 827,
+   "category": "arithmetic",
+   "question": "What is 8 * 2?",
+   "answer": "16",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1257,
+   "category": "arithmetic",
+   "question": "What is 18 * 17?",
+   "answer": "306",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 302,
+   "category": "mathematics",
+   "question": "Question: value of pi? Answer:",
+   "answer": "3.14159265359...",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 762,
+   "category": "arithmetic",
+   "question": "What is 6 + 10?",
+   "answer": "16",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1074,
+   "category": "arithmetic",
+   "question": "What is 14 + 6?",
+   "answer": "20",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 766,
+   "category": "arithmetic",
+   "question": "What is 6 + 12?",
+   "answer": "18",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1201,
+   "category": "arithmetic",
+   "question": "What is 17 * 9?",
+   "answer": "153",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 106,
+   "category": "science",
+   "question": "Question: human chromosome count? Answer:",
+   "answer": "46 chromosomes (23 pairs)",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 520,
+   "category": "astronomy",
+   "question": "What is the coldest planet?",
+   "answer": "Uranus",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 1167,
+   "category": "arithmetic",
+   "question": "What is 16 * 12?",
+   "answer": "192",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 614,
+   "category": "arithmetic",
+   "question": "What is 2 + 16?",
+   "answer": "18",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 211,
+   "category": "history",
+   "question": "Theory of relativity?",
+   "answer": "Albert Einstein, 1905/1915",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 379,
+   "category": "literature",
+   "question": "Author of pride and prejudice?",
+   "answer": "Jane Austen",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 269,
+   "category": "technology",
+   "question": "Tell me the meaning of HTTP.",
+   "answer": "HyperText Transfer Protocol",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 58,
+   "category": "geography",
+   "question": "Question: largest ocean? Answer:",
+   "answer": "Pacific Ocean",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 1070,
+   "category": "arithmetic",
+   "question": "What is 14 + 4?",
+   "answer": "18",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 550,
+   "category": "arithmetic",
+   "question": "What is 1 + 4?",
+   "answer": "5",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1303,
+   "category": "arithmetic",
+   "question": "What is 19 * 20?",
+   "answer": "380",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 348,
+   "category": "mathematics",
+   "question": "What is the factorial of 5?",
+   "answer": "120",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 45,
+   "category": "geography",
+   "question": "Tell me the most populous country.",
+   "answer": "India",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 470,
+   "category": "biology",
+   "question": "Question: number of human genes? Answer:",
+   "answer": "approximately 20,000-25,000",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 494,
+   "category": "astronomy",
+   "question": "Question: age of earth? Answer:",
+   "answer": "4.54 billion years",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 169,
+   "category": "history",
+   "question": "Tell me the world war 1 dates.",
+   "answer": "1914-1918",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 885,
+   "category": "arithmetic",
+   "question": "What is 9 * 11?",
+   "answer": "99",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 201,
+   "category": "history",
+   "question": "Tell me the discovery of penicillin.",
+   "answer": "Alexander Fleming, 1928",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 12,
+   "category": "geography",
+   "question": "What is the capital of Italy?",
+   "answer": "Rome",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 569,
+   "category": "arithmetic",
+   "question": "What is 1 * 13?",
+   "answer": "13",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 541,
+   "category": "astronomy",
+   "question": "Tell me the light year definition.",
+   "answer": "distance light travels in one year, ~9.46 trillion km",
+   "tokens_estimate": 15
+  },
+  {
+   "id": 947,
+   "category": "arithmetic",
+   "question": "What is 11 * 2?",
+   "answer": "22",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 232,
+   "category": "technology",
+   "question": "What is the founder of Google?",
+   "answer": "Larry Page and Sergey Brin",
+   "tokens_estimate": 11
+  },
+  {
+   "id": 1041,
+   "category": "arithmetic",
+   "question": "What is 13 * 9?",
+   "answer": "117",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 527,
+   "category": "astronomy",
+   "question": "Planet known as red planet?",
+   "answer": "Mars",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 602,
+   "category": "arithmetic",
+   "question": "What is 2 + 10?",
+   "answer": "12",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 164,
+   "category": "history",
+   "question": "What is the first woman in space?",
+   "answer": "Valentina Tereshkova, 1963",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 1072,
+   "category": "arithmetic",
+   "question": "What is 14 + 5?",
+   "answer": "19",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1087,
+   "category": "arithmetic",
+   "question": "What is 14 * 12?",
+   "answer": "168",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1341,
+   "category": "arithmetic",
+   "question": "What is 20 * 19?",
+   "answer": "380",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 484,
+   "category": "astronomy",
+   "question": "What is the second closest star?",
+   "answer": "Proxima Centauri, 4.24 light years",
+   "tokens_estimate": 11
+  },
+  {
+   "id": 172,
+   "category": "history",
+   "question": "What is the world war 2 dates?",
+   "answer": "1939-1945",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 405,
+   "category": "literature",
+   "question": "Tell me the author of Crime and Punishment.",
+   "answer": "Fyodor Dostoevsky",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 533,
+   "category": "astronomy",
+   "question": "Tell me the earth's moon.",
+   "answer": "The Moon",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 1304,
+   "category": "arithmetic",
+   "question": "What is 20 + 1?",
+   "answer": "21",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1195,
+   "category": "arithmetic",
+   "question": "What is 17 * 6?",
+   "answer": "102",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 479,
+   "category": "biology",
+   "question": "Photosynthesis occurs in?",
+   "answer": "chloroplasts",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 817,
+   "category": "arithmetic",
+   "question": "What is 7 * 17?",
+   "answer": "119",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 487,
+   "category": "astronomy",
+   "question": "Second closest star?",
+   "answer": "Proxima Centauri, 4.24 light years",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 1202,
+   "category": "arithmetic",
+   "question": "What is 17 + 10?",
+   "answer": "27",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 970,
+   "category": "arithmetic",
+   "question": "What is 11 + 14?",
+   "answer": "25",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 400,
+   "category": "literature",
+   "question": "What is the author of War and Peace?",
+   "answer": "Leo Tolstoy",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 1283,
+   "category": "arithmetic",
+   "question": "What is 19 * 10?",
+   "answer": "190",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 504,
+   "category": "astronomy",
+   "question": "What is the largest planet?",
+   "answer": "Jupiter",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 532,
+   "category": "astronomy",
+   "question": "What is the earth's moon?",
+   "answer": "The Moon",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 573,
+   "category": "arithmetic",
+   "question": "What is 1 * 15?",
+   "answer": "15",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 662,
+   "category": "arithmetic",
+   "question": "What is 3 + 20?",
+   "answer": "23",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 660,
+   "category": "arithmetic",
+   "question": "What is 3 + 19?",
+   "answer": "22",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 756,
+   "category": "arithmetic",
+   "question": "What is 6 + 7?",
+   "answer": "13",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1110,
+   "category": "arithmetic",
+   "question": "What is 15 + 4?",
+   "answer": "19",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 140,
+   "category": "science",
+   "question": "What is the largest organ in human body?",
+   "answer": "skin",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 488,
+   "category": "astronomy",
+   "question": "What is the age of universe?",
+   "answer": "13.8 billion years",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 1258,
+   "category": "arithmetic",
+   "question": "What is 18 + 18?",
+   "answer": "36",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 13,
+   "category": "geography",
+   "question": "Tell me the capital of Italy.",
+   "answer": "Rome",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 1254,
+   "category": "arithmetic",
+   "question": "What is 18 + 16?",
+   "answer": "34",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 528,
+   "category": "astronomy",
+   "question": "What is the planet with rings?",
+   "answer": "Saturn (most prominent), also Jupiter, Uranus, Neptune",
+   "tokens_estimate": 13
+  },
+  {
+   "id": 1158,
+   "category": "arithmetic",
+   "question": "What is 16 + 8?",
+   "answer": "24",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1328,
+   "category": "arithmetic",
+   "question": "What is 20 + 13?",
+   "answer": "33",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 998,
+   "category": "arithmetic",
+   "question": "What is 12 + 8?",
+   "answer": "20",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1121,
+   "category": "arithmetic",
+   "question": "What is 15 * 9?",
+   "answer": "135",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 64,
+   "category": "geography",
+   "question": "What is the country with most islands?",
+   "answer": "Sweden",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 293,
+   "category": "technology",
+   "question": "Tell me the meaning of AI.",
+   "answer": "Artificial Intelligence",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 641,
+   "category": "arithmetic",
+   "question": "What is 3 * 9?",
+   "answer": "27",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 623,
+   "category": "arithmetic",
+   "question": "What is 2 * 20?",
+   "answer": "40",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1212,
+   "category": "arithmetic",
+   "question": "What is 17 + 15?",
+   "answer": "32",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1078,
+   "category": "arithmetic",
+   "question": "What is 14 + 8?",
+   "answer": "22",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 668,
+   "category": "arithmetic",
+   "question": "What is 4 + 3?",
+   "answer": "7",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1203,
+   "category": "arithmetic",
+   "question": "What is 17 * 10?",
+   "answer": "170",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1164,
+   "category": "arithmetic",
+   "question": "What is 16 + 11?",
+   "answer": "27",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 649,
+   "category": "arithmetic",
+   "question": "What is 3 * 13?",
+   "answer": "39",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 729,
+   "category": "arithmetic",
+   "question": "What is 5 * 13?",
+   "answer": "65",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 811,
+   "category": "arithmetic",
+   "question": "What is 7 * 14?",
+   "answer": "98",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 208,
+   "category": "history",
+   "question": "What is the theory of relativity?",
+   "answer": "Albert Einstein, 1905/1915",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 165,
+   "category": "history",
+   "question": "Tell me the first woman in space.",
+   "answer": "Valentina Tereshkova, 1963",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 1200,
+   "category": "arithmetic",
+   "question": "What is 17 + 9?",
+   "answer": "26",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 966,
+   "category": "arithmetic",
+   "question": "What is 11 + 12?",
+   "answer": "23",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1082,
+   "category": "arithmetic",
+   "question": "What is 14 + 10?",
+   "answer": "24",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1177,
+   "category": "arithmetic",
+   "question": "What is 16 * 17?",
+   "answer": "272",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1180,
+   "category": "arithmetic",
+   "question": "What is 16 + 19?",
+   "answer": "35",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1206,
+   "category": "arithmetic",
+   "question": "What is 17 + 12?",
+   "answer": "29",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 877,
+   "category": "arithmetic",
+   "question": "What is 9 * 7?",
+   "answer": "63",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 138,
+   "category": "science",
+   "question": "Question: number of bones in baby? Answer:",
+   "answer": "270",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 853,
+   "category": "arithmetic",
+   "question": "What is 8 * 15?",
+   "answer": "120",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 409,
+   "category": "literature",
+   "question": "Tell me the author of The Odyssey.",
+   "answer": "Homer",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 1334,
+   "category": "arithmetic",
+   "question": "What is 20 + 16?",
+   "answer": "36",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1168,
+   "category": "arithmetic",
+   "question": "What is 16 + 13?",
+   "answer": "29",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 207,
+   "category": "history",
+   "question": "First computer programmer?",
+   "answer": "Ada Lovelace",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 1216,
+   "category": "arithmetic",
+   "question": "What is 17 + 17?",
+   "answer": "34",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 378,
+   "category": "literature",
+   "question": "Question: author of Pride and Prejudice? Answer:",
+   "answer": "Jane Austen",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 7,
+   "category": "geography",
+   "question": "Capital of japan?",
+   "answer": "Tokyo",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 268,
+   "category": "technology",
+   "question": "What is the meaning of HTTP?",
+   "answer": "HyperText Transfer Protocol",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 616,
+   "category": "arithmetic",
+   "question": "What is 2 + 17?",
+   "answer": "19",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 271,
+   "category": "technology",
+   "question": "Meaning of http?",
+   "answer": "HyperText Transfer Protocol",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 273,
+   "category": "technology",
+   "question": "Tell me the meaning of URL.",
+   "answer": "Uniform Resource Locator",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 936,
+   "category": "arithmetic",
+   "question": "What is 10 + 17?",
+   "answer": "27",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 431,
+   "category": "biology",
+   "question": "Germ theory of disease?",
+   "answer": "Louis Pasteur, Robert Koch",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 724,
+   "category": "arithmetic",
+   "question": "What is 5 + 11?",
+   "answer": "16",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1159,
+   "category": "arithmetic",
+   "question": "What is 16 * 8?",
+   "answer": "128",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 238,
+   "category": "technology",
+   "question": "Question: founder of Amazon? Answer:",
+   "answer": "Jeff Bezos",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 571,
+   "category": "arithmetic",
+   "question": "What is 1 * 14?",
+   "answer": "14",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 420,
+   "category": "biology",
+   "question": "What is the theory of evolution?",
+   "answer": "Charles Darwin",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 1054,
+   "category": "arithmetic",
+   "question": "What is 13 + 16?",
+   "answer": "29",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1023,
+   "category": "arithmetic",
+   "question": "What is 12 * 20?",
+   "answer": "240",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1120,
+   "category": "arithmetic",
+   "question": "What is 15 + 9?",
+   "answer": "24",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 911,
+   "category": "arithmetic",
+   "question": "What is 10 * 4?",
+   "answer": "40",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1227,
+   "category": "arithmetic",
+   "question": "What is 18 * 2?",
+   "answer": "36",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 529,
+   "category": "astronomy",
+   "question": "Tell me the planet with rings.",
+   "answer": "Saturn (most prominent), also Jupiter, Uranus, Neptune",
+   "tokens_estimate": 13
+  },
+  {
+   "id": 968,
+   "category": "arithmetic",
+   "question": "What is 11 + 13?",
+   "answer": "24",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 511,
+   "category": "astronomy",
+   "question": "Smallest planet?",
+   "answer": "Mercury",
+   "tokens_estimate": 3
+  },
+  {
+   "id": 655,
+   "category": "arithmetic",
+   "question": "What is 3 * 16?",
+   "answer": "48",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 76,
+   "category": "geography",
+   "question": "What is the deepest ocean trench?",
+   "answer": "Mariana Trench",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 256,
+   "category": "technology",
+   "question": "What is the creator of JavaScript?",
+   "answer": "Brendan Eich",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 483,
+   "category": "astronomy",
+   "question": "Closest star to earth?",
+   "answer": "Sun",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 174,
+   "category": "history",
+   "question": "Question: world war 2 dates? Answer:",
+   "answer": "1939-1945",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 31,
+   "category": "geography",
+   "question": "Capital of australia?",
+   "answer": "Canberra",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 2,
+   "category": "geography",
+   "question": "Question: capital of France? Answer:",
+   "answer": "Paris",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 121,
+   "category": "science",
+   "question": "Tell me the chemical formula of water.",
+   "answer": "H2O",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 696,
+   "category": "arithmetic",
+   "question": "What is 4 + 17?",
+   "answer": "21",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 774,
+   "category": "arithmetic",
+   "question": "What is 6 + 16?",
+   "answer": "22",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 318,
+   "category": "mathematics",
+   "question": "Question: pythagorean theorem? Answer:",
+   "answer": "a^2 + b^2 = c^2",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 535,
+   "category": "astronomy",
+   "question": "Earth's moon?",
+   "answer": "The Moon",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1248,
+   "category": "arithmetic",
+   "question": "What is 18 + 13?",
+   "answer": "31",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 62,
+   "category": "geography",
+   "question": "Question: smallest country? Answer:",
+   "answer": "Vatican City",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 1089,
+   "category": "arithmetic",
+   "question": "What is 14 * 13?",
+   "answer": "182",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 70,
+   "category": "geography",
+   "question": "Question: driest desert? Answer:",
+   "answer": "Atacama Desert",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 840,
+   "category": "arithmetic",
+   "question": "What is 8 + 9?",
+   "answer": "17",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 195,
+   "category": "history",
+   "question": "Invention of telephone?",
+   "answer": "Alexander Graham Bell, 1876",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 955,
+   "category": "arithmetic",
+   "question": "What is 11 * 6?",
+   "answer": "66",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 646,
+   "category": "arithmetic",
+   "question": "What is 3 + 12?",
+   "answer": "15",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 228,
+   "category": "technology",
+   "question": "What is the founder of Apple?",
+   "answer": "Steve Jobs, Steve Wozniak, Ronald Wayne",
+   "tokens_estimate": 12
+  },
+  {
+   "id": 677,
+   "category": "arithmetic",
+   "question": "What is 4 * 7?",
+   "answer": "28",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1207,
+   "category": "arithmetic",
+   "question": "What is 17 * 12?",
+   "answer": "204",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 481,
+   "category": "astronomy",
+   "question": "Tell me the closest star to earth.",
+   "answer": "Sun",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 1174,
+   "category": "arithmetic",
+   "question": "What is 16 + 16?",
+   "answer": "32",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1178,
+   "category": "arithmetic",
+   "question": "What is 16 + 18?",
+   "answer": "34",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 147,
+   "category": "science",
+   "question": "Hardest substance in human body?",
+   "answer": "tooth enamel",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 555,
+   "category": "arithmetic",
+   "question": "What is 1 * 6?",
+   "answer": "6",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1300,
+   "category": "arithmetic",
+   "question": "What is 19 + 19?",
+   "answer": "38",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 592,
+   "category": "arithmetic",
+   "question": "What is 2 + 5?",
+   "answer": "7",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 456,
+   "category": "biology",
+   "question": "What is the RNA full form?",
+   "answer": "Ribonucleic Acid",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 1293,
+   "category": "arithmetic",
+   "question": "What is 19 * 15?",
+   "answer": "285",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 225,
+   "category": "technology",
+   "question": "Tell me the founder of Microsoft.",
+   "answer": "Bill Gates and Paul Allen",
+   "tokens_estimate": 11
+  },
+  {
+   "id": 585,
+   "category": "arithmetic",
+   "question": "What is 2 * 1?",
+   "answer": "2",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 446,
+   "category": "biology",
+   "question": "Question: ribosome function? Answer:",
+   "answer": "protein synthesis",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 206,
+   "category": "history",
+   "question": "Question: first computer programmer? Answer:",
+   "answer": "Ada Lovelace",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 522,
+   "category": "astronomy",
+   "question": "Question: coldest planet? Answer:",
+   "answer": "Uranus",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 21,
+   "category": "geography",
+   "question": "Tell me the capital of UK.",
+   "answer": "London",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 338,
+   "category": "mathematics",
+   "question": "Question: euler's identity? Answer:",
+   "answer": "e^(i\u03c0) + 1 = 0",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 34,
+   "category": "geography",
+   "question": "Question: capital of Brazil? Answer:",
+   "answer": "Brasilia",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 17,
+   "category": "geography",
+   "question": "Tell me the capital of Spain.",
+   "answer": "Madrid",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 976,
+   "category": "arithmetic",
+   "question": "What is 11 + 17?",
+   "answer": "28",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 786,
+   "category": "arithmetic",
+   "question": "What is 7 + 2?",
+   "answer": "9",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 839,
+   "category": "arithmetic",
+   "question": "What is 8 * 8?",
+   "answer": "64",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 925,
+   "category": "arithmetic",
+   "question": "What is 10 * 11?",
+   "answer": "110",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 902,
+   "category": "arithmetic",
+   "question": "What is 9 + 20?",
+   "answer": "29",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 145,
+   "category": "science",
+   "question": "Tell me the hardest substance in human body.",
+   "answer": "tooth enamel",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 620,
+   "category": "arithmetic",
+   "question": "What is 2 + 19?",
+   "answer": "21",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 721,
+   "category": "arithmetic",
+   "question": "What is 5 * 9?",
+   "answer": "45",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 985,
+   "category": "arithmetic",
+   "question": "What is 12 * 1?",
+   "answer": "12",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 577,
+   "category": "arithmetic",
+   "question": "What is 1 * 17?",
+   "answer": "17",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 499,
+   "category": "astronomy",
+   "question": "Age of sun?",
+   "answer": "4.6 billion years",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 882,
+   "category": "arithmetic",
+   "question": "What is 9 + 10?",
+   "answer": "19",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 967,
+   "category": "arithmetic",
+   "question": "What is 11 * 12?",
+   "answer": "132",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 203,
+   "category": "history",
+   "question": "Discovery of penicillin?",
+   "answer": "Alexander Fleming, 1928",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 912,
+   "category": "arithmetic",
+   "question": "What is 10 + 5?",
+   "answer": "15",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1140,
+   "category": "arithmetic",
+   "question": "What is 15 + 19?",
+   "answer": "34",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 834,
+   "category": "arithmetic",
+   "question": "What is 8 + 6?",
+   "answer": "14",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 112,
+   "category": "science",
+   "question": "What is the atomic number of carbon?",
+   "answer": "6",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 463,
+   "category": "biology",
+   "question": "Photosynthesis equation?",
+   "answer": "6CO2 + 6H2O + light -> C6H12O6 + 6O2",
+   "tokens_estimate": 11
+  },
+  {
+   "id": 120,
+   "category": "science",
+   "question": "What is the chemical formula of water?",
+   "answer": "H2O",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 1287,
+   "category": "arithmetic",
+   "question": "What is 19 * 12?",
+   "answer": "228",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 829,
+   "category": "arithmetic",
+   "question": "What is 8 * 3?",
+   "answer": "24",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1234,
+   "category": "arithmetic",
+   "question": "What is 18 + 6?",
+   "answer": "24",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1210,
+   "category": "arithmetic",
+   "question": "What is 17 + 14?",
+   "answer": "31",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1096,
+   "category": "arithmetic",
+   "question": "What is 14 + 17?",
+   "answer": "31",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 33,
+   "category": "geography",
+   "question": "Tell me the capital of Brazil.",
+   "answer": "Brasilia",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 582,
+   "category": "arithmetic",
+   "question": "What is 1 + 20?",
+   "answer": "21",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 49,
+   "category": "geography",
+   "question": "Tell me the longest river.",
+   "answer": "Nile",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 841,
+   "category": "arithmetic",
+   "question": "What is 8 * 9?",
+   "answer": "72",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 382,
+   "category": "literature",
+   "question": "Question: author of The Great Gatsby? Answer:",
+   "answer": "F. Scott Fitzgerald",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 444,
+   "category": "biology",
+   "question": "What is the ribosome function?",
+   "answer": "protein synthesis",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 953,
+   "category": "arithmetic",
+   "question": "What is 11 * 5?",
+   "answer": "55",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 775,
+   "category": "arithmetic",
+   "question": "What is 6 * 16?",
+   "answer": "96",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 960,
+   "category": "arithmetic",
+   "question": "What is 11 + 9?",
+   "answer": "20",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 622,
+   "category": "arithmetic",
+   "question": "What is 2 + 20?",
+   "answer": "22",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 408,
+   "category": "literature",
+   "question": "What is the author of The Odyssey?",
+   "answer": "Homer",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 209,
+   "category": "history",
+   "question": "Tell me the theory of relativity.",
+   "answer": "Albert Einstein, 1905/1915",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 66,
+   "category": "geography",
+   "question": "Question: country with most islands? Answer:",
+   "answer": "Sweden",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 450,
+   "category": "biology",
+   "question": "Question: nucleus function? Answer:",
+   "answer": "contains genetic material (DNA)",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 18,
+   "category": "geography",
+   "question": "Question: capital of Spain? Answer:",
+   "answer": "Madrid",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 492,
+   "category": "astronomy",
+   "question": "What is the age of earth?",
+   "answer": "4.54 billion years",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 422,
+   "category": "biology",
+   "question": "Question: theory of evolution? Answer:",
+   "answer": "Charles Darwin",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 552,
+   "category": "arithmetic",
+   "question": "What is 1 + 5?",
+   "answer": "6",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 252,
+   "category": "technology",
+   "question": "What is the creator of Java?",
+   "answer": "James Gosling",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 1269,
+   "category": "arithmetic",
+   "question": "What is 19 * 3?",
+   "answer": "57",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 331,
+   "category": "mathematics",
+   "question": "Circumference of circle?",
+   "answer": "2 * \u03c0 * r",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 92,
+   "category": "science",
+   "question": "What is the avogadro number?",
+   "answer": "6.02214076e23 mol^-1",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 914,
+   "category": "arithmetic",
+   "question": "What is 10 + 6?",
+   "answer": "16",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 951,
+   "category": "arithmetic",
+   "question": "What is 11 * 4?",
+   "answer": "44",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 296,
+   "category": "technology",
+   "question": "What is the meaning of ML?",
+   "answer": "Machine Learning",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 181,
+   "category": "history",
+   "question": "Tell me the french revolution start.",
+   "answer": "1789",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 163,
+   "category": "history",
+   "question": "First man on moon?",
+   "answer": "Neil Armstrong, 1969",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 828,
+   "category": "arithmetic",
+   "question": "What is 8 + 3?",
+   "answer": "11",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 123,
+   "category": "science",
+   "question": "Chemical formula of water?",
+   "answer": "H2O",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 909,
+   "category": "arithmetic",
+   "question": "What is 10 * 3?",
+   "answer": "30",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 653,
+   "category": "arithmetic",
+   "question": "What is 3 * 15?",
+   "answer": "45",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 604,
+   "category": "arithmetic",
+   "question": "What is 2 + 11?",
+   "answer": "13",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 342,
+   "category": "mathematics",
+   "question": "Question: fibonacci sequence? Answer:",
+   "answer": "0, 1, 1, 2, 3, 5, 8, 13, 21, 34...",
+   "tokens_estimate": 14
+  },
+  {
+   "id": 875,
+   "category": "arithmetic",
+   "question": "What is 9 * 6?",
+   "answer": "54",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1332,
+   "category": "arithmetic",
+   "question": "What is 20 + 15?",
+   "answer": "35",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 726,
+   "category": "arithmetic",
+   "question": "What is 5 + 12?",
+   "answer": "17",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 518,
+   "category": "astronomy",
+   "question": "Question: hottest planet? Answer:",
+   "answer": "Venus",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 24,
+   "category": "geography",
+   "question": "What is the capital of Canada?",
+   "answer": "Ottawa",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 659,
+   "category": "arithmetic",
+   "question": "What is 3 * 18?",
+   "answer": "54",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 51,
+   "category": "geography",
+   "question": "Longest river?",
+   "answer": "Nile",
+   "tokens_estimate": 3
+  },
+  {
+   "id": 959,
+   "category": "arithmetic",
+   "question": "What is 11 * 8?",
+   "answer": "88",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 25,
+   "category": "geography",
+   "question": "Tell me the capital of Canada.",
+   "answer": "Ottawa",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 384,
+   "category": "literature",
+   "question": "What is the author of To Kill a Mockingbird?",
+   "answer": "Harper Lee",
+   "tokens_estimate": 11
+  },
+  {
+   "id": 927,
+   "category": "arithmetic",
+   "question": "What is 10 * 12?",
+   "answer": "120",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1097,
+   "category": "arithmetic",
+   "question": "What is 14 * 17?",
+   "answer": "238",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 294,
+   "category": "technology",
+   "question": "Question: meaning of AI? Answer:",
+   "answer": "Artificial Intelligence",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 942,
+   "category": "arithmetic",
+   "question": "What is 10 + 20?",
+   "answer": "30",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 289,
+   "category": "technology",
+   "question": "Tell me the meaning of ROM.",
+   "answer": "Read Only Memory",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 1214,
+   "category": "arithmetic",
+   "question": "What is 17 + 16?",
+   "answer": "33",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 760,
+   "category": "arithmetic",
+   "question": "What is 6 + 9?",
+   "answer": "15",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 526,
+   "category": "astronomy",
+   "question": "Question: planet known as red planet? Answer:",
+   "answer": "Mars",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 982,
+   "category": "arithmetic",
+   "question": "What is 11 + 20?",
+   "answer": "31",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1272,
+   "category": "arithmetic",
+   "question": "What is 19 + 5?",
+   "answer": "24",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 437,
+   "category": "biology",
+   "question": "Tell me the mitochondria function.",
+   "answer": "powerhouse of the cell, ATP production",
+   "tokens_estimate": 11
+  },
+  {
+   "id": 53,
+   "category": "geography",
+   "question": "Tell me the highest mountain.",
+   "answer": "Mount Everest",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 354,
+   "category": "mathematics",
+   "question": "Question: 2^10? Answer:",
+   "answer": "1024",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 603,
+   "category": "arithmetic",
+   "question": "What is 2 * 10?",
+   "answer": "20",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 265,
+   "category": "technology",
+   "question": "Tell me the meaning of HTML.",
+   "answer": "HyperText Markup Language",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 42,
+   "category": "geography",
+   "question": "Question: largest country by area? Answer:",
+   "answer": "Russia",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 969,
+   "category": "arithmetic",
+   "question": "What is 11 * 13?",
+   "answer": "143",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 312,
+   "category": "mathematics",
+   "question": "What is the golden ratio?",
+   "answer": "1.61803398875...",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 804,
+   "category": "arithmetic",
+   "question": "What is 7 + 11?",
+   "answer": "18",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1310,
+   "category": "arithmetic",
+   "question": "What is 20 + 4?",
+   "answer": "24",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 963,
+   "category": "arithmetic",
+   "question": "What is 11 * 10?",
+   "answer": "110",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1238,
+   "category": "arithmetic",
+   "question": "What is 18 + 8?",
+   "answer": "26",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 801,
+   "category": "arithmetic",
+   "question": "What is 7 * 9?",
+   "answer": "63",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1260,
+   "category": "arithmetic",
+   "question": "What is 18 + 19?",
+   "answer": "37",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 848,
+   "category": "arithmetic",
+   "question": "What is 8 + 13?",
+   "answer": "21",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1044,
+   "category": "arithmetic",
+   "question": "What is 13 + 11?",
+   "answer": "24",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1028,
+   "category": "arithmetic",
+   "question": "What is 13 + 3?",
+   "answer": "16",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 558,
+   "category": "arithmetic",
+   "question": "What is 1 + 8?",
+   "answer": "9",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1291,
+   "category": "arithmetic",
+   "question": "What is 19 * 14?",
+   "answer": "266",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1127,
+   "category": "arithmetic",
+   "question": "What is 15 * 12?",
+   "answer": "180",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 772,
+   "category": "arithmetic",
+   "question": "What is 6 + 15?",
+   "answer": "21",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 871,
+   "category": "arithmetic",
+   "question": "What is 9 * 4?",
+   "answer": "36",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1091,
+   "category": "arithmetic",
+   "question": "What is 14 * 14?",
+   "answer": "196",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 952,
+   "category": "arithmetic",
+   "question": "What is 11 + 5?",
+   "answer": "16",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 941,
+   "category": "arithmetic",
+   "question": "What is 10 * 19?",
+   "answer": "190",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 473,
+   "category": "biology",
+   "question": "Tell me the blood groups.",
+   "answer": "A, B, AB, O with Rh factor +/-",
+   "tokens_estimate": 13
+  },
+  {
+   "id": 1057,
+   "category": "arithmetic",
+   "question": "What is 13 * 17?",
+   "answer": "221",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 104,
+   "category": "science",
+   "question": "What is the human chromosome count?",
+   "answer": "46 chromosomes (23 pairs)",
+   "tokens_estimate": 10
+  },
+  {
+   "id": 763,
+   "category": "arithmetic",
+   "question": "What is 6 * 10?",
+   "answer": "60",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 141,
+   "category": "science",
+   "question": "Tell me the largest organ in human body.",
+   "answer": "skin",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 285,
+   "category": "technology",
+   "question": "Tell me the meaning of RAM.",
+   "answer": "Random Access Memory",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 146,
+   "category": "science",
+   "question": "Question: hardest substance in human body? Answer:",
+   "answer": "tooth enamel",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 152,
+   "category": "science",
+   "question": "What is the blood type universal recipient?",
+   "answer": "AB positive",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 429,
+   "category": "biology",
+   "question": "Tell me the germ theory of disease.",
+   "answer": "Louis Pasteur, Robert Koch",
+   "tokens_estimate": 11
+  },
+  {
+   "id": 915,
+   "category": "arithmetic",
+   "question": "What is 10 * 6?",
+   "answer": "60",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 773,
+   "category": "arithmetic",
+   "question": "What is 6 * 15?",
+   "answer": "90",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 412,
+   "category": "literature",
+   "question": "What is the author of The Iliad?",
+   "answer": "Homer",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 1262,
+   "category": "arithmetic",
+   "question": "What is 18 + 20?",
+   "answer": "38",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 768,
+   "category": "arithmetic",
+   "question": "What is 6 + 13?",
+   "answer": "19",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 11,
+   "category": "geography",
+   "question": "Capital of germany?",
+   "answer": "Berlin",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 466,
+   "category": "biology",
+   "question": "Question: cellular respiration equation? Answer:",
+   "answer": "C6H12O6 + 6O2 -> 6CO2 + 6H2O + ATP",
+   "tokens_estimate": 14
+  },
+  {
+   "id": 307,
+   "category": "mathematics",
+   "question": "Value of e?",
+   "answer": "2.71828182846...",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 495,
+   "category": "astronomy",
+   "question": "Age of earth?",
+   "answer": "4.54 billion years",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 1314,
+   "category": "arithmetic",
+   "question": "What is 20 + 6?",
+   "answer": "26",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 880,
+   "category": "arithmetic",
+   "question": "What is 9 + 9?",
+   "answer": "18",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 441,
+   "category": "biology",
+   "question": "Tell me the chloroplast function.",
+   "answer": "photosynthesis in plant cells",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 350,
+   "category": "mathematics",
+   "question": "Question: factorial of 5? Answer:",
+   "answer": "120",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 287,
+   "category": "technology",
+   "question": "Meaning of ram?",
+   "answer": "Random Access Memory",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 137,
+   "category": "science",
+   "question": "Tell me the number of bones in baby.",
+   "answer": "270",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 754,
+   "category": "arithmetic",
+   "question": "What is 6 + 6?",
+   "answer": "12",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 666,
+   "category": "arithmetic",
+   "question": "What is 4 + 2?",
+   "answer": "6",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 370,
+   "category": "literature",
+   "question": "Question: author of Harry Potter? Answer:",
+   "answer": "J.K. Rowling",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 1261,
+   "category": "arithmetic",
+   "question": "What is 18 * 19?",
+   "answer": "342",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 85,
+   "category": "science",
+   "question": "Tell me the gravitational constant.",
+   "answer": "6.67430e-11 m^3 kg^-1 s^-2",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 781,
+   "category": "arithmetic",
+   "question": "What is 6 * 19?",
+   "answer": "114",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1336,
+   "category": "arithmetic",
+   "question": "What is 20 + 17?",
+   "answer": "37",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 697,
+   "category": "arithmetic",
+   "question": "What is 4 * 17?",
+   "answer": "68",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 68,
+   "category": "geography",
+   "question": "What is the driest desert?",
+   "answer": "Atacama Desert",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 1252,
+   "category": "arithmetic",
+   "question": "What is 18 + 15?",
+   "answer": "33",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 751,
+   "category": "arithmetic",
+   "question": "What is 6 * 4?",
+   "answer": "24",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 521,
+   "category": "astronomy",
+   "question": "Tell me the coldest planet.",
+   "answer": "Uranus",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 82,
+   "category": "science",
+   "question": "Question: speed of light? Answer:",
+   "answer": "299792458 meters per second",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 1086,
+   "category": "arithmetic",
+   "question": "What is 14 + 12?",
+   "answer": "26",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1266,
+   "category": "arithmetic",
+   "question": "What is 19 + 2?",
+   "answer": "21",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 738,
+   "category": "arithmetic",
+   "question": "What is 5 + 18?",
+   "answer": "23",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1090,
+   "category": "arithmetic",
+   "question": "What is 14 + 14?",
+   "answer": "28",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 712,
+   "category": "arithmetic",
+   "question": "What is 5 + 5?",
+   "answer": "10",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1297,
+   "category": "arithmetic",
+   "question": "What is 19 * 17?",
+   "answer": "323",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 792,
+   "category": "arithmetic",
+   "question": "What is 7 + 5?",
+   "answer": "12",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1100,
+   "category": "arithmetic",
+   "question": "What is 14 + 19?",
+   "answer": "33",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 110,
+   "category": "science",
+   "question": "Question: number of elements in periodic table? Answer:",
+   "answer": "118",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 1156,
+   "category": "arithmetic",
+   "question": "What is 16 + 7?",
+   "answer": "23",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 200,
+   "category": "history",
+   "question": "What is the discovery of penicillin?",
+   "answer": "Alexander Fleming, 1928",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 1322,
+   "category": "arithmetic",
+   "question": "What is 20 + 10?",
+   "answer": "30",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 306,
+   "category": "mathematics",
+   "question": "Question: value of e? Answer:",
+   "answer": "2.71828182846...",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 217,
+   "category": "history",
+   "question": "Tell me the structure of DNA discovered.",
+   "answer": "Watson and Crick, 1953",
+   "tokens_estimate": 11
+  },
+  {
+   "id": 747,
+   "category": "arithmetic",
+   "question": "What is 6 * 2?",
+   "answer": "12",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1084,
+   "category": "arithmetic",
+   "question": "What is 14 + 11?",
+   "answer": "25",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 126,
+   "category": "science",
+   "question": "Question: chemical formula of carbon dioxide? Answer:",
+   "answer": "CO2",
+   "tokens_estimate": 8
+  },
+  {
+   "id": 26,
+   "category": "geography",
+   "question": "Question: capital of Canada? Answer:",
+   "answer": "Ottawa",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 478,
+   "category": "biology",
+   "question": "Question: photosynthesis occurs in? Answer:",
+   "answer": "chloroplasts",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 314,
+   "category": "mathematics",
+   "question": "Question: golden ratio? Answer:",
+   "answer": "1.61803398875...",
+   "tokens_estimate": 5
+  },
+  {
+   "id": 1047,
+   "category": "arithmetic",
+   "question": "What is 13 * 12?",
+   "answer": "156",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 393,
+   "category": "literature",
+   "question": "Tell me the author of Lord of the Rings.",
+   "answer": "J.R.R. Tolkien",
+   "tokens_estimate": 11
+  },
+  {
+   "id": 1276,
+   "category": "arithmetic",
+   "question": "What is 19 + 7?",
+   "answer": "26",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1050,
+   "category": "arithmetic",
+   "question": "What is 13 + 14?",
+   "answer": "27",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1279,
+   "category": "arithmetic",
+   "question": "What is 19 * 8?",
+   "answer": "152",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1,
+   "category": "geography",
+   "question": "Tell me the capital of France.",
+   "answer": "Paris",
+   "tokens_estimate": 7
+  },
+  {
+   "id": 1186,
+   "category": "arithmetic",
+   "question": "What is 17 + 2?",
+   "answer": "19",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 797,
+   "category": "arithmetic",
+   "question": "What is 7 * 7?",
+   "answer": "49",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 708,
+   "category": "arithmetic",
+   "question": "What is 5 + 3?",
+   "answer": "8",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 1034,
+   "category": "arithmetic",
+   "question": "What is 13 + 6?",
+   "answer": "19",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 895,
+   "category": "arithmetic",
+   "question": "What is 9 * 16?",
+   "answer": "144",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 178,
+   "category": "history",
+   "question": "Question: declaration of independence usa? Answer:",
+   "answer": "July 4, 1776",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 1150,
+   "category": "arithmetic",
+   "question": "What is 16 + 4?",
+   "answer": "20",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 813,
+   "category": "arithmetic",
+   "question": "What is 7 * 15?",
+   "answer": "105",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 746,
+   "category": "arithmetic",
+   "question": "What is 6 + 2?",
+   "answer": "8",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 576,
+   "category": "arithmetic",
+   "question": "What is 1 + 17?",
+   "answer": "18",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 539,
+   "category": "astronomy",
+   "question": "Distance to moon?",
+   "answer": "384,400 km average",
+   "tokens_estimate": 6
+  },
+  {
+   "id": 166,
+   "category": "history",
+   "question": "Question: first woman in space? Answer:",
+   "answer": "Valentina Tereshkova, 1963",
+   "tokens_estimate": 9
+  },
+  {
+   "id": 1270,
+   "category": "arithmetic",
+   "question": "What is 19 + 4?",
+   "answer": "23",
+   "tokens_estimate": 4
+  },
+  {
+   "id": 241,
+   "category": "technology",
+   "question": "Tell me the founder of Tesla.",
+   "answer": "Elon Musk (joined), Martin Eberhard, Marc Tarpenning",
+   "tokens_estimate": 13
+  }
+ ]
+}
