@@ -1,0 +1,102 @@
+{
+ "note": "derived from s13_prod_seed0.json",
+ "threshold_tuned_gate": {
+  "confidence_only": {
+   "bal": 0.762,
+   "thr": 0.84279,
+   "tpr": 0.731,
+   "tnr": 0.7931,
+   "accuracy": 0.74
+  },
+  "probe_in_mean": {
+   "bal": 0.6074,
+   "thr": 0.99686,
+   "tpr": 0.4561,
+   "tnr": 0.7586,
+   "accuracy": 0.5
+  },
+  "probe_in_mean_plus_conf": {
+   "bal": 0.6165,
+   "thr": 0.99519,
+   "tpr": 0.5088,
+   "tnr": 0.7241,
+   "accuracy": 0.54
+  },
+  "probe_l12_mean": {
+   "bal": 0.6776,
+   "thr": 0.98016,
+   "tpr": 0.5965,
+   "tnr": 0.7586,
+   "accuracy": 0.62
+  },
+  "probe_l12_mean_plus_conf": {
+   "bal": 0.6437,
+   "thr": 0.95712,
+   "tpr": 0.6667,
+   "tnr": 0.6207,
+   "accuracy": 0.66
+  },
+  "probe_final_mean": {
+   "bal": 0.6729,
+   "thr": 0.96036,
+   "tpr": 0.7251,
+   "tnr": 0.6207,
+   "accuracy": 0.71
+  },
+  "probe_final_mean_plus_conf": {
+   "bal": 0.6758,
+   "thr": 0.95913,
+   "tpr": 0.731,
+   "tnr": 0.6207,
+   "accuracy": 0.715
+  }
+ },
+ "answer_lengths": {
+  "math_base_cot": {
+   "mean_chars": 852,
+   "max_chars": 1120
+  },
+  "math_math_adapter_cot": {
+   "mean_chars": 242.5,
+   "max_chars": 726
+  },
+  "math_rag_top2": {
+   "mean_chars": 754.7,
+   "max_chars": 1190
+  },
+  "math_adapter_plus_rag": {
+   "mean_chars": 300,
+   "max_chars": 849
+  },
+  "code_base_zs": {
+   "mean_chars": 692.6,
+   "max_chars": 941,
+   "gen_s": 69.34
+  },
+  "code_code_adapter_zs": {
+   "mean_chars": 166.5,
+   "max_chars": 524,
+   "gen_s": 35.01
+  },
+  "code_rag_top2": {
+   "mean_chars": 312.6,
+   "max_chars": 860,
+   "gen_s": 90.34
+  },
+  "code_adapter_plus_rag": {
+   "mean_chars": 172.4,
+   "max_chars": 521,
+   "gen_s": 58.82
+  },
+  "code_humaneval_base_zs": {
+   "mean_chars": 606.7,
+   "max_chars": 1024,
+   "gen_s": 67.78
+  },
+  "code_humaneval_code_adapter_zs": {
+   "mean_chars": 303.9,
+   "max_chars": 1004,
+   "gen_s": 41.2
+  }
+ }
+}

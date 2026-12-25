@@ -1,0 +1,107 @@
+[s13] args {"model": "Qwen/Qwen2.5-0.5B-Instruct", "cache_dir": "/content/freeze_v7/cache", "out_dir": "/content/freeze_v7/results", "tag": "prod_seed0", "seed": 0, "layers": "8,12,16,20,23", "rank": 16, "qa_n": 200, "ret_n": 120, "qa_max_new": 16, "gsm_train_n": 1500, "gsm_eval_n": 80, "gsm_epochs": 2, "gsm_lr": 0.0002, "gsm_batch": 8, "gsm_accum": 1, "gsm_max_len": 288, "gsm_max_new": 300, "gsm_rag_k": 2, "skip_math_rag_combo": false, "code_train_n": 163, "code_eval_n": 70, "code_epochs": 12, "code_lr": 0.0005, "code_batch": 8, "code_accum": 1, "code_max_len": 288, "code_max_new": 224, "code_rag_k": 2, "code_timeout": 4.0, "he_n": 35, "skip_code_rag_combo": false, "skip_rag": false, "skip_math": false, "skip_code": false, "skip_he": false, "skip_routing": false}
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+[s13] model loaded params=494,032,768 D=896 layers=[8, 12, 16, 20, 23] rank=16 slice_params=143,360 trainable_before=0 (8.7s)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[s13] data: qa_main=200 qa_ret=120 curated=104 gsm_train=1500 gsm_eval=80 mbpp_pool=163 mbpp_eval=70 humaneval=35 (4.2s)
+[s13] QA ex: In what Virginia town is the Central Intelligence Agency located? | gold: Langley
+[s13] GSM ex: James gets a job selling used cars.  He sold 10 cars that cost $25,000 each.  The company paid 30% of that price to acquire the cars.  He got a 10% commission o | gold: 17500.0
+[s13] MBPP ex: 422 Write a python function to find the average of cubes of first n natural numbers. | name: find_Average_Of_Cube
+[s13] MiniLM RAG embedder loaded
+[s13] QA base: n=200 acc=0.145 (29/200) gen=13.3s
+  QA ex 0: Q='In what Virginia town is the Central Intelligence Agency located?' gold='Langley' pred='Richmond' ok=False
+  QA ex 1: Q='Which letter appears in various alphabets in the traditional Wikipedia globe logo?' gold='W' pred='The letter "Z" appears in various alphabets in the traditional Wikipedia globe' ok=False
+  QA ex 2: Q='Suffrage is the right to do what?' gold='Vote' pred='vote for political office' ok=True
+[s13] QA GATE (5-fold OOF; base-wrong=unknown): n=200 base_wrong=171 base_right=29
+  confidence_only            acc=0.855 bal=0.500 AUROC=0.7568 TPR_wrong=1.000 TNR_right=0.000
+  probe_in_mean              acc=0.845 bal=0.580 AUROC=0.6179 TPR_wrong=0.953 TNR_right=0.207
+  probe_in_mean_plus_conf    acc=0.845 bal=0.580 AUROC=0.6356 TPR_wrong=0.953 TNR_right=0.207
+  probe_l12_mean             acc=0.850 bal=0.626 AUROC=0.6987 TPR_wrong=0.942 TNR_right=0.310
+  probe_l12_mean_plus_conf   acc=0.840 bal=0.620 AUROC=0.6878 TPR_wrong=0.930 TNR_right=0.310
+  probe_final_mean           acc=0.865 bal=0.606 AUROC=0.6828 TPR_wrong=0.971 TNR_right=0.241
+  probe_final_mean_plus_conf acc=0.865 bal=0.606 AUROC=0.6939 TPR_wrong=0.971 TNR_right=0.241
+[s13] QA GATE selected=probe_l12_mean
+[s13] cache saved keys=['qa']
+[s13] partial saved (qa)
+[s13] MATH base_cot: acc=0.300 (24/80) gen=180.0s
+[s13] cache saved keys=['qa', 'math']
+[math][sft k=0] ep=1 step=40 loss=0.6728 elapsed=26.5s
+[math][sft k=0] ep=1 step=80 loss=0.5654 elapsed=52.7s
+[math][sft k=0] ep=1 step=120 loss=0.5448 elapsed=79.8s
+[math][sft k=0] ep=1 step=160 loss=0.6349 elapsed=104.7s
+[math][sft k=0] epoch 1/2 done mean_loss=0.5682 elapsed=114.5s
+[math][sft k=0] ep=2 step=200 loss=0.5533 elapsed=118.8s
+[math][sft k=0] ep=2 step=240 loss=0.4996 elapsed=133.3s
+[math][sft k=0] ep=2 step=280 loss=0.4263 elapsed=147.2s
+[math][sft k=0] ep=2 step=320 loss=0.5700 elapsed=161.6s
+[math][sft k=0] ep=2 step=360 loss=0.4667 elapsed=176.2s
+[math][sft k=0] epoch 2/2 done mean_loss=0.5421 elapsed=181.8s
+[math][sft k=0] saved adapter -> /content/freeze_v7/results/s13_prod_seed0_math_adapter.pt
+[math][sft k=0] done ex=1500 steps=376 loss 0.8899 -> 0.5032 train=181.81s
+[s13] cache saved keys=['qa', 'math']
+[s13] MATH math_adapter_cot: acc=0.338 (27/80) gen=59.8s
+[s13] cache saved keys=['qa', 'math']
+[s13] MATH rag_top2: acc=0.362 (29/80) gen=200.5s
+[s13] cache saved keys=['qa', 'math']
+[s13] MATH adapter_plus_rag_top2: acc=0.350 (28/80) gen=126.2s
+[s13] cache saved keys=['qa', 'math']
+[s13] cache saved keys=['qa', 'math', 'math_out']
+[s13] partial saved (qa_math)
+[s13] CODE mbpp_base_zs: pass@1=0.143 (10/70) gen=69.3s total=73.3s
+[s13] cache saved keys=['qa', 'math', 'math_out', 'code']
+[code][sft k=1] epoch 1/12 done mean_loss=0.7089 elapsed=5.7s
+[code][sft k=1] ep=2 step=30 loss=0.7077 elapsed=7.9s
+[code][sft k=1] epoch 2/12 done mean_loss=0.5986 elapsed=11.3s
+[code][sft k=1] ep=3 step=60 loss=0.3508 elapsed=16.3s
+[code][sft k=1] epoch 3/12 done mean_loss=0.5603 elapsed=16.9s
+[code][sft k=1] epoch 4/12 done mean_loss=0.5028 elapsed=22.4s
+[code][sft k=1] ep=5 step=90 loss=0.3980 elapsed=24.2s
+[code][sft k=1] epoch 5/12 done mean_loss=0.4431 elapsed=28.0s
+[code][sft k=1] ep=6 step=120 loss=0.4173 elapsed=32.0s
+[code][sft k=1] epoch 6/12 done mean_loss=0.3967 elapsed=33.5s
+[code][sft k=1] epoch 7/12 done mean_loss=0.3482 elapsed=39.0s
+[code][sft k=1] ep=8 step=150 loss=0.3184 elapsed=39.8s
+[code][sft k=1] epoch 8/12 done mean_loss=0.3033 elapsed=44.3s
+[code][sft k=1] ep=9 step=180 loss=0.2903 elapsed=47.5s
+[code][sft k=1] epoch 9/12 done mean_loss=0.263 elapsed=49.6s
+[code][sft k=1] ep=10 step=210 loss=0.1778 elapsed=54.8s
+[code][sft k=1] epoch 10/12 done mean_loss=0.2151 elapsed=54.8s
+[code][sft k=1] epoch 11/12 done mean_loss=0.1786 elapsed=60.1s
+[code][sft k=1] ep=12 step=240 loss=0.1349 elapsed=62.4s
+[code][sft k=1] epoch 12/12 done mean_loss=0.141 elapsed=65.5s
+[code][sft k=1] saved adapter -> /content/freeze_v7/results/s13_prod_seed0_code_adapter.pt
+[code][sft k=1] done ex=163 steps=252 loss 1.0384 -> 0.1154 train=65.46s
+[s13] cache saved keys=['qa', 'math', 'math_out', 'code']
+[s13] CODE mbpp_code_adapter_zs: pass@1=0.200 (14/70) gen=35.0s total=43.0s
+[s13] cache saved keys=['qa', 'math', 'math_out', 'code']
+[s13] CODE mbpp_rag_top2: pass@1=0.286 (20/70) gen=90.3s total=98.8s
+[s13] cache saved keys=['qa', 'math', 'math_out', 'code']
+[s13] CODE mbpp_adapter_plus_rag_top2: pass@1=0.186 (13/70) gen=58.8s total=67.0s
+[s13] cache saved keys=['qa', 'math', 'math_out', 'code']
+[s13] CODE humaneval_base_zs: pass@1=0.314 (11/35) gen=67.8s total=69.8s
+[s13] cache saved keys=['qa', 'math', 'math_out', 'code']
+[s13] CODE humaneval_code_adapter_zs: pass@1=0.114 (4/35) gen=41.2s total=43.2s
+[s13] cache saved keys=['qa', 'math', 'math_out', 'code']
+[s13] cache saved keys=['qa', 'math', 'math_out', 'code', 'code_out']
+[s13] partial saved (qa_math_code)
+[s13] cache saved keys=['qa', 'math', 'math_out', 'code', 'code_out', 'routing']
+[s13] ROUTER 3-way: in_mean=0.891, l12_mean=1.000, final_mean=0.943
+  in_mean per-domain={'math': 0.9875, 'code': 1.0, 'general': 0.815} cm=[[79, 1, 0], [0, 70, 0], [23, 14, 163]]
+[s13] QA_RET base: acc=0.406 (91/224) gen=7.4s
+[s13] cache saved keys=['qa', 'math', 'math_out', 'code', 'code_out', 'routing']
+[s13] QA_RET math_adapter_forced: acc=0.451 (101/224) gen=8.2s
+[s13] cache saved keys=['qa', 'math', 'math_out', 'code', 'code_out', 'routing']
+[s13] QA_RET code_adapter_forced: acc=0.353 (79/224) gen=6.4s
+[s13] cache saved keys=['qa', 'math', 'math_out', 'code', 'code_out', 'routing']
+[s13] QA_RET sum_both_adapters: acc=0.371 (83/224) gen=8.0s
+[s13] cache saved keys=['qa', 'math', 'math_out', 'code', 'code_out', 'routing']
+[s13] QA_RET routed_3way: acc=0.406 (91/224) misroutes_to_skill=0
+[s13] cache saved keys=['qa', 'math', 'math_out', 'code', 'code_out', 'routing']
+[s13] QA_RET qa_main_math_forced: acc=0.155 (31/200) gen=7.2s
+[s13] cache saved keys=['qa', 'math', 'math_out', 'code', 'code_out', 'routing']
+[s13] QA_RET qa_main_code_forced: acc=0.105 (21/200) gen=6.8s
+[s13] cache saved keys=['qa', 'math', 'math_out', 'code', 'code_out', 'routing']
+[s13] cache saved keys=['qa', 'math', 'math_out', 'code', 'code_out', 'routing']
+[s13] E2E routed: math 0.300->0.325 | code 0.143->0.200 | qa 0.145->0.140 | mixed 0.180->0.194
+[s13] cache saved keys=['qa', 'math', 'math_out', 'code', 'code_out', 'routing', 'routing_out']
+[s13] partial saved (qa_math_code_routing)
+[s13] SAVED /content/freeze_v7/results/s13_prod_seed0.json total_elapsed=1351.1s
