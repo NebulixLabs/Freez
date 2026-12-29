@@ -14,10 +14,14 @@ authors:
   - name: "Nebulix Labs"
 version: "4.0.0"
 date-released: "2026-12-25"
+license: MIT
 repository-code: "https://github.com/NebulixLabs/Freez"
 keywords:
   - language-models
   - parameter-efficient-fine-tuning
   - retrieval-augmented-generation
   - adapter-slices
+  - frozen-parameter-memory
+  - lora
+  - smollm2
   - research-artifact
