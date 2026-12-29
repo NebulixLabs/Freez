@@ -114,7 +114,7 @@ cd Freez
 
 ```bash
 python -m venv .venv
-# Windows:      .venv\\Scripts\\activate
+# Windows:      .venv\Scripts\activate
 # Linux/macOS:  source .venv/bin/activate
 
 pip install torch transformers sentence-transformers numpy scikit-learn tokenizers tqdm
@@ -129,11 +129,11 @@ pip install torch transformers sentence-transformers numpy scikit-learn tokenize
 **4. Re-run Exp22 on a CUDA GPU** (after preparing the 1M-token FineWeb-Edu `.npz` slice as described in the reproducibility notes)
 
 ```bash
-python experiments/exp22_freeze_v4/scripts/s8_freeze_v4.py \\
-  --model HuggingFaceTB/SmolLM2-360M \\
-  --data /path/to/tokens_smol.npz \\
-  --run-dir ./runs --out-dir ./results \\
-  --K 64 --rank 4 --epochs 2 --train-batch 2048 \\
+python experiments/exp22_freeze_v4/scripts/s8_freeze_v4.py \
+  --model HuggingFaceTB/SmolLM2-360M \
+  --data /path/to/tokens_smol.npz \
+  --run-dir ./runs --out-dir ./results \
+  --K 64 --rank 4 --epochs 2 --train-batch 2048 \
   --tag v4_K64_r4_e2_b2048 --seed 0
 ```
 
