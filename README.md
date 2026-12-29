@@ -1,32 +1,43 @@
+<div align="center">
+
 # Freez
 
-### Frozen parameter memory for small language models
+### Frozen Parameter Memory for Small Language Models
 
-**A research artifact on adding knowledge to a language model without retraining the base weights.**
+**Add new knowledge to a language model without retraining its base weights.**
 
-[![Stable release](https://img.shields.io/badge/stable%20release-Freeze%20v4%20(Exp22)-D97706?style=flat-square)](#stable-release-freeze-v4)
-[![Evidence](https://img.shields.io/badge/evidence-20%20experiment%20folders-1F2A37?style=flat-square)](#repository-map)
-[![Scope](https://img.shields.io/badge/scope-research%20prototype%2C%20not%20a%20general%20assistant-B45309?style=flat-square)](#honest-limitations)
+Freez stores domain knowledge in small, routed **slice adapters** beside a frozen base LM. In a same-GPU benchmark against dense RAG, Freez was **more accurate, faster per query, and up to 11.8x smaller in memory** — while staying an honest, reproducible research artifact.
 
-![RAG as a small ant facing Freez as a lion](assets/freez-vs-rag-ant-and-lion.png)
+[![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square)](LICENSE)
+[![Release: Freeze v4.0](https://img.shields.io/badge/release-Freeze%20v4.0%20(Exp22)-D97706?style=flat-square)](#stable-release-freeze-v4)
+[![Base model: SmolLM2-360M](https://img.shields.io/badge/base%20model-SmolLM2--360M-1F2A37?style=flat-square)](#headline-result-freeze-v4-vs-dense-rag)
+[![Evidence: 20 experiments](https://img.shields.io/badge/evidence-20%20experiments-1F2A37?style=flat-square)](docs/experiments.md)
+[![Scope: Research artifact](https://img.shields.io/badge/scope-research%20artifact-B45309?style=flat-square)](#honest-limitations)
+[![GitHub stars](https://img.shields.io/github/stars/NebulixLabs/Freez?style=flat-square&color=D97706)](https://github.com/NebulixLabs/Freez/stargazers)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-2ea44f?style=flat-square)](https://github.com/NebulixLabs/Freez/pulls)
 
-*Symbolic cover image: RAG is the ant; Freez is the lion. See the [fact check below](#the-ant-and-the-lion--a-fact-check) before reading anything into the scale.*
+<img src="assets/freez-vs-rag-ant-and-lion.png" alt="RAG as a small ant facing Freez as a lion" width="760">
+
+*Symbolic cover image: RAG is the ant; Freez is the lion. Read the [fact check](#the-ant-and-the-lion-a-fact-check) before reading anything into the scale.*
+
+**Start here:** [Why Freez](#why-freez) · [Headline result](#headline-result-freeze-v4-vs-dense-rag) · [Architecture](#architecture-in-one-picture) · [Quick start](#quick-start-reproduce-exp22) · [Stable release](#stable-release-freeze-v4) · [Experiments](#experiment-highlights) · [Limitations](#honest-limitations) · [Cite](#citation)
+
+</div>
 
 ---
 
-## What is Freez?
+## Why Freez?
 
-Freez is a **frozen parameter memory** mechanism. The base language model stays fixed. New domain knowledge is written into small, separate **slice adapters** (LoRA-style residual matrices). A **router** decides which slice a query needs. A slice can remain frozen, be **defrosted** for training, and then be re-frozen. In the growable variant, active parameters increase only when a slice is defrosted.
+Most ways to teach a model something new mean touching its weights — full fine-tuning, LoRA merges, or retrieval at query time. Freez asks a different question: **what if the base model never changes, and knowledge lives in small, frozen residual slices that a router picks at inference time?**
 
-```text
-frozen base LM  ->  hidden state  ->  router / gate  ->  one or more frozen slices
-                                                 |
-                                                 +--> small residual added before LM head
-```
+- **Frozen base, writable memory.** The base language model is untouched. New knowledge is written into separate slice adapters (LoRA-style residual matrices) that can be frozen, defrosted for training, and re-frozen.
+- **Tiny footprint.** The stable Freeze v4 adapter is **2.21 MB in fp32 (1.106 MB in fp16)** — 11.8x smaller than the 26 MB RAG index, and about 52.8x smaller than the full 116.85 MB RAG system.
+- **Faster serving.** **40.64 ms** per single query and **153.13 qps** at batch 8 on a Tesla T4, versus 47.76 ms and 91.67 qps for dense RAG top-1.
+- **Better held-out likelihood.** NLL **2.7043** vs 2.7143 base and 2.7525 RAG (lower is better); perplexity 14.944.
+- **Routed, composable knowledge.** A zero-parameter cosine nearest-centroid router selects which slice(s) to apply before the LM head.
+- **Radically honest research.** Failed, mixed, and negative results are kept in the repo. The absolute gain is small (+0.010 NLL), and the limits are documented, not hidden.
 
-Freez is **not** a new foundation model, and this repository is **not** a general-purpose assistant release. It is a reproducible line of small-scale experiments, including failed and mixed results.
-
-**Start here:** [Architecture in one picture](#architecture-in-one-picture) | [RAG vs Freez: measured results](docs/rag-vs-freez.md) | [Stable release](#stable-release-freeze-v4) | [Experiment index](docs/experiments.md) | [Proof and verification](docs/proofs-and-verification.md)
+**What is Freez, precisely?** A frozen parameter memory mechanism and a reproducible line of experiments — **not a new foundation model, and not a general-purpose assistant release**.
 
 ---
 
@@ -85,6 +96,50 @@ The project brief asked for RAG to be drawn as a small ant because RAG uses very
 5. **Lifecycle:** train only the selected slice on domain data -> re-freeze -> route future queries. An untrained slice can be defrosted on demand.
 
 A longer explanation, including what changed between versions and what is actually proven, is in **[docs/architecture.md](docs/architecture.md)**.
+
+---
+
+## Quick start: reproduce Exp22
+
+> **Heads-up:** Freez is a research artifact, not a packaged CLI. The scripts keep their original Colab/CPU defaults, and some expect paths or files not shipped in Git (the 1M-token corpus, large token shards, other checkpoints). Read **[docs/reproducibility.md](docs/reproducibility.md)** before running.
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/NebulixLabs/Freez.git
+cd Freez
+```
+
+**2. Create an environment** (versions recorded in the reports: Python 3.13, PyTorch 2.14, transformers 5.24, sentence-transformers 5.7)
+
+```bash
+python -m venv .venv
+# Windows:      .venv\\Scripts\\activate
+# Linux/macOS:  source .venv/bin/activate
+
+pip install torch transformers sentence-transformers numpy scikit-learn tokenizers tqdm
+```
+
+**3. Inspect the stable checkpoint and results**
+
+- Checkpoint: `experiments/exp22_freeze_v4/results/freeze_v4_K64_r4_e2_b2048.pt` (1.06 MB)
+- Report: `experiments/exp22_freeze_v4/EXP22_REPORT.md`
+- Raw metrics: `experiments/exp22_freeze_v4/results/` and `s9_speed_v4.json`
+
+**4. Re-run Exp22 on a CUDA GPU** (after preparing the 1M-token FineWeb-Edu `.npz` slice as described in the reproducibility notes)
+
+```bash
+python experiments/exp22_freeze_v4/scripts/s8_freeze_v4.py \\
+  --model HuggingFaceTB/SmolLM2-360M \\
+  --data /path/to/tokens_smol.npz \\
+  --run-dir ./runs --out-dir ./results \\
+  --K 64 --rank 4 --epochs 2 --train-batch 2048 \\
+  --tag v4_K64_r4_e2_b2048 --seed 0
+```
+
+**5. Verify the archive**
+
+Every uploaded file is listed with its SHA-256 digest and byte size in `MANIFEST.sha256.txt` — see [Verify the evidence](#verify-the-evidence).
 
 ---
 
@@ -178,12 +233,30 @@ The complete table with per-experiment notes, outcomes, and source links is in *
 
 ---
 
+## FAQ
+
+**Is Freez a new foundation model?** No. It is a frozen parameter memory mechanism plus a reproducible line of experiments built on existing small language models.
+
+**How is Freez different from RAG?** RAG stores text and retrieves chunks at query time using an embedder. Freez stores learned knowledge in routed residual adapters and adds the selected residual before the LM head. In Exp22, Freez won on accuracy, latency, throughput, and memory, while RAG built about 8.6x faster and is simpler to refresh.
+
+**Is it ready for production?** No. It is research-scale: one base model, one corpus slice, next-token likelihood, and a small (+0.010) NLL gain. See [Honest limitations](#honest-limitations).
+
+**What can I run today?** You can audit the reports, JSONs, and checkpoint, and re-run Exp22/Exp01 with the included scripts after preparing the required data and environment. The checkpoint layout is documented in [docs/reproducibility.md](docs/reproducibility.md).
+
+**Can I contribute?** Yes — open an issue or a PR. Useful contributions: stronger routers, new slice lifecycles, independent replications on other models and corpora, and clearer negative results.
+
+**What license applies?** Repository content authored by Nebulix Labs is released under the [MIT License](LICENSE). Referenced models and datasets keep their own terms.
+
+---
+
 ## Repository map
 
 ```text
 Freez/
 ├── README.md
+├── LICENSE                        # MIT License
 ├── CITATION.cff
+├── MANIFEST.sha256.txt
 ├── assets/
 │   ├── freez-vs-rag-ant-and-lion.png
 │   ├── freez-architecture.svg
@@ -257,4 +330,26 @@ Nebulix Labs. (2026). Freez: Frozen Parameter Memory for Small Language Models
 https://github.com/NebulixLabs/Freez
 ```
 
-No license is granted by this repository unless a LICENSE file is added by the owner. The reports and third-party datasets referenced inside individual experiments may carry their own terms.
+---
+
+## License
+
+Released under the **[MIT License](LICENSE)** © 2026 Nebulix Labs. You are free to use, copy, modify, merge, publish, distribute, sublicense, and sell copies of this work, with attribution. See [LICENSE](LICENSE) for the full text.
+
+Third-party models, datasets, and referenced works keep their own licenses and terms (for example `SmolLM2-360M`, `all-MiniLM-L6-v2`, and FineWeb-Edu).
+
+---
+
+## Contributing
+
+Issues and pull requests are welcome. If you replicate a result, please include the experiment folder, seed, hardware, and exact config. If you report a negative result, even better — this repo keeps them.
+
+If Freez is useful to your research or teaching, a ⭐ helps others find it.
+
+---
+
+<div align="center">
+
+**Topics:** frozen parameter memory · parameter-efficient fine-tuning · LoRA adapter slices · retrieval-augmented generation · RAG alternative · small language models · SmolLM2 · PyTorch · knowledge memory · research artifact
+
+</div>
